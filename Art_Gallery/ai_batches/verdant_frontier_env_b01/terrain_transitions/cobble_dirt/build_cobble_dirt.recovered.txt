@@ -1,0 +1,43 @@
+# Recovered verbatim from the Codex session log (art_new/prompts/cobble_dirt.log, lines 1495-1530) on 2026-11-28.
+# It was never saved as a file: Codex ran it inline with bash -lc "python - <<'PY' ... PY" from the repo root of the WSL clone,
+# then ran the /tmp/build_cobble_dirt.py it wrote. That file = ../build.py up to 'for pair, radius', with these
+# string replacements: Path(__file__).parent -> art_new/terrain_transitions; contour(bits) -> contour([1-b for b in bits]);
+# swapped textures[0]/[1]; band width 5.5 -> 10.5; followed by the appended block below.
+# Paths are those of the WSL clone (art_new/...), now Art_Gallery/ai_batches/verdant_frontier_env_b01/...
+# Not runnable as-is; kept as provenance for THIRD_PARTY_ASSETS.md section 5.3.
+
+from pathlib import Path
+s=Path('art_new/terrain_transitions/build.py').read_text()
+p=Path('/tmp/build_cobble_dirt.py')
+s=s[:s.index('for pair, radius')].replace('Path(__file__).parent',\"Path('art_new/terrain_transitions').resolve()\").replace('dist, angle = contour(bits)','dist, angle = contour([1-b for b in bits])').replace('textures[1][variant],textures[0][variant]','textures[0][variant],textures[1][variant]').replace('5.5,np.maximum','10.5,np.maximum')
+p.write_text(s+'''
+p=ROOT/'cobble_dirt'
+textures=[[np.asarray(Image.open(BASE/f'{m}-1.png').convert('RGB'))]*3 for m in ('cobble','dirt')]
+pal=np.unique(np.array(textures).reshape(-1,3),axis=0)
+master=np.asarray(Image.open(p/'source/generated.png').convert('RGB').resize((128,128),Image.Resampling.NEAREST))
+master=pal[cKDTree(pal).query(master)[1]]
+tiles=[make_tile(mask,textures,master,43) for mask in MASKS]
+assemble(tiles,4).save(p/'atlas.png')
+assemble(tiles,16).save(p/'extraction-strip.png')
+subprocess.run([sys.executable,str(EXTRACT),'--input',str(p/'extraction-strip.png'),'--rows','1','--cols','16','--terrain-row','cobble_dirt=0','--wang','cobble_dirt=cobble/dirt:'+','.join(MASKS),'--grid-rounding','nearest','--resampler','nearest','--edge-policy','seamless','--strict-qc','--tile-size','64','--output-dir',str(p/'tiles'),'--prompt',str(p/'source/prompt.txt')],check=True)
+t=json.loads((p/'tiles/terrain-bundle.json').read_text())['terrains']['cobble-dirt']
+published=[]
+for n,v in enumerate(t['variants']):
+    im=np.asarray(Image.open(p/'tiles'/v['path']).convert('RGB'))
+    assert np.array_equal(im,tiles[n]) and v['wang']==list(map(int,MASKS[n]))
+    published.append(im)
+grid=np.ones((9,9),int)
+grid[2:7,2:7]=0
+grid[2:4,5:7]=1
+ids=[int(''.join(map(str,grid[y:y+2,x:x+2].flat)),2) for y in range(8) for x in range(8)]
+assemble([published[i] for i in ids],8).save(p/'preview-8x8.png')
+print(t['wang_seams'])
+''')
+PY
+python /tmp/build_cobble_dirt.py
+ls art_new/terrain_transitions/cobble_dirt/tiles" in ~/MortalAscension
+ succeeded in 2330ms:
+{"output": "art_new/terrain_transitions/cobble_dirt/tiles", "manifest": "art_new/terrain_transitions/cobble_dirt/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}
+{'legal_joins': 128, 'failed': []}
+cobble-dirt-1.png
+cobble-dirt-10.png

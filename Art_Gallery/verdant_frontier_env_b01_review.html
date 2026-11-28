@@ -37,7 +37,7 @@
   <h1>🌲 Verdant Frontier — Lô môi trường AI B01</h1>
   <p>
     <span class="badge badge-ai">Sinh bằng AI (Codex image_gen)</span>
-    <span class="badge badge-pass">Seam / alpha QA: 0 WARN, 0 FAIL</span>
+    <span class="badge badge-pass">QA bản cuối: 0 WARN, 0 FAIL</span>
     <span class="badge badge-pass">✅ Chủ dự án đã duyệt cả 4 nhóm — 2026-11-28</span>
     <span class="badge badge-wait">Pháp lý: chờ rà soát trước bản thương mại</span>
   </p>
@@ -156,7 +156,7 @@
 
   <div class="card">
     <h2>7. Nguồn gốc</h2>
-    <p>Ảnh gốc sinh bởi <strong>Codex CLI <code>image_gen</code></strong> (đăng nhập ChatGPT, agent model <code>gpt-6.2-astra</code>) qua skill <code>agent-sprite-forge</code> (<code>generate2dmap</code>, <code>generate2dmedia</code>), cắt và kiểm tra bằng <code>extract_terrain_tiles.py</code> / <code>extract_prop_pack.py</code>. Mỗi thư mục giữ <code>source/</code>, prompt, route và QA. Prompt điều phối: <code>ai_batches/verdant_frontier_env_b01/prompts/</code>.</p>
+    <p>Ảnh gốc sinh bởi <strong>Codex CLI <code>image_gen</code></strong> (đăng nhập ChatGPT, agent model <code>gpt-6.2-astra</code>) qua skill <code>agent-sprite-forge</code> (<code>generate2dmap</code>, <code>generate2dmedia</code>), cắt và kiểm tra bằng <code>extract_terrain_tiles.py</code> / <code>extract_prop_pack.py</code>. Mỗi thư mục giữ ảnh sinh gốc, prompt và QA; route/log đầy đủ với tile nền, props và cầu (bộ đá↔đất chỉ còn <code>provenance.json</code> và script khôi phục từ log). Cả 4 bộ chuyển tiếp được <strong>dựng bằng script</strong>: phần thuần là tile nền, đường biên là hình toán học, chỉ dải hẹp dọc biên lấy từ ảnh sinh. Lỗi của các lần thử trung gian ghi trong <code>terrain_transitions/WARN-FAIL.txt</code>; huy hiệu "0 WARN, 0 FAIL" là QA của bản cuối. Chi tiết: <code>THIRD_PARTY_ASSETS.md</code> §5.3. Prompt điều phối: <code>ai_batches/verdant_frontier_env_b01/prompts/</code>.</p>
   </div>
 
   <div class="card decision">

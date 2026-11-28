@@ -106,8 +106,10 @@ def run():
         pending = still_wrong
     # Anything still wrong after the last pass is reported by step 3.
 
-    # 2b. Sprites. A sprite from an earlier run is deleted and recreated so its source region
-    # always matches the current texture.
+    # 2b. Sprites. An unreferenced sprite from an earlier run is deleted and recreated so its
+    # source region always matches the current texture. A sprite that something references
+    # (a level, PCG graph, flipbook...) is updated in place instead, so a re-run never breaks
+    # references; step 3 then reports it if its source region no longer matches the texture.
     for name, rel, sub, anchor, _ in items:
         tex_pkg = f"{ue_root}/{sub}/T_{name}"
         tex = eal.load_asset(tex_pkg)
@@ -116,15 +118,22 @@ def run():
             continue
 
         sp_pkg = f"{ue_root}/{sub}/SP_{name}"
-        if eal.does_asset_exist(sp_pkg) and not eal.delete_asset(sp_pkg):
-            unreal.log_error(f"[VF] could not delete old sprite {sp_pkg}")
-            continue
-        factory = unreal.PaperSpriteFactory()
-        try:
-            factory.set_editor_property("initial_texture", tex)
-        except Exception:
-            pass
-        sp = asset_tools.create_asset(f"SP_{name}", f"{ue_root}/{sub}", unreal.PaperSprite, factory)
+        sp = None
+        if eal.does_asset_exist(sp_pkg):
+            referencers = [r for r in eal.find_package_referencers_for_asset(sp_pkg, False) if r != sp_pkg]
+            if referencers:
+                unreal.log_warning(f"[VF] {sp_pkg} is referenced by {len(referencers)} package(s); updating in place")
+                sp = eal.load_asset(sp_pkg)
+            elif not eal.delete_asset(sp_pkg):
+                unreal.log_error(f"[VF] could not delete old sprite {sp_pkg}")
+                continue
+        if sp is None:
+            factory = unreal.PaperSpriteFactory()
+            try:
+                factory.set_editor_property("initial_texture", tex)
+            except Exception:
+                pass
+            sp = asset_tools.create_asset(f"SP_{name}", f"{ue_root}/{sub}", unreal.PaperSprite, factory)
         if sp is None:
             unreal.log_error(f"[VF] could not create sprite {sp_pkg}")
             continue
@@ -163,8 +172,9 @@ def run():
             rec["sprite_source_dimension"] = [dim.x, dim.y]
             if [dim.x, dim.y] != [float(size[0]), float(size[1])]:
                 problems.append(f"{name}: sprite source dimension {rec['sprite_source_dimension']} != {size}")
-        except Exception:
-            rec["sprite_source_dimension"] = "not readable from Python"
+        except Exception as exc:
+            rec["sprite_source_dimension"] = None
+            problems.append(f"{name}: sprite source dimension not readable from Python ({exc})")
         rec["ppu"] = sp.get_editor_property("pixels_per_unreal_unit")
         rec["pivot_mode"] = str(sp.get_editor_property("pivot_mode"))
         src = sp.get_editor_property("source_texture")
