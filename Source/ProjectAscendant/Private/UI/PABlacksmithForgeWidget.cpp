@@ -141,14 +141,14 @@ void UPABlacksmithForgeWidget::SetTargetEquipmentSlot(int32 SlotIndex)
 	}
 
 	TargetSlotIndex = SlotIndex;
-	const FPAInventoryItemEntry* Slot = InventoryRef->GetItemAtSlot(SlotIndex);
-	if (!Slot)
+	const FPAInventoryItemEntry* Entry = InventoryRef->GetItemAtSlot(SlotIndex);
+	if (!Entry)
 	{
 		return;
 	}
 
-	const FName ItemId = Slot->ItemDefId;
-	const FString DisplayName = Slot->StaticData ? Slot->StaticData->ItemName.ToString() : ItemId.ToString();
+	const FName ItemId = Entry->ItemDefId;
+	const FString DisplayName = Entry->StaticData ? Entry->StaticData->ItemName.ToString() : ItemId.ToString();
 	Model.SetTargetEquipment(ItemId, DisplayName);
 
 	Model.MaterialSlots.Reset();
