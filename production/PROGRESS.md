@@ -1251,3 +1251,22 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   3. Auto-save mỗi 300 s gửi dữ liệu giả lên `localhost:8080` (CharacterId = tên actor, cấp và class viết cứng); subsystem cũng được tạo trên client; `save_character` phía backend không kiểm quyền sở hữu.
   4. Test PreLogin chỉ phủ `CheckAuthToken`, chưa phủ đường kết nối thật.
   5. CI nên thêm bước biên dịch C++ (hoặc ít nhất UHT) để lỗi kiểu này không lọt vào `main`.
+
+---
+
+## 28. Nhật Ký Đầu Việc: Nhánh `art/verdant-frontier-env-64` (Giai Đoạn 4 — Lô AI môi trường Verdant Frontier B01)
+
+- **Ngày**: 2026-11-28.
+- **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code): chọn tile môi trường 64×64 và cập nhật spec; sau khi xem `Art_Gallery/verdant_frontier_env_b01_review.html`, duyệt cả 4 nhóm; qua hộp chọn xác nhận ghi DECISIONS §13 "Môi trường — tile 64×64", duyệt 3 dòng ROADMAP (Giai đoạn 4 lô B01; Giai đoạn 5 ghi chú 64×64 và mục chuyển PCG), chấp nhận trạng thái pháp lý "chờ rà soát" (`THIRD_PARTY_ASSETS.md` §5.3), cho push 2 nhánh và mở 2 PR.
+- **Nội dung thực hiện**:
+  1. Lô B01 (sinh bằng Codex `image_gen` qua `agent-sprite-forge`): 12 tile nền, 64 tile chuyển tiếp Wang (4 cặp), 16 props rừng, 7 mảnh cầu, 8 props ven đường — 107 PNG. Nguồn, prompt, route, QA ở `Art_Gallery/ai_batches/verdant_frontier_env_b01/`.
+  2. `Scripts/stage_verdant_frontier_env.py`: chép vào `Content/Art/Environment/Sprites/VerdantFrontier/`, viết `Content/Art/Environment/metadata/verdant_frontier_b01.json` (mask, anchor, footprint, sha256); `--check` đối chiếu.
+  3. `Scripts/import_verdant_frontier_env.py`: import Paper2D vào `/Game/Art/Environment/VerdantFrontier/` (107 `T_*` + 107 `SP_*`), kiểm lại từng asset.
+  4. `Tools/Aseprite/environment_art_gate.py`: tile `/VerdantFrontier/` phải 64×64 (tile cũ vẫn 32×32); thêm kiểm màu nền key `#FF00FF` còn sót.
+  5. Tài liệu: DECISIONS §13, ROADMAP (3 dòng), `pixel-asset-specifications.md` §0.1, `THIRD_PARTY_ASSETS.md` §5.1/§5.3.
+- **Lỗi tìm ra khi import**: tên tile kết thúc `_1001`…`_1111` trùng quy ước UDIM; importer gộp 7 tile mỗi bộ thành một virtual texture 640×768 (28 texture sai, mipmap không tắt được). Lần chạy đầu báo PASSED sai vì chưa kiểm kích thước nguồn của sprite; reviewer vòng 1 đề nghị kiểm thêm, kiểm tra đó bắt được lỗi. Sửa: đặt tên `..._M<mask>`, xóa 128 asset sai, import lại; quy tắc ghi vào spec §0.1.
+- **Phụ thuộc**: nhánh này không tự build được trên Windows/MSVC 14.44 — `main` (`a28da431`) lỗi C4458 ở `PABlacksmithForgeWidget.cpp:144`. Bản sửa nằm ở nhánh riêng `fix/forge-widget-slot-shadow` (`da293b96`), phải merge trước. Log dưới đây chạy trên DLL build từ `main` + bản sửa đó; sau khi bản sửa vào `main` phải rebase, build và chạy lại.
+- **Log cổng tự động** (Windows, UE 5.8.4): build `ProjectAscendantEditor` Win64 Development thành công, 0 lỗi 0 cảnh báo (có bản sửa build); import dòng lệnh exit 0, 107/107, 0 lỗi (`Tests/evidence/vf-b01-paper2d-import.log`, `vf-b01-paper2d-import-report.json`); automation `ProjectAscendant.`: Found 89, 89 Success, 0 Fail (`Tests/evidence/vf-b01-ue-automation.log`); art gate 150/150 PASS (`vf-b01-environment-art-gate.log`); `stage_verdant_frontier_env.py --check` OK; GDD validator 0 lỗi.
+- **Kết luận reviewer**:
+  - Vòng 1 (trước commit): CHƯA. 3 lỗi chặn (nhánh không build được một mình; sửa ROADMAP và DECISIONS chưa có duyệt trực tiếp của chủ dự án) và 15 lỗi khác (log bị `.gitignore`, trang duyệt mâu thuẫn, mâu thuẫn pháp lý, đường dẫn máy, thiếu ảnh tham chiếu, cổng art không kiểm màu key, importer kiểm thiếu…). Đã hỏi chủ dự án và sửa toàn bộ.
+- **Trạng thái**: chưa push, chưa merge.

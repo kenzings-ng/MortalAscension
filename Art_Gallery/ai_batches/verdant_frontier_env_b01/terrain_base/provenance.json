@@ -1,0 +1,13 @@
+{
+  "route": "host_image",
+  "tool": "Codex image_gen",
+  "adoption": "generate2dmedia cli_media.py adopt",
+  "model": null,
+  "estimateUsd": null,
+  "palette": [
+    "211e29 34382a 4b512b 727637 a5a24e",
+    "271e2a 423035 614338 896346 ba945e",
+    "18182c 272641 373956 5b6882 b6ad85",
+    "272335 43404b 64616b 929084 686a43"
+  ]
+}

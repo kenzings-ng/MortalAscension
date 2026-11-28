@@ -1,0 +1,732 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "defe742fe6884f6a3a03a4153efcbcd3649ff3b16c51bc93ee7059f1be338680",
+    "bytes": 23710,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "prompt": {
+    "path": "../source/prompt.txt",
+    "sha256": "7ecb5d1bc7027d5ae2272b2d8b8110d074160b0e3e53b605cb33dedc10abde63",
+    "bytes": 696
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "nearest",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "cobble-dirt": {
+      "display_name": "cobble_dirt",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "cobble-dirt-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.350228,
+          "contrast": 0.13404,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4"
+        },
+        {
+          "path": "cobble-dirt-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.328201,
+          "contrast": 0.134421,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "50362a8f6ba9a2246da279bf76c210da006bb3442ab0f04b6925eebe8c778cc6"
+        },
+        {
+          "path": "cobble-dirt-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.331647,
+          "contrast": 0.132344,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "cf98ff5e3f4726ae3c79ba60c327d5cf5b318e53e38c10c3a9c1581a0db9a5f8"
+        },
+        {
+          "path": "cobble-dirt-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.308639,
+          "contrast": 0.127152,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "c4b78e69b3ed7c4c30b50f46ae251c5260c71b8cbdbe209893e44af210ab78a8"
+        },
+        {
+          "path": "cobble-dirt-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.328743,
+          "contrast": 0.131075,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "a0ba702ed4688fd8c1b403c27539c6eeea80a4770a555e4246c9e3f7b2e4a7c5"
+        },
+        {
+          "path": "cobble-dirt-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.302801,
+          "contrast": 0.124562,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "68f02e7567062f4ddd1a0220c671fad0c382195241609c8c34aae4cf792abca3"
+        },
+        {
+          "path": "cobble-dirt-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.300466,
+          "contrast": 0.120905,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "580627cd4a641b5c9a0391d26f68c958c09828148b85a94454988663b55f14f6"
+        },
+        {
+          "path": "cobble-dirt-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.28978,
+          "contrast": 0.117805,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "93463ed8a8ef181282a3f05cbd219df8d8edd851d2c8b43bf05ec7f06074bc5c"
+        },
+        {
+          "path": "cobble-dirt-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.330217,
+          "contrast": 0.133081,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "1f89ed202d11d390afdd264fd72963e5ddbbd4e50e8f0a8dc54d11c2b6570e23"
+        },
+        {
+          "path": "cobble-dirt-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.292604,
+          "contrast": 0.121732,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "24cfe7beac00d223f45c6912cf4a94a0c138424b077e2b1ce5595ad6f60ccc3a"
+        },
+        {
+          "path": "cobble-dirt-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.311737,
+          "contrast": 0.127479,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "cfda3ae48a252d99490d68d98424a678ffa8d4c4db4a1e6d5e93cac627d95a7e"
+        },
+        {
+          "path": "cobble-dirt-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.289415,
+          "contrast": 0.118187,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "e0165be850da2aeb2115db96a756420bccb190741f4ee813f701b6fadce1ae2d"
+        },
+        {
+          "path": "cobble-dirt-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.309255,
+          "contrast": 0.124959,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "162b87872b3ab4ee782bfbc910ccd50aa93309f77f4663ef48c42df938022364"
+        },
+        {
+          "path": "cobble-dirt-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.289159,
+          "contrast": 0.119824,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "c26150e4c56da78f0a481ad5e7b5bf0909b54db37cf1cec19aa735313ea33abc"
+        },
+        {
+          "path": "cobble-dirt-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.296657,
+          "contrast": 0.11961,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "75f1c810be755f7f0a135fe566523e2fce3686f8ff01369fe5e2eb1547431ac4"
+        },
+        {
+          "path": "cobble-dirt-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.28597,
+          "contrast": 0.116126,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "cobble",
+        "dirt"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "nearest",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.116126,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "defe742fe6884f6a3a03a4153efcbcd3649ff3b16c51bc93ee7059f1be338680",
+        "bytes": 23710
+      },
+      {
+        "path": "../source/prompt.txt",
+        "sha256": "7ecb5d1bc7027d5ae2272b2d8b8110d074160b0e3e53b605cb33dedc10abde63",
+        "bytes": 696
+      }
+    ],
+    "outputs": [
+      {
+        "path": "cobble-dirt-1.png",
+        "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4",
+        "bytes": 3751
+      },
+      {
+        "path": "cobble-dirt-2.png",
+        "sha256": "50362a8f6ba9a2246da279bf76c210da006bb3442ab0f04b6925eebe8c778cc6",
+        "bytes": 4746
+      },
+      {
+        "path": "cobble-dirt-3.png",
+        "sha256": "cf98ff5e3f4726ae3c79ba60c327d5cf5b318e53e38c10c3a9c1581a0db9a5f8",
+        "bytes": 4596
+      },
+      {
+        "path": "cobble-dirt-4.png",
+        "sha256": "c4b78e69b3ed7c4c30b50f46ae251c5260c71b8cbdbe209893e44af210ab78a8",
+        "bytes": 4692
+      },
+      {
+        "path": "cobble-dirt-5.png",
+        "sha256": "a0ba702ed4688fd8c1b403c27539c6eeea80a4770a555e4246c9e3f7b2e4a7c5",
+        "bytes": 4844
+      },
+      {
+        "path": "cobble-dirt-6.png",
+        "sha256": "68f02e7567062f4ddd1a0220c671fad0c382195241609c8c34aae4cf792abca3",
+        "bytes": 4823
+      },
+      {
+        "path": "cobble-dirt-7.png",
+        "sha256": "580627cd4a641b5c9a0391d26f68c958c09828148b85a94454988663b55f14f6",
+        "bytes": 4830
+      },
+      {
+        "path": "cobble-dirt-8.png",
+        "sha256": "93463ed8a8ef181282a3f05cbd219df8d8edd851d2c8b43bf05ec7f06074bc5c",
+        "bytes": 4339
+      },
+      {
+        "path": "cobble-dirt-9.png",
+        "sha256": "1f89ed202d11d390afdd264fd72963e5ddbbd4e50e8f0a8dc54d11c2b6570e23",
+        "bytes": 4816
+      },
+      {
+        "path": "cobble-dirt-10.png",
+        "sha256": "24cfe7beac00d223f45c6912cf4a94a0c138424b077e2b1ce5595ad6f60ccc3a",
+        "bytes": 5029
+      },
+      {
+        "path": "cobble-dirt-11.png",
+        "sha256": "cfda3ae48a252d99490d68d98424a678ffa8d4c4db4a1e6d5e93cac627d95a7e",
+        "bytes": 4785
+      },
+      {
+        "path": "cobble-dirt-12.png",
+        "sha256": "e0165be850da2aeb2115db96a756420bccb190741f4ee813f701b6fadce1ae2d",
+        "bytes": 4479
+      },
+      {
+        "path": "cobble-dirt-13.png",
+        "sha256": "162b87872b3ab4ee782bfbc910ccd50aa93309f77f4663ef48c42df938022364",
+        "bytes": 4760
+      },
+      {
+        "path": "cobble-dirt-14.png",
+        "sha256": "c26150e4c56da78f0a481ad5e7b5bf0909b54db37cf1cec19aa735313ea33abc",
+        "bytes": 4518
+      },
+      {
+        "path": "cobble-dirt-15.png",
+        "sha256": "75f1c810be755f7f0a135fe566523e2fce3686f8ff01369fe5e2eb1547431ac4",
+        "bytes": 4473
+      },
+      {
+        "path": "cobble-dirt-16.png",
+        "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de",
+        "bytes": 3597
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

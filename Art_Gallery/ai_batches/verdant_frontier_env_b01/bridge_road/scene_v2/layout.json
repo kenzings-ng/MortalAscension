@@ -1,0 +1,2270 @@
+{
+  "grid": [
+    [
+      "grass",
+      "grass",
+      "dirt",
+      "cobble",
+      "dirt",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "dirt",
+      "cobble",
+      "dirt",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "dirt",
+      "cobble",
+      "dirt",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "dirt",
+      "cobble",
+      "dirt",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "dirt",
+      "cobble",
+      "dirt",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "dirt",
+      "dirt",
+      "dirt",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt",
+      "dirt"
+    ],
+    [
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    [
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "water",
+      "water",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ]
+  ],
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "corners": [
+        "grass",
+        "dirt",
+        "grass",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "corners": [
+        "dirt",
+        "cobble",
+        "dirt",
+        "cobble"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "corners": [
+        "cobble",
+        "dirt",
+        "cobble",
+        "dirt"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "corners": [
+        "dirt",
+        "grass",
+        "dirt",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 0,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "corners": [
+        "grass",
+        "dirt",
+        "grass",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "corners": [
+        "dirt",
+        "cobble",
+        "dirt",
+        "cobble"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "corners": [
+        "cobble",
+        "dirt",
+        "cobble",
+        "dirt"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "corners": [
+        "dirt",
+        "grass",
+        "dirt",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 1,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "corners": [
+        "grass",
+        "dirt",
+        "grass",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "corners": [
+        "dirt",
+        "cobble",
+        "dirt",
+        "cobble"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "corners": [
+        "cobble",
+        "dirt",
+        "cobble",
+        "dirt"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "corners": [
+        "dirt",
+        "grass",
+        "dirt",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 2,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "corners": [
+        "grass",
+        "dirt",
+        "grass",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "corners": [
+        "dirt",
+        "cobble",
+        "dirt",
+        "cobble"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "corners": [
+        "cobble",
+        "dirt",
+        "cobble",
+        "dirt"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "corners": [
+        "dirt",
+        "grass",
+        "dirt",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 3,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "corners": [
+        "grass",
+        "dirt",
+        "grass",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0101"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "corners": [
+        "dirt",
+        "cobble",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "1011"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "corners": [
+        "cobble",
+        "dirt",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "cobble_dirt",
+      "mask": "0111"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "corners": [
+        "dirt",
+        "grass",
+        "dirt",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1010"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 4,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "corners": [
+        "grass",
+        "dirt",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0111"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "corners": [
+        "dirt",
+        "dirt",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1111"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "corners": [
+        "dirt",
+        "dirt",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1111"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "corners": [
+        "dirt",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1011"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0010"
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0001"
+    },
+    {
+      "x": 11,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 13,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 14,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 15,
+      "y": 5,
+      "corners": [
+        "grass",
+        "grass",
+        "dirt",
+        "dirt"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0011"
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1000"
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "corners": [
+        "grass",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0100"
+    },
+    {
+      "x": 11,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 15,
+      "y": 6,
+      "corners": [
+        "dirt",
+        "dirt",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "1100"
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 7,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 8,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 8,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 6,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 7,
+      "y": 9,
+      "corners": [
+        "grass",
+        "water",
+        "grass",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "0101"
+    },
+    {
+      "x": 8,
+      "y": 9,
+      "corners": [
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1111"
+    },
+    {
+      "x": 9,
+      "y": 9,
+      "corners": [
+        "water",
+        "grass",
+        "water",
+        "grass"
+      ],
+      "atlas": "grass_water_v2",
+      "mask": "1010"
+    },
+    {
+      "x": 10,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 11,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 12,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 13,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 14,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    },
+    {
+      "x": 15,
+      "y": 9,
+      "corners": [
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ],
+      "atlas": "grass_dirt",
+      "mask": "0000"
+    }
+  ],
+  "placements": [
+    {
+      "prop": "tall-reeds",
+      "anchor_world_px": [
+        471,
+        193
+      ]
+    },
+    {
+      "prop": "old-oak",
+      "anchor_world_px": [
+        96,
+        246
+      ]
+    },
+    {
+      "prop": "dark-pine",
+      "anchor_world_px": [
+        875,
+        247
+      ]
+    },
+    {
+      "prop": "short-reeds",
+      "anchor_world_px": [
+        612,
+        304
+      ]
+    },
+    {
+      "prop": "fence-horizontal",
+      "anchor_world_px": [
+        795,
+        329
+      ]
+    },
+    {
+      "prop": "fence-post",
+      "anchor_world_px": [
+        854,
+        329
+      ]
+    },
+    {
+      "prop": "signpost",
+      "anchor_world_px": [
+        240,
+        337
+      ]
+    },
+    {
+      "prop": "iron-lantern",
+      "anchor_world_px": [
+        398,
+        344
+      ]
+    },
+    {
+      "prop": "wood-h-left",
+      "anchor_world_px": [
+        448,
+        416
+      ]
+    },
+    {
+      "prop": "wood-h-middle",
+      "anchor_world_px": [
+        512,
+        416
+      ]
+    },
+    {
+      "prop": "wood-h-middle",
+      "anchor_world_px": [
+        576,
+        416
+      ]
+    },
+    {
+      "prop": "wood-h-right",
+      "anchor_world_px": [
+        640,
+        416
+      ]
+    },
+    {
+      "prop": "milestone",
+      "anchor_world_px": [
+        84,
+        441
+      ]
+    },
+    {
+      "prop": "broken-cart",
+      "anchor_world_px": [
+        802,
+        496
+      ]
+    },
+    {
+      "prop": "firewood",
+      "anchor_world_px": [
+        874,
+        504
+      ]
+    },
+    {
+      "prop": "short-reeds",
+      "anchor_world_px": [
+        472,
+        513
+      ]
+    },
+    {
+      "prop": "fence-vertical",
+      "anchor_world_px": [
+        933,
+        524
+      ]
+    },
+    {
+      "prop": "tall-reeds",
+      "anchor_world_px": [
+        610,
+        591
+      ]
+    },
+    {
+      "prop": "dead-tree",
+      "anchor_world_px": [
+        366,
+        595
+      ]
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "schema": "generate2dmap.prop_pack.v2",
+  "tool": {
+    "name": "extract_prop_pack",
+    "version": "0.6.0"
+  },
+  "input": "../sheet.png",
+  "source_size": [
+    768,
+    256
+  ],
+  "source_sha256": "0f0f5e91c87003366cfad26ed40421b09571da01cd2acedc52ed4aa8c0e6234c",
+  "source_mode": "RGBA",
+  "layout_mode": "explicit_boxes",
+  "boxes_file": "../boxes.json",
+  "labels_file": null,
+  "background_mode": "native_alpha",
+  "art_source": "host_image",
+  "rows": null,
+  "cols": null,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "despill_radius": 0,
+  "despill": {
+    "mode": "off",
+    "applied": "off",
+    "radius": 0,
+    "margin": 12,
+    "changed_px": 0
+  },
+  "hygiene": {
+    "mode": "none",
+    "floor": 4,
+    "solid_min": 32,
+    "attach_radius": 2,
+    "connectivity": 8,
+    "floor_px": 0,
+    "detached_px": 0,
+    "detached_components": 0,
+    "max_removed_alpha": 0
+  },
+  "alpha_floor": 0,
+  "alpha_floor_pixels_removed": 0,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "geometry": {
+    "connectivity": 8,
+    "alpha_geometry_threshold": 16,
+    "anchor_mode": "stance",
+    "support_band_fraction": 0.25,
+    "anchor_rounding": "whole pixels, half-up",
+    "grid_rounding": null,
+    "keep_canvas": true,
+    "world_scale": null
+  },
+  "accepted": [
+    {
+      "index": 0,
+      "label": "old-oak",
+      "display_name": "old-oak",
+      "status": "accepted",
+      "image": "old-oak/prop.png",
+      "sha256": "c01797e507ec843c737ea1ed0127b051b3bc3e1908ac346f52abcd326ba733aa",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "source_box": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "source_rect": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        6,
+        55,
+        6,
+        10
+      ],
+      "anchor_px": [
+        91,
+        246
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 7,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        6,
+        55,
+        186,
+        246
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 17716,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 74,
+        "depth": 37,
+        "offset": [
+          -4,
+          -18.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 1,
+      "label": "dark-pine",
+      "display_name": "dark-pine",
+      "status": "accepted",
+      "image": "dark-pine/prop.png",
+      "sha256": "3439b67bd7c3167aa65fc5c3184a2850c4338467a67f3b3f9f6908ee1b1b331c",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        192,
+        0,
+        384,
+        256
+      ],
+      "source_box": [
+        192,
+        0,
+        384,
+        256
+      ],
+      "source_rect": [
+        192,
+        0,
+        384,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        19,
+        6,
+        19,
+        10
+      ],
+      "anchor_px": [
+        93,
+        246
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 9,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        19,
+        6,
+        173,
+        246
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 15292,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 33,
+        "depth": 16.5,
+        "offset": [
+          2.5,
+          -8.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 2,
+      "label": "dead-tree",
+      "display_name": "dead-tree",
+      "status": "accepted",
+      "image": "dead-tree/prop.png",
+      "sha256": "1a3decad10a8064b6b471804c15abf2d80f1a9a2730ab0a741f04c8fb78435d2",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        384,
+        0,
+        576,
+        256
+      ],
+      "source_box": [
+        384,
+        0,
+        576,
+        256
+      ],
+      "source_rect": [
+        384,
+        0,
+        576,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        13,
+        38,
+        15,
+        10
+      ],
+      "anchor_px": [
+        92,
+        246
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 36,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        13,
+        38,
+        177,
+        246
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 8131,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 45,
+        "depth": 22.5,
+        "offset": [
+          -0.5,
+          -11.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 3,
+      "label": "weeping-willow",
+      "display_name": "weeping-willow",
+      "status": "accepted",
+      "image": "weeping-willow/prop.png",
+      "sha256": "ec6b73f6749e2ab7bf25407b3134cf842f1004bf04250306c21eb87f4b3a92a3",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        576,
+        0,
+        768,
+        256
+      ],
+      "source_box": [
+        576,
+        0,
+        768,
+        256
+      ],
+      "source_rect": [
+        576,
+        0,
+        768,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        8,
+        40,
+        8,
+        10
+      ],
+      "anchor_px": [
+        95,
+        246
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 40,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        8,
+        40,
+        184,
+        246
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 19509,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 40,
+        "depth": 20,
+        "offset": [
+          5,
+          -10
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [],
+  "warnings": [],
+  "qa": {
+    "status": "pass",
+    "method": "native alpha, not keyed; alpha hygiene none; 8-connected components (all); checks measured on the published pixels",
+    "notProven": [
+      "that each label names the art in its cell or box",
+      "that a prop is complete: clipping is detected only where art meets the cell edge",
+      "keyed-edge quality beyond the edge fringe count",
+      "that anchors and suggested footprints match gameplay contact (both are measured from alpha)",
+      "runtime placement, collision or occlusion"
+    ],
+    "checks": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 4,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../sheet.png",
+        "sha256": "0f0f5e91c87003366cfad26ed40421b09571da01cd2acedc52ed4aa8c0e6234c",
+        "bytes": 84345
+      },
+      {
+        "path": "../boxes.json",
+        "sha256": "d918752e6183d54f00360e01071ca6b2015083da04718a06a8ccd2f5347de31d",
+        "bytes": 461
+      }
+    ],
+    "outputs": [
+      {
+        "path": "old-oak/prop.png",
+        "sha256": "c01797e507ec843c737ea1ed0127b051b3bc3e1908ac346f52abcd326ba733aa",
+        "bytes": 20654
+      },
+      {
+        "path": "dark-pine/prop.png",
+        "sha256": "3439b67bd7c3167aa65fc5c3184a2850c4338467a67f3b3f9f6908ee1b1b331c",
+        "bytes": 17207
+      },
+      {
+        "path": "dead-tree/prop.png",
+        "sha256": "1a3decad10a8064b6b471804c15abf2d80f1a9a2730ab0a741f04c8fb78435d2",
+        "bytes": 15014
+      },
+      {
+        "path": "weeping-willow/prop.png",
+        "sha256": "ec6b73f6749e2ab7bf25407b3134cf842f1004bf04250306c21eb87f4b3a92a3",
+        "bytes": 26501
+      }
+    ],
+    "tool": {
+      "name": "extract_prop_pack",
+      "version": "0.6.0"
+    }
+  }
+}

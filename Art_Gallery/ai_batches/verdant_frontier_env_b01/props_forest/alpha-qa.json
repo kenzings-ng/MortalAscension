@@ -1,0 +1,74 @@
+{
+  "large/sheet.png": {
+    "transparent_px": 135960,
+    "opaque_magenta_px": 0
+  },
+  "large/pack/old-oak/prop.png": {
+    "transparent_px": 31436,
+    "opaque_magenta_px": 0
+  },
+  "large/pack/dark-pine/prop.png": {
+    "transparent_px": 33860,
+    "opaque_magenta_px": 0
+  },
+  "large/pack/dead-tree/prop.png": {
+    "transparent_px": 41021,
+    "opaque_magenta_px": 0
+  },
+  "large/pack/weeping-willow/prop.png": {
+    "transparent_px": 29643,
+    "opaque_magenta_px": 0
+  },
+  "small/sheet.png": {
+    "transparent_px": 91818,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/round-bush/prop.png": {
+    "transparent_px": 6603,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/thorn-bush/prop.png": {
+    "transparent_px": 7264,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/fern/prop.png": {
+    "transparent_px": 7780,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/glow-mushrooms/prop.png": {
+    "transparent_px": 8446,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/stump/prop.png": {
+    "transparent_px": 7642,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/mossy-log/prop.png": {
+    "transparent_px": 7201,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/mossy-boulder/prop.png": {
+    "transparent_px": 5369,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/small-stones/prop.png": {
+    "transparent_px": 8434,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/tall-reeds/prop.png": {
+    "transparent_px": 7584,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/short-reeds/prop.png": {
+    "transparent_px": 8796,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/wildflowers/prop.png": {
+    "transparent_px": 8392,
+    "opaque_magenta_px": 0
+  },
+  "small/pack/tall-grass/prop.png": {
+    "transparent_px": 8307,
+    "opaque_magenta_px": 0
+  }
+}

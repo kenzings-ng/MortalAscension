@@ -1,0 +1,1713 @@
+{
+  "schema": "projectascendant.environment_batch.v1",
+  "batch": "verdant_frontier_env_b01",
+  "approved_by": "Project Lead, 2026-11-28: answered 'Duyệt cả 4 nhóm' in a Claude Code session after viewing Art_Gallery/verdant_frontier_env_b01_review.html",
+  "legal_status": "Accepted by Project Lead 2026-11-28 for development use; legal review of model-output terms required before a commercial release (THIRD_PARTY_ASSETS.md §5.3)",
+  "decision": "DECISIONS.md §13 (2026-11-28): environment tiles 64x64",
+  "tile_size": 64,
+  "pixels_per_unit": 1.0,
+  "texture_filter": "Nearest",
+  "mipmaps": "none",
+  "ue_root": "/Game/Art/Environment/VerdantFrontier",
+  "provenance": {
+    "art_source": "AI-generated (Codex CLI image_gen, ChatGPT sign-in)",
+    "pipeline": "agent-sprite-forge generate2dmap/generate2dmedia; extract_terrain_tiles.py / extract_prop_pack.py",
+    "review_page": "Art_Gallery/verdant_frontier_env_b01_review.html",
+    "batch_dir": "Art_Gallery/ai_batches/verdant_frontier_env_b01"
+  },
+  "wang_convention": "wang = [TL, TR, BL, BR]; 0 = material_a, 1 = material_b; file suffix is 'M' + the 4 bits in that order (the 'M' keeps names out of Unreal's UDIM pattern _1001.._1999)",
+  "tiles": {
+    "base": [
+      {
+        "name": "TILE_VF_Grass_01",
+        "file": "Tiles/Base/TILE_VF_Grass_01.png",
+        "material": "grass",
+        "variant": 1,
+        "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953"
+      },
+      {
+        "name": "TILE_VF_Grass_02",
+        "file": "Tiles/Base/TILE_VF_Grass_02.png",
+        "material": "grass",
+        "variant": 2,
+        "sha256": "2b7c8699b1ac6a4d40c7e458ae0f0a1239f7470d90f68b522d6accd4a70b5c47"
+      },
+      {
+        "name": "TILE_VF_Grass_03",
+        "file": "Tiles/Base/TILE_VF_Grass_03.png",
+        "material": "grass",
+        "variant": 3,
+        "sha256": "11185922a9492891b7240c6df83df257787fa529fa03d5e29985c7fbed39169c"
+      },
+      {
+        "name": "TILE_VF_Dirt_01",
+        "file": "Tiles/Base/TILE_VF_Dirt_01.png",
+        "material": "dirt",
+        "variant": 1,
+        "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de"
+      },
+      {
+        "name": "TILE_VF_Dirt_02",
+        "file": "Tiles/Base/TILE_VF_Dirt_02.png",
+        "material": "dirt",
+        "variant": 2,
+        "sha256": "2161df4fc5a3df7d51683929f70d3e0ec0a10daa8e0af3aa01fb391a776ae09f"
+      },
+      {
+        "name": "TILE_VF_Dirt_03",
+        "file": "Tiles/Base/TILE_VF_Dirt_03.png",
+        "material": "dirt",
+        "variant": 3,
+        "sha256": "25ae8ebbb19cc8109eb7c9de65cad548ab7436d643cad74e367010babbb5c136"
+      },
+      {
+        "name": "TILE_VF_Water_01",
+        "file": "Tiles/Base/TILE_VF_Water_01.png",
+        "material": "water",
+        "variant": 1,
+        "sha256": "bb5348391f703b558ba6b0067f68386fe9e2f6aea09aff1a0c3ab58151bbec24"
+      },
+      {
+        "name": "TILE_VF_Water_02",
+        "file": "Tiles/Base/TILE_VF_Water_02.png",
+        "material": "water",
+        "variant": 2,
+        "sha256": "7995409a691799e5aec596bde8c74b066aa431decc76953f3aa70361bd894334"
+      },
+      {
+        "name": "TILE_VF_Water_03",
+        "file": "Tiles/Base/TILE_VF_Water_03.png",
+        "material": "water",
+        "variant": 3,
+        "sha256": "1311e8adbc5505948797868d46da2a444fb89fe4d40ffe50f8094e3deb866f48"
+      },
+      {
+        "name": "TILE_VF_Cobble_01",
+        "file": "Tiles/Base/TILE_VF_Cobble_01.png",
+        "material": "cobble",
+        "variant": 1,
+        "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4"
+      },
+      {
+        "name": "TILE_VF_Cobble_02",
+        "file": "Tiles/Base/TILE_VF_Cobble_02.png",
+        "material": "cobble",
+        "variant": 2,
+        "sha256": "e757f7ad7e6e7957eb3b1464bd5efd24a00797100fd1ce6a38d94b011e8c58e3"
+      },
+      {
+        "name": "TILE_VF_Cobble_03",
+        "file": "Tiles/Base/TILE_VF_Cobble_03.png",
+        "material": "cobble",
+        "variant": 3,
+        "sha256": "c20578f901f1c85481bc5daf834aa5ac48fdf2af3daca04861d936b4014fe618"
+      }
+    ],
+    "transitions": {
+      "GrassDirt": {
+        "material_a": "grass",
+        "material_b": "dirt",
+        "source": "terrain_transitions/grass_dirt",
+        "tiles": [
+          {
+            "name": "TILE_VF_GrassDirt_M0000",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0001",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "11fee805ebd94a8fef49ce034657d0eee1f1a09db4a64778279c3867b113755b"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0010",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "7c5d7ba59faa13895e033779cf3173f003131c224bad8f999ad9b31cc61f9265"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0011",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "a06ce5eccf15cacc69aac14334ccdf9ff9f2a7188cd6b9b5fa54ba93518e840e"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0100",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "500f43434b49f8977e40e8be4afeb6c343bc8251eeebd613ff6ec3d23b13283b"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0101",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "3e67b605da0560e404e040b19fae93cfa46d9b6e045fa729d65bf8b957d219d1"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0110",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "6d51673e50b1fcf6330d0f24eb54bebdce57653dd2be3c7143fb9604fbbf8a0b"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M0111",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "8f3ebe5e30bac6044f331c52eed105e37dbf5db59017bae6e6e29576cfa37f0e"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1000",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "db2b71ce8b5fb6938907e7c2e041a8958e0d799bdaa1dc446fde168cf9fe0b20"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1001",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "020ea83e896a126f79e8c2141c32e6e78e3090a168dfbb4b96203ca0bf7dd03e"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1010",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "2e9d4087e497088513783fd314cbdfb20bd6f82ad518e4692176514db2b78791"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1011",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "aaa7ec543429edc8d65260c26c4b3d42e05748407c556e623c1190e8f7743a45"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1100",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "e699982f2154da0c1d013bdc92a52ad9efd544f5cd6608665a275266e1c81f83"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1101",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "8959df3d69400091bf72c9314ef131a3feae0a981f0afac11d351b0cdd9898c3"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1110",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "683e1720b0b9667ea03428480470dca400dec6514b9316f2dfde69ada9dcf15e"
+          },
+          {
+            "name": "TILE_VF_GrassDirt_M1111",
+            "file": "Tiles/Transitions/GrassDirt/TILE_VF_GrassDirt_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de"
+          }
+        ]
+      },
+      "GrassWater": {
+        "material_a": "grass",
+        "material_b": "water",
+        "source": "terrain_transitions/grass_water_v2",
+        "tiles": [
+          {
+            "name": "TILE_VF_GrassWater_M0000",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0001",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "f3723eca1201ddedf16a8f68ddb279a6a03906652e7d659b521bcef479e917c4"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0010",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "a7185dd610dbccaa67c41e767c94dd0dc0f4403f71887b57a7f2b9a7f56c4719"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0011",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "1c69168c390e35a4ea93b4945b366f489fbb2b4b789ec741d6aeca9dc78fb8a3"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0100",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "83af7fef711abdb1d9687fe6d239f3845f00064eada55ea8871af06f9737850f"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0101",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "67c1108c1918ee75194b11d8119eb92825f4cee715eede485113548c616aec2a"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0110",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "619a6c2810a052383d3c35cd0b877c02d202d94c809a09b9c372c634a52ff5d6"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M0111",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "f9d13a263b9d0f6977a8f4c4e6d0cb2be3b63549bae8265456c97e67c1e5b9c6"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1000",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "011dd3ab4a35c0a731a6420484401efb6a0671aa90eec2afdf2600f57bd1bb01"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1001",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "63ee56c4fe319ac49bdbb49bbd471ec293fd7fdec20084d268bc58639c05ec70"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1010",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "d0fa14c757a57ecc508287d3289f60ba831fc5fba7776f7025d3900b22960555"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1011",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "e7ebdfb4cb1ea98640c7bb811b4a5cee370e2f738cd4b436479ece4b902937fb"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1100",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "19c397e91c02fff033cbf6cdaff8cabe19bec2f72a2ce1059a5cf03ed6af3ab4"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1101",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "f27b92a96d3b98b290d9c28ebbd056767556282a01b6e7a861880f1d40505285"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1110",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "43033ff50b45ade7407356d5bef2ee3b2936f3d9532462b7070e163fe3da0628"
+          },
+          {
+            "name": "TILE_VF_GrassWater_M1111",
+            "file": "Tiles/Transitions/GrassWater/TILE_VF_GrassWater_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "bb5348391f703b558ba6b0067f68386fe9e2f6aea09aff1a0c3ab58151bbec24"
+          }
+        ]
+      },
+      "CobbleGrass": {
+        "material_a": "cobble",
+        "material_b": "grass",
+        "source": "terrain_transitions/cobble_grass",
+        "tiles": [
+          {
+            "name": "TILE_VF_CobbleGrass_M0000",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0001",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "42451162f9952f6bf51371dae9703dbe40ca0b0a0db266f762b317b79cbfee98"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0010",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "03d9980fc3f7de35ee0997e38bceb80289e088cb3780707331db9df5a98a2942"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0011",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "05c0b556cb1c0a14a2f0ae0dfc93998491bf7a1304d72d420079e85ca13df49b"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0100",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "49c9557efd450ff81f3a12cbc381d5fbde6b99caec4325fd004c66acf55b5d41"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0101",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "5c0d40a41076d093d6766075608dc58b8c8f12556b2a5ac9783a5f928d8918c2"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0110",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "7a93cf49c2754bd253c35d19741909cb3370cdc1cdbf22a00954b67b1a3605e5"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M0111",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "fd093145254fa58446704ba369a722dc213f2237766aa892e7c4f154f8c2298e"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1000",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "26fe23b4605bc967b8bb2c1e04be0c13d64727c8e146c592d8984fb287a9ba70"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1001",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "5a07cef180f0846541f9c45aa509316673f0b0fcebd87d689c75645506e5fede"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1010",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "a19385f9feb68f1a5714103c85c84eac70433790ce2a70049b16a79870ae9a94"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1011",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "5f4cfbd3e68531ec3bcd59ad900b8ece44fced6843d1784de60a4ea657d48c93"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1100",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "95d5738533cff882b7016999453c35f552fdabb8774ddfba77400cd16f5b6c56"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1101",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "6542ff481aa543d62213a0e329b40b48920461c1578021c1a5dbbe13fbc1f5c0"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1110",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "658a5cb574bf4164239415a989d78cb969de4b648fc93950548d52656c9740c9"
+          },
+          {
+            "name": "TILE_VF_CobbleGrass_M1111",
+            "file": "Tiles/Transitions/CobbleGrass/TILE_VF_CobbleGrass_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953"
+          }
+        ]
+      },
+      "CobbleDirt": {
+        "material_a": "cobble",
+        "material_b": "dirt",
+        "source": "terrain_transitions/cobble_dirt",
+        "tiles": [
+          {
+            "name": "TILE_VF_CobbleDirt_M0000",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0001",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "50362a8f6ba9a2246da279bf76c210da006bb3442ab0f04b6925eebe8c778cc6"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0010",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "cf98ff5e3f4726ae3c79ba60c327d5cf5b318e53e38c10c3a9c1581a0db9a5f8"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0011",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "c4b78e69b3ed7c4c30b50f46ae251c5260c71b8cbdbe209893e44af210ab78a8"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0100",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "a0ba702ed4688fd8c1b403c27539c6eeea80a4770a555e4246c9e3f7b2e4a7c5"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0101",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "68f02e7567062f4ddd1a0220c671fad0c382195241609c8c34aae4cf792abca3"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0110",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "580627cd4a641b5c9a0391d26f68c958c09828148b85a94454988663b55f14f6"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M0111",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "93463ed8a8ef181282a3f05cbd219df8d8edd851d2c8b43bf05ec7f06074bc5c"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1000",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "1f89ed202d11d390afdd264fd72963e5ddbbd4e50e8f0a8dc54d11c2b6570e23"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1001",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "24cfe7beac00d223f45c6912cf4a94a0c138424b077e2b1ce5595ad6f60ccc3a"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1010",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "cfda3ae48a252d99490d68d98424a678ffa8d4c4db4a1e6d5e93cac627d95a7e"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1011",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "e0165be850da2aeb2115db96a756420bccb190741f4ee813f701b6fadce1ae2d"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1100",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "162b87872b3ab4ee782bfbc910ccd50aa93309f77f4663ef48c42df938022364"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1101",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "c26150e4c56da78f0a481ad5e7b5bf0909b54db37cf1cec19aa735313ea33abc"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1110",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "75f1c810be755f7f0a135fe566523e2fce3686f8ff01369fe5e2eb1547431ac4"
+          },
+          {
+            "name": "TILE_VF_CobbleDirt_M1111",
+            "file": "Tiles/Transitions/CobbleDirt/TILE_VF_CobbleDirt_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de"
+          }
+        ]
+      }
+    }
+  },
+  "props": [
+    {
+      "name": "PROP_VF_OldOak",
+      "file": "Props/Forest/PROP_VF_OldOak.png",
+      "group": "forest",
+      "label": "old-oak",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        91,
+        246
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 74,
+        "depth": 37,
+        "offset": [
+          -4,
+          -18.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "c01797e507ec843c737ea1ed0127b051b3bc3e1908ac346f52abcd326ba733aa"
+    },
+    {
+      "name": "PROP_VF_DarkPine",
+      "file": "Props/Forest/PROP_VF_DarkPine.png",
+      "group": "forest",
+      "label": "dark-pine",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        93,
+        246
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 33,
+        "depth": 16.5,
+        "offset": [
+          2.5,
+          -8.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "3439b67bd7c3167aa65fc5c3184a2850c4338467a67f3b3f9f6908ee1b1b331c"
+    },
+    {
+      "name": "PROP_VF_DeadTree",
+      "file": "Props/Forest/PROP_VF_DeadTree.png",
+      "group": "forest",
+      "label": "dead-tree",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        92,
+        246
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 45,
+        "depth": 22.5,
+        "offset": [
+          -0.5,
+          -11.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "1a3decad10a8064b6b471804c15abf2d80f1a9a2730ab0a741f04c8fb78435d2"
+    },
+    {
+      "name": "PROP_VF_WeepingWillow",
+      "file": "Props/Forest/PROP_VF_WeepingWillow.png",
+      "group": "forest",
+      "label": "weeping-willow",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        95,
+        246
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 40,
+        "depth": 20,
+        "offset": [
+          5,
+          -10
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "ec6b73f6749e2ab7bf25407b3134cf842f1004bf04250306c21eb87f4b3a92a3"
+    },
+    {
+      "name": "PROP_VF_RoundBush",
+      "file": "Props/Forest/PROP_VF_RoundBush.png",
+      "group": "forest",
+      "label": "round-bush",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        77
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 35,
+        "depth": 17.5,
+        "offset": [
+          -2.5,
+          -8.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "705e537e3c581564edcb09348b97ab000a172dbf5a23eadc04e481c645d50d40"
+    },
+    {
+      "name": "PROP_VF_ThornBush",
+      "file": "Props/Forest/PROP_VF_ThornBush.png",
+      "group": "forest",
+      "label": "thorn-bush",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        77
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 48,
+        "depth": 24,
+        "offset": [
+          3,
+          -12
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "7ea2bda7cea1168cfdff959f3d5a32fb01f1e8e89239e89edb23064b6d210809"
+    },
+    {
+      "name": "PROP_VF_Fern",
+      "file": "Props/Forest/PROP_VF_Fern.png",
+      "group": "forest",
+      "label": "fern",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        71
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 15,
+        "depth": 7.5,
+        "offset": [
+          -0.5,
+          -3.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "04a9fc8c06baaa8a724aa244667eded1b4f956e80007c3a106af44a4f3d5fbba"
+    },
+    {
+      "name": "PROP_VF_GlowMushrooms",
+      "file": "Props/Forest/PROP_VF_GlowMushrooms.png",
+      "group": "forest",
+      "label": "glow-mushrooms",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        49,
+        67
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 19,
+        "depth": 9.5,
+        "offset": [
+          -0.5,
+          -4.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "4e5b74cbd3570f6631c5603155656c85b6fb568aae37ada5a63e59e3831649ae"
+    },
+    {
+      "name": "PROP_VF_Stump",
+      "file": "Props/Forest/PROP_VF_Stump.png",
+      "group": "forest",
+      "label": "stump",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        71
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 15,
+        "depth": 7.5,
+        "offset": [
+          -8.5,
+          -3.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "2443226190fbe0a7b27f54c6232a69879c896f9e6c6821ba8f744cd20b2126e8"
+    },
+    {
+      "name": "PROP_VF_MossyLog",
+      "file": "Props/Forest/PROP_VF_MossyLog.png",
+      "group": "forest",
+      "label": "mossy-log",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        59
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 53.9,
+        "depth": 22.049999999999997,
+        "offset": [
+          0,
+          -4
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "11714f55fc140c1fd7aac50b68268a3840df65edc12fcf86c212d5f8855eea7a"
+    },
+    {
+      "name": "PROP_VF_MossyBoulder",
+      "file": "Props/Forest/PROP_VF_MossyBoulder.png",
+      "group": "forest",
+      "label": "mossy-boulder",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        82
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 58,
+        "depth": 29,
+        "offset": [
+          -2,
+          -14.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "b4b3e19677f5080d7661b3d5ff899f9d783c284c1d2c6eb3fc8bcc3878ee03d9"
+    },
+    {
+      "name": "PROP_VF_SmallStones",
+      "file": "Props/Forest/PROP_VF_SmallStones.png",
+      "group": "forest",
+      "label": "small-stones",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        51,
+        64
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 16,
+        "depth": 8,
+        "offset": [
+          -13,
+          -4
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "7d26007d8a963e2e093959d2c83d7fe4eb163c6d04a999eeab7f031a3b22f00d"
+    },
+    {
+      "name": "PROP_VF_TallReeds",
+      "file": "Props/Forest/PROP_VF_TallReeds.png",
+      "group": "forest",
+      "label": "tall-reeds",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        49,
+        87
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 22,
+        "depth": 11,
+        "offset": [
+          6,
+          -5.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "0855b831e091abd74adf0e64b5bef3c7724099f4c54b3507ab2b8bd8af1f0979"
+    },
+    {
+      "name": "PROP_VF_ShortReeds",
+      "file": "Props/Forest/PROP_VF_ShortReeds.png",
+      "group": "forest",
+      "label": "short-reeds",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        49,
+        64
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 22,
+        "depth": 11,
+        "offset": [
+          0,
+          -5.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "33574dfaf5416db38bb2cd32140f7bea505af088fe584b62c8923c77798b5c28"
+    },
+    {
+      "name": "PROP_VF_Wildflowers",
+      "file": "Props/Forest/PROP_VF_Wildflowers.png",
+      "group": "forest",
+      "label": "wildflowers",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        45,
+        68
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 19,
+        "depth": 9.5,
+        "offset": [
+          3.5,
+          -4.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "083a28e03ba0491635538b5cb6b4c1c86bddbc24ccef343f57423d55a45d8f16"
+    },
+    {
+      "name": "PROP_VF_TallGrass",
+      "file": "Props/Forest/PROP_VF_TallGrass.png",
+      "group": "forest",
+      "label": "tall-grass",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        72
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 22,
+        "depth": 11,
+        "offset": [
+          0,
+          -5.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "eb1731f9151cfb1f0b3dc248b7102b12d10e24970e188b0f9720aaafd8002652"
+    },
+    {
+      "name": "PROP_VF_WoodHLeft",
+      "file": "Props/Bridges/PROP_VF_WoodHLeft.png",
+      "group": "bridge",
+      "label": "wood-h-left",
+      "size": [
+        64,
+        128
+      ],
+      "anchor_px": [
+        32,
+        96
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "seam_edges": {
+        "east": [
+          "PROP_VF_WoodHMiddle.west",
+          "PROP_VF_WoodHRight.west"
+        ]
+      },
+      "sha256": "d6ee11f1a7f67bab079c8f7f12f4f5c914508e2cc00a69a48f3bb616a734d100"
+    },
+    {
+      "name": "PROP_VF_WoodHMiddle",
+      "file": "Props/Bridges/PROP_VF_WoodHMiddle.png",
+      "group": "bridge",
+      "label": "wood-h-middle",
+      "size": [
+        64,
+        128
+      ],
+      "anchor_px": [
+        32,
+        96
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "seam_edges": {
+        "west": [
+          "PROP_VF_WoodHLeft.east",
+          "PROP_VF_WoodHMiddle.east"
+        ],
+        "east": [
+          "PROP_VF_WoodHMiddle.west",
+          "PROP_VF_WoodHRight.west"
+        ]
+      },
+      "sha256": "78b62a2ab1e38fc48151412e3ad9beb4c3a62209f8c039c39a1ede52e81d0d2a"
+    },
+    {
+      "name": "PROP_VF_WoodHRight",
+      "file": "Props/Bridges/PROP_VF_WoodHRight.png",
+      "group": "bridge",
+      "label": "wood-h-right",
+      "size": [
+        64,
+        128
+      ],
+      "anchor_px": [
+        32,
+        96
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "seam_edges": {
+        "west": [
+          "PROP_VF_WoodHLeft.east",
+          "PROP_VF_WoodHMiddle.east"
+        ]
+      },
+      "sha256": "ed146fa1dbed24e7d94760bf33fd2ec1252b1168ce520655aff39ff0d0c2ca4f"
+    },
+    {
+      "name": "PROP_VF_WoodVTop",
+      "file": "Props/Bridges/PROP_VF_WoodVTop.png",
+      "group": "bridge",
+      "label": "wood-v-top",
+      "size": [
+        128,
+        64
+      ],
+      "anchor_px": [
+        64,
+        64
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "seam_edges": {
+        "south": [
+          "PROP_VF_WoodVMiddle.north",
+          "PROP_VF_WoodVBottom.north"
+        ]
+      },
+      "sha256": "e0fc7115cf4fbd8e1c881274b590c01c451743cbd880f6e632559a52c24a19a2"
+    },
+    {
+      "name": "PROP_VF_WoodVMiddle",
+      "file": "Props/Bridges/PROP_VF_WoodVMiddle.png",
+      "group": "bridge",
+      "label": "wood-v-middle",
+      "size": [
+        128,
+        64
+      ],
+      "anchor_px": [
+        64,
+        64
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "seam_edges": {
+        "north": [
+          "PROP_VF_WoodVTop.south",
+          "PROP_VF_WoodVMiddle.south"
+        ],
+        "south": [
+          "PROP_VF_WoodVMiddle.north",
+          "PROP_VF_WoodVBottom.north"
+        ]
+      },
+      "sha256": "d4faa3f5494675c368435c1104f089860433bfe435f3b3ceee8e0db3649b07ec"
+    },
+    {
+      "name": "PROP_VF_WoodVBottom",
+      "file": "Props/Bridges/PROP_VF_WoodVBottom.png",
+      "group": "bridge",
+      "label": "wood-v-bottom",
+      "size": [
+        128,
+        64
+      ],
+      "anchor_px": [
+        64,
+        64
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "seam_edges": {
+        "north": [
+          "PROP_VF_WoodVTop.south",
+          "PROP_VF_WoodVMiddle.south"
+        ]
+      },
+      "sha256": "79fe717e2169ffb54b8d188b164168aa1bad36cb641fb8b9b45c3145acd9dfd2"
+    },
+    {
+      "name": "PROP_VF_StoneArch",
+      "file": "Props/Bridges/PROP_VF_StoneArch.png",
+      "group": "bridge",
+      "label": "stone-arch",
+      "size": [
+        256,
+        192
+      ],
+      "anchor_px": [
+        128,
+        109
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 252,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "5bd73902cb56b65e9fb40648750b89e83d060685bef7b930dac04e5e63779ffd"
+    },
+    {
+      "name": "PROP_VF_Milestone",
+      "file": "Props/Roadside/PROP_VF_Milestone.png",
+      "group": "roadside",
+      "label": "milestone",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        71
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 26,
+        "depth": 15,
+        "offset": [
+          0,
+          -7.5
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "bda458b1e3d5b8883c83065761751e1284f3dbdd5b2071a16e09a0c2ac55b6ec"
+    },
+    {
+      "name": "PROP_VF_Signpost",
+      "file": "Props/Roadside/PROP_VF_Signpost.png",
+      "group": "roadside",
+      "label": "signpost",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        82
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 12,
+        "depth": 9,
+        "offset": [
+          0,
+          -4.5
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "8f07c695c63d0b32933bc8d53a0ab43403bd8cd4774c8ae58f9a4e4300178ac4"
+    },
+    {
+      "name": "PROP_VF_IronLantern",
+      "file": "Props/Roadside/PROP_VF_IronLantern.png",
+      "group": "roadside",
+      "label": "iron-lantern",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        38,
+        93
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 15,
+        "depth": 10,
+        "offset": [
+          0,
+          -5.0
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "ba9710fcfc3f8fe2376519a0c317782d1e3f3cee5923453c39f5488943153f6a"
+    },
+    {
+      "name": "PROP_VF_FenceHorizontal",
+      "file": "Props/Roadside/PROP_VF_FenceHorizontal.png",
+      "group": "roadside",
+      "label": "fence-horizontal",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        72
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 83,
+        "depth": 10,
+        "offset": [
+          0,
+          -5.0
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "e74602661f8934584c7ab4f15e0ab282be1cb1487e1c33d26a18e79f5583794c"
+    },
+    {
+      "name": "PROP_VF_FenceVertical",
+      "file": "Props/Roadside/PROP_VF_FenceVertical.png",
+      "group": "roadside",
+      "label": "fence-vertical",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        88
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 10,
+        "depth": 62,
+        "offset": [
+          0,
+          -31.0
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "feca4e4dfed11f0d3195f8a10b189d36fc9fa9bc4b51465a7261ebe8cbcbd6f8"
+    },
+    {
+      "name": "PROP_VF_FencePost",
+      "file": "Props/Roadside/PROP_VF_FencePost.png",
+      "group": "roadside",
+      "label": "fence-post",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        70
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 12,
+        "depth": 9,
+        "offset": [
+          0,
+          -4.5
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "7fa57d52005f4dacb3631669d40668f38c87d7ff6092a5043c58a9f5b6fd5baa"
+    },
+    {
+      "name": "PROP_VF_BrokenCart",
+      "file": "Props/Roadside/PROP_VF_BrokenCart.png",
+      "group": "roadside",
+      "label": "broken-cart",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        75
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 59,
+        "depth": 32,
+        "offset": [
+          0,
+          -16.0
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "f70e7aa0cf810ec3a5e47b40e213eb2fddaa4de177cda0819e7d775e438f34b1"
+    },
+    {
+      "name": "PROP_VF_Firewood",
+      "file": "Props/Roadside/PROP_VF_Firewood.png",
+      "group": "roadside",
+      "label": "firewood",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        69
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 50,
+        "depth": 22,
+        "offset": [
+          0,
+          -11.0
+        ],
+        "basis": "prop_px"
+      },
+      "sha256": "9cff0cb124c2f826c317f6d9c32bec923d0d4ceda251a32b940511e10f9097c3"
+    }
+  ],
+  "counts": {
+    "base_tiles": 12,
+    "transition_tiles": 64,
+    "props": 31,
+    "total_png": 107
+  }
+}

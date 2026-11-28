@@ -1,0 +1,19 @@
+{
+  "art_source": "host_image",
+  "route": "Codex image_gen",
+  "route_plan": "route-plan.json",
+  "model_returned": null,
+  "estimateUsd": 0,
+  "source_sha256": "70ba591af8b3f195daad0a3180ec26013b2682fc88bf269a9663b08c8a3cb234",
+  "source_size": [
+    2172,
+    724
+  ],
+  "prompt": "prompt.txt",
+  "references": [
+    "terrain_base/tiles/grass-1.png",
+    "terrain_base/tiles/dirt-1.png",
+    "terrain_transitions/grass_water_v2/preview-8x8.png",
+    "env_props_test/source.png"
+  ]
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Frontier — Lô môi trường AI B01</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background: #0f1217; color: #d0d7de; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 24px; margin: 0; line-height: 1.5; }
+  h1, h2, h3 { color: #f0f6fc; margin-top: 0; }
+  h2 { margin-bottom: 6px; }
+  p.lede { color: #9da7b3; margin-top: 0; }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 4px; font-weight: 600; font-size: 12px; margin: 0 8px 8px 0; }
+  .badge-ai { background: #8250df; color: #fff; }
+  .badge-pass { background: #238636; color: #fff; }
+  .badge-wait { background: #9e6a03; color: #fff; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-bottom: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin-top: 14px; }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  figure { margin: 0; background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px; text-align: center; }
+  figure img { image-rendering: pixelated; max-width: 100%; background: repeating-conic-gradient(#1c2128 0% 25%, #161b22 0% 50%) 50% / 16px 16px; border: 1px solid #30363d; border-radius: 4px; }
+  figure.tile img { width: 128px; height: 128px; }
+  figure.prop img { height: 128px; width: auto; }
+  figure.big img { width: 100%; height: auto; }
+  figcaption { font-size: 12px; color: #9da7b3; margin-top: 6px; word-break: break-word; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+  th, td { border: 1px solid #30363d; padding: 8px 12px; text-align: left; vertical-align: top; }
+  th { background: #21262d; }
+  .warn { color: #e3b341; }
+  .ok { color: #3fb950; }
+  code { background: #21262d; padding: 1px 5px; border-radius: 4px; font-size: 13px; overflow-wrap: anywhere; }
+  .decision { border-color: #9e6a03; }
+  @media (max-width: 600px) { body { padding: 16px; } .grid.wide { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <h1>🌲 Verdant Frontier — Lô môi trường AI B01</h1>
+  <p>
+    <span class="badge badge-ai">Sinh bằng AI (Codex image_gen)</span>
+    <span class="badge badge-pass">Seam / alpha QA: 0 WARN, 0 FAIL</span>
+    <span class="badge badge-pass">✅ Chủ dự án đã duyệt cả 4 nhóm — 2026-11-28</span>
+    <span class="badge badge-wait">Pháp lý: chờ rà soát trước bản thương mại</span>
+  </p>
+  <p class="lede">Tile nền 64×64, 4 bộ chuyển tiếp Wang, 16 props rừng, cầu và props ven đường cho map rừng đầu tiên. Nguồn của lô nằm trong <code>Art_Gallery/ai_batches/verdant_frontier_env_b01/</code>; sau khi duyệt, asset được import vào <code>Content/Art/Environment/VerdantFrontier/</code> (xem mục 8).</p>
+
+  <div class="card">
+    <h2>1. Cảnh ghép thử</h2>
+    <p class="lede">Ghép tự động bằng <code>bridge_road/compose_v2.py</code> từ lưới vật liệu theo góc; mỗi ô là một tile nguyên, không ghép tay.</p>
+    <div class="grid wide">
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/scene_v2/scene-preview.png" alt="Cảnh 16x10 tile có sông, cầu gỗ, đường đất và đường đá"><figcaption>Cảnh 16×10 tile (bản cuối, scene_v2)</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/props_forest/scene-preview.png" alt="Cảnh rừng 12x8 tile có hồ và props"><figcaption>Cảnh rừng 12×8 tile với props. Đường đất ở ảnh này bị đứt do ghép tay — đã sửa ở cảnh scene_v2.</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/scene_v2/junction-compare.png" alt="So sánh ngã ba cũ và mới"><figcaption>Ngã ba đá↔đất: cũ (trái) cắt thẳng, mới (phải) dùng bộ cobble_dirt</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>2. Tile nền 64×64 (12 tile)</h2>
+    <div class="grid">
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/grass-1.png" alt=""><figcaption>grass-1</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/grass-2.png" alt=""><figcaption>grass-2</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/grass-3.png" alt=""><figcaption>grass-3</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/dirt-1.png" alt=""><figcaption>dirt-1</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/dirt-2.png" alt=""><figcaption>dirt-2</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/dirt-3.png" alt=""><figcaption>dirt-3</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/water-1.png" alt=""><figcaption>water-1</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/water-2.png" alt=""><figcaption>water-2</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/water-3.png" alt=""><figcaption>water-3</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/cobble-1.png" alt=""><figcaption>cobble-1</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/cobble-2.png" alt=""><figcaption>cobble-2</figcaption></figure>
+      <figure class="tile"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/tiles/cobble-3.png" alt=""><figcaption>cobble-3</figcaption></figure>
+    </div>
+    <div class="grid wide">
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/grass-5x5.png" alt=""><figcaption>Cỏ ghép 5×5</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/dirt-5x5.png" alt=""><figcaption>Đất ghép 5×5</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/water-5x5.png" alt=""><figcaption>Nước ghép 5×5</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_base/cobble-5x5.png" alt=""><figcaption>Đá cobble ghép 5×5</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. Bộ chuyển tiếp Wang (4 × 16 tile)</h2>
+    <p class="lede">Atlas 4×4 theo mask 0000→1111 (góc TL TR BL BR). Mỗi bộ đạt <code>wang_seams</code> 128/128.</p>
+    <div class="grid wide">
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/grass_dirt/atlas.png" alt=""><figcaption>Cỏ ↔ đất — atlas</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/grass_dirt/preview-8x8.png" alt=""><figcaption>Cỏ ↔ đất — ghép 8×8</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/grass_water_v2/atlas.png" alt=""><figcaption>Cỏ ↔ nước v2 — atlas</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/grass_water_v2/compare.png" alt=""><figcaption>Bờ nước: v1 (trái, đã bỏ) và v2 (phải)</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/cobble_grass/atlas.png" alt=""><figcaption>Đá ↔ cỏ — atlas</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/cobble_grass/preview-8x8.png" alt=""><figcaption>Đá ↔ cỏ — ghép 8×8</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/cobble_dirt/atlas.png" alt=""><figcaption>Đá ↔ đất — atlas</figcaption></figure>
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/terrain_transitions/cobble_dirt/preview-8x8.png" alt=""><figcaption>Đá ↔ đất — ghép 8×8</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>4. Props rừng (16)</h2>
+    <p class="lede">Nền trong suốt thật: 0 pixel magenta, 0 pixel bán trong suốt (đã đo từng file).</p>
+    <div class="grid">
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/large/pack/old-oak/prop.png" alt=""><figcaption>old-oak 192×256</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/large/pack/dark-pine/prop.png" alt=""><figcaption>dark-pine 192×256</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/large/pack/dead-tree/prop.png" alt=""><figcaption>dead-tree 192×256</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/large/pack/weeping-willow/prop.png" alt=""><figcaption>weeping-willow 192×256</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/round-bush/prop.png" alt=""><figcaption>round-bush</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/thorn-bush/prop.png" alt=""><figcaption>thorn-bush</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/fern/prop.png" alt=""><figcaption>fern</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/glow-mushrooms/prop.png" alt=""><figcaption>glow-mushrooms</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/stump/prop.png" alt=""><figcaption>stump</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/mossy-log/prop.png" alt=""><figcaption>mossy-log</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/mossy-boulder/prop.png" alt=""><figcaption>mossy-boulder</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/small-stones/prop.png" alt=""><figcaption>small-stones</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/tall-reeds/prop.png" alt=""><figcaption>tall-reeds</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/short-reeds/prop.png" alt=""><figcaption>short-reeds</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/wildflowers/prop.png" alt=""><figcaption>wildflowers</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/props_forest/small/pack/tall-grass/prop.png" alt=""><figcaption>tall-grass</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>5. Cầu và props ven đường (15)</h2>
+    <div class="grid">
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/wood-h-left.png" alt=""><figcaption>wood-h-left 64×128</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/wood-h-middle.png" alt=""><figcaption>wood-h-middle</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/wood-h-right.png" alt=""><figcaption>wood-h-right</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/wood-v-top.png" alt=""><figcaption>wood-v-top 128×64</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/wood-v-middle.png" alt=""><figcaption>wood-v-middle</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/wood-v-bottom.png" alt=""><figcaption>wood-v-bottom</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/stone-arch.png" alt=""><figcaption>stone-arch 256×192</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/milestone.png" alt=""><figcaption>milestone</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/signpost.png" alt=""><figcaption>signpost</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/iron-lantern.png" alt=""><figcaption>iron-lantern</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/fence-horizontal.png" alt=""><figcaption>fence-horizontal</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/fence-vertical.png" alt=""><figcaption>fence-vertical</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/fence-post.png" alt=""><figcaption>fence-post</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/broken-cart.png" alt=""><figcaption>broken-cart</figcaption></figure>
+      <figure class="prop"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/roadside/firewood.png" alt=""><figcaption>firewood</figcaption></figure>
+    </div>
+    <div class="grid wide">
+      <figure class="big"><img src="ai_batches/verdant_frontier_env_b01/bridge_road/bridges/bridge-seam-check.png" alt=""><figcaption>Cầu module ghép 5 đoạn giữa, ×4</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>6. Hạn chế đã biết</h2>
+    <table>
+      <tr><th>Mục</th><th>Tình trạng</th></tr>
+      <tr><td>Tile cỏ, nước ghép rộng</td><td class="warn">Lộ lặp họa tiết khi phủ diện rộng (chỉ 3 biến thể). Cần thêm biến thể hoặc trộn ngẫu nhiên trong engine.</td></tr>
+      <tr><td>Đá cobble ở cỡ 64×64</td><td class="warn">Đọc như sỏi nhỏ, không thấy từng viên đá lát lớn.</td></tr>
+      <tr><td>Bờ nước v2</td><td class="warn">Dải bùn 4–6 px (yêu cầu 10–16), không có lau sậy trong tile — dùng prop lau sậy thay thế.</td></tr>
+      <tr><td>Đường đá ở cảnh scene_v2</td><td class="warn">Nằm giữa dải đất đệm và dừng trước đường chính (tránh ô có 3 vật liệu).</td></tr>
+      <tr><td>Nấm phát sáng</td><td class="warn">Gần như không sáng; nên làm ánh sáng bằng engine.</td></tr>
+      <tr><td>Cầu đá vòm</td><td class="warn">Chưa đặt thử vào cảnh nào.</td></tr>
+      <tr><td>Chuyển động (nước, cây, gió)</td><td class="warn">Chưa có; dự kiến làm bằng material / Niagara trong Unreal.</td></tr>
+      <tr><td>Nền trong suốt, seam</td><td class="ok">Đạt toàn bộ.</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>7. Nguồn gốc</h2>
+    <p>Ảnh gốc sinh bởi <strong>Codex CLI <code>image_gen</code></strong> (đăng nhập ChatGPT, agent model <code>gpt-6.2-astra</code>) qua skill <code>agent-sprite-forge</code> (<code>generate2dmap</code>, <code>generate2dmedia</code>), cắt và kiểm tra bằng <code>extract_terrain_tiles.py</code> / <code>extract_prop_pack.py</code>. Mỗi thư mục giữ <code>source/</code>, prompt, route và QA. Prompt điều phối: <code>ai_batches/verdant_frontier_env_b01/prompts/</code>.</p>
+  </div>
+
+  <div class="card decision">
+    <h2>8. Biên bản duyệt</h2>
+    <table>
+      <tr><th>Ngày</th><th>Nội dung</th></tr>
+      <tr><td>2026-11-28</td><td>Chủ dự án xem trang này và trả lời <strong>"Duyệt cả 4 nhóm"</strong> trong phiên Claude Code: (2) tile nền, (3) bộ chuyển tiếp, (4) props rừng, (5) cầu và ven đường.</td></tr>
+      <tr><td>2026-11-28</td><td>Chủ dự án xác nhận qua hộp chọn: ghi mục "Môi trường — tile 64×64" vào <code>production/DECISIONS.md</code> §13; duyệt 3 dòng ROADMAP liên quan; chấp nhận đưa lô vào <code>Content/</code> với trạng thái <strong>chờ rà soát pháp lý</strong> trước bản thương mại (<code>THIRD_PARTY_ASSETS.md</code> §5.3).</td></tr>
+    </table>
+    <p>Sau khi duyệt: asset được import vào <code>/Game/Art/Environment/VerdantFrontier/</code> (texture <code>T_*</code> và sprite Paper2D <code>SP_*</code>; Nearest, không mipmap, PPU 1.0) bằng <code>Scripts/import_verdant_frontier_env.py</code>. Metadata: <code>Content/Art/Environment/metadata/verdant_frontier_b01.json</code>. Bằng chứng: <code>Tests/evidence/vf-b01-*</code>.</p>
+  </div>
+</body>
+</html>

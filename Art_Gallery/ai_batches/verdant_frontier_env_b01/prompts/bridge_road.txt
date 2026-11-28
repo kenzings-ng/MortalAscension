@@ -1,0 +1,34 @@
+Dùng skill $generate2dmap (prop pack: references/prop-pack-contract.md; tile Wang: references/map-strategies.md) và $generate2dsprite khi cần; route ảnh qua generate2dmedia, image_gen của Codex.
+
+Bối cảnh: map rừng "Verdant Frontier" (dark medieval fantasy ARPG, nhìn từ trên xuống kiểu isometric -45°, ánh sáng trên-trái, tile 64x64). Đã có và ĐÃ DUYỆT, KHÔNG SỬA:
+- art_new/terrain_base/tiles/ (grass, dirt, water, cobble; mỗi loại 3 biến thể)
+- art_new/terrain_transitions/grass_dirt/, cobble_grass/, grass_water_v2/ (Wang corner 16 tile, mask TL TR BL BR, xem terrain-bundle.json của từng cặp)
+- art_new/props_forest/ (16 props, có anchor_px)
+Giữ nguyên bảng màu, hue-shift (sáng ngả vàng ấm, tối ngả tím lạnh), độ chi tiết pixel của các bộ trên. Tham chiếu tối đa 5 ảnh, ví dụ: terrain_base/tiles/cobble-1.png, terrain_base/tiles/dirt-1.png, terrain_transitions/grass_water_v2/preview-8x8.png, props_forest/small/pack/mossy-log/prop.png.
+
+PHẦN 1 — CẦU (props, nền trong suốt thật):
+a) Cầu gỗ ván MODULE theo chiều ngang (đi Tây↔Đông, bắc qua sông chạy dọc):
+   - đầu cầu trái, đoạn giữa LẶP ĐƯỢC, đầu cầu phải. Mỗi mảnh rộng 64 px, cao 128 px (mặt cầu chiếm 1 tile 64 px ở giữa, lan can gỗ phía trên và dưới, cột chống chìm xuống nước).
+   - Đoạn giữa ghép nối tiếp nhau không lộ đường nối (cạnh trái khớp cạnh phải).
+b) Cầu gỗ ván MODULE theo chiều dọc (đi Bắc↔Nam, bắc qua sông chạy ngang): đầu trên, đoạn giữa lặp được, đầu dưới. Mỗi mảnh rộng 128 px, cao 64 px, quy tắc ghép tương tự.
+c) Một cầu đá vòm nguyên khối, bắc qua sông rộng 2 tile, đi Tây↔Đông, kích thước 256x192 px, đá cũ có rêu, hợp với cobble.
+Ghi anchor_px, footprint và với cầu module thêm "seam_edges" (cạnh nào ghép với mảnh nào).
+
+PHẦN 2 — PROPS VEN ĐƯỜNG (ô 96x96, nền trong suốt): cột mốc đá, biển chỉ đường gỗ, cột đèn lồng sắt, hàng rào gỗ ngang, hàng rào gỗ dọc, cột rào đơn, xe đẩy gỗ hỏng, đống củi. Ghi anchor_px và footprint.
+
+PHẦN 3 — ĐƯỜNG: bộ Wang grass_dirt và cobble_grass ĐÃ đủ mọi hướng (thẳng, cong, ngã ba, ngã tư), KHÔNG sinh tile đường mới. Việc cần làm là chứng minh ghép đúng:
+- Viết script nhỏ (lưu vào art_new/bridge_road/compose.py) dựng cảnh từ một LƯỚI VẬT LIỆU THEO GÓC (corner grid, kích thước (W+1)x(H+1)), rồi TÍNH mask của mỗi tile từ 4 góc của nó và tra tile đúng mask trong terrain-bundle.json. Tuyệt đối không chọn mask bằng tay. Đây là để sửa lỗi lần trước: đường đất bị đứt thành từng mảng rời.
+- Lưu ý đường và nước không được chạm trực tiếp (không có bộ Wang đường↔nước): luôn để ít nhất một góc cỏ đệm; chỗ đường gặp sông thì dùng cầu.
+
+Xử lý: scripts/extract_prop_pack.py (xem --help) cho mỗi sheet props, --grid-rounding nearest. Mỗi PNG cuối phải có pixel alpha=0, KHÔNG còn pixel magenta đục, không có pixel bán trong suốt. Còn sót thì xử lý lại, không báo đạt.
+
+Quy tắc ghi file:
+- Chỉ ghi vào art_new/bridge_road/ (thư mục mới, con: bridges/, roadside/, scene/). KHÔNG ghi vào Content/, KHÔNG sửa các thư mục art_new/ khác.
+- Giữ ảnh gốc, prompt, route, QA và mọi lần thử FAIL nguyên văn.
+
+Cuối cùng tạo:
+1. scene/scene-preview.png: cảnh 16x10 tile, có một con sông rộng 2 tile chạy dọc (grass_water_v2), một đường đất liền mạch (grass_dirt) từ Tây sang Đông qua sông bằng cầu gỗ module ngang (đầu trái + 2 đoạn giữa + đầu phải), một đường đá cobble liền mạch (cobble_grass) rẽ nhánh từ đường đất thành ngã ba rồi đi lên phía Bắc, props ven đường dọc theo đường, vài cây và lau sậy từ props_forest. Vẽ props theo thứ tự y của anchor. KHÔNG để prop nào bị cắt ở mép ảnh.
+2. scene/scene-masks.png: cùng cảnh nhưng vẽ đè số mask lên mỗi tile để soi.
+3. bridges/bridge-seam-check.png: mỗi cầu module ghép với 5 đoạn giữa liên tiếp, phóng to x4 nearest.
+4. alpha-check.png: mọi prop mới trên nền caro xám.
+Báo: đường dẫn file, số pixel trong suốt / bán trong suốt / magenta đục của mỗi PNG, và mọi WARN/FAIL nguyên văn.

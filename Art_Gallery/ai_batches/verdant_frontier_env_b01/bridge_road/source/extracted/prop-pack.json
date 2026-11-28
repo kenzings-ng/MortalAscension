@@ -1,0 +1,992 @@
+{
+  "schema": "generate2dmap.prop_pack.v2",
+  "tool": {
+    "name": "extract_prop_pack",
+    "version": "0.6.0"
+  },
+  "input": "../adopted/generated.png",
+  "source_size": [
+    1536,
+    1024
+  ],
+  "source_sha256": "3912bdec8b6285af6e3651c07434ca743ecb74dac5606deb53171c5349360354",
+  "source_mode": "RGBA",
+  "layout_mode": "grid",
+  "boxes_file": null,
+  "labels_file": null,
+  "background_mode": "native_alpha",
+  "art_source": "host_image",
+  "rows": 3,
+  "cols": 4,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "despill_radius": 0,
+  "despill": {
+    "mode": "off",
+    "applied": "off",
+    "radius": 0,
+    "margin": 12,
+    "changed_px": 0
+  },
+  "hygiene": {
+    "mode": "both",
+    "floor": 4,
+    "solid_min": 32,
+    "attach_radius": 2,
+    "connectivity": 8,
+    "floor_px": 173814,
+    "detached_px": 7,
+    "detached_components": 4,
+    "max_removed_alpha": 5
+  },
+  "alpha_floor": 4,
+  "alpha_floor_pixels_removed": 173814,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": "auto",
+  "edge_touch_margin": 0,
+  "geometry": {
+    "connectivity": 8,
+    "alpha_geometry_threshold": 16,
+    "anchor_mode": "stance",
+    "support_band_fraction": 0.25,
+    "anchor_rounding": "whole pixels, half-up",
+    "grid_rounding": "nearest",
+    "keep_canvas": false,
+    "world_scale": null
+  },
+  "accepted": [
+    {
+      "index": 0,
+      "label": "timber-horizontal",
+      "display_name": "timber-horizontal",
+      "status": "accepted",
+      "image": "timber-horizontal/prop.png",
+      "sha256": "7a703f36c530a75d31372e3042faf0a4b9c9d6c08f6093f01656f01251433494",
+      "output_size": [
+        361,
+        139
+      ],
+      "grid": [
+        0,
+        0
+      ],
+      "cell_box": [
+        0,
+        0,
+        384,
+        341
+      ],
+      "source_box": [
+        0,
+        0,
+        384,
+        341
+      ],
+      "source_rect": [
+        11,
+        112,
+        372,
+        251
+      ],
+      "trim_offset": [
+        11,
+        112
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        180,
+        129
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        19,
+        120,
+        364,
+        243
+      ],
+      "padded_crop_bbox": [
+        11,
+        112,
+        372,
+        251
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 32739,
+      "dropped_components": 11,
+      "dropped_area": 28,
+      "edge_touch": false
+    },
+    {
+      "index": 1,
+      "label": "timber-vertical",
+      "display_name": "timber-vertical",
+      "status": "accepted",
+      "image": "timber-vertical/prop.png",
+      "sha256": "2226e3145cef43038e7fc6e216d7326babbea8fbfd55ab889b2d45087faf414d",
+      "output_size": [
+        112,
+        333
+      ],
+      "grid": [
+        0,
+        1
+      ],
+      "cell_box": [
+        384,
+        0,
+        768,
+        341
+      ],
+      "source_box": [
+        384,
+        0,
+        768,
+        341
+      ],
+      "source_rect": [
+        521,
+        6,
+        633,
+        339
+      ],
+      "trim_offset": [
+        137,
+        6
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        57,
+        323
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        145,
+        14,
+        241,
+        331
+      ],
+      "padded_crop_bbox": [
+        137,
+        6,
+        249,
+        339
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 25311,
+      "dropped_components": 3,
+      "dropped_area": 9,
+      "edge_touch": false
+    },
+    {
+      "index": 2,
+      "label": "stone-arch",
+      "display_name": "stone-arch",
+      "status": "accepted",
+      "image": "stone-arch/prop.png",
+      "sha256": "4c6175500853cf3c396b21701acf8ec6dcfe314d289cc70dbfe335e5ea8d3e8e",
+      "output_size": [
+        370,
+        187
+      ],
+      "grid": [
+        0,
+        2
+      ],
+      "cell_box": [
+        768,
+        0,
+        1152,
+        341
+      ],
+      "source_box": [
+        768,
+        0,
+        1152,
+        341
+      ],
+      "source_rect": [
+        775,
+        83,
+        1145,
+        270
+      ],
+      "trim_offset": [
+        7,
+        83
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        185,
+        177
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        15,
+        91,
+        369,
+        262
+      ],
+      "padded_crop_bbox": [
+        7,
+        83,
+        377,
+        270
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 48547,
+      "dropped_components": 21,
+      "dropped_area": 43,
+      "edge_touch": false
+    },
+    {
+      "index": 4,
+      "label": "milestone",
+      "display_name": "milestone",
+      "status": "accepted",
+      "image": "milestone/prop.png",
+      "sha256": "bdb52d3d5972c2c5ec688632d9b04da45a9cf0c1099f5e688c1962638319493b",
+      "output_size": [
+        178,
+        246
+      ],
+      "grid": [
+        1,
+        0
+      ],
+      "cell_box": [
+        0,
+        341,
+        384,
+        683
+      ],
+      "source_box": [
+        0,
+        341,
+        384,
+        683
+      ],
+      "source_rect": [
+        106,
+        386,
+        284,
+        632
+      ],
+      "trim_offset": [
+        106,
+        45
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        90,
+        238
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        114,
+        53,
+        276,
+        283
+      ],
+      "padded_crop_bbox": [
+        106,
+        45,
+        284,
+        291
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 28207,
+      "dropped_components": 4,
+      "dropped_area": 6,
+      "edge_touch": false
+    },
+    {
+      "index": 5,
+      "label": "signpost",
+      "display_name": "signpost",
+      "status": "accepted",
+      "image": "signpost/prop.png",
+      "sha256": "d3ed29e4dbf65638f9768172f91dcfe4bb8d15ad8a37136ebc129e54f0a86ece",
+      "output_size": [
+        204,
+        301
+      ],
+      "grid": [
+        1,
+        1
+      ],
+      "cell_box": [
+        384,
+        341,
+        768,
+        683
+      ],
+      "source_box": [
+        384,
+        341,
+        768,
+        683
+      ],
+      "source_rect": [
+        478,
+        359,
+        682,
+        660
+      ],
+      "trim_offset": [
+        94,
+        18
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        99,
+        291
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        102,
+        26,
+        290,
+        311
+      ],
+      "padded_crop_bbox": [
+        94,
+        18,
+        298,
+        319
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 21129,
+      "dropped_components": 8,
+      "dropped_area": 13,
+      "edge_touch": false
+    },
+    {
+      "index": 6,
+      "label": "iron-lantern",
+      "display_name": "iron-lantern",
+      "status": "accepted",
+      "image": "iron-lantern/prop.png",
+      "sha256": "a1f28fbac50ec1f35fbbf97c035cb35d763244b2bcda869017b2b96523d1fe5c",
+      "output_size": [
+        142,
+        329
+      ],
+      "grid": [
+        1,
+        2
+      ],
+      "cell_box": [
+        768,
+        341,
+        1152,
+        683
+      ],
+      "source_box": [
+        768,
+        341,
+        1152,
+        683
+      ],
+      "source_rect": [
+        898,
+        345,
+        1040,
+        674
+      ],
+      "trim_offset": [
+        130,
+        4
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        37,
+        319
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        138,
+        12,
+        264,
+        325
+      ],
+      "padded_crop_bbox": [
+        130,
+        4,
+        272,
+        333
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 15020,
+      "dropped_components": 7,
+      "dropped_area": 7,
+      "edge_touch": false
+    },
+    {
+      "index": 7,
+      "label": "fence-horizontal",
+      "display_name": "fence-horizontal",
+      "status": "accepted",
+      "image": "fence-horizontal/prop.png",
+      "sha256": "3e6a040960604663ca58518c6e56114a5364184db0cf91358adbd12ab07081d7",
+      "output_size": [
+        305,
+        174
+      ],
+      "grid": [
+        1,
+        3
+      ],
+      "cell_box": [
+        1152,
+        341,
+        1536,
+        683
+      ],
+      "source_box": [
+        1152,
+        341,
+        1536,
+        683
+      ],
+      "source_rect": [
+        1193,
+        425,
+        1498,
+        599
+      ],
+      "trim_offset": [
+        41,
+        84
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        151,
+        165
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        49,
+        92,
+        338,
+        250
+      ],
+      "padded_crop_bbox": [
+        41,
+        84,
+        346,
+        258
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 25177,
+      "dropped_components": 4,
+      "dropped_area": 6,
+      "edge_touch": false
+    },
+    {
+      "index": 8,
+      "label": "fence-vertical",
+      "display_name": "fence-vertical",
+      "status": "accepted",
+      "image": "fence-vertical/prop.png",
+      "sha256": "2064d17c21e52da2c4d6591561c16d7aa47c7d40e7d14cc22941f5e4f75bdb92",
+      "output_size": [
+        62,
+        323
+      ],
+      "grid": [
+        2,
+        0
+      ],
+      "cell_box": [
+        0,
+        683,
+        384,
+        1024
+      ],
+      "source_box": [
+        0,
+        683,
+        384,
+        1024
+      ],
+      "source_rect": [
+        161,
+        688,
+        223,
+        1011
+      ],
+      "trim_offset": [
+        161,
+        5
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        32,
+        313
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        169,
+        13,
+        215,
+        320
+      ],
+      "padded_crop_bbox": [
+        161,
+        5,
+        223,
+        328
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 10670,
+      "dropped_components": 6,
+      "dropped_area": 14,
+      "edge_touch": false
+    },
+    {
+      "index": 9,
+      "label": "fence-post",
+      "display_name": "fence-post",
+      "status": "accepted",
+      "image": "fence-post/prop.png",
+      "sha256": "68f2ab9796f8ce91d93e6ac373d5e9fafbb9266461fb423c2985d7b6b8d00bd0",
+      "output_size": [
+        79,
+        213
+      ],
+      "grid": [
+        2,
+        1
+      ],
+      "cell_box": [
+        384,
+        683,
+        768,
+        1024
+      ],
+      "source_box": [
+        384,
+        683,
+        768,
+        1024
+      ],
+      "source_rect": [
+        534,
+        749,
+        613,
+        962
+      ],
+      "trim_offset": [
+        150,
+        66
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        39,
+        204
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        158,
+        74,
+        221,
+        271
+      ],
+      "padded_crop_bbox": [
+        150,
+        66,
+        229,
+        279
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 10040,
+      "dropped_components": 5,
+      "dropped_area": 18,
+      "edge_touch": false
+    },
+    {
+      "index": 10,
+      "label": "broken-cart",
+      "display_name": "broken-cart",
+      "status": "accepted",
+      "image": "broken-cart/prop.png",
+      "sha256": "540b20b3789d1f26369c41269d17608eacaccfc81e083533ef70b088ac59abe3",
+      "output_size": [
+        353,
+        233
+      ],
+      "grid": [
+        2,
+        2
+      ],
+      "cell_box": [
+        768,
+        683,
+        1152,
+        1024
+      ],
+      "source_box": [
+        768,
+        683,
+        1152,
+        1024
+      ],
+      "source_rect": [
+        778,
+        737,
+        1131,
+        970
+      ],
+      "trim_offset": [
+        10,
+        54
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        171,
+        225
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        18,
+        62,
+        355,
+        279
+      ],
+      "padded_crop_bbox": [
+        10,
+        54,
+        363,
+        287
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 40834,
+      "dropped_components": 10,
+      "dropped_area": 12,
+      "edge_touch": false
+    },
+    {
+      "index": 11,
+      "label": "firewood",
+      "display_name": "firewood",
+      "status": "accepted",
+      "image": "firewood/prop.png",
+      "sha256": "400f1afd1cc38a775d31eead54110db1eaad7b164adfa40a25736fee88a3f15f",
+      "output_size": [
+        302,
+        214
+      ],
+      "grid": [
+        2,
+        3
+      ],
+      "cell_box": [
+        1152,
+        683,
+        1536,
+        1024
+      ],
+      "source_box": [
+        1152,
+        683,
+        1536,
+        1024
+      ],
+      "source_rect": [
+        1194,
+        746,
+        1496,
+        960
+      ],
+      "trim_offset": [
+        42,
+        63
+      ],
+      "padding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "anchor_px": [
+        152,
+        205
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 75,
+      "trim_applied": 0,
+      "crop_bbox": [
+        50,
+        71,
+        336,
+        269
+      ],
+      "padded_crop_bbox": [
+        42,
+        63,
+        344,
+        277
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 37484,
+      "dropped_components": 3,
+      "dropped_area": 4,
+      "edge_touch": false
+    }
+  ],
+  "rejected": [
+    {
+      "index": 3,
+      "label": "",
+      "display_name": "empty",
+      "grid": [
+        0,
+        3
+      ],
+      "cell_box": [
+        1152,
+        0,
+        1536,
+        341
+      ],
+      "source_box": [
+        1152,
+        0,
+        1536,
+        341
+      ],
+      "status": "skipped-label"
+    }
+  ],
+  "edge_touch_props": [],
+  "warnings": [],
+  "qa": {
+    "status": "pass",
+    "method": "native alpha, not keyed; alpha hygiene both; 8-connected components (all); checks measured on the published pixels",
+    "notProven": [
+      "that each label names the art in its cell or box",
+      "that a prop is complete: clipping is detected only where art meets the cell edge",
+      "keyed-edge quality beyond the edge fringe count",
+      "that anchors and suggested footprints match gameplay contact (both are measured from alpha)",
+      "runtime placement, collision or occlusion"
+    ],
+    "checks": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 11,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {
+          "timber-horizontal": 0.0009,
+          "timber-vertical": 0.0004,
+          "stone-arch": 0.0009,
+          "milestone": 0.0002,
+          "signpost": 0.0006,
+          "iron-lantern": 0.0005,
+          "fence-horizontal": 0.0002,
+          "fence-vertical": 0.0013,
+          "fence-post": 0.0018,
+          "broken-cart": 0.0003,
+          "firewood": 0.0001
+        },
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../adopted/generated.png",
+        "sha256": "3912bdec8b6285af6e3651c07434ca743ecb74dac5606deb53171c5349360354",
+        "bytes": 1929635
+      }
+    ],
+    "outputs": [
+      {
+        "path": "timber-horizontal/prop.png",
+        "sha256": "7a703f36c530a75d31372e3042faf0a4b9c9d6c08f6093f01656f01251433494",
+        "bytes": 88647
+      },
+      {
+        "path": "timber-vertical/prop.png",
+        "sha256": "2226e3145cef43038e7fc6e216d7326babbea8fbfd55ab889b2d45087faf414d",
+        "bytes": 70392
+      },
+      {
+        "path": "stone-arch/prop.png",
+        "sha256": "4c6175500853cf3c396b21701acf8ec6dcfe314d289cc70dbfe335e5ea8d3e8e",
+        "bytes": 136954
+      },
+      {
+        "path": "milestone/prop.png",
+        "sha256": "bdb52d3d5972c2c5ec688632d9b04da45a9cf0c1099f5e688c1962638319493b",
+        "bytes": 80698
+      },
+      {
+        "path": "signpost/prop.png",
+        "sha256": "d3ed29e4dbf65638f9768172f91dcfe4bb8d15ad8a37136ebc129e54f0a86ece",
+        "bytes": 61283
+      },
+      {
+        "path": "iron-lantern/prop.png",
+        "sha256": "a1f28fbac50ec1f35fbbf97c035cb35d763244b2bcda869017b2b96523d1fe5c",
+        "bytes": 47049
+      },
+      {
+        "path": "fence-horizontal/prop.png",
+        "sha256": "3e6a040960604663ca58518c6e56114a5364184db0cf91358adbd12ab07081d7",
+        "bytes": 69322
+      },
+      {
+        "path": "fence-vertical/prop.png",
+        "sha256": "2064d17c21e52da2c4d6591561c16d7aa47c7d40e7d14cc22941f5e4f75bdb92",
+        "bytes": 31429
+      },
+      {
+        "path": "fence-post/prop.png",
+        "sha256": "68f2ab9796f8ce91d93e6ac373d5e9fafbb9266461fb423c2985d7b6b8d00bd0",
+        "bytes": 28305
+      },
+      {
+        "path": "broken-cart/prop.png",
+        "sha256": "540b20b3789d1f26369c41269d17608eacaccfc81e083533ef70b088ac59abe3",
+        "bytes": 118753
+      },
+      {
+        "path": "firewood/prop.png",
+        "sha256": "400f1afd1cc38a775d31eead54110db1eaad7b164adfa40a25736fee88a3f15f",
+        "bytes": 107637
+      }
+    ],
+    "tool": {
+      "name": "extract_prop_pack",
+      "version": "0.6.0"
+    }
+  }
+}

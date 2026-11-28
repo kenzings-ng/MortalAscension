@@ -1,0 +1,35 @@
+Dùng skill $generate2dmap (prop pack, xem references/prop-pack-contract.md) và $generate2dsprite khi cần; route ảnh qua generate2dmedia, image_gen của Codex.
+
+Mục tiêu: bộ PROPS RỪNG cho map "Verdant Frontier" (dark medieval fantasy ARPG, góc nhìn isometric -45°, ánh sáng trên-trái). Đặt lên các tile nền 64x64 đã duyệt ở art_new/terrain_base/tiles/ và art_new/terrain_transitions/ (grass_dirt, grass_water_v2, cobble_grass).
+
+Tham chiếu style (tối đa 5 ảnh): art_new/terrain_base/tiles/grass-1.png, art_new/terrain_base/tiles/dirt-1.png, art_new/terrain_transitions/grass_water_v2/preview-8x8.png, art_new/env_props_test/source.png (chỉ để tham khảo độ chi tiết và cách đánh bóng, KHÔNG copy thiết kế). Giữ cùng bảng màu và hue-shift: sáng ngả vàng ấm, tối ngả tím lạnh, 4-5 tone mỗi vật liệu, không pillow shading.
+
+Làm 2 sheet riêng:
+
+SHEET A — props lớn, lưới 4 cột x 1 hàng, mỗi ô 192x256 px sau khi xử lý:
+1. cây sồi già tán rộng, rêu trên thân
+2. cây thông tối màu, cao
+3. cây chết khô, cành trơ, vỏ nứt
+4. cây có tán rủ (kiểu liễu), hợp để đặt ven nước
+
+SHEET B — props nhỏ, lưới 4 cột x 3 hàng, mỗi ô 96x96 px sau khi xử lý:
+- hàng 1: bụi cây tròn, bụi gai, cụm dương xỉ, cụm nấm phát sáng nhẹ
+- hàng 2: gốc cây cụt, khúc gỗ đổ có rêu, tảng đá lớn có rêu, cụm đá nhỏ
+- hàng 3: cụm lau sậy cao (đặt ven nước), cụm lau sậy thấp, cụm hoa dại, cụm cỏ cao
+
+Yêu cầu chung:
+- Pixel art chi tiết, cụm pixel cứng, nearest-neighbor, không làm mờ.
+- Nền key thuần (magenta #FF00FF, hoặc xanh nếu prop có màu tím/hồng) và SAU KHI XỬ LÝ PHẢI LÀ NỀN TRONG SUỐT THẬT (alpha). Kiểm tra: mỗi PNG cuối phải có pixel alpha=0 và KHÔNG còn pixel magenta đục. Nếu còn magenta thì xử lý lại, không báo đạt.
+- Mỗi prop đứng riêng trong ô, có khoảng đệm, không chạm mép ô, không bóng đổ ra ngoài, không chữ, không viền, không lưới.
+- Ghi anchor_px (điểm chân/gốc chạm đất) và footprint cho từng prop theo prop-pack-contract.
+
+Xử lý: dùng scripts/extract_prop_pack.py (xem --help; ví dụ --rows/--cols, --labels, --grid-rounding nearest, --suggest-footprint ellipse) cho từng sheet.
+
+Quy tắc ghi file:
+- Chỉ ghi vào art_new/props_forest/ (thư mục mới, con: large/ và small/). KHÔNG ghi vào Content/, KHÔNG sửa các thư mục art_new/ khác.
+- Giữ ảnh gốc, prompt, route, QA và mọi lần thử FAIL nguyên văn.
+
+Cuối cùng:
+1. Tạo scene-preview.png: một cảnh 12x8 tile ghép từ tile nền và tile chuyển tiếp có sẵn (cỏ, một đường đất, một hồ dùng grass_water_v2), rồi đặt props lên theo anchor_px: cây quanh rìa, lau sậy dọc bờ hồ, bụi và đá rải rác. Vẽ props sau theo thứ tự chân từ trên xuống dưới (sort theo y của anchor).
+2. Tạo alpha-check.png: tất cả props đặt trên nền ô caro xám để thấy nền trong suốt.
+3. Báo: đường dẫn file, số pixel trong suốt và số pixel magenta đục của mỗi sheet, mọi WARN/FAIL nguyên văn.

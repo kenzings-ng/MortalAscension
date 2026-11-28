@@ -223,11 +223,22 @@ Nhật ký ghi nhận nguồn gốc và xuất xứ của bộ art mẫu Vertica
 - **Phạm vi sử dụng**:
   - Nghiên cứu ý niệm nhân vật sơ khởi (Concept exploration) và mood board phong cách nghệ thuật (`design/art/vanguard-mood-board.md`).
   - Hỗ trợ phác thảo dáng đứng cơ sở trước khi đưa vào Aseprite căn chỉnh thủ công từng điểm ảnh (Pixel Art Manual Refinement) để đảm bảo chuẩn 1:1 pixel grid và bảng màu 4-tone ramp.
+  - **Ngoại lệ**: asset môi trường runtime của lô Verdant Frontier B01 (§5.3) do mô hình sinh rồi xử lý tự động, **không** qua chỉnh tay trong Aseprite.
 - **Cam kết pháp lý & Bản quyền**:
-  - Không sử dụng dữ liệu huấn luyện vi phạm bản quyền hoặc hình ảnh có watermark/sở hữu trí tuệ của bên thứ ba.
-  - Toàn bộ sprite và flipbook runtime trong game đã qua cổng kiểm duyệt mỹ thuật tự động (100% Binary Alpha, không mixels, không nhiễu hạt) và kiểm tra pháp lý.
+  - Không sử dụng dữ liệu huấn luyện vi phạm bản quyền hoặc hình ảnh có watermark/sở hữu trí tuệ của bên thứ ba. Với lô §5.3, dự án không kiểm chứng được dữ liệu huấn luyện của mô hình bên thứ ba (OpenAI); điểm này nằm trong phần rà soát pháp lý còn chờ.
+  - Toàn bộ sprite và flipbook runtime trong game đã qua cổng kiểm duyệt mỹ thuật tự động (100% Binary Alpha, không mixels, không nhiễu hạt) và kiểm tra pháp lý, **trừ lô §5.3**: lô này đã qua cổng mỹ thuật nhưng việc rà soát pháp lý còn chờ (xem §5.3).
 
 ### 5.2. Nội Dung Tạo Trực Tiếp Khi Chơi Game (Live / Runtime-Generated Content)
 - **Hoàn toàn KHÔNG CÓ (NONE)**:
   - Game không tích hợp bất kỳ mô hình AI sinh mẫu trực tiếp (LLM, diffusion, runtime procedural audio/visual AI) nào trong client hoặc dedicated server.
   - Mọi cơ chế chiến đấu, cây kỹ năng, xác suất rơi đồ, trạng thái boss và chuyển động môi trường được điều khiển 100% bởi mã nguồn C++, Gameplay Ability System (GAS), Behavior Tree và PCG Graphs tiền định.
+
+### 5.3. Lô AI Môi Trường — Verdant Frontier B01 (2026-11-28)
+- **Trạng thái**: Chủ dự án duyệt cả 4 nhóm ngày 2026-11-28 (trả lời "Duyệt cả 4 nhóm" trong phiên Claude Code sau khi xem trang [`Art_Gallery/verdant_frontier_env_b01_review.html`](Art_Gallery/verdant_frontier_env_b01_review.html); DECISIONS §13 "Môi trường — tile 64×64").
+- **Giấy phép / quyền sở hữu**: không phải asset của bên thứ ba và không kèm license ngoài. Đây là đầu ra của mô hình OpenAI do chủ dự án tạo bằng tài khoản của mình; quyền sử dụng đầu ra theo điều khoản của OpenAI, **chưa được rà soát pháp lý**. Chủ dự án chấp nhận ngày 2026-11-28 đưa lô vào `Content/` để phát triển với trạng thái **chờ rà soát pháp lý**; bắt buộc rà soát xong trước bản thương mại (cùng lúc với khai báo AI cho Steam / Epic Games Store).
+- **Công cụ sinh ảnh**: Codex CLI `image_gen` (OpenAI; đăng nhập tài khoản ChatGPT của chủ dự án, không dùng API key). Điều phối bằng skill mã nguồn mở `agent-sprite-forge` (MIT) — `generate2dmap`, `generate2dmedia`.
+- **Xử lý sau khi sinh** (tự động, không vẽ tay): cắt lưới, đưa về nearest-neighbor, giảm màu, tách nền key thành alpha nhị phân, kiểm tra seam (`extract_terrain_tiles.py --strict-qc`, `extract_prop_pack.py`). Ở bờ nước v2 và ngã ba đá↔đất, dải chuyển tiếp được ráp lại bằng script từ ảnh sinh.
+- **Tham chiếu đưa vào mô hình**: chỉ ảnh do chính lô này sinh ra trước đó (tile nền, atlas chuyển tiếp, bài thử props `env_props_test/source.png` kèm prompt trong `env_props_test/sheet.json`). Không dùng art của bên thứ ba hay art legacy của repo làm tham chiếu.
+- **Nội dung**: 12 tile nền, 64 tile chuyển tiếp Wang (cỏ↔đất, cỏ↔nước, đá↔cỏ, đá↔đất), 16 props rừng, 7 mảnh cầu, 8 props ven đường — 107 PNG.
+- **Vị trí**: nguồn, prompt, route và QA của từng bước ở `Art_Gallery/ai_batches/verdant_frontier_env_b01/`; asset runtime ở `Content/Art/Environment/Sprites/VerdantFrontier/`; SHA-256 từng file ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
+- **Kiểm tra**: `Tools/Aseprite/environment_art_gate.py` (alpha nhị phân, không còn màu nền key `#FF00FF`, ≤32 màu, tile 64×64); import Paper2D được kiểm từng asset bằng `Scripts/import_verdant_frontier_env.py` (bằng chứng ở `Tests/evidence/vf-b01-*`).

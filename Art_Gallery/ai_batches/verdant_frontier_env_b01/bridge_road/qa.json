@@ -1,0 +1,18 @@
+{
+  "final_props": 15,
+  "corner_grid": [
+    17,
+    11
+  ],
+  "tiles": 160,
+  "placement_count": 19,
+  "bounds": "all visible pixels inside scene",
+  "forbidden_road_water_cells": 0,
+  "bridge_tests": "six adjoining full RGBA edges identical per orientation; both horizontal landing faces opaque over deck rows 32..95",
+  "alpha_counts": "pixel-counts.tsv",
+  "extractor_qa": "source/extracted/prop-pack.json",
+  "warnings": [],
+  "historical_failures": [
+    "FAIL bridge_approach_alpha: wood-h-left.png row 64 first opaque x=7, expected 0; wood-h-right.png row 64 last opaque x=56, expected 63."
+  ]
+}
