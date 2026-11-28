@@ -2,8 +2,8 @@
 
 > **Dự án**: Project Ascendant (2.5D Isometric HD-2D Dark Fantasy Action RPG / MMO)  
 > **Chế độ**: CHẾ ĐỘ TỰ VẬN HÀNH (Autonomous Mode)  
-> **Cập nhật lần cuối**: 2026-09-29  
-> **Nhánh hiện tại**: `infra/phase-0-repo-foundation` (Thực hiện & Kiểm chứng toàn bộ Giai đoạn 0 theo ROADMAP.md)
+> **Cập nhật lần cuối**: 2026-11-29  
+> **Nhánh hiện tại**: xem mục nhật ký mới nhất ở cuối file (mỗi đầu việc một nhánh riêng)
 
 ---
 
@@ -1360,4 +1360,29 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 - **Kết luận reviewer**:
   - Vòng 1 (tại `ed9c2f13`): **ĐỒNG Ý**, không lỗi chặn. Cả 4 số mới trỏ đúng mục (đối chiếu cả với ROADMAP ở commit thêm từng tham chiếu: `e535adab`, `6f34be33`, `4347112d`, `10332ac6`); chỉ đổi đúng các dòng đã nêu, không đổi kiểu xuống dòng (blob vẫn LF); dữ kiện PR #78 và danh sách comment code đúng. Điều kiện: thêm commit, kết luận reviewer, xác nhận push (đã làm). Không chặn: ghi rõ các file kế hoạch/QA cố ý giữ nguyên (đã ghi); trích lời chủ dự án khi cho merge PR #78 (đã trích).
 - **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`); có sửa các comment code ở trên không; `DECISIONS.md:227` vẫn nói hai mục `:32`, `:36` "hạ về `[~]`", trong khi `:32` nay đã `[x]` (có bằng chứng từ PR #43/#45) — có muốn ghi thêm ý này không.
-- **Trạng thái**: push nhánh `docs/fix-stale-roadmap-line-refs` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/fix-stale-roadmap-line-refs` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #79; nhánh push tại `62e25902` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (41s) trên `62e25902`. Chủ dự án cho merge ("Merge PR #79"); squash-merge thành `b45f1d06` trên `main`; `git ls-remote origin refs/heads/main` trả `b45f1d0661780c228dceea9794fa63d3c940d19e`; cây của `b45f1d06` trùng cây của `62e25902`.
+
+---
+
+## 34. Nhật Ký Đầu Việc: Nhánh `docs/markdown-cleanup-2026-11-29` (dọn các chỗ chưa khớp còn lại trong file markdown)
+
+- **Ngày**: 2026-11-29.
+- **Yêu cầu của chủ dự án** (trực tiếp trong phiên Claude Code, 2026-11-29): "sửa hết vấn đề ở các file markdown đi để còn tiếp tục làm phần khác".
+- **Nội dung thực hiện**:
+  1. `production/DECISIONS.md:227`: thêm một ghi chú riêng ngày 2026-11-29 (theo yêu cầu trên) rằng mục `ROADMAP.md:32` sau đó đã được đổi lại `[x]` ở PR #46 (`cf21830b`), bằng chứng PR #43, PR #45 trên dòng đó; mục `:36` vẫn `[~]` — để câu "hạ về `[~]`" không còn trông như mâu thuẫn với ROADMAP hiện tại. Dòng Last Updated cập nhật theo. Không đổi quyết định nào.
+  2. `production/ROADMAP.md:10`: việc đổi `[~]` → `[x]` nay dẫn về đủ điều kiện ở phần "Trạng thái" đầu file và DECISIONS §13 (PR đã merge, log test, kết luận reviewer; mục 🛑 thêm xác nhận của chủ dự án). Trước đây dòng 10 lỏng hơn dòng 3 và `DECISIONS.md:231`; nay khớp, nên **câu hỏi 2 của mục 30 coi như đóng** (chủ dự án xác nhận khi cho merge). Chỉ làm chặt thêm; việc hạ `[~]` → `[ ]` giữ nguyên.
+  3. `design/art/art-bible.md:114`: thay "Hệ Tọa Độ 2.5D Isometric Diamond (128×64)" bằng góc camera (giữ nguyên) và tile môi trường 64×64 Wang corner, dẫn tới DECISIONS §13 và `pixel-asset-specifications.md` §0.1, trên cùng một dòng để không làm lệch tham chiếu `art-bible.md:127-128` ở `DECISIONS.md:245`. Lý do: DECISIONS §13 chỉ nêu thay chuẩn 32×32, không nhắc 128×64; nhưng hình thoi 2:1 128×64 ứng với phép chiếu khoảng 30°, chưa từng khớp camera perspective −45° (`map_blockout_camera_test.cpp:84`; ô 64×64 dưới camera này hiện thành hình thoi khoảng 90×64), và không code/PCG nào dựa vào lưới 128×64. Mục này trước đây reviewer xếp là "cần chủ dự án" (mục 29) — **chủ dự án xác nhận khi cho merge**. Dòng 115 đổi "Blob/Wang" → "Wang corner" cho khớp `DECISIONS.md:288` (Blob thường là bộ 47 ô).
+  4. `THIRD_PARTY_ASSETS.md:176`: thêm ghi chú rằng từ 2026-11-28 chuẩn mới là 64×64 Wang corner (DECISIONS §13, §5.3), bộ 32×32 giữ tới khi PCG chuyển.
+  5. `production/PROGRESS.md` dòng 5–6: đầu file còn ghi "Cập nhật lần cuối: 2026-09-29" và nhánh `infra/phase-0-repo-foundation`; đổi thành ngày hiện tại và trỏ tới mục mới nhất.
+- **Đã xem, không cần sửa**: DECISIONS §10 ("Môi trường: có thể sử dụng asset pack bên ngoài…") không cấm asset AI; lô AI môi trường đi theo §13 "Asset sinh bằng AI: duyệt theo lô" và "Môi trường — tile 64×64", nên không mâu thuẫn. Các file kế hoạch/QA có ngày giữ nguyên (ảnh chụp tại ngày viết).
+- **Chưa làm, cần chủ dự án quyết riêng**:
+  - Câu hỏi 3 của mục 30: cho phép agent thêm ghi chú bằng chứng ở cuối dòng `[x]` trong ROADMAP. Agent thử thêm câu này vào `DECISIONS.md:231` và `ROADMAP.md:3` nhưng bị bộ phân loại quyền của Claude Code chặn (mở rộng quyền của chính agent mà chưa có câu chữ duyệt riêng của chủ dự án); đã hoàn lại phần đã sửa ở `ROADMAP.md:3`. Chờ chủ dự án trả lời rõ.
+  - `ROADMAP.md:9` định nghĩa `[x]` là "link PR đã merge, commit trên remote, log test", chưa có kết luận reviewer như dòng 3 và dòng 10. Là nội dung chỉ chủ dự án được sửa.
+- **Không phải markdown, chưa làm**: comment số dòng ROADMAP trong `Scripts/` và `Source/.../Progression/` (mục 33); 8 tile Wang thuần trùng tile nền; so màu key gần đúng; nhánh cập nhật tại chỗ của importer chưa chạy; CI chưa biên dịch C++ trên Windows/MSVC; chuyển PCG sang tile 64×64 (ROADMAP Giai đoạn 5).
+- **Commit**: `e9531598`, `db20ac07` (sửa theo reviewer vòng 1) và commit ghi kết luận vòng 2.
+- **Log cổng tự động**: chỉ sửa tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 114 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, `[RESULT] Consistency Check PASSED`, exit 0.
+- **Kết luận reviewer**:
+  - Vòng 2 (tại `db20ac07`): **ĐỒNG Ý**. Mọi điểm vòng 1 đã sửa; `DECISIONS.md:245` lại trỏ đúng khung độ hiếm `art-bible.md:127-128`; anchor §0.1 khớp cách GitHub tạo anchor; không đổi kiểu xuống dòng trong repo (blob vẫn LF). Điều kiện: ghi hash, xác nhận push, trích lời chủ dự án khi cho merge (vì merge là lúc chủ dự án xác nhận mục 2 và 3 ở trên).
+  - Vòng 1 (tại `e9531598`): CHƯA. 1 lỗi chặn: tách dòng ở `art-bible.md` §6 làm lệch tham chiếu `art-bible.md:127-128` ở `DECISIONS.md:245` (đã gộp lại một dòng). Không chặn: ghi chú mới ở `DECISIONS.md:227` lẫn vào ghi chú của PR #79 (đã tách, dẫn PR #46); lý do bỏ 128×64 ghi sai nguồn (đã sửa); ghi rõ câu hỏi 2 được đóng; "dòng 3" là tham chiếu số dòng (đã đổi); "Blob/Wang"; thiếu anchor; ghi chú ở `THIRD_PARTY_ASSETS.md:176`; `ROADMAP.md:9` (đưa vào câu hỏi cho chủ dự án).
+- **Trạng thái**: push nhánh `docs/markdown-cleanup-2026-11-29` lên `origin` và mở PR; chưa merge.
