@@ -1254,7 +1254,23 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 
 ---
 
-## 28. Nhật Ký Đầu Việc: Nhánh `art/verdant-frontier-env-64` (Giai Đoạn 4 — Lô AI môi trường Verdant Frontier B01)
+## 28. Nhật Ký Đầu Việc: Nhánh `fix/forge-widget-slot-shadow` (sửa build: `main` không biên dịch được trên Windows/MSVC)
+
+- **Ngày**: 2026-11-28.
+- **Bối cảnh**: khi chuẩn bị import lô art môi trường Verdant Frontier B01 trên Windows (UE 5.8.4, MSVC 14.44.35207), build `ProjectAscendantEditor` trên `main` (`a28da431`) thất bại: `PABlacksmithForgeWidget.cpp(144,31): error C4458: declaration of 'Slot' hides class member` (`UWidget::Slot`, `Widget.h:264`; UBT bật `/we4458`). Mục 27 đã build Linux thành công tại `3d1faec`, nên lỗi này chỉ lộ trên Windows/MSVC. Đây là việc sửa lỗi chặn build, không phải đầu việc ROADMAP mới (cùng lý do với mục 27).
+- **Nội dung thực hiện**: đổi tên biến cục bộ `Slot` → `Entry` trong `UPABlacksmithForgeWidget::SetTargetEquipmentSlot` (4 dòng, không đổi hành vi). Commit `da293b96`.
+- **Log cổng tự động** (Windows, UE 5.8.4; build và test chạy trong worktree `art/verdant-frontier-env-64` với cùng cây `Source/` = `a28da431` + thay đổi này):
+  - Build `ProjectAscendantEditor` Win64 Development: trước khi sửa `Result: Failed (OtherCompilationError)` với đúng 1 lỗi C4458; sau khi sửa build tăng dần 5 bước, `Result: Succeeded`, 0 lỗi 0 cảnh báo (bản build đầy đủ trước đó chỉ có cảnh báo C4996 của SpinePlugin bên thứ ba).
+  - Automation `ProjectAscendant.`: Found 89, 89 Success, 0 Fail, exit 0 (`Tests/evidence/vf-b01-ue-automation.log` trên nhánh art).
+- **Kết luận reviewer**:
+  - Vòng 1 (tại `da293b96`): code đúng, đầy đủ, tối thiểu; `UWidget::Slot` có thật và được kế thừa; không còn biến `Slot` nào khác gây C4458 trong 7 lớp `UUserWidget` của `Source/`. Yêu cầu duy nhất: thêm mục PROGRESS này.
+- **Việc riêng, chưa sửa**: lần thứ hai `main` không build được mà CI không bắt (xem mục 27, việc theo dõi 5). CI cần bước biên dịch C++ trên Windows/MSVC, hoặc clang với `-Wshadow` coi là lỗi, vì lỗi này không lộ trên Linux.
+- **Trạng thái**: đã push, PR #73; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-28)**: commit `da293b96` (sửa code) và `e890fe25` (mục PROGRESS này). Reviewer vòng 2 (tại `e890fe25`): **ĐỒNG Ý merge**, chỉ còn gợi ý câu chữ (đã sửa trong PR của mục 29). CI "Fast Gates (GDD & Backend QA)" pass (33s) trên `e890fe25`. Squash-merge PR #73 thành `68cf6106` trên `main`; `git ls-remote origin refs/heads/main` trả `68cf61060c3fe4b905e95fa6c3d686ca333f9b94`.
+
+---
+
+## 29. Nhật Ký Đầu Việc: Nhánh `art/verdant-frontier-env-64` (Giai Đoạn 4 — Lô AI môi trường Verdant Frontier B01)
 
 - **Ngày**: 2026-11-28.
 - **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code): chọn tile môi trường 64×64 và cập nhật spec; sau khi xem `Art_Gallery/verdant_frontier_env_b01_review.html`, duyệt cả 4 nhóm; qua hộp chọn xác nhận ghi DECISIONS §13 "Môi trường — tile 64×64", duyệt 3 dòng ROADMAP (Giai đoạn 4 lô B01; Giai đoạn 5 ghi chú 64×64 và mục chuyển PCG), chấp nhận trạng thái pháp lý "chờ rà soát" (`THIRD_PARTY_ASSETS.md` §5.3), cho push 2 nhánh và mở 2 PR.
