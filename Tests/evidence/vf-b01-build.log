@@ -4,7 +4,7 @@ Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\Un
 Log file: %USERPROFILE%\AppData\Local\UnrealBuildTool\Log.txt
 Determining max actions to execute in parallel (12 physical cores, 16 logical cores)
   Executing up to 12 processes, one per physical core
-  Requested 1.5 GB memory per action, 5.47 GB available: limiting max parallel actions to 3
+  Requested 1.5 GB memory per action, 3.91 GB available: limiting max parallel actions to 2
 Using 'git status' to determine working set for adaptive non-unity build (D:\Projects\MortalAscension).
 UbaServer - Listening on 0.0.0.0:1345
 Invalidating makefile for ProjectAscendantEditor (working set of source files changed)
@@ -13,22 +13,19 @@ Building ProjectAscendantEditor...
 Using ISPC compiler (D:\Game\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
 Using Visual Studio 14.44.35228 toolchain (C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
-[Adaptive Build] Excluded from ProjectAscendant unity file: PABlacksmithForgeWidget.cpp
 ===== End Toolchain Information =====
-Using Unreal Build Accelerator local executor to run 5 action(s)
+Using Unreal Build Accelerator local executor to run 4 action(s)
   CPU 12 physical cores, 16 logical cores
-  Memory 15.63 GB physical, 23.06 GB/31.13 GB committed
+  Memory 15.63 GB physical, 23.65 GB/31.13 GB committed
   UBA Storage capacity 40 GB
-[1/5] Compile [x64] Module.ProjectAscendant.5.cpp
-[2/5] Compile [x64] PABlacksmithForgeWidget.cpp
-[3/5] Link [x64] UnrealEditor-ProjectAscendant.lib
-[4/5] Link [x64] UnrealEditor-ProjectAscendant.dll
-[5/5] WriteMetadata ProjectAscendantEditor.target [NoUba]
+[1/4] Compile [x64] Module.ProjectAscendant.5.cpp
+[2/4] Link [x64] UnrealEditor-ProjectAscendant.lib
+[3/4] Link [x64] UnrealEditor-ProjectAscendant.dll
+[4/4] WriteMetadata ProjectAscendantEditor.target [NoUba]
 
-Total time in Unreal Build Accelerator local executor: 16.87 seconds
+Total time in Unreal Build Accelerator local executor: 32.47 seconds
 Output binary: D:\Game\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
 
 Result: Succeeded
-Total execution time: 20.80 seconds
-Trace written to file %USERPROFILE%\AppData\Local\UnrealBuildTool\Trace.uba with size 7.4kb
-EXIT=0
+Total execution time: 36.80 seconds
+Trace written to file %USERPROFILE%\AppData\Local\UnrealBuildTool\Trace.uba with size 8.8kb
