@@ -106,10 +106,16 @@ def run():
         pending = still_wrong
     # Anything still wrong after the last pass is reported by step 3.
 
-    # 2b. Sprites. An unreferenced sprite from an earlier run is deleted and recreated so its
-    # source region always matches the current texture. A sprite that something references
-    # (a level, PCG graph, flipbook...) is updated in place instead, so a re-run never breaks
-    # references; step 3 then reports it if its source region no longer matches the texture.
+    # 2b. Sprites. Deleting and recreating a sprite guarantees its source region matches the
+    # texture, but delete_asset force-deletes and nulls references. So:
+    #  - in an interactive editor, never delete: unsaved in-memory references (e.g. a sprite
+    #    placed in an open, unsaved level) are invisible to the asset registry; update in place;
+    #  - under the commandlet, wait for the asset registry, then delete only sprites that no other
+    #    package references; referenced ones are updated in place.
+    # Step 3 reports any sprite whose source region no longer matches its texture.
+    allow_delete = _is_pythonscript_commandlet()
+    if allow_delete:
+        unreal.AssetRegistryHelpers.get_asset_registry().wait_for_completion()
     for name, rel, sub, anchor, _ in items:
         tex_pkg = f"{ue_root}/{sub}/T_{name}"
         tex = eal.load_asset(tex_pkg)
@@ -120,9 +126,12 @@ def run():
         sp_pkg = f"{ue_root}/{sub}/SP_{name}"
         sp = None
         if eal.does_asset_exist(sp_pkg):
-            referencers = [r for r in eal.find_package_referencers_for_asset(sp_pkg, False) if r != sp_pkg]
-            if referencers:
-                unreal.log_warning(f"[VF] {sp_pkg} is referenced by {len(referencers)} package(s); updating in place")
+            referencers = []
+            if allow_delete:
+                referencers = [r for r in eal.find_package_referencers_for_asset(sp_pkg, False) if r != sp_pkg]
+            if not allow_delete or referencers:
+                if referencers:
+                    unreal.log_warning(f"[VF] {sp_pkg} is referenced by {len(referencers)} package(s); updating in place")
                 sp = eal.load_asset(sp_pkg)
             elif not eal.delete_asset(sp_pkg):
                 unreal.log_error(f"[VF] could not delete old sprite {sp_pkg}")
