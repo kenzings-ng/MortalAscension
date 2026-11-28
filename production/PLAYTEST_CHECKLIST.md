@@ -16,7 +16,7 @@ Dự án đã tối ưu hóa script khởi chạy `run_game.sh` cho môi trườ
 | **Toàn màn hình** | `./run_game.sh game 1920 1080` | Mở game toàn màn hình Full HD (chống swapchain freeze). |
 | **Mở kèm Console Log** | `./run_game.sh game-log` | Mở game kèm cửa sổ log trực tiếp để theo dõi sự kiện gameplay. |
 | **Mạng Cục Bộ (1 Server + 2 Clients)** | `./run_game.sh playtest` | Tự động mở 1 Dedicated Server trong nền và 2 cửa sổ Client song song kết nối vào `127.0.0.1:7777`. |
-| **Mạng Mô Phỏng Lag & Loss** | `./run_game.sh playtest-lag` | Mở 1 Server + 2 Client kèm mô phỏng độ trễ 150ms và mất gói 2% (`ROADMAP.md:58`). |
+| **Mạng Mô Phỏng Lag & Loss** | `./run_game.sh playtest-lag` | Mở 1 Server + 2 Client kèm mô phỏng độ trễ 150ms và mất gói 2% (`ROADMAP.md:61`). |
 | **Kết Nối Client Đơn Lẻ** | `./run_game.sh client [IP:PORT]` | Kết nối một client vào server chỉ định (mặc định `127.0.0.1:7777`). |
 
 > [!TIP]
