@@ -1,0 +1,105 @@
+# Recovered verbatim on 2026-11-28 from the Codex session transcript (~/.codex/sessions, not in the repo):
+# the three commands that turned source/generated.png (1086x1448) into the final atlas.png (768x1024, 20-colour palette
+# from provenance.json): line 111 builds the atlas; line 118 is a FAILED edge attempt (tiles duplicated their opposite
+# edge, see qa-duplicate-edge-trial.txt); line 125 rewrites the cell edges, writes the final seams.json and runs
+# extract_terrain_tiles.py to cut atlas.png into tiles/.
+# Verified 2026-11-28: running the three blocks in order (without stopping on the expected failures) on
+# source/generated.png reproduces atlas.png (0 pixels differ), seams.json, provenance.json and all 12 tiles exactly. They were run inline
+# (python - <<'PY' ... PY) from the WSL clone, never saved as files. Paths are the WSL clone's (art_new/...).
+
+# ---- Codex session rollout-2026-11-28T19-43-49-01a2222e-e7d6-7f62-9ec6-507ee7ddcc74, rollout line 111 ----
+text(await tools.exec_command({cmd:`cd art_new/terrain_base
+python - <<'PY'
+from PIL import Image,ImageColor
+import numpy as np,json
+im=Image.open('source/generated.png').convert('RGB')
+atlas=Image.new('RGB',(768,1024))
+palettes=['211e29 34382a 4b512b 727637 a5a24e','271e2a 423035 614338 896346 ba945e','18182c 272641 373956 5b6882 b6ad85','272335 43404b 64616b 929084 686a43']
+y,x=np.indices((256,256)); d=np.minimum.reduce([x,y,255-x,255-y])
+blend=np.clip((d-11)/24,0,1)[...,None]
+for i,s in enumerate(palettes):
+ row=im.crop((0,round(i*im.height/4),im.width,round((i+1)*im.height/4))).resize((768,256),Image.Resampling.NEAREST)
+ a=np.array(row,dtype=float)
+ rim=a[128+np.where(y<128,y,-(255-y)-1),384+np.where(x<128,x,-(255-x)-1)]
+ pal=np.array([ImageColor.getrgb('#'+v) for v in s.split()])
+ for j in range(3):
+  rgb=blend*a[:,256*j:256*j+256]+(1-blend)*rim
+  lum=rgb@[.299,.587,.114]
+  idx=np.digitize(lum,np.percentile(a@[.299,.587,.114],[18,50,78,95]))
+  if i==3:
+   idx=np.where(idx==4,3,idx)
+   idx[(rgb[:,:,1]-rgb[:,:,2]>8)&(lum>36)]=4
+  tile=pal[idx].astype('uint8')
+  tile[:,-4:]=tile[:,:4][:,::-1];tile[-4:]=tile[:4][::-1]
+  atlas.paste(Image.fromarray(tile),(j*256,i*256))
+atlas.save('atlas.png')
+json.dump(dict(route='host_image',tool='Codex image_gen',adoption='generate2dmedia cli_media.py adopt',model=None,estimateUsd=None,palette=palettes),open('provenance.json','w'),indent=2)
+PY
+python $CODEX_HOME/skills/generate2dmap/scripts/extract_terrain_tiles.py --input atlas.png --rows 4 --cols 3 --tile-size 64 --terrain-row grass=0 --terrain-row dirt=1 --terrain-row water=2 --terrain-row cobble=3 --resampler nearest --grid-rounding nearest --edge-policy seamless --strict-qc --prompt prompt.txt --output-dir tiles
+ls -R tiles`}))
+
+# ---- Codex session rollout-2026-11-28T19-43-49-01a2222e-e7d6-7f62-9ec6-507ee7ddcc74, rollout line 118 ----
+text(await tools.exec_command({cmd:`cd art_new/terrain_base
+python - <<'PY'
+import numpy as np
+from PIL import Image
+a=np.array(Image.open('atlas.png'))
+for y in range(0,1024,256):
+ for x in range(0,768,256):
+  t=a[y:y+256,x:x+256]
+  t[:,:4]=t[:,2:3].copy();t[:,-4:]=t[:,:4]
+  t[:4]=t[2:3].copy();t[-4:]=t[:4]
+Image.fromarray(a).save('atlas.png')
+PY
+mv tiles initial_tiles
+python $CODEX_HOME/skills/generate2dmap/scripts/extract_terrain_tiles.py --input atlas.png --rows 4 --cols 3 --tile-size 64 --terrain-row grass=0 --terrain-row dirt=1 --terrain-row water=2 --terrain-row cobble=3 --resampler nearest --grid-rounding nearest --edge-policy seamless --strict-qc --prompt prompt.txt --output-dir tiles
+python - <<'PY'
+import json, numpy as np, shutil
+from PIL import Image
+out=Image.new('RGB',(640,640)); rng=np.random.default_rng(723)
+report={}
+for i,name in enumerate(['grass','dirt','water','cobble']):
+ imgs=[Image.open(f'tiles/{name}-{n}.png').convert('RGB') for n in (1,2,3)]
+ arr=[np.asarray(im) for im in imgs]
+ assert all(np.array_equal(a[:,-1],b[:,0]) and np.array_equal(a[-1],b[0]) for a in arr for b in arr)
+ report[name]=dict(ordered_joins_tested=18,mismatched_edge_pixels=0,colors=len(set.union(*[set(im.getdata()) for im in imgs])))
+ for j,k in enumerate(rng.permutation(np.arange(25)%3)):
+  out.paste(imgs[k],(320*(i%2)+64*(j%5),320*(i//2)+64*(j//5)))
+out.save('preview-5x5.png')
+json.dump(report,open('seams.json','w'),indent=2)
+shutil.rmtree('initial_tiles')
+print(report)
+PY`}))
+
+# ---- Codex session rollout-2026-11-28T19-43-49-01a2222e-e7d6-7f62-9ec6-507ee7ddcc74, rollout line 125 ----
+text(await tools.exec_command({cmd:`cd art_new/terrain_base
+extract_tiles(){ python $CODEX_HOME/skills/generate2dmap/scripts/extract_terrain_tiles.py --input atlas.png --rows 4 --cols 3 --tile-size 64 --terrain-row grass=0 --terrain-row dirt=1 --terrain-row water=2 --terrain-row cobble=3 --resampler nearest --grid-rounding nearest --edge-policy seamless --strict-qc --prompt prompt.txt --output-dir tiles; }
+extract_tiles 2>qa-duplicate-edge-trial.txt
+python - <<'PY'
+import numpy as np
+from PIL import Image
+a=np.array(Image.open('atlas.png'))
+for i,n in enumerate(['grass','dirt','water','cobble']):
+ for j in range(3):
+  t=a[256*i:256*(i+1),256*j:256*(j+1)]
+  old=np.asarray(Image.open(f'initial_tiles/{n}-{j+1}.png').convert('RGB').resize((256,256),Image.Resampling.NEAREST))
+  t[:4]=old[:4];t[-4:]=old[-4:];t[:,:4]=old[:,:4];t[:,-4:]=old[:,-4:]
+Image.fromarray(a).save('atlas.png')
+PY
+extract_tiles && python - <<'PY'
+import numpy as np, json, shutil
+from PIL import Image
+p=Image.new('RGB',(640,640));rng=np.random.default_rng(723);report={}
+for i,n in enumerate(['grass','dirt','water','cobble']):
+ ims=[Image.open(f'tiles/{n}-{j}.png').convert('RGB') for j in (1,2,3)]
+ a=np.array(ims[0])
+ for im in ims:
+  b=np.array(im)
+  assert np.array_equal(b[:2],a[:2]) and np.array_equal(b[-2:],a[-2:]) and np.array_equal(b[:,:2],a[:,:2]) and np.array_equal(b[:,-2:],a[:,-2:])
+ for j,k in enumerate(rng.permutation(np.arange(25)%3)):
+  p.paste(ims[k],(320*(i%2)+64*(j%5),320*(i//2)+64*(j//5)))
+ report[n]={'same_side_shared_rim_pixels':2,'ordered_horizontal_and_vertical_pairs_equivalent_to_validated_self_joins':18}
+p.save('preview-5x5.png')
+json.dump(report,open('seams.json','w'),indent=2)
+shutil.rmtree('initial_tiles')
+PY`}))

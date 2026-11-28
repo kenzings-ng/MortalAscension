@@ -1,0 +1,1 @@
+FAIL bridge_approach_alpha: wood-h-left.png row 64 first opaque x=7, expected 0; wood-h-right.png row 64 last opaque x=56, expected 63.

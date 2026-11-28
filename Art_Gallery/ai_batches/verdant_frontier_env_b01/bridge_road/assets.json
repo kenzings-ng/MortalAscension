@@ -1,0 +1,366 @@
+{
+  "art_source": "host_image",
+  "route": "Codex image_gen",
+  "footprint_origin": "center relative to anchor_px",
+  "items": {
+    "wood-h-left": {
+      "image": "bridges/wood-h-left.png",
+      "anchor_px": [
+        32,
+        96
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        64,
+        128
+      ],
+      "seam_edges": {
+        "east": [
+          "wood-h-middle.west",
+          "wood-h-right.west"
+        ]
+      }
+    },
+    "wood-h-middle": {
+      "image": "bridges/wood-h-middle.png",
+      "anchor_px": [
+        32,
+        96
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        64,
+        128
+      ],
+      "seam_edges": {
+        "west": [
+          "wood-h-left.east",
+          "wood-h-middle.east"
+        ],
+        "east": [
+          "wood-h-middle.west",
+          "wood-h-right.west"
+        ]
+      }
+    },
+    "wood-h-right": {
+      "image": "bridges/wood-h-right.png",
+      "anchor_px": [
+        32,
+        96
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        64,
+        128
+      ],
+      "seam_edges": {
+        "west": [
+          "wood-h-left.east",
+          "wood-h-middle.east"
+        ]
+      }
+    },
+    "wood-v-top": {
+      "image": "bridges/wood-v-top.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        128,
+        64
+      ],
+      "seam_edges": {
+        "south": [
+          "wood-v-middle.north",
+          "wood-v-bottom.north"
+        ]
+      }
+    },
+    "wood-v-middle": {
+      "image": "bridges/wood-v-middle.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        128,
+        64
+      ],
+      "seam_edges": {
+        "north": [
+          "wood-v-top.south",
+          "wood-v-middle.south"
+        ],
+        "south": [
+          "wood-v-middle.north",
+          "wood-v-bottom.north"
+        ]
+      }
+    },
+    "wood-v-bottom": {
+      "image": "bridges/wood-v-bottom.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 64,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        128,
+        64
+      ],
+      "seam_edges": {
+        "north": [
+          "wood-v-top.south",
+          "wood-v-middle.south"
+        ]
+      }
+    },
+    "stone-arch": {
+      "image": "bridges/stone-arch.png",
+      "anchor_px": [
+        128,
+        109
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 252,
+        "depth": 64,
+        "offset": [
+          0,
+          -32
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        256,
+        192
+      ]
+    },
+    "milestone": {
+      "image": "roadside/milestone.png",
+      "anchor_px": [
+        48,
+        71
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 26,
+        "depth": 15,
+        "offset": [
+          0,
+          -7.5
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "signpost": {
+      "image": "roadside/signpost.png",
+      "anchor_px": [
+        48,
+        82
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 12,
+        "depth": 9,
+        "offset": [
+          0,
+          -4.5
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "iron-lantern": {
+      "image": "roadside/iron-lantern.png",
+      "anchor_px": [
+        38,
+        93
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 15,
+        "depth": 10,
+        "offset": [
+          0,
+          -5.0
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "fence-horizontal": {
+      "image": "roadside/fence-horizontal.png",
+      "anchor_px": [
+        48,
+        72
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 83,
+        "depth": 10,
+        "offset": [
+          0,
+          -5.0
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "fence-vertical": {
+      "image": "roadside/fence-vertical.png",
+      "anchor_px": [
+        48,
+        88
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 10,
+        "depth": 62,
+        "offset": [
+          0,
+          -31.0
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "fence-post": {
+      "image": "roadside/fence-post.png",
+      "anchor_px": [
+        48,
+        70
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 12,
+        "depth": 9,
+        "offset": [
+          0,
+          -4.5
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "broken-cart": {
+      "image": "roadside/broken-cart.png",
+      "anchor_px": [
+        48,
+        75
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 59,
+        "depth": 32,
+        "offset": [
+          0,
+          -16.0
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    },
+    "firewood": {
+      "image": "roadside/firewood.png",
+      "anchor_px": [
+        48,
+        69
+      ],
+      "footprint": {
+        "shape": "rect",
+        "width": 50,
+        "depth": 22,
+        "offset": [
+          0,
+          -11.0
+        ],
+        "basis": "prop_px"
+      },
+      "size": [
+        96,
+        96
+      ]
+    }
+  }
+}

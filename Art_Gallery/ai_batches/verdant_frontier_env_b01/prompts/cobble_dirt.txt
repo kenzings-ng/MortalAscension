@@ -1,0 +1,20 @@
+Dùng skill $generate2dmap (route ảnh qua generate2dmedia, image_gen của Codex; tile Wang theo references/map-strategies.md).
+
+Mục tiêu: bộ tile chuyển tiếp Wang corner ĐÁ COBBLE ↔ ĐẤT, 16 tile 64x64, mask 0000..1111, thứ tự góc TL TR BL BR, A=cobble, B=dirt. Quy ước giống hệt art_new/terrain_transitions/grass_dirt/ và cobble_grass/ (đọc terrain-bundle.json của chúng để khớp định dạng manifest và trường "wang").
+
+Lý do: trong art_new/bridge_road/scene/scene-preview.png, chỗ đường đá cobble nối vào đường đất (ngã ba, quanh cột biển chỉ đường) bị cắt thẳng ngang vì chưa có bộ này.
+
+Tham chiếu (tối đa 5 ảnh): art_new/terrain_base/tiles/cobble-1.png, art_new/terrain_base/tiles/dirt-1.png, art_new/terrain_transitions/grass_dirt/atlas.png, art_new/terrain_transitions/cobble_grass/atlas.png. Giữ NGUYÊN bảng màu, độ chi tiết, ánh sáng trên-trái. Tile 0000 và 1111 phải khớp từng pixel với tile nền cobble-1 / dirt-1 (hoặc ngược lại theo quy ước A/B) để không lộ đường nối với phần còn lại của map.
+
+Hình dạng chuyển tiếp: mép đường đá sứt mẻ, vài viên đá rời lăn ra nằm trên đất, đất bùn lấp một phần khe đá ở mép, viên đá ở rìa nghiêng/lún. Đường biên uốn lượn tự nhiên, không thẳng, góc bo tròn. KHÔNG có cỏ trong bộ này.
+
+Pixel art, nearest-neighbor, không làm mờ, không chữ, không viền, không lưới.
+
+Cắt bằng scripts/extract_terrain_tiles.py với --wang, --edge-policy seamless --strict-qc --grid-rounding nearest. Phải đạt wang_seams. Nếu FAIL thì sinh lại hoặc chỉnh; không báo đạt khi chưa đạt.
+
+Quy tắc ghi file:
+- Ghi bộ tile vào art_new/terrain_transitions/cobble_dirt/ (thư mục mới). KHÔNG sửa terrain_base/, các cặp transitions khác, props_forest/.
+- Với cảnh: KHÔNG ghi đè art_new/bridge_road/scene/. Sao chép art_new/bridge_road/compose.py thành art_new/bridge_road/compose_v2.py, cho nó hỗ trợ BA vật liệu (grass, dirt, cobble, water): với mỗi tile, xác định cặp vật liệu từ 4 góc rồi tra bộ Wang tương ứng (grass_dirt, cobble_grass, cobble_dirt, grass_water_v2). Bỏ hẳn kiểu ghép hai nửa tile. Nếu một tile có 3 vật liệu khác nhau ở 4 góc thì báo lỗi rõ ràng và chỉnh lưới góc (thêm góc đệm) thay vì ghép tạm.
+- Xuất cảnh mới vào art_new/bridge_road/scene_v2/: scene-preview.png, scene-masks.png (ghi chữ cặp + mask mỗi tile), layout.json.
+
+Cuối cùng tạo art_new/terrain_transitions/cobble_dirt/preview-8x8.png (một quảng trường đá cobble nằm giữa nền đất, có góc lồi, góc lõm, cạnh thẳng) và art_new/bridge_road/scene_v2/junction-compare.png: cắt vùng ngã ba ở cảnh cũ và cảnh mới đặt cạnh nhau, phóng x3 nearest. Báo đường dẫn file và mọi WARN/FAIL nguyên văn.

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "requestedModel": "codex-image_gen",
+  "status": "done",
+  "artSource": "host_image",
+  "fingerprint": "129439eacff5a293d3b59cab0bf3c5a2b40b6331e82633654286fb4cc115bd0d",
+  "estimate": {
+    "usd": 0.0,
+    "currency": "USD",
+    "pricesVersion": "none",
+    "items": [],
+    "basis": "adopted: the image was generated earlier in the user's own Codex thread; this tool made and counted no call"
+  },
+  "receipt": {
+    "startedAt": "2026-11-28T13:44:43.801Z",
+    "submittedAt": null,
+    "completedAt": "2026-11-28T13:44:43.801Z",
+    "wallMs": 0,
+    "providerMs": null,
+    "attempt": 1,
+    "purpose": null,
+    "toolVersion": "cli_media/0.6.0",
+    "outcomeCode": "adopted"
+  },
+  "adoption": {
+    "method": "codex-thread-folder",
+    "threadId": "01a22264-f3da-7a50-ba0f-81c371157009",
+    "source": "CODEX_HOME/generated_images/01a22264-f3da-7a50-ba0f-81c371157009/exec-b63d305d-1ebe-4ad6-9a3f-d722937c70b1.png",
+    "sourceSha256": "3912bdec8b6285af6e3651c07434ca743ecb74dac5606deb53171c5349360354",
+    "sourceMtime": "2026-11-28T13:44:23Z"
+  },
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "3912bdec8b6285af6e3651c07434ca743ecb74dac5606deb53171c5349360354",
+    "bytes": 1929635,
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

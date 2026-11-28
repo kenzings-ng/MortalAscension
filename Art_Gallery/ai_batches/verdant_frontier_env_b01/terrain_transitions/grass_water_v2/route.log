@@ -1,0 +1,1 @@
+error: local:codex-cli: PROVIDER_ERROR: the Codex CLI exited with an error (WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30) Error: failed to initialize in-process app-server client:) (run 8e5a1cca7f894e70b69d3576fce13588)

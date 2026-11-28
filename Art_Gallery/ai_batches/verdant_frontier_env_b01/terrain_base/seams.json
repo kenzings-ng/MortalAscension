@@ -1,0 +1,18 @@
+{
+  "grass": {
+    "same_side_shared_rim_pixels": 2,
+    "ordered_horizontal_and_vertical_pairs_equivalent_to_validated_self_joins": 18
+  },
+  "dirt": {
+    "same_side_shared_rim_pixels": 2,
+    "ordered_horizontal_and_vertical_pairs_equivalent_to_validated_self_joins": 18
+  },
+  "water": {
+    "same_side_shared_rim_pixels": 2,
+    "ordered_horizontal_and_vertical_pairs_equivalent_to_validated_self_joins": 18
+  },
+  "cobble": {
+    "same_side_shared_rim_pixels": 2,
+    "ordered_horizontal_and_vertical_pairs_equivalent_to_validated_self_joins": 18
+  }
+}

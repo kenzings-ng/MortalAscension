@@ -1,0 +1,732 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "313ad1a194ff9debda8c3750b81be1204fe5cede93ab5fd7cac389da2a93a2bc",
+    "bytes": 30131,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "prompt": {
+    "path": "../host-prompt.txt",
+    "sha256": "3db313418d9cbac99857cb3abd374ef8ce7c2309fb7b21a4798135e0bddbc8e1",
+    "bytes": 845
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "nearest",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "grass-dirt": {
+      "display_name": "grass_dirt",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "grass-dirt-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.284138,
+          "contrast": 0.121277,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953"
+        },
+        {
+          "path": "grass-dirt-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.280951,
+          "contrast": 0.127591,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "11fee805ebd94a8fef49ce034657d0eee1f1a09db4a64778279c3867b113755b"
+        },
+        {
+          "path": "grass-dirt-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.28582,
+          "contrast": 0.123458,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "7c5d7ba59faa13895e033779cf3173f003131c224bad8f999ad9b31cc61f9265"
+        },
+        {
+          "path": "grass-dirt-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.286003,
+          "contrast": 0.119384,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "a06ce5eccf15cacc69aac14334ccdf9ff9f2a7188cd6b9b5fa54ba93518e840e"
+        },
+        {
+          "path": "grass-dirt-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.28285,
+          "contrast": 0.124997,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "500f43434b49f8977e40e8be4afeb6c343bc8251eeebd613ff6ec3d23b13283b"
+        },
+        {
+          "path": "grass-dirt-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.280982,
+          "contrast": 0.1221,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "3e67b605da0560e404e040b19fae93cfa46d9b6e045fa729d65bf8b957d219d1"
+        },
+        {
+          "path": "grass-dirt-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.288539,
+          "contrast": 0.119105,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "6d51673e50b1fcf6330d0f24eb54bebdce57653dd2be3c7143fb9604fbbf8a0b"
+        },
+        {
+          "path": "grass-dirt-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.288723,
+          "contrast": 0.120209,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "8f3ebe5e30bac6044f331c52eed105e37dbf5db59017bae6e6e29576cfa37f0e"
+        },
+        {
+          "path": "grass-dirt-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.281366,
+          "contrast": 0.124068,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "db2b71ce8b5fb6938907e7c2e041a8958e0d799bdaa1dc446fde168cf9fe0b20"
+        },
+        {
+          "path": "grass-dirt-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.280472,
+          "contrast": 0.122667,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "020ea83e896a126f79e8c2141c32e6e78e3090a168dfbb4b96203ca0bf7dd03e"
+        },
+        {
+          "path": "grass-dirt-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.287422,
+          "contrast": 0.124384,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "2e9d4087e497088513783fd314cbdfb20bd6f82ad518e4692176514db2b78791"
+        },
+        {
+          "path": "grass-dirt-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.283411,
+          "contrast": 0.119119,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "aaa7ec543429edc8d65260c26c4b3d42e05748407c556e623c1190e8f7743a45"
+        },
+        {
+          "path": "grass-dirt-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.284161,
+          "contrast": 0.120233,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "e699982f2154da0c1d013bdc92a52ad9efd544f5cd6608665a275266e1c81f83"
+        },
+        {
+          "path": "grass-dirt-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.291726,
+          "contrast": 0.121763,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "8959df3d69400091bf72c9314ef131a3feae0a981f0afac11d351b0cdd9898c3"
+        },
+        {
+          "path": "grass-dirt-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.286355,
+          "contrast": 0.12176,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "683e1720b0b9667ea03428480470dca400dec6514b9316f2dfde69ada9dcf15e"
+        },
+        {
+          "path": "grass-dirt-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.28597,
+          "contrast": 0.116126,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "grass",
+        "dirt"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "nearest",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.116126,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "313ad1a194ff9debda8c3750b81be1204fe5cede93ab5fd7cac389da2a93a2bc",
+        "bytes": 30131
+      },
+      {
+        "path": "../host-prompt.txt",
+        "sha256": "3db313418d9cbac99857cb3abd374ef8ce7c2309fb7b21a4798135e0bddbc8e1",
+        "bytes": 845
+      }
+    ],
+    "outputs": [
+      {
+        "path": "grass-dirt-1.png",
+        "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953",
+        "bytes": 3469
+      },
+      {
+        "path": "grass-dirt-2.png",
+        "sha256": "11fee805ebd94a8fef49ce034657d0eee1f1a09db4a64778279c3867b113755b",
+        "bytes": 4227
+      },
+      {
+        "path": "grass-dirt-3.png",
+        "sha256": "7c5d7ba59faa13895e033779cf3173f003131c224bad8f999ad9b31cc61f9265",
+        "bytes": 4256
+      },
+      {
+        "path": "grass-dirt-4.png",
+        "sha256": "a06ce5eccf15cacc69aac14334ccdf9ff9f2a7188cd6b9b5fa54ba93518e840e",
+        "bytes": 4294
+      },
+      {
+        "path": "grass-dirt-5.png",
+        "sha256": "500f43434b49f8977e40e8be4afeb6c343bc8251eeebd613ff6ec3d23b13283b",
+        "bytes": 4194
+      },
+      {
+        "path": "grass-dirt-6.png",
+        "sha256": "3e67b605da0560e404e040b19fae93cfa46d9b6e045fa729d65bf8b957d219d1",
+        "bytes": 4601
+      },
+      {
+        "path": "grass-dirt-7.png",
+        "sha256": "6d51673e50b1fcf6330d0f24eb54bebdce57653dd2be3c7143fb9604fbbf8a0b",
+        "bytes": 4635
+      },
+      {
+        "path": "grass-dirt-8.png",
+        "sha256": "8f3ebe5e30bac6044f331c52eed105e37dbf5db59017bae6e6e29576cfa37f0e",
+        "bytes": 4381
+      },
+      {
+        "path": "grass-dirt-9.png",
+        "sha256": "db2b71ce8b5fb6938907e7c2e041a8958e0d799bdaa1dc446fde168cf9fe0b20",
+        "bytes": 4288
+      },
+      {
+        "path": "grass-dirt-10.png",
+        "sha256": "020ea83e896a126f79e8c2141c32e6e78e3090a168dfbb4b96203ca0bf7dd03e",
+        "bytes": 4826
+      },
+      {
+        "path": "grass-dirt-11.png",
+        "sha256": "2e9d4087e497088513783fd314cbdfb20bd6f82ad518e4692176514db2b78791",
+        "bytes": 4332
+      },
+      {
+        "path": "grass-dirt-12.png",
+        "sha256": "aaa7ec543429edc8d65260c26c4b3d42e05748407c556e623c1190e8f7743a45",
+        "bytes": 4125
+      },
+      {
+        "path": "grass-dirt-13.png",
+        "sha256": "e699982f2154da0c1d013bdc92a52ad9efd544f5cd6608665a275266e1c81f83",
+        "bytes": 4474
+      },
+      {
+        "path": "grass-dirt-14.png",
+        "sha256": "8959df3d69400091bf72c9314ef131a3feae0a981f0afac11d351b0cdd9898c3",
+        "bytes": 4319
+      },
+      {
+        "path": "grass-dirt-15.png",
+        "sha256": "683e1720b0b9667ea03428480470dca400dec6514b9316f2dfde69ada9dcf15e",
+        "bytes": 4299
+      },
+      {
+        "path": "grass-dirt-16.png",
+        "sha256": "3151c7e31702f5aae25eb6b1431491f4c8e96366eac6fcda255f6bf62cfa65de",
+        "bytes": 3597
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

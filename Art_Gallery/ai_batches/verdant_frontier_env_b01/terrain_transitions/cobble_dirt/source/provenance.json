@@ -1,0 +1,15 @@
+{
+  "art_source": "host_image",
+  "route": "Codex image_gen",
+  "router": "generate2dmedia/route_media.py (dry-run)",
+  "model": null,
+  "estimateUsd": null,
+  "source": "generated.png",
+  "sha256": "932bc22f7dc915786d4e791340bf96125ca856da8fdf18574b6a836bf675f1f5",
+  "references": [
+    "art_new/terrain_base/tiles/cobble-1.png",
+    "art_new/terrain_base/tiles/dirt-1.png",
+    "art_new/terrain_transitions/grass_dirt/atlas.png",
+    "art_new/terrain_transitions/cobble_grass/atlas.png"
+  ]
+}

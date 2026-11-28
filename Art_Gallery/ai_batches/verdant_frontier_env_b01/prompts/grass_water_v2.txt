@@ -1,0 +1,23 @@
+Dùng skill $generate2dmap (route ảnh qua generate2dmedia, image_gen của Codex).
+
+Mục tiêu: SINH LẠI cặp chuyển tiếp cỏ↔nước (Wang corner, 16 tile 64x64, mask 0000..1111, thứ tự góc TL TR BL BR, giống quy ước của art_new/terrain_transitions/grass_dirt/). Bản cũ ở art_new/terrain_transitions/grass_water/ đạt seam nhưng bờ quá nhạt: cỏ cắt thẳng vào nước. KHÔNG sửa hay xóa bản cũ.
+
+Tham chiếu (tối đa 5 ảnh): art_new/terrain_base/tiles/grass-1.png, water-1.png, dirt-1.png, và art_new/terrain_transitions/grass_dirt/atlas.png để giữ cùng cách bố trí mask. Giữ NGUYÊN bảng màu, độ chi tiết, ánh sáng trên-trái của bộ tile nền.
+
+Bờ nước phải là một DẢI CHUYỂN TIẾP RÕ RÀNG, rộng khoảng 10-16 px tính từ mép nước, gồm các lớp từ cỏ ra nước:
+1. Mép cỏ không đều, vài cụm cỏ và lau sậy rủ xuống, chồm ra mép nước
+2. Dải bùn ẩm nâu sẫm (lấy màu từ dirt), lấm tấm sỏi và đá cuội nhỏ có rêu
+3. Đường bọt/viền sáng mảnh, đứt quãng ngay mép nước (vài pixel vàng nhạt/trắng xám)
+4. Nước sát bờ nông hơn, sáng hơn một chút rồi tối dần về màu nước sâu của water-1
+
+Đường bờ uốn lượn tự nhiên, không thẳng, không vuông góc. Các góc lồi (mask chỉ có 1 góc nước) và lõm (3 góc nước) phải bo tròn mềm. Phần vật liệu thuần vẫn khớp tuyệt đối với tile nền để không lộ đường nối.
+
+Pixel art, nearest-neighbor, không làm mờ, không chữ, không viền, không lưới, không bóng đổ ra ngoài tile.
+
+Cắt bằng scripts/extract_terrain_tiles.py với --wang và --edge-policy seamless --strict-qc --grid-rounding nearest (xem --help). Phải đạt wang_seams. Nếu FAIL thì sinh lại hoặc chỉnh, không báo đạt khi chưa đạt.
+
+Quy tắc ghi file:
+- Chỉ ghi vào art_new/terrain_transitions/grass_water_v2/ (thư mục mới). KHÔNG ghi vào Content/, KHÔNG sửa terrain_base/ hay các thư mục cặp cũ.
+- Giữ ảnh gốc, prompt, route, QA và mọi lần thử FAIL nguyên văn.
+
+Cuối cùng: tạo preview-8x8.png vẽ một hồ có cả góc lồi, góc lõm và bờ thẳng (dùng đúng mask), và một ảnh so sánh compare.png đặt preview cũ (grass_water/preview-8x8.png) cạnh preview mới. Báo đường dẫn file và mọi WARN/FAIL nguyên văn.

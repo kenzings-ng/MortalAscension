@@ -1,0 +1,64 @@
+{
+  "art_source": "host_image",
+  "route": "Codex image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "prompt": "Wide 2:1 landscape sprite atlas, four columns two rows of separate isolated medieval dark fantasy environment props, each centered in its own invisible equal square cell with ample clear padding. Row one left to right: mossy carved stone pillar, broken wooden barrel with shattered staves and bent iron hoop, aged gothic gravestone, dry ivory pile of bones with skull. Row two: burning iron brazier torch on freestanding stake, dry grass tussock, faceted lone boulder, ruined stone gate arch with crumbling voussoirs. Orthographic isometric camera -45 degree azimuth, looking down 30 degrees, top-left light. Beautiful detailed chunky pixel-art aesthetic, deliberate hard-edged clusters, 4-5 hue-shifted values per material, cool violet shadows and warm highlights. Pure uniform bright magenta #FF00FF backdrop including openings; no cast shadows outside sprites, no ground tiles, no letters, borders or grid lines. Original designs.",
+  "palette_ramps": [
+    "231b31 49364f 766172 a08e89 d9bd9b",
+    "301e2b 59343a 8b5140 b57c50 e4ae6d",
+    "302837 54472f 7a7139 a59b42 c7bc64",
+    "453042 786056 ac8971 d6b28b f9dca3",
+    "6c2934 a73a32 df6034 ffa34a ffe69a"
+  ],
+  "cell_bounds_inclusive": [
+    [
+      30,
+      5,
+      97,
+      119
+    ],
+    [
+      6,
+      27,
+      121,
+      114
+    ],
+    [
+      22,
+      4,
+      102,
+      123
+    ],
+    [
+      12,
+      36,
+      112,
+      104
+    ],
+    [
+      40,
+      4,
+      89,
+      123
+    ],
+    [
+      15,
+      24,
+      113,
+      109
+    ],
+    [
+      8,
+      23,
+      104,
+      111
+    ],
+    [
+      1,
+      8,
+      123,
+      117
+    ]
+  ]
+}

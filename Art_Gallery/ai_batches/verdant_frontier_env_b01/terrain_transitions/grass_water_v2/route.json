@@ -1,0 +1,17 @@
+{
+  "art_source": "host_image",
+  "route": "Codex image_gen (host)",
+  "model": null,
+  "estimateUsd": null,
+  "source": "source.png",
+  "sha256": "d25356c3409edfc62afb8c18415a46690d10aac69965e8e0d92a62e0cb733f0b",
+  "references": [
+    "../../terrain_base/tiles/grass-1.png",
+    "../../terrain_base/tiles/water-1.png",
+    "../../terrain_base/tiles/dirt-1.png",
+    "../grass_dirt/atlas.png"
+  ],
+  "prompt": "prompt.txt",
+  "cli_attempt": "route.log",
+  "preparation": "prepare.py"
+}

@@ -1,0 +1,732 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "ef03027c830049ddcadb117372b416b9f273503f3b148369fdb6160116dbee84",
+    "bytes": 31977,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "prompt": {
+    "path": "../host-prompt.txt",
+    "sha256": "9bd5cfd8031e697eab3710e091e466f77252a48fafcb142592ed4ff104bf05c5",
+    "bytes": 847
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "nearest",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "cobble-grass": {
+      "display_name": "cobble_grass",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "cobble-grass-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.350228,
+          "contrast": 0.13404,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4"
+        },
+        {
+          "path": "cobble-grass-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.337938,
+          "contrast": 0.136069,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "42451162f9952f6bf51371dae9703dbe40ca0b0a0db266f762b317b79cbfee98"
+        },
+        {
+          "path": "cobble-grass-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.340692,
+          "contrast": 0.136628,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "03d9980fc3f7de35ee0997e38bceb80289e088cb3780707331db9df5a98a2942"
+        },
+        {
+          "path": "cobble-grass-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.319851,
+          "contrast": 0.134465,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "05c0b556cb1c0a14a2f0ae0dfc93998491bf7a1304d72d420079e85ca13df49b"
+        },
+        {
+          "path": "cobble-grass-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.339242,
+          "contrast": 0.134049,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "49c9557efd450ff81f3a12cbc381d5fbde6b99caec4325fd004c66acf55b5d41"
+        },
+        {
+          "path": "cobble-grass-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.319722,
+          "contrast": 0.134031,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "5c0d40a41076d093d6766075608dc58b8c8f12556b2a5ac9783a5f928d8918c2"
+        },
+        {
+          "path": "cobble-grass-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.324093,
+          "contrast": 0.131469,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "7a93cf49c2754bd253c35d19741909cb3370cdc1cdbf22a00954b67b1a3605e5"
+        },
+        {
+          "path": "cobble-grass-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.297927,
+          "contrast": 0.132896,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "fd093145254fa58446704ba369a722dc213f2237766aa892e7c4f154f8c2298e"
+        },
+        {
+          "path": "cobble-grass-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.339366,
+          "contrast": 0.135478,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "26fe23b4605bc967b8bb2c1e04be0c13d64727c8e146c592d8984fb287a9ba70"
+        },
+        {
+          "path": "cobble-grass-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.32698,
+          "contrast": 0.135281,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "5a07cef180f0846541f9c45aa509316673f0b0fcebd87d689c75645506e5fede"
+        },
+        {
+          "path": "cobble-grass-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.315378,
+          "contrast": 0.134108,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "a19385f9feb68f1a5714103c85c84eac70433790ce2a70049b16a79870ae9a94"
+        },
+        {
+          "path": "cobble-grass-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.294364,
+          "contrast": 0.130448,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "5f4cfbd3e68531ec3bcd59ad900b8ece44fced6843d1784de60a4ea657d48c93"
+        },
+        {
+          "path": "cobble-grass-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.320384,
+          "contrast": 0.130557,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "95d5738533cff882b7016999453c35f552fdabb8774ddfba77400cd16f5b6c56"
+        },
+        {
+          "path": "cobble-grass-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.298789,
+          "contrast": 0.130434,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "6542ff481aa543d62213a0e329b40b48920461c1578021c1a5dbbe13fbc1f5c0"
+        },
+        {
+          "path": "cobble-grass-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.295691,
+          "contrast": 0.129344,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "658a5cb574bf4164239415a989d78cb969de4b648fc93950548d52656c9740c9"
+        },
+        {
+          "path": "cobble-grass-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.284138,
+          "contrast": 0.121277,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "cobble",
+        "grass"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "nearest",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.121277,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "ef03027c830049ddcadb117372b416b9f273503f3b148369fdb6160116dbee84",
+        "bytes": 31977
+      },
+      {
+        "path": "../host-prompt.txt",
+        "sha256": "9bd5cfd8031e697eab3710e091e466f77252a48fafcb142592ed4ff104bf05c5",
+        "bytes": 847
+      }
+    ],
+    "outputs": [
+      {
+        "path": "cobble-grass-1.png",
+        "sha256": "29e623d2c0ad998cc5edb198706d4c76dad7b1c7b5b3faa62e4711055b35c1a4",
+        "bytes": 3751
+      },
+      {
+        "path": "cobble-grass-2.png",
+        "sha256": "42451162f9952f6bf51371dae9703dbe40ca0b0a0db266f762b317b79cbfee98",
+        "bytes": 4653
+      },
+      {
+        "path": "cobble-grass-3.png",
+        "sha256": "03d9980fc3f7de35ee0997e38bceb80289e088cb3780707331db9df5a98a2942",
+        "bytes": 4672
+      },
+      {
+        "path": "cobble-grass-4.png",
+        "sha256": "05c0b556cb1c0a14a2f0ae0dfc93998491bf7a1304d72d420079e85ca13df49b",
+        "bytes": 4797
+      },
+      {
+        "path": "cobble-grass-5.png",
+        "sha256": "49c9557efd450ff81f3a12cbc381d5fbde6b99caec4325fd004c66acf55b5d41",
+        "bytes": 4630
+      },
+      {
+        "path": "cobble-grass-6.png",
+        "sha256": "5c0d40a41076d093d6766075608dc58b8c8f12556b2a5ac9783a5f928d8918c2",
+        "bytes": 4873
+      },
+      {
+        "path": "cobble-grass-7.png",
+        "sha256": "7a93cf49c2754bd253c35d19741909cb3370cdc1cdbf22a00954b67b1a3605e5",
+        "bytes": 5073
+      },
+      {
+        "path": "cobble-grass-8.png",
+        "sha256": "fd093145254fa58446704ba369a722dc213f2237766aa892e7c4f154f8c2298e",
+        "bytes": 4563
+      },
+      {
+        "path": "cobble-grass-9.png",
+        "sha256": "26fe23b4605bc967b8bb2c1e04be0c13d64727c8e146c592d8984fb287a9ba70",
+        "bytes": 4576
+      },
+      {
+        "path": "cobble-grass-10.png",
+        "sha256": "5a07cef180f0846541f9c45aa509316673f0b0fcebd87d689c75645506e5fede",
+        "bytes": 5139
+      },
+      {
+        "path": "cobble-grass-11.png",
+        "sha256": "a19385f9feb68f1a5714103c85c84eac70433790ce2a70049b16a79870ae9a94",
+        "bytes": 4543
+      },
+      {
+        "path": "cobble-grass-12.png",
+        "sha256": "5f4cfbd3e68531ec3bcd59ad900b8ece44fced6843d1784de60a4ea657d48c93",
+        "bytes": 4567
+      },
+      {
+        "path": "cobble-grass-13.png",
+        "sha256": "95d5738533cff882b7016999453c35f552fdabb8774ddfba77400cd16f5b6c56",
+        "bytes": 4637
+      },
+      {
+        "path": "cobble-grass-14.png",
+        "sha256": "6542ff481aa543d62213a0e329b40b48920461c1578021c1a5dbbe13fbc1f5c0",
+        "bytes": 4607
+      },
+      {
+        "path": "cobble-grass-15.png",
+        "sha256": "658a5cb574bf4164239415a989d78cb969de4b648fc93950548d52656c9740c9",
+        "bytes": 4403
+      },
+      {
+        "path": "cobble-grass-16.png",
+        "sha256": "dcb1eeafb91d3c32f9808f7890d88de3b17f3e62f219c389b01dc675edc92953",
+        "bytes": 3469
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

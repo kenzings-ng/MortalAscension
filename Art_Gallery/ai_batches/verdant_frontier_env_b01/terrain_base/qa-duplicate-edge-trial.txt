@@ -1,0 +1,25 @@
+error: Terrain atlas QC failed:
+- grass-1 duplicates its edge (step 0.00 vs 13.91 nearby) where its left/right edges wrap.
+- grass-1 duplicates its edge (step 0.00 vs 15.53 nearby) where its top/bottom edges wrap.
+- grass-2 duplicates its edge (step 0.00 vs 13.92 nearby) where its left/right edges wrap.
+- grass-2 duplicates its edge (step 0.00 vs 15.43 nearby) where its top/bottom edges wrap.
+- grass-3 duplicates its edge (step 0.00 vs 14.02 nearby) where its left/right edges wrap.
+- grass-3 duplicates its edge (step 0.00 vs 15.25 nearby) where its top/bottom edges wrap.
+- dirt-1 duplicates its edge (step 0.00 vs 17.15 nearby) where its left/right edges wrap.
+- dirt-1 duplicates its edge (step 0.00 vs 20.09 nearby) where its top/bottom edges wrap.
+- dirt-2 duplicates its edge (step 0.00 vs 17.15 nearby) where its left/right edges wrap.
+- dirt-2 duplicates its edge (step 0.00 vs 20.02 nearby) where its top/bottom edges wrap.
+- dirt-3 duplicates its edge (step 0.00 vs 17.15 nearby) where its left/right edges wrap.
+- dirt-3 duplicates its edge (step 0.00 vs 19.92 nearby) where its top/bottom edges wrap.
+- water-1 duplicates its edge (step 0.00 vs 16.05 nearby) where its left/right edges wrap.
+- water-1 duplicates its edge (step 0.00 vs 20.36 nearby) where its top/bottom edges wrap.
+- water-2 duplicates its edge (step 0.00 vs 16.05 nearby) where its left/right edges wrap.
+- water-2 duplicates its edge (step 0.00 vs 21.56 nearby) where its top/bottom edges wrap.
+- water-3 duplicates its edge (step 0.00 vs 16.05 nearby) where its left/right edges wrap.
+- water-3 duplicates its edge (step 0.00 vs 21.42 nearby) where its top/bottom edges wrap.
+- cobble-1 duplicates its edge (step 0.00 vs 21.05 nearby) where its left/right edges wrap.
+- cobble-1 duplicates its edge (step 0.00 vs 22.97 nearby) where its top/bottom edges wrap.
+- cobble-2 duplicates its edge (step 0.00 vs 21.05 nearby) where its left/right edges wrap.
+- cobble-2 duplicates its edge (step 0.00 vs 22.97 nearby) where its top/bottom edges wrap.
+- cobble-3 duplicates its edge (step 0.00 vs 21.05 nearby) where its left/right edges wrap.
+- cobble-3 duplicates its edge (step 0.00 vs 22.97 nearby) where its top/bottom edges wrap.

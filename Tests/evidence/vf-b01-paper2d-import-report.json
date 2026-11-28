@@ -1,0 +1,2377 @@
+{
+  "count": 107,
+  "problems": [],
+  "assets": [
+    {
+      "name": "TILE_VF_Grass_01",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Grass_01",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Grass_01",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Grass_01.T_TILE_VF_Grass_01"
+    },
+    {
+      "name": "TILE_VF_Grass_02",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Grass_02",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Grass_02",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Grass_02.T_TILE_VF_Grass_02"
+    },
+    {
+      "name": "TILE_VF_Grass_03",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Grass_03",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Grass_03",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Grass_03.T_TILE_VF_Grass_03"
+    },
+    {
+      "name": "TILE_VF_Dirt_01",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Dirt_01",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Dirt_01",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Dirt_01.T_TILE_VF_Dirt_01"
+    },
+    {
+      "name": "TILE_VF_Dirt_02",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Dirt_02",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Dirt_02",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Dirt_02.T_TILE_VF_Dirt_02"
+    },
+    {
+      "name": "TILE_VF_Dirt_03",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Dirt_03",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Dirt_03",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Dirt_03.T_TILE_VF_Dirt_03"
+    },
+    {
+      "name": "TILE_VF_Water_01",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Water_01",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Water_01",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Water_01.T_TILE_VF_Water_01"
+    },
+    {
+      "name": "TILE_VF_Water_02",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Water_02",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Water_02",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Water_02.T_TILE_VF_Water_02"
+    },
+    {
+      "name": "TILE_VF_Water_03",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Water_03",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Water_03",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Water_03.T_TILE_VF_Water_03"
+    },
+    {
+      "name": "TILE_VF_Cobble_01",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Cobble_01",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_01",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Cobble_01.T_TILE_VF_Cobble_01"
+    },
+    {
+      "name": "TILE_VF_Cobble_02",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Cobble_02",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_02",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Cobble_02.T_TILE_VF_Cobble_02"
+    },
+    {
+      "name": "TILE_VF_Cobble_03",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Cobble_03",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_03",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/T_TILE_VF_Cobble_03.T_TILE_VF_Cobble_03"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0000.T_TILE_VF_GrassDirt_M0000"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0001.T_TILE_VF_GrassDirt_M0001"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0010.T_TILE_VF_GrassDirt_M0010"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0011.T_TILE_VF_GrassDirt_M0011"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0100.T_TILE_VF_GrassDirt_M0100"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0101.T_TILE_VF_GrassDirt_M0101"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0110.T_TILE_VF_GrassDirt_M0110"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M0111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M0111.T_TILE_VF_GrassDirt_M0111"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1000.T_TILE_VF_GrassDirt_M1000"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1001.T_TILE_VF_GrassDirt_M1001"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1010.T_TILE_VF_GrassDirt_M1010"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1011.T_TILE_VF_GrassDirt_M1011"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1100.T_TILE_VF_GrassDirt_M1100"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1101.T_TILE_VF_GrassDirt_M1101"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1110.T_TILE_VF_GrassDirt_M1110"
+    },
+    {
+      "name": "TILE_VF_GrassDirt_M1111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/T_TILE_VF_GrassDirt_M1111.T_TILE_VF_GrassDirt_M1111"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0000.T_TILE_VF_GrassWater_M0000"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0001.T_TILE_VF_GrassWater_M0001"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0010.T_TILE_VF_GrassWater_M0010"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0011.T_TILE_VF_GrassWater_M0011"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0100.T_TILE_VF_GrassWater_M0100"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0101.T_TILE_VF_GrassWater_M0101"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0110.T_TILE_VF_GrassWater_M0110"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M0111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M0111.T_TILE_VF_GrassWater_M0111"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1000.T_TILE_VF_GrassWater_M1000"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1001.T_TILE_VF_GrassWater_M1001"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1010.T_TILE_VF_GrassWater_M1010"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1011.T_TILE_VF_GrassWater_M1011"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1100.T_TILE_VF_GrassWater_M1100"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1101.T_TILE_VF_GrassWater_M1101"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1110.T_TILE_VF_GrassWater_M1110"
+    },
+    {
+      "name": "TILE_VF_GrassWater_M1111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/T_TILE_VF_GrassWater_M1111.T_TILE_VF_GrassWater_M1111"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0000.T_TILE_VF_CobbleGrass_M0000"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0001.T_TILE_VF_CobbleGrass_M0001"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0010.T_TILE_VF_CobbleGrass_M0010"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0011.T_TILE_VF_CobbleGrass_M0011"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0100.T_TILE_VF_CobbleGrass_M0100"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0101.T_TILE_VF_CobbleGrass_M0101"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0110.T_TILE_VF_CobbleGrass_M0110"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M0111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M0111.T_TILE_VF_CobbleGrass_M0111"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1000.T_TILE_VF_CobbleGrass_M1000"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1001.T_TILE_VF_CobbleGrass_M1001"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1010.T_TILE_VF_CobbleGrass_M1010"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1011.T_TILE_VF_CobbleGrass_M1011"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1100.T_TILE_VF_CobbleGrass_M1100"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1101.T_TILE_VF_CobbleGrass_M1101"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1110.T_TILE_VF_CobbleGrass_M1110"
+    },
+    {
+      "name": "TILE_VF_CobbleGrass_M1111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/T_TILE_VF_CobbleGrass_M1111.T_TILE_VF_CobbleGrass_M1111"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0000.T_TILE_VF_CobbleDirt_M0000"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0001.T_TILE_VF_CobbleDirt_M0001"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0010.T_TILE_VF_CobbleDirt_M0010"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0011.T_TILE_VF_CobbleDirt_M0011"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0100.T_TILE_VF_CobbleDirt_M0100"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0101.T_TILE_VF_CobbleDirt_M0101"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0110.T_TILE_VF_CobbleDirt_M0110"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M0111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M0111.T_TILE_VF_CobbleDirt_M0111"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1000",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1000",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1000",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1000.T_TILE_VF_CobbleDirt_M1000"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1001",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1001",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1001",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1001.T_TILE_VF_CobbleDirt_M1001"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1010",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1010",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1010",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1010.T_TILE_VF_CobbleDirt_M1010"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1011",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1011",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1011",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1011.T_TILE_VF_CobbleDirt_M1011"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1100",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1100",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1100",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1100.T_TILE_VF_CobbleDirt_M1100"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1101",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1101",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1101",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1101.T_TILE_VF_CobbleDirt_M1101"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1110",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1110",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1110",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1110.T_TILE_VF_CobbleDirt_M1110"
+    },
+    {
+      "name": "TILE_VF_CobbleDirt_M1111",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1111",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1111",
+      "size": [
+        64,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CENTER_CENTER: 4>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/T_TILE_VF_CobbleDirt_M1111.T_TILE_VF_CobbleDirt_M1111"
+    },
+    {
+      "name": "PROP_VF_OldOak",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_OldOak",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_OldOak",
+      "size": [
+        192,
+        256
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        192.0,
+        256.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_OldOak.T_PROP_VF_OldOak",
+      "custom_pivot": [
+        91.0,
+        246.0
+      ]
+    },
+    {
+      "name": "PROP_VF_DarkPine",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_DarkPine",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_DarkPine",
+      "size": [
+        192,
+        256
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        192.0,
+        256.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_DarkPine.T_PROP_VF_DarkPine",
+      "custom_pivot": [
+        93.0,
+        246.0
+      ]
+    },
+    {
+      "name": "PROP_VF_DeadTree",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_DeadTree",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_DeadTree",
+      "size": [
+        192,
+        256
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        192.0,
+        256.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_DeadTree.T_PROP_VF_DeadTree",
+      "custom_pivot": [
+        92.0,
+        246.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WeepingWillow",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_WeepingWillow",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_WeepingWillow",
+      "size": [
+        192,
+        256
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        192.0,
+        256.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_WeepingWillow.T_PROP_VF_WeepingWillow",
+      "custom_pivot": [
+        95.0,
+        246.0
+      ]
+    },
+    {
+      "name": "PROP_VF_RoundBush",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_RoundBush",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_RoundBush",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_RoundBush.T_PROP_VF_RoundBush",
+      "custom_pivot": [
+        48.0,
+        77.0
+      ]
+    },
+    {
+      "name": "PROP_VF_ThornBush",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_ThornBush",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_ThornBush",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_ThornBush.T_PROP_VF_ThornBush",
+      "custom_pivot": [
+        47.0,
+        77.0
+      ]
+    },
+    {
+      "name": "PROP_VF_Fern",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_Fern",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_Fern",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_Fern.T_PROP_VF_Fern",
+      "custom_pivot": [
+        47.0,
+        71.0
+      ]
+    },
+    {
+      "name": "PROP_VF_GlowMushrooms",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_GlowMushrooms",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_GlowMushrooms",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_GlowMushrooms.T_PROP_VF_GlowMushrooms",
+      "custom_pivot": [
+        49.0,
+        67.0
+      ]
+    },
+    {
+      "name": "PROP_VF_Stump",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_Stump",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_Stump",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_Stump.T_PROP_VF_Stump",
+      "custom_pivot": [
+        48.0,
+        71.0
+      ]
+    },
+    {
+      "name": "PROP_VF_MossyLog",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_MossyLog",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_MossyLog",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_MossyLog.T_PROP_VF_MossyLog",
+      "custom_pivot": [
+        47.0,
+        59.0
+      ]
+    },
+    {
+      "name": "PROP_VF_MossyBoulder",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_MossyBoulder",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_MossyBoulder",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_MossyBoulder.T_PROP_VF_MossyBoulder",
+      "custom_pivot": [
+        47.0,
+        82.0
+      ]
+    },
+    {
+      "name": "PROP_VF_SmallStones",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_SmallStones",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_SmallStones",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_SmallStones.T_PROP_VF_SmallStones",
+      "custom_pivot": [
+        51.0,
+        64.0
+      ]
+    },
+    {
+      "name": "PROP_VF_TallReeds",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_TallReeds",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_TallReeds",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_TallReeds.T_PROP_VF_TallReeds",
+      "custom_pivot": [
+        49.0,
+        87.0
+      ]
+    },
+    {
+      "name": "PROP_VF_ShortReeds",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_ShortReeds",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_ShortReeds",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_ShortReeds.T_PROP_VF_ShortReeds",
+      "custom_pivot": [
+        49.0,
+        64.0
+      ]
+    },
+    {
+      "name": "PROP_VF_Wildflowers",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_Wildflowers",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_Wildflowers",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_Wildflowers.T_PROP_VF_Wildflowers",
+      "custom_pivot": [
+        45.0,
+        68.0
+      ]
+    },
+    {
+      "name": "PROP_VF_TallGrass",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_TallGrass",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Forest/SP_PROP_VF_TallGrass",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Forest/T_PROP_VF_TallGrass.T_PROP_VF_TallGrass",
+      "custom_pivot": [
+        47.0,
+        72.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WoodHLeft",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodHLeft",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_WoodHLeft",
+      "size": [
+        64,
+        128
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        128.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodHLeft.T_PROP_VF_WoodHLeft",
+      "custom_pivot": [
+        32.0,
+        96.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WoodHMiddle",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodHMiddle",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_WoodHMiddle",
+      "size": [
+        64,
+        128
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        128.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodHMiddle.T_PROP_VF_WoodHMiddle",
+      "custom_pivot": [
+        32.0,
+        96.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WoodHRight",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodHRight",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_WoodHRight",
+      "size": [
+        64,
+        128
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        64.0,
+        128.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodHRight.T_PROP_VF_WoodHRight",
+      "custom_pivot": [
+        32.0,
+        96.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WoodVTop",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodVTop",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_WoodVTop",
+      "size": [
+        128,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        128.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodVTop.T_PROP_VF_WoodVTop",
+      "custom_pivot": [
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WoodVMiddle",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodVMiddle",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_WoodVMiddle",
+      "size": [
+        128,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        128.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodVMiddle.T_PROP_VF_WoodVMiddle",
+      "custom_pivot": [
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "name": "PROP_VF_WoodVBottom",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodVBottom",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_WoodVBottom",
+      "size": [
+        128,
+        64
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        128.0,
+        64.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_WoodVBottom.T_PROP_VF_WoodVBottom",
+      "custom_pivot": [
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "name": "PROP_VF_StoneArch",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_StoneArch",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/SP_PROP_VF_StoneArch",
+      "size": [
+        256,
+        192
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        256.0,
+        192.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Bridges/T_PROP_VF_StoneArch.T_PROP_VF_StoneArch",
+      "custom_pivot": [
+        128.0,
+        109.0
+      ]
+    },
+    {
+      "name": "PROP_VF_Milestone",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_Milestone",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_Milestone",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_Milestone.T_PROP_VF_Milestone",
+      "custom_pivot": [
+        48.0,
+        71.0
+      ]
+    },
+    {
+      "name": "PROP_VF_Signpost",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_Signpost",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_Signpost",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_Signpost.T_PROP_VF_Signpost",
+      "custom_pivot": [
+        48.0,
+        82.0
+      ]
+    },
+    {
+      "name": "PROP_VF_IronLantern",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_IronLantern",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_IronLantern",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_IronLantern.T_PROP_VF_IronLantern",
+      "custom_pivot": [
+        38.0,
+        93.0
+      ]
+    },
+    {
+      "name": "PROP_VF_FenceHorizontal",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_FenceHorizontal",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_FenceHorizontal",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_FenceHorizontal.T_PROP_VF_FenceHorizontal",
+      "custom_pivot": [
+        48.0,
+        72.0
+      ]
+    },
+    {
+      "name": "PROP_VF_FenceVertical",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_FenceVertical",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_FenceVertical",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_FenceVertical.T_PROP_VF_FenceVertical",
+      "custom_pivot": [
+        48.0,
+        88.0
+      ]
+    },
+    {
+      "name": "PROP_VF_FencePost",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_FencePost",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_FencePost",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_FencePost.T_PROP_VF_FencePost",
+      "custom_pivot": [
+        48.0,
+        70.0
+      ]
+    },
+    {
+      "name": "PROP_VF_BrokenCart",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_BrokenCart",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_BrokenCart",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_BrokenCart.T_PROP_VF_BrokenCart",
+      "custom_pivot": [
+        48.0,
+        75.0
+      ]
+    },
+    {
+      "name": "PROP_VF_Firewood",
+      "texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_Firewood",
+      "sprite": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_Firewood",
+      "size": [
+        96,
+        96
+      ],
+      "virtual_texture_streaming": "False",
+      "lod_group": "<TextureGroup.TEXTUREGROUP_PIXELS2D: 28>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "sprite_source_dimension": [
+        96.0,
+        96.0
+      ],
+      "ppu": 1.0,
+      "pivot_mode": "<SpritePivotMode.CUSTOM: 9>",
+      "sprite_texture": "/Game/Art/Environment/VerdantFrontier/Props/Roadside/T_PROP_VF_Firewood.T_PROP_VF_Firewood",
+      "custom_pivot": [
+        48.0,
+        69.0
+      ]
+    }
+  ]
+}

@@ -121,12 +121,14 @@ Khối lượng theo 5 hướng + lật (story-004 → 007), 16 class:
 - [x] Legacy Đợt 4: xóa 3 file DELETE_CANDIDATE trùng lặp, sửa `Scripts/setup_art_gallery.py` dòng 214/222/230.
 - [ ] Asset legacy `REWORK`: chỉ xóa sau khi bản thay thế qua Art Gate.
 - [ ] 🛑 Mọi asset license khác CC0 hoặc sinh bằng AI; mọi khoản mua asset pack.
+- [ ] Lô AI môi trường **Verdant Frontier B01** (tile 64×64, DECISIONS §13 bổ sung 2026-11-28): 🛑 chủ dự án đã duyệt cả 4 nhóm ngày 2026-11-28 sau khi xem `Art_Gallery/verdant_frontier_env_b01_review.html`; import Paper2D vào `/Game/Art/Environment/VerdantFrontier/` bằng `Scripts/import_verdant_frontier_env.py`. Đánh `[x]` khi PR được merge kèm log cổng. _(Dòng này và hai dòng Giai đoạn 5 bên dưới do chủ dự án duyệt thêm vào ngày 2026-11-28.)_
 
 ---
 
 ## Giai đoạn 5 — Dựng thế giới (PCG)
 
-- [x] Tileset mặt đất 32×32 có autotile bitmask (`pixel-tileset`).
+- [x] Tileset mặt đất 32×32 có autotile bitmask (`pixel-tileset`). _(Từ 2026-11-28 chuẩn mới là 64×64, DECISIONS §13; bộ 32×32 giữ tới khi PCG chuyển xong.)_
+- [ ] Chuyển `PCG_WorldBiomeGraph` / autotile sang bộ tile 64×64 Wang corner của Verdant Frontier B01.
 - [x] Translucent Sort Policy = Sort Along Axis cho sắp xếp độ sâu isometric.
 - [x] Nạp asset môi trường M6 vào `PCG_WorldBiomeGraph`.
 - [x] Đường và thành bằng `PCG_CitadelRoadSplineGraph`.

@@ -27,6 +27,14 @@ def check_binary_alpha(img, name="asset"):
                 return False, f"{name}: semi-transparent pixel at ({x}, {y}) with alpha={a} (violates binary alpha)"
     return True, None
 
+KEY_COLOURS = {(255, 0, 255)}  # chroma-key background used by the AI pipeline (#FF00FF)
+
+def check_key_colour_residue(img, name="asset"):
+    for count, (r, g, b, a) in (img.getcolors(maxcolors=100000) or []):
+        if a > 0 and (r, g, b) in KEY_COLOURS:
+            return False, f"{name}: {count} opaque pixel(s) of key colour #{r:02X}{g:02X}{b:02X} left from the background"
+    return True, None
+
 def check_palette_budget(img, name="asset"):
     colors = set()
     for c in (img.convert("RGBA").getcolors(maxcolors=100000) or []):
@@ -75,6 +83,12 @@ def validate_environment_package(env_dir="Content/Art/Environment"):
             issues.append(err)
             continue
 
+        # Key-colour residue check
+        ok, err = check_key_colour_residue(img, rel_name)
+        if not ok:
+            issues.append(err)
+            continue
+
         # Palette check
         ok, p_info = check_palette_budget(img, rel_name)
         if not ok:
@@ -88,10 +102,13 @@ def validate_environment_package(env_dir="Content/Art/Environment"):
             continue
 
         # Dimensions check
+        # Legacy M6 tiles are 32x32; the Verdant Frontier set (DECISIONS §13, 2026-11-28) is 64x64.
         w, h = img.size
-        if "Tiles" in p:
-            if (w, h) != (32, 32):
-                issues.append(f"{rel_name}: tile dimensions {w}x{h} != expected 32x32")
+        norm = "/" + rel_name.replace("\\", "/")  # relative to env_dir, so env_dir itself never matches
+        if "/Tiles/" in norm:
+            expected = (64, 64) if "/VerdantFrontier/" in norm else (32, 32)
+            if (w, h) != expected:
+                issues.append(f"{rel_name}: tile dimensions {w}x{h} != expected {expected[0]}x{expected[1]}")
                 continue
         elif "environment_terrain_tileset.png" in p:
             if (w, h) != (128, 128):

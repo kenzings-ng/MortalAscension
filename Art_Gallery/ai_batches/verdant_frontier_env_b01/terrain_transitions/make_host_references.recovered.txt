@@ -1,0 +1,18 @@
+# Recovered verbatim on 2026-11-28 from the Codex session transcript (~/.codex/sessions, not in the repo):
+# the inline command that wrote host-attempt-1.log, the <material>-references.png sheets and host-prompt.txt for the
+# first transition round (grass_dirt, cobble_grass, grass_water v1), after the CLI route failed and the host call was
+# rejected for more than 5 reference paths. Paths are the WSL clone's (art_new/...).
+
+# ---- Codex session rollout-2026-11-28T20-20-27-01a22250-72c7-7402-89c7-5e2448b9d5b3, rollout line 78 ----
+text(await tools.exec_command({cmd:`python - <<'PY'
+from pathlib import Path
+from PIL import Image
+for f in Path('art_new/terrain_transitions').glob('*/prompt.txt'):
+ p=f.parent
+ (p/'host-attempt-1.log').write_text('`referenced_image_paths` must contain at most 5 paths\\n')
+ for m in p.name.split('_'):
+  im=Image.new('RGB',(192,64))
+  for i in range(3):im.paste(Image.open(f'art_new/terrain_base/tiles/{m}-{i+1}.png'),(i*64,0))
+  im.save(p/(m+'-references.png'))
+ (p/'host-prompt.txt').write_text(f.read_text().replace('Images 2-4 show','Image 2 contains all three original variants of').replace('images 5-7 show','image 3 contains all three original variants of'))
+PY`}))

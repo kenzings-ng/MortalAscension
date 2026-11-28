@@ -1,0 +1,29 @@
+cobble_grass
+route plan:
+this route has no proof for the installed CLI version: the first successful run records one
+error: local:codex-cli: PROVIDER_ERROR: the Codex CLI exited with an error (WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30) Error: failed to initialize in-process app-server client:) (run 8da19bda276d426c899337766137195b)
+`referenced_image_paths` must contain at most 5 paths
+{"output": "art_new/terrain_transitions/cobble_grass/tiles", "manifest": "art_new/terrain_transitions/cobble_grass/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}
+
+grass_dirt
+route plan:
+this route has no proof for the installed CLI version: the first successful run records one
+error: local:codex-cli: PROVIDER_ERROR: the Codex CLI exited with an error (WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30) Error: failed to initialize in-process app-server client:) (run 507e14a261544f6ca17d4ab533a1ddae)
+`referenced_image_paths` must contain at most 5 paths
+Traceback (most recent call last):
+  File "art_new/terrain_transitions/build.py", line 75, in <module>
+    published=[np.asarray(Image.open(p/'tiles'/f'{pair}-{n}.png').convert('RGB')) for n in range(1,17)]
+                          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$AGENT_SPRITE_FORGE/.venv/lib/python3.13/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'art_new/terrain_transitions/grass_dirt/tiles/grass_dirt-1.png'
+
+{"output": "art_new/terrain_transitions/grass_dirt/tiles", "manifest": "art_new/terrain_transitions/grass_dirt/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}
+
+grass_water
+route plan:
+this route has no proof for the installed CLI version: the first successful run records one
+error: local:codex-cli: PROVIDER_ERROR: the Codex CLI exited with an error (WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30) Error: failed to initialize in-process app-server client:) (run 523053f207934d10a3337ad219f19776)
+`referenced_image_paths` must contain at most 5 paths
+{"output": "art_new/terrain_transitions/grass_water/tiles", "manifest": "art_new/terrain_transitions/grass_water/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}
+

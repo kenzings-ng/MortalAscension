@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -278,3 +278,12 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
   - Sự thật ẩn (lượt hỏi thứ hai, "Cơn đói đánh thức tự vệ"): tia lửa thức dậy vì cơn đói bắt đầu gặm mảnh thần ở ba Tòa Thành, như phản xạ tự vệ của xác thần.
   - Tông: u tối có phẩm giá.
   - Tên nhóm người chơi: **Ascendant**. Tên thế giới: chưa đặt; kiểm tra trùng tên trước, hỏi lại ở N4.
+
+**Môi trường — tile 64×64 (bổ sung 2026-11-28)**
+
+> **Nguồn**: chủ dự án trả lời trực tiếp trong phiên Claude Code ngày 2026-11-28, theo thứ tự: chọn "Dùng 64×64, cập nhật spec"; sau khi xem trang `Art_Gallery/verdant_frontier_env_b01_review.html`, trả lời "Duyệt cả 4 nhóm"; rồi qua hộp chọn xác nhận ghi mục này vào DECISIONS, duyệt 3 dòng ROADMAP liên quan (Giai đoạn 4 lô B01; Giai đoạn 5 ghi chú chuẩn 64×64 và mục chuyển PCG) và chấp nhận trạng thái pháp lý ở `THIRD_PARTY_ASSETS.md` §5.3.
+
+- **Kích thước tile môi trường mới: 64×64 px** (PPU 1.0, Nearest, không mipmap). Thay chuẩn 32×32 của `ROADMAP.md` Giai đoạn 5 ("Tileset mặt đất 32×32") cho mọi tile môi trường làm từ nay.
+- Bộ tile 32×32 cũ (`Content/Art/Environment/Sprites/Tiles/`, `Autotile_Terrain_32x32_Bitmask.json`) **giữ nguyên** cho tới khi PCG chuyển sang bộ 64×64 (mục Giai đoạn 5 trong ROADMAP); chỉ xóa sau đó, theo danh sách DELETE được duyệt.
+- Chuyển tiếp địa hình dùng **Wang corner** 16 tile mỗi cặp vật liệu (mask `[TL, TR, BL, BR]`), không dùng bitmask 4 hướng của bộ cũ.
+- **Lô AI Verdant Frontier B01 được duyệt cả 4 nhóm**: tile nền (12), bộ chuyển tiếp (4 × 16), props rừng (16), cầu và props ven đường (15). Nguồn gốc ghi ở `THIRD_PARTY_ASSETS.md` §5.3; metadata ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.

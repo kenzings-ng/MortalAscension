@@ -38,6 +38,21 @@
 | Khung độ hiếm | Màu theo `inventory-system.md` §1. Viền 2 px. | DECISIONS §13 (màu); §6.2 (viền) |
 | Vanguard | Khiên Sắt Vuông `Item.Shield.Square`; tabard navy "Worn Azure" (asset `Tabard_Vanguard_CrimsonSash` màu đỏ phải làm lại); mào lông đỏ thẫm (cần chủ dự án duyệt hình có mào). | DECISIONS §7, §10; mood board §2; chủ dự án chọn 2026-11-11 (tabard, mào) |
 
+### 0.1 Tile & prop môi trường
+
+> Chốt ngày 2026-11-28 (DECISIONS §13 "Môi trường — tile 64×64"). Bộ tham chiếu: lô Verdant Frontier B01, metadata `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
+
+| Thông số | Giá trị chuẩn | Nguồn |
+| :--- | :--- | :--- |
+| Kích thước tile | **$64 \times 64$** px. Bộ $32 \times 32$ cũ (M6) giữ tới khi PCG chuyển sang bộ mới. | Chủ dự án chọn 2026-11-28 |
+| Chuyển tiếp địa hình | Wang corner, 16 tile mỗi cặp vật liệu, mask `[TL, TR, BL, BR]` (0 = vật liệu A, 1 = vật liệu B). Hai tile thuần khớp từng pixel với tile nền. | DECISIONS §13 (2026-11-28) |
+| Prop | Canvas tự do (B01: cây $192 \times 256$, prop nhỏ $96 \times 96$, mảnh cầu $64 \times 128$ / $128 \times 64$, cầu đá vòm $256 \times 192$). Pivot = `anchor_px` (điểm chạm đất) ghi trong metadata. | Metadata B01 |
+| Alpha | Nhị phân (0 hoặc 255); không còn pixel đục màu nền key `#FF00FF`. | `environment_art_gate.py` |
+| Ngân sách màu | Tối đa 32 màu mỗi file (B01 đo được tối đa 15). | `environment_art_gate.py` |
+| Pixels per unit / lọc | PPU 1.0; Nearest, không mipmap. | Bảng §0; `art-bible.md` §8 |
+| Thiết lập texture khi import | Tắt Virtual Texture Streaming (bật thì engine tự đổi "không mipmap" thành Simple Average); LOD group Pixels2D; nén UserInterface2D (RGBA). | `Scripts/import_verdant_frontier_env.py` |
+| Tên file | **Không** kết thúc bằng `_` + số 1001–1999: importer của Unreal coi đó là ô UDIM và gộp các file cùng tên gốc thành một virtual texture (lô B01 dính lỗi này ở mask `1001`–`1111`, nên tile chuyển tiếp đặt tên `..._M<mask>`). | Lô B01, 2026-11-28 |
+
 ---
 
 ## 1. Giao Thức Khởi Tạo Hợp Đồng Bắt Buộc (Mandatory Asset Contract)

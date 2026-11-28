@@ -1,0 +1,1 @@
+{"output": "art_new/terrain_transitions/grass_dirt/tiles", "manifest": "art_new/terrain_transitions/grass_dirt/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}
