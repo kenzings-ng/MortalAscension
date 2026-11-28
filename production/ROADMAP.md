@@ -1,6 +1,6 @@
 # PROJECT ASCENDANT — ROADMAP
 
-> **Trạng thái**: Đã duyệt bởi chủ dự án. Chỉ chủ dự án được sửa nội dung file này. Ngoại lệ (DECISIONS §13): agent được đổi `[ ]` hoặc `[~]` → `[x]` khi có đủ PR đã merge, log test và kết luận reviewer.
+> **Trạng thái**: Đã duyệt bởi chủ dự án. Chỉ chủ dự án được sửa nội dung file này. Ngoại lệ (DECISIONS §13): agent được đổi `[ ]` hoặc `[~]` → `[x]` khi có đủ PR đã merge, log test và kết luận reviewer; mục có 🛑 cần thêm xác nhận trực tiếp của chủ dự án.
 > **Nguồn chuẩn đi kèm**: `production/DECISIONS.md`. Mâu thuẫn giữa hai file → dừng và hỏi.
 > **Quy trình thực thi**: theo `CLAUDE.md` (Autonomous Mode).
 

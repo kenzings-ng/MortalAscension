@@ -1308,4 +1308,13 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   1. Quy tắc mới cho agent đổi cả mục 🛑 từ `[ ]` → `[x]` (8 mục: `ROADMAP.md:61, 104, 123, 136, 152, 173, 174, 175`); bằng chứng yêu cầu chưa gồm xác nhận của chủ dự án, chỉ dòng 12 ("🛑 … bắt buộc dừng và hỏi") bảo vệ gián tiếp. Có thêm "mục 🛑 cần thêm xác nhận của chủ dự án" không?
   2. `ROADMAP.md:10` vẫn lỏng hơn dòng 3 (không cần reviewer, cho hạ `[~]` → `[ ]`); câu hỏi đã nêu ở dòng 528 từ 2026-10-10, chưa có trả lời.
   3. Các dòng `[x]` (N1–N3, B01) có thêm ghi chú bằng chứng "_(Xong …)_"; quy tắc chỉ cho đổi ô đánh dấu. Ghi chú bằng chứng trên dòng `[x]` có được phép không?
-- **Trạng thái**: push nhánh `docs/decisions-roadmap-checkbox-rule` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/decisions-roadmap-checkbox-rule` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #76; nhánh push tại `dfb69be2` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (32s) trên `dfb69be2`. Chủ dự án cho merge; squash-merge thành `57f1f3e5` trên `main`; `git ls-remote origin refs/heads/main` trả `57f1f3e520beada2a759c93e6f557626b8ea0c23`; cây của `57f1f3e5` trùng cây của `dfb69be2`. Câu hỏi 1 ở trên đã được chủ dự án trả lời, xem mục 31.
+
+---
+
+## 31. Nhật Ký Đầu Việc: Nhánh `docs/roadmap-stop-point-owner-confirm` (quy trình: mục 🛑 cần thêm xác nhận của chủ dự án)
+
+- **Ngày**: 2026-11-29.
+- **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code, 2026-11-29, cho câu hỏi 1 của mục 30): "Mục 🛑 cần thêm xác nhận của tôi".
+- **Nội dung thực hiện**: thêm vào `DECISIONS.md` §13 (dòng 231) và `ROADMAP.md:3` điều kiện "mục có 🛑 cần thêm xác nhận trực tiếp của chủ dự án" khi agent đổi một mục sang `[x]`; cập nhật ghi chú nguồn duyệt ở dòng 231 và dòng Last Updated của DECISIONS. Quy tắc áp dụng từ nay; các mục 🛑 đã `[x]` (`ROADMAP.md:69, 72, 124, 172`) đều đã ghi lựa chọn hoặc duyệt của chủ dự án nên không đổi. Câu hỏi 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`) vẫn chờ chủ dự án.
