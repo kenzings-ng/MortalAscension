@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -224,7 +224,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 
 **ROADMAP & quy trình**
 - Phạm vi giai đoạn theo ROADMAP: **0 → 7**, gồm cả 1.5 và 2B. _(Bổ sung 2026-11-11, chủ dự án cho phép sửa dòng này: gồm cả **Giai đoạn N — Nền tảng Narrative**.)_
-- Các mục ở `ROADMAP.md:32` và `:36` hạ về `[~]` vì chưa có bằng chứng. Thêm vào Giai đoạn 0 mục "bảo vệ nhánh main", đánh `[x]` với bằng chứng từ X3. _(Sửa số dòng 2026-11-29 theo yêu cầu của chủ dự án; trước đó ghi `:29` và `:33`, là vị trí hai mục "Cổng tự động" và "Job `ue-tests`" lúc viết.)_
+- Các mục ở `ROADMAP.md:32` và `:36` hạ về `[~]` vì chưa có bằng chứng. Thêm vào Giai đoạn 0 mục "bảo vệ nhánh main", đánh `[x]` với bằng chứng từ X3. _(Sửa số dòng 2026-11-29 theo yêu cầu của chủ dự án; trước đó ghi `:29` và `:33`, là vị trí hai mục "Cổng tự động" và "Job `ue-tests`" lúc viết. Sau đó mục `:32` đã được đổi lại `[x]` với bằng chứng ghi trên dòng đó (PR #43, PR #45); mục `:36` vẫn `[~]`.)_
 - Khi các file mâu thuẫn nhau:
   - Mâu thuẫn chạm tới DECISIONS hoặc ROADMAP: **dừng và hỏi**.
   - Các mâu thuẫn khác: chọn theo file và ghi vào PROGRESS.

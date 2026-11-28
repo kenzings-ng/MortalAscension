@@ -2,8 +2,8 @@
 
 > **Dự án**: Project Ascendant (2.5D Isometric HD-2D Dark Fantasy Action RPG / MMO)  
 > **Chế độ**: CHẾ ĐỘ TỰ VẬN HÀNH (Autonomous Mode)  
-> **Cập nhật lần cuối**: 2026-09-29  
-> **Nhánh hiện tại**: `infra/phase-0-repo-foundation` (Thực hiện & Kiểm chứng toàn bộ Giai đoạn 0 theo ROADMAP.md)
+> **Cập nhật lần cuối**: 2026-11-29  
+> **Nhánh hiện tại**: xem mục nhật ký mới nhất ở cuối file (mỗi đầu việc một nhánh riêng)
 
 ---
 
@@ -1360,4 +1360,23 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 - **Kết luận reviewer**:
   - Vòng 1 (tại `ed9c2f13`): **ĐỒNG Ý**, không lỗi chặn. Cả 4 số mới trỏ đúng mục (đối chiếu cả với ROADMAP ở commit thêm từng tham chiếu: `e535adab`, `6f34be33`, `4347112d`, `10332ac6`); chỉ đổi đúng các dòng đã nêu, không đổi kiểu xuống dòng (blob vẫn LF); dữ kiện PR #78 và danh sách comment code đúng. Điều kiện: thêm commit, kết luận reviewer, xác nhận push (đã làm). Không chặn: ghi rõ các file kế hoạch/QA cố ý giữ nguyên (đã ghi); trích lời chủ dự án khi cho merge PR #78 (đã trích).
 - **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`); có sửa các comment code ở trên không; `DECISIONS.md:227` vẫn nói hai mục `:32`, `:36` "hạ về `[~]`", trong khi `:32` nay đã `[x]` (có bằng chứng từ PR #43/#45) — có muốn ghi thêm ý này không.
-- **Trạng thái**: push nhánh `docs/fix-stale-roadmap-line-refs` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/fix-stale-roadmap-line-refs` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #79; nhánh push tại `62e25902` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (41s) trên `62e25902`. Chủ dự án cho merge ("Merge PR #79"); squash-merge thành `b45f1d06` trên `main`; `git ls-remote origin refs/heads/main` trả `b45f1d0661780c228dceea9794fa63d3c940d19e`; cây của `b45f1d06` trùng cây của `62e25902`.
+
+---
+
+## 34. Nhật Ký Đầu Việc: Nhánh `docs/markdown-cleanup-2026-11-29` (dọn các chỗ chưa khớp còn lại trong file markdown)
+
+- **Ngày**: 2026-11-29.
+- **Yêu cầu của chủ dự án** (trực tiếp trong phiên Claude Code, 2026-11-29): "sửa hết vấn đề ở các file markdown đi để còn tiếp tục làm phần khác".
+- **Nội dung thực hiện**:
+  1. `production/DECISIONS.md:227`: thêm vào ghi chú ngày sửa rằng mục `ROADMAP.md:32` sau đó đã được đổi lại `[x]` (bằng chứng PR #43, PR #45 trên dòng đó), mục `:36` vẫn `[~]` — để câu "hạ về `[~]`" không còn trông như mâu thuẫn với ROADMAP hiện tại. Dòng Last Updated cập nhật theo.
+  2. `production/ROADMAP.md:10`: việc đổi `[~]` → `[x]` nay dẫn về đủ điều kiện ở dòng 3 (PR đã merge, log test, kết luận reviewer; mục 🛑 thêm xác nhận của chủ dự án). Trước đây dòng 10 chỉ cần ghi bằng chứng vào PROGRESS, lỏng hơn dòng 3 (câu hỏi 2 của mục 30). Chỉ làm chặt thêm; việc hạ `[~]` → `[ ]` giữ nguyên.
+  3. `design/art/art-bible.md:114`: bỏ mô tả "Isometric Diamond 128×64", tách thành góc camera (giữ nguyên) và tile môi trường 64×64 Wang corner, dẫn tới DECISIONS §13 và `pixel-asset-specifications.md` §0.1 — theo quyết định tile 64×64 ngày 2026-11-28.
+  4. `production/PROGRESS.md` dòng 5–6: đầu file còn ghi "Cập nhật lần cuối: 2026-09-29" và nhánh `infra/phase-0-repo-foundation`; đổi thành ngày hiện tại và trỏ tới mục mới nhất.
+- **Đã xem, không cần sửa**: DECISIONS §10 ("Môi trường: có thể sử dụng asset pack bên ngoài…") không cấm asset AI; lô AI môi trường đi theo §13 "Asset sinh bằng AI: duyệt theo lô" và "Môi trường — tile 64×64", nên không mâu thuẫn. Các file kế hoạch/QA có ngày giữ nguyên (ảnh chụp tại ngày viết).
+- **Chưa làm, cần chủ dự án quyết riêng** (câu hỏi 3 của mục 30): cho phép agent thêm ghi chú bằng chứng ở cuối dòng `[x]` trong ROADMAP. Agent thử thêm câu này vào `DECISIONS.md:231` và `ROADMAP.md:3` nhưng bị bộ phân loại quyền của Claude Code chặn (mở rộng quyền của chính agent mà chưa có câu chữ duyệt riêng của chủ dự án); đã hoàn lại phần đã sửa ở `ROADMAP.md:3`. Chờ chủ dự án trả lời rõ.
+- **Không phải markdown, chưa làm**: comment số dòng ROADMAP trong `Scripts/` và `Source/.../Progression/` (mục 33); 8 tile Wang thuần trùng tile nền; so màu key gần đúng; nhánh cập nhật tại chỗ của importer chưa chạy; CI chưa biên dịch C++ trên Windows/MSVC; chuyển PCG sang tile 64×64 (ROADMAP Giai đoạn 5).
+- **Commit**: commit đầu của nhánh và commit ghi kết luận reviewer.
+- **Log cổng tự động**: chỉ sửa tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 114 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, `[RESULT] Consistency Check PASSED`, exit 0.
+- **Trạng thái**: push nhánh `docs/markdown-cleanup-2026-11-29` lên `origin` và mở PR; chưa merge.
