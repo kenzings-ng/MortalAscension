@@ -35,9 +35,11 @@ bool FPAWangGridTest::RunTest(const FString& Parameters)
 	{
 		Corners.Init(bMaterialB, 12);
 		TestTrue(TEXT("Uniform grid accepted"), UPAWangAutotileLibrary::BuildCellMasks(3, 2, Corners, Masks));
-		TArray<int32> Expected;
-		Expected.Init(bMaterialB ? 15 : 0, 6);
-		TestTrue(TEXT("Every cell uses the pure material mask"), Masks == Expected);
+		TestEqual(TEXT("Uniform grid cell count"), Masks.Num(), 6);
+		for (int32 CellIndex = 0; CellIndex < Masks.Num(); ++CellIndex)
+		{
+			TestEqual(FString::Printf(TEXT("Uniform cell %d"), CellIndex), Masks[CellIndex], bMaterialB ? 15 : 0);
+		}
 	}
 
 	Corners = {
@@ -47,7 +49,13 @@ bool FPAWangGridTest::RunTest(const FString& Parameters)
 	};
 	TestTrue(TEXT("Mixed grid accepted"), UPAWangAutotileLibrary::BuildCellMasks(3, 2, Corners, Masks));
 	const TArray<int32> ExpectedMixed = {9, 2, 5, 7, 10, 4};
-	TestTrue(TEXT("Shared corners give the six row-major masks"), Masks == ExpectedMixed);
+	if (TestEqual(TEXT("Mixed grid cell count"), Masks.Num(), ExpectedMixed.Num()))
+	{
+		for (int32 CellIndex = 0; CellIndex < ExpectedMixed.Num(); ++CellIndex)
+		{
+			TestEqual(FString::Printf(TEXT("Mixed cell %d"), CellIndex), Masks[CellIndex], ExpectedMixed[CellIndex]);
+		}
+	}
 	return true;
 }
 

@@ -17,7 +17,8 @@ B01_PROPS = {
     for prop in B01["props"]
 }
 
-OUT_PCG_DIR = "Content/Maps/PCG"
+# Anchor to the repo (not the current directory) so running from elsewhere cannot create a stray Content/ tree.
+OUT_PCG_DIR = str(WANG_SPEC_PATH.parent)
 os.makedirs(OUT_PCG_DIR, exist_ok=True)
 
 # 1. Citadel Coordinates from zone-001 specification

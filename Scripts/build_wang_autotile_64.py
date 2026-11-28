@@ -38,6 +38,9 @@ def build_spec(meta):
             bits = "".join(map(str, tile["wang"]))
             if len(bits) != 4 or set(bits) - {"0", "1"}:
                 raise ValueError(f"{tile['name']}: invalid corner bits {bits}")
+            # The "M" + bits suffix of the name and file is the B01 convention; it must agree with "wang".
+            if not tile["name"].endswith("_M" + bits) or Path(tile["file"]).stem != tile["name"]:
+                raise ValueError(f"{tile['name']}: name/file suffix does not match wang bits {bits}")
             masks.append({
                 "mask_bits": bits,
                 "mask": int(bits, 2),

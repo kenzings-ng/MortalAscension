@@ -9,7 +9,9 @@
 
 ## 1. Tổng Quan Kiến Trúc PCG Cho Project Ascendant
 
-Hai đồ thị hiện là đặc tả JSON do `Scripts/build_pcg_biome_graphs.py` sinh ra. Plugin PCG chưa được bật trong `ProjectAscendant.uproject`, chưa có đồ thị PCG dạng `.uasset` và runtime chưa đọc các đặc tả này. Sơ đồ dưới đây mô tả thiết kế dự kiến.
+Dự án áp dụng khung **Procedural Content Generation Framework (PCG)** của Unreal Engine 5.8 để giải bài toán xây dựng thế giới mở quy mô lớn mà vẫn giữ được độ chính xác của góc nhìn Isometric $2.5\text{D}$.
+
+> **Trạng thái hiện tại (2026-11-29)**: hai đồ thị hiện là đặc tả JSON do `Scripts/build_pcg_biome_graphs.py` sinh ra. Plugin PCG chưa được bật trong `ProjectAscendant.uproject`, chưa có đồ thị PCG dạng `.uasset` và runtime chưa đọc các đặc tả này. Sơ đồ dưới đây mô tả thiết kế dự kiến.
 
 ```
                                   [ LANDSCAPE DATA ]
@@ -72,7 +74,7 @@ Hai đồ thị hiện là đặc tả JSON do `Scripts/build_pcg_biome_graphs.p
      - Vách đá dốc $> 45^\circ$: Loại trừ cây cối, chỉ cho phép rải rêu bám và đá tảng nhô ra.
      - Vùng đất trũng ven sông: Ưu tiên sậy, lau và rêu nước.
   4. **Biome Palette Partitioning (Bảng Phân Bổ Tài Nguyên)**:
-     - **Biome 1: Verdant Bastion** (Thung lũng trù phú): Cây sồi đại thụ, thông non, hoa dại vàng/trắng, tảng đá phủ rêu xanh.
+     - **Biome 1: Verdant Bastion** (Thung lũng trù phú): dùng props của lô Verdant Frontier B01 — sồi già, thông sẫm, liễu rủ; bụi tròn, bụi gai, dương xỉ, hoa dại, cỏ cao; tảng đá phủ rêu, đá nhỏ; xe kéo hỏng, củi.
      - **Biome 2: Ashen Keep** (Chiến trường hoang tàn): Cây gỗ khô cháy đen, gai nhọn, đá nham thạch nứt nẻ, gò tro tàn.
      - **Biome 3: Sanctum Fortress** (Thánh địa tuyết phủ): Thông tuyết, bạch dương trắng, cột đá hoa cương phong hóa.
 
@@ -80,9 +82,11 @@ Hai đồ thị hiện là đặc tả JSON do `Scripts/build_pcg_biome_graphs.p
 
 ### C. Autotile Wang corner 64×64 của Verdant Frontier B01
 
-Trường `terrain_autotile` trong `PCG_WorldBiomeGraph.json` trỏ tới tệp cùng thư mục `Content/Maps/PCG/Autotile_Terrain_64x64_Wang.json`. Chạy `python3 Scripts/build_wang_autotile_64.py` để sinh bảng từ `Content/Art/Environment/metadata/verdant_frontier_b01.json`, hoặc thêm `--check` để kiểm tra bảng và các PNG nguồn. Bảng ghi các biến thể tile nền và đường dẫn sprite của 16 mask cho mỗi cặp vật liệu. Bộ 32×32 và đặc tả bitmask cũ vẫn được giữ nguyên.
+Trường `terrain_autotile` trong `PCG_WorldBiomeGraph.json` trỏ tới tệp cùng thư mục `Content/Maps/PCG/Autotile_Terrain_64x64_Wang.json`. Chạy `python Scripts/build_wang_autotile_64.py` để sinh bảng từ `Content/Art/Environment/metadata/verdant_frontier_b01.json`, hoặc thêm `--check` để kiểm tra bảng và các PNG nguồn. Bảng ghi các biến thể tile nền và đường dẫn sprite của 16 mask cho mỗi cặp vật liệu. Bộ 32×32 và đặc tả bitmask cũ vẫn được giữ nguyên.
 
 Thứ tự góc là `[TL, TR, BL, BR]` (trên trái, trên phải, dưới trái, dưới phải). Mỗi góc bằng 0 cho `material_a` và 1 cho `material_b`. Chỉ số sprite là `mask = 8*TL + 4*TR + 2*BL + BR`. Trong C++, `UPAWangAutotileLibrary` tính mask cho từng ô từ lưới góc theo hàng, từ trái sang phải và từ trên xuống dưới. `UPAWangTilesetDataAsset` lưu tham chiếu mềm tới sprite theo mask và các biến thể nền của một cặp vật liệu.
+
+---
 
 ## 3. Quy Trình Dự Kiến Sau Khi Tích Hợp PCG Cho Level Designer
 
