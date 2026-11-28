@@ -1385,4 +1385,26 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 - **Kết luận reviewer**:
   - Vòng 2 (tại `db20ac07`): **ĐỒNG Ý**. Mọi điểm vòng 1 đã sửa; `DECISIONS.md:245` lại trỏ đúng khung độ hiếm `art-bible.md:127-128`; anchor §0.1 khớp cách GitHub tạo anchor; không đổi kiểu xuống dòng trong repo (blob vẫn LF). Điều kiện: ghi hash, xác nhận push, trích lời chủ dự án khi cho merge (vì merge là lúc chủ dự án xác nhận mục 2 và 3 ở trên).
   - Vòng 1 (tại `e9531598`): CHƯA. 1 lỗi chặn: tách dòng ở `art-bible.md` §6 làm lệch tham chiếu `art-bible.md:127-128` ở `DECISIONS.md:245` (đã gộp lại một dòng). Không chặn: ghi chú mới ở `DECISIONS.md:227` lẫn vào ghi chú của PR #79 (đã tách, dẫn PR #46); lý do bỏ 128×64 ghi sai nguồn (đã sửa); ghi rõ câu hỏi 2 được đóng; "dòng 3" là tham chiếu số dòng (đã đổi); "Blob/Wang"; thiếu anchor; ghi chú ở `THIRD_PARTY_ASSETS.md:176`; `ROADMAP.md:9` (đưa vào câu hỏi cho chủ dự án).
-- **Trạng thái**: push nhánh `docs/markdown-cleanup-2026-11-29` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/markdown-cleanup-2026-11-29` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #80; nhánh push tại `ec40ef65` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (42s) trên `ec40ef65`. Chủ dự án cho merge ("Merge PR #80"), qua đó xác nhận mục 2 (`ROADMAP.md:10`, đóng câu hỏi 2 của mục 30) và mục 3 (`art-bible.md:114`, bỏ "Isometric Diamond 128×64"); squash-merge thành `7c6c4c0e` trên `main`; `git ls-remote origin refs/heads/main` trả `7c6c4c0e2bb59cb846f4da08e2dbde54173808b2`; cây của `7c6c4c0e` trùng cây của `ec40ef65`.
+
+---
+
+## 35. Nhật Ký Đầu Việc: Nhánh `feat/pcg-wang-autotile-64` (Giai Đoạn 5 — autotile Wang corner 64×64 của Verdant Frontier B01)
+
+- **Ngày**: 2026-11-29.
+- **Mục ROADMAP**: Giai đoạn 5, "Chuyển `PCG_WorldBiomeGraph` / autotile sang bộ tile 64×64 Wang corner của Verdant Frontier B01."
+- **Phát hiện trước khi làm**: "PCG" hiện chỉ là đặc tả JSON do `Scripts/build_pcg_biome_graphs.py` sinh ra; plugin PCG chưa bật trong `ProjectAscendant.uproject`, không có đồ thị PCG `.uasset`, không code nào đọc các JSON này. Vì vậy hai mục Giai đoạn 5 đang `[x]` ("Nạp asset môi trường M6 vào `PCG_WorldBiomeGraph`", "Đường và thành bằng `PCG_CitadelRoadSplineGraph`") mới có bằng chứng ở mức JSON; agent không sửa ROADMAP, nêu để chủ dự án quyết.
+- **Phạm vi do chủ dự án chọn** (hộp chọn trong phiên Claude Code, 2026-11-29): "Dữ liệu + C++ autotile" — chưa dựng đồ thị PCG thật.
+- **Phân công**: theo chỉ đạo của chủ dự án (2026-11-29: Claude lo review/rà soát, Codex và Antigravity làm task GDD/ROADMAP), phần thực hiện giao cho Codex CLI 0.172 (`codex exec --sandbox workspace-write`) trong worktree `MA-pcg64`; Claude đọc lại toàn bộ thay đổi, build, chạy test, chạy cổng và gọi reviewer độc lập.
+- **Nội dung thực hiện**:
+  1. `Scripts/build_wang_autotile_64.py` (mới, chỉ dùng thư viện chuẩn): đọc `Content/Art/Environment/metadata/verdant_frontier_b01.json`, sinh `Content/Maps/PCG/Autotile_Terrain_64x64_Wang.json` (tile 64, PPU, quy ước `[TL, TR, BL, BR]`, `mask = 8*TL + 4*TR + 2*BL + BR`, biến thể tile nền theo vật liệu, 4 bộ chuyển tiếp × 16 mask → đường dẫn sprite `SP_*`); `--check` sinh lại trong bộ nhớ, so với file, kiểm 16 mask khác nhau mỗi bộ và PNG nguồn tồn tại.
+  2. `Scripts/build_pcg_biome_graphs.py` và hai JSON đồ thị: đường lát đá dùng 3 biến thể tile đá của B01; cột mốc ven đường dùng `PROP_VF_Signpost`, `PROP_VF_Milestone`, `PROP_VF_IronLantern`; palette `VerdantBastion` dùng props rừng và ven đường của B01; thêm trường `terrain_autotile` trỏ tới bảng 64×64. Hai biome còn lại, `Autotile_Terrain_32x32_Bitmask.json` và `Citadel_SafeZone_Exclusion_Volumes.json` giữ nguyên (bộ 32×32 giữ theo DECISIONS §13).
+  3. C++ (`Source/ProjectAscendant/{Public,Private}/World/`): `UPAWangAutotileLibrary` (`ComputeCornerMask`, `BuildCellMasks` từ lưới góc (W+1)×(H+1) theo hàng; kích thước sai → trả false và xóa kết quả) và `UPAWangTilesetDataAsset` (vật liệu A/B, biến thể nền, 16 `TSoftObjectPtr<UPaperSprite>` theo mask, `GetSpriteForMask` có kiểm biên). Chưa có actor đặt tile vào world (ngoài phạm vi).
+  4. Test `ProjectAscendant.World.WangAutotile.{CornerBits, CellMasks, InvalidGrid, SpriteLookup}`.
+  5. `docs/architecture/pcg-environment-architecture.md`: ghi rõ đồ thị hiện là đặc tả JSON; thêm mục C về autotile 64×64.
+- **Log cổng tự động** (Windows, UE 5.8.4; định danh máy trong log đã che):
+  - Build `ProjectAscendantEditor` Win64 Development trong worktree: `Result: Succeeded` (648 s), 3 file mới biên dịch không cảnh báo (`Tests/evidence/pcg64-build.log`).
+  - Automation `ProjectAscendant.`: 93 test, 93 Success, 0 Fail, `TEST COMPLETE. EXIT CODE: 0` (89 test cũ + 4 test mới; `Tests/evidence/pcg64-ue-automation.log`).
+  - `python Scripts/build_wang_autotile_64.py --check`: "Verified Autotile_Terrain_64x64_Wang.json (4 sets x 16 masks)", exit 0; chạy lại `build_pcg_biome_graphs.py` không làm đổi file nào.
+  - `python Tools/QA/validate_gdd_consistency.py`: 114 file, 0 lỗi, PASSED, exit 0.

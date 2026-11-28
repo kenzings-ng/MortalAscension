@@ -9,7 +9,7 @@
 
 ## 1. Tổng Quan Kiến Trúc PCG Cho Project Ascendant
 
-Dự án áp dụng khung **Procedural Content Generation Framework (PCG)** của Unreal Engine 5.8 để giải bài toán xây dựng thế giới mở quy mô lớn mà vẫn giữ được độ chính xác của góc nhìn Isometric $2.5\text{D}$:
+Hai đồ thị hiện là đặc tả JSON do `Scripts/build_pcg_biome_graphs.py` sinh ra. Plugin PCG chưa được bật trong `ProjectAscendant.uproject`, chưa có đồ thị PCG dạng `.uasset` và runtime chưa đọc các đặc tả này. Sơ đồ dưới đây mô tả thiết kế dự kiến.
 
 ```
                                   [ LANDSCAPE DATA ]
@@ -37,7 +37,7 @@ Dự án áp dụng khung **Procedural Content Generation Framework (PCG)** củ
 ## 2. Đặc Tả Chi Tiết 2 Đồ Thị PCG Cốt Lõi
 
 ### A. Đồ Thị 1: `PCG_CitadelRoadSplineGraph` (Đường Mòn Nối 3 Tòa Thành)
-- **Vị trí tài nguyên**: `Content/Maps/PCG/PCG_CitadelRoadSplineGraph.uasset`
+- **Tệp đặc tả**: `Content/Maps/PCG/PCG_CitadelRoadSplineGraph.json`
 - **Mục tiêu**: Nối liền 3 Citadel Safe Zones (*Verdant Bastion* $\leftrightarrow$ *Ashen Keep* $\leftrightarrow$ *Sanctum Fortress*) bằng các tuyến đường mòn tự nhiên uốn lượn theo địa hình.
 - **Chuỗi Node Kỹ Thuật (Node Pipeline)**:
   1. **Get Spline Data**: Đọc dữ liệu từ `USplineComponent` kéo dài giữa các cổng thành.
@@ -58,7 +58,7 @@ Dự án áp dụng khung **Procedural Content Generation Framework (PCG)** củ
 ---
 
 ### B. Đồ Thị 2: `PCG_WorldBiomeGraph` (Thảm Thực Vật & Đá Tảng Theo Phân Vùng)
-- **Vị trí tài nguyên**: `Content/Maps/PCG/PCG_WorldBiomeGraph.uasset`
+- **Tệp đặc tả**: `Content/Maps/PCG/PCG_WorldBiomeGraph.json`
 - **Mục tiêu**: Phủ xanh và trang trí cảnh quan dã ngoại cho 3 Biome riêng biệt, tự động chừa trống các khu vực cấm và đấu trường Boss.
 - **Chuỗi Node Kỹ Thuật (Node Pipeline)**:
   1. **Surface Sampler (Landscape Data)**:
@@ -78,7 +78,13 @@ Dự án áp dụng khung **Procedural Content Generation Framework (PCG)** củ
 
 ---
 
-## 3. Quy Trình Vận Hành & Tích Hợp Cho Level Designer
+### C. Autotile Wang corner 64×64 của Verdant Frontier B01
+
+Trường `terrain_autotile` trong `PCG_WorldBiomeGraph.json` trỏ tới tệp cùng thư mục `Content/Maps/PCG/Autotile_Terrain_64x64_Wang.json`. Chạy `python3 Scripts/build_wang_autotile_64.py` để sinh bảng từ `Content/Art/Environment/metadata/verdant_frontier_b01.json`, hoặc thêm `--check` để kiểm tra bảng và các PNG nguồn. Bảng ghi các biến thể tile nền và đường dẫn sprite của 16 mask cho mỗi cặp vật liệu. Bộ 32×32 và đặc tả bitmask cũ vẫn được giữ nguyên.
+
+Thứ tự góc là `[TL, TR, BL, BR]` (trên trái, trên phải, dưới trái, dưới phải). Mỗi góc bằng 0 cho `material_a` và 1 cho `material_b`. Chỉ số sprite là `mask = 8*TL + 4*TR + 2*BL + BR`. Trong C++, `UPAWangAutotileLibrary` tính mask cho từng ô từ lưới góc theo hàng, từ trái sang phải và từ trên xuống dưới. `UPAWangTilesetDataAsset` lưu tham chiếu mềm tới sprite theo mask và các biến thể nền của một cặp vật liệu.
+
+## 3. Quy Trình Dự Kiến Sau Khi Tích Hợp PCG Cho Level Designer
 
 1. Mở màn chơi thế giới mở (World Partition Level: `L_World_Master`).
 2. Kéo thả Blueprint `BP_CitadelRoadManager` vào level, nối các điểm Spline giữa 3 cổng thành.

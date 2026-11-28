@@ -1,0 +1,412 @@
+{
+  "base_tiles": {
+    "cobble": [
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_01.SP_TILE_VF_Cobble_01",
+        "variant": 1
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_02.SP_TILE_VF_Cobble_02",
+        "variant": 2
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_03.SP_TILE_VF_Cobble_03",
+        "variant": 3
+      }
+    ],
+    "dirt": [
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Dirt_01.SP_TILE_VF_Dirt_01",
+        "variant": 1
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Dirt_02.SP_TILE_VF_Dirt_02",
+        "variant": 2
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Dirt_03.SP_TILE_VF_Dirt_03",
+        "variant": 3
+      }
+    ],
+    "grass": [
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Grass_01.SP_TILE_VF_Grass_01",
+        "variant": 1
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Grass_02.SP_TILE_VF_Grass_02",
+        "variant": 2
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Grass_03.SP_TILE_VF_Grass_03",
+        "variant": 3
+      }
+    ],
+    "water": [
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Water_01.SP_TILE_VF_Water_01",
+        "variant": 1
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Water_02.SP_TILE_VF_Water_02",
+        "variant": 2
+      },
+      {
+        "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Water_03.SP_TILE_VF_Water_03",
+        "variant": 3
+      }
+    ]
+  },
+  "mask_formula": "mask = 8*TL + 4*TR + 2*BL + BR",
+  "pixels_per_unit": 1.0,
+  "tile_size": 64,
+  "tileset_name": "verdant_frontier_env_b01",
+  "transition_sets": {
+    "CobbleDirt": {
+      "masks": [
+        {
+          "mask": 0,
+          "mask_bits": "0000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0000.SP_TILE_VF_CobbleDirt_M0000"
+        },
+        {
+          "mask": 1,
+          "mask_bits": "0001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0001.SP_TILE_VF_CobbleDirt_M0001"
+        },
+        {
+          "mask": 2,
+          "mask_bits": "0010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0010.SP_TILE_VF_CobbleDirt_M0010"
+        },
+        {
+          "mask": 3,
+          "mask_bits": "0011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0011.SP_TILE_VF_CobbleDirt_M0011"
+        },
+        {
+          "mask": 4,
+          "mask_bits": "0100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0100.SP_TILE_VF_CobbleDirt_M0100"
+        },
+        {
+          "mask": 5,
+          "mask_bits": "0101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0101.SP_TILE_VF_CobbleDirt_M0101"
+        },
+        {
+          "mask": 6,
+          "mask_bits": "0110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0110.SP_TILE_VF_CobbleDirt_M0110"
+        },
+        {
+          "mask": 7,
+          "mask_bits": "0111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M0111.SP_TILE_VF_CobbleDirt_M0111"
+        },
+        {
+          "mask": 8,
+          "mask_bits": "1000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1000.SP_TILE_VF_CobbleDirt_M1000"
+        },
+        {
+          "mask": 9,
+          "mask_bits": "1001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1001.SP_TILE_VF_CobbleDirt_M1001"
+        },
+        {
+          "mask": 10,
+          "mask_bits": "1010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1010.SP_TILE_VF_CobbleDirt_M1010"
+        },
+        {
+          "mask": 11,
+          "mask_bits": "1011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1011.SP_TILE_VF_CobbleDirt_M1011"
+        },
+        {
+          "mask": 12,
+          "mask_bits": "1100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1100.SP_TILE_VF_CobbleDirt_M1100"
+        },
+        {
+          "mask": 13,
+          "mask_bits": "1101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1101.SP_TILE_VF_CobbleDirt_M1101"
+        },
+        {
+          "mask": 14,
+          "mask_bits": "1110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1110.SP_TILE_VF_CobbleDirt_M1110"
+        },
+        {
+          "mask": 15,
+          "mask_bits": "1111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleDirt/SP_TILE_VF_CobbleDirt_M1111.SP_TILE_VF_CobbleDirt_M1111"
+        }
+      ],
+      "material_a": "cobble",
+      "material_b": "dirt"
+    },
+    "CobbleGrass": {
+      "masks": [
+        {
+          "mask": 0,
+          "mask_bits": "0000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0000.SP_TILE_VF_CobbleGrass_M0000"
+        },
+        {
+          "mask": 1,
+          "mask_bits": "0001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0001.SP_TILE_VF_CobbleGrass_M0001"
+        },
+        {
+          "mask": 2,
+          "mask_bits": "0010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0010.SP_TILE_VF_CobbleGrass_M0010"
+        },
+        {
+          "mask": 3,
+          "mask_bits": "0011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0011.SP_TILE_VF_CobbleGrass_M0011"
+        },
+        {
+          "mask": 4,
+          "mask_bits": "0100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0100.SP_TILE_VF_CobbleGrass_M0100"
+        },
+        {
+          "mask": 5,
+          "mask_bits": "0101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0101.SP_TILE_VF_CobbleGrass_M0101"
+        },
+        {
+          "mask": 6,
+          "mask_bits": "0110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0110.SP_TILE_VF_CobbleGrass_M0110"
+        },
+        {
+          "mask": 7,
+          "mask_bits": "0111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M0111.SP_TILE_VF_CobbleGrass_M0111"
+        },
+        {
+          "mask": 8,
+          "mask_bits": "1000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1000.SP_TILE_VF_CobbleGrass_M1000"
+        },
+        {
+          "mask": 9,
+          "mask_bits": "1001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1001.SP_TILE_VF_CobbleGrass_M1001"
+        },
+        {
+          "mask": 10,
+          "mask_bits": "1010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1010.SP_TILE_VF_CobbleGrass_M1010"
+        },
+        {
+          "mask": 11,
+          "mask_bits": "1011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1011.SP_TILE_VF_CobbleGrass_M1011"
+        },
+        {
+          "mask": 12,
+          "mask_bits": "1100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1100.SP_TILE_VF_CobbleGrass_M1100"
+        },
+        {
+          "mask": 13,
+          "mask_bits": "1101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1101.SP_TILE_VF_CobbleGrass_M1101"
+        },
+        {
+          "mask": 14,
+          "mask_bits": "1110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1110.SP_TILE_VF_CobbleGrass_M1110"
+        },
+        {
+          "mask": 15,
+          "mask_bits": "1111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/CobbleGrass/SP_TILE_VF_CobbleGrass_M1111.SP_TILE_VF_CobbleGrass_M1111"
+        }
+      ],
+      "material_a": "cobble",
+      "material_b": "grass"
+    },
+    "GrassDirt": {
+      "masks": [
+        {
+          "mask": 0,
+          "mask_bits": "0000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0000.SP_TILE_VF_GrassDirt_M0000"
+        },
+        {
+          "mask": 1,
+          "mask_bits": "0001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0001.SP_TILE_VF_GrassDirt_M0001"
+        },
+        {
+          "mask": 2,
+          "mask_bits": "0010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0010.SP_TILE_VF_GrassDirt_M0010"
+        },
+        {
+          "mask": 3,
+          "mask_bits": "0011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0011.SP_TILE_VF_GrassDirt_M0011"
+        },
+        {
+          "mask": 4,
+          "mask_bits": "0100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0100.SP_TILE_VF_GrassDirt_M0100"
+        },
+        {
+          "mask": 5,
+          "mask_bits": "0101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0101.SP_TILE_VF_GrassDirt_M0101"
+        },
+        {
+          "mask": 6,
+          "mask_bits": "0110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0110.SP_TILE_VF_GrassDirt_M0110"
+        },
+        {
+          "mask": 7,
+          "mask_bits": "0111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M0111.SP_TILE_VF_GrassDirt_M0111"
+        },
+        {
+          "mask": 8,
+          "mask_bits": "1000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1000.SP_TILE_VF_GrassDirt_M1000"
+        },
+        {
+          "mask": 9,
+          "mask_bits": "1001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1001.SP_TILE_VF_GrassDirt_M1001"
+        },
+        {
+          "mask": 10,
+          "mask_bits": "1010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1010.SP_TILE_VF_GrassDirt_M1010"
+        },
+        {
+          "mask": 11,
+          "mask_bits": "1011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1011.SP_TILE_VF_GrassDirt_M1011"
+        },
+        {
+          "mask": 12,
+          "mask_bits": "1100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1100.SP_TILE_VF_GrassDirt_M1100"
+        },
+        {
+          "mask": 13,
+          "mask_bits": "1101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1101.SP_TILE_VF_GrassDirt_M1101"
+        },
+        {
+          "mask": 14,
+          "mask_bits": "1110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1110.SP_TILE_VF_GrassDirt_M1110"
+        },
+        {
+          "mask": 15,
+          "mask_bits": "1111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassDirt/SP_TILE_VF_GrassDirt_M1111.SP_TILE_VF_GrassDirt_M1111"
+        }
+      ],
+      "material_a": "grass",
+      "material_b": "dirt"
+    },
+    "GrassWater": {
+      "masks": [
+        {
+          "mask": 0,
+          "mask_bits": "0000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0000.SP_TILE_VF_GrassWater_M0000"
+        },
+        {
+          "mask": 1,
+          "mask_bits": "0001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0001.SP_TILE_VF_GrassWater_M0001"
+        },
+        {
+          "mask": 2,
+          "mask_bits": "0010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0010.SP_TILE_VF_GrassWater_M0010"
+        },
+        {
+          "mask": 3,
+          "mask_bits": "0011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0011.SP_TILE_VF_GrassWater_M0011"
+        },
+        {
+          "mask": 4,
+          "mask_bits": "0100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0100.SP_TILE_VF_GrassWater_M0100"
+        },
+        {
+          "mask": 5,
+          "mask_bits": "0101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0101.SP_TILE_VF_GrassWater_M0101"
+        },
+        {
+          "mask": 6,
+          "mask_bits": "0110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0110.SP_TILE_VF_GrassWater_M0110"
+        },
+        {
+          "mask": 7,
+          "mask_bits": "0111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M0111.SP_TILE_VF_GrassWater_M0111"
+        },
+        {
+          "mask": 8,
+          "mask_bits": "1000",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1000.SP_TILE_VF_GrassWater_M1000"
+        },
+        {
+          "mask": 9,
+          "mask_bits": "1001",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1001.SP_TILE_VF_GrassWater_M1001"
+        },
+        {
+          "mask": 10,
+          "mask_bits": "1010",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1010.SP_TILE_VF_GrassWater_M1010"
+        },
+        {
+          "mask": 11,
+          "mask_bits": "1011",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1011.SP_TILE_VF_GrassWater_M1011"
+        },
+        {
+          "mask": 12,
+          "mask_bits": "1100",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1100.SP_TILE_VF_GrassWater_M1100"
+        },
+        {
+          "mask": 13,
+          "mask_bits": "1101",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1101.SP_TILE_VF_GrassWater_M1101"
+        },
+        {
+          "mask": 14,
+          "mask_bits": "1110",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1110.SP_TILE_VF_GrassWater_M1110"
+        },
+        {
+          "mask": 15,
+          "mask_bits": "1111",
+          "sprite_path": "/Game/Art/Environment/VerdantFrontier/Tiles/Transitions/GrassWater/SP_TILE_VF_GrassWater_M1111.SP_TILE_VF_GrassWater_M1111"
+        }
+      ],
+      "material_a": "grass",
+      "material_b": "water"
+    }
+  },
+  "ue_root": "/Game/Art/Environment/VerdantFrontier",
+  "wang_convention": "wang = [TL, TR, BL, BR]; 0 = material_a, 1 = material_b; file suffix is 'M' + the 4 bits in that order (the 'M' keeps names out of Unreal's UDIM pattern _1001.._1999)"
+}

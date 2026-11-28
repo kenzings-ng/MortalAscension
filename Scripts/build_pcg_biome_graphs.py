@@ -7,6 +7,15 @@
 
 import os
 import json
+from pathlib import Path, PurePosixPath
+
+from build_wang_autotile_64 import METADATA, OUTPUT as WANG_SPEC_PATH, sprite_path
+
+B01 = json.loads(METADATA.read_text(encoding="utf-8"))
+B01_PROPS = {
+    prop["name"]: sprite_path(B01["ue_root"], PurePosixPath(prop["file"]).parent, prop)
+    for prop in B01["props"]
+}
 
 OUT_PCG_DIR = "Content/Maps/PCG"
 os.makedirs(OUT_PCG_DIR, exist_ok=True)
@@ -64,7 +73,8 @@ ROAD_SPLINE_GRAPH = {
             "type": "PCGPaper2DSpriteSpawner",
             "properties": {
                 "sprite_paths": [
-                    "/Game/Art/Environment/Sprites/Tiles/TILE_Stone_Cobble_Path"
+                    sprite_path(B01["ue_root"], "Tiles/Base", tile)
+                    for tile in B01["tiles"]["base"] if tile["material"] == "cobble"
                 ],
                 "hism_enabled": True
             }
@@ -75,8 +85,9 @@ ROAD_SPLINE_GRAPH = {
             "properties": {
                 "interval_cm": 1500.0,
                 "sprite_palette": [
-                    "/Game/Art/Environment/Sprites/Props/PROP_Signpost_Waymarker_03",
-                    "/Game/Art/Environment/Sprites/Props/PROP_Brazier_Torch_04_sheet"
+                    B01_PROPS["PROP_VF_Signpost"],
+                    B01_PROPS["PROP_VF_Milestone"],
+                    B01_PROPS["PROP_VF_IronLantern"]
                 ]
             }
         }
@@ -95,6 +106,7 @@ WORLD_BIOME_GRAPH = {
     "graph_name": "PCG_WorldBiomeGraph",
     "version": "1.1",
     "engine_target": "UE_5.8",
+    "terrain_autotile": WANG_SPEC_PATH.name,
     "exclusion_zones": CITADEL_LOCATIONS,
     "nodes": [
         {
@@ -133,26 +145,24 @@ WORLD_BIOME_GRAPH = {
                         "foliage_density": 0.8,
                         "rock_density": 0.3,
                         "tree_palette": [
-                            "/Game/Art/Environment/Sprites/Trees/TREE_Oak_Canopy_02",
-                            "/Game/Art/Environment/Sprites/Trees/TREE_Sapling_01",
-                            "/Game/Art/Environment/Sprites/Trees/TREE_Pine_Evergreen_03"
+                            B01_PROPS["PROP_VF_OldOak"],
+                            B01_PROPS["PROP_VF_DarkPine"],
+                            B01_PROPS["PROP_VF_WeepingWillow"]
                         ],
                         "foliage_palette": [
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Bush_Medium_02",
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Bush_Small_01",
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Flower_Poppies_01",
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Flower_Bellflowers_02",
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Flower_Daisies_03",
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Grass_Patch_02",
-                            "/Game/Art/Environment/Sprites/Foliage/FOL_Grass_Tuft_01"
+                            B01_PROPS["PROP_VF_RoundBush"],
+                            B01_PROPS["PROP_VF_ThornBush"],
+                            B01_PROPS["PROP_VF_Fern"],
+                            B01_PROPS["PROP_VF_Wildflowers"],
+                            B01_PROPS["PROP_VF_TallGrass"]
                         ],
                         "rock_palette": [
-                            "/Game/Art/Environment/Sprites/Props/ROCK_Boulder_Mossy_02",
-                            "/Game/Art/Environment/Sprites/Props/ROCK_Pebbles_01"
+                            B01_PROPS["PROP_VF_MossyBoulder"],
+                            B01_PROPS["PROP_VF_SmallStones"]
                         ],
                         "props_palette": [
-                            "/Game/Art/Environment/Sprites/Props/PROP_Crate_Oak_01",
-                            "/Game/Art/Environment/Sprites/Props/PROP_Barrel_Keg_02"
+                            B01_PROPS["PROP_VF_BrokenCart"],
+                            B01_PROPS["PROP_VF_Firewood"]
                         ]
                     },
                     "AshenKeep": {
@@ -232,25 +242,28 @@ AUTOTILE_BITMASK_32X32 = {
 }
 
 
+def write_spec(path, spec):
+    path = Path(path)
+    content = json.dumps(spec, indent=2)
+    if not path.exists() or path.read_text(encoding="utf-8") != content:
+        path.write_text(content, encoding="utf-8")
+
+
 def build_pcg_assets():
     road_path = os.path.join(OUT_PCG_DIR, "PCG_CitadelRoadSplineGraph.json")
-    with open(road_path, "w") as f:
-        json.dump(ROAD_SPLINE_GRAPH, f, indent=2)
+    write_spec(road_path, ROAD_SPLINE_GRAPH)
     print(f"✅ Generated PCG Road Spline Graph: {road_path}")
 
     biome_path = os.path.join(OUT_PCG_DIR, "PCG_WorldBiomeGraph.json")
-    with open(biome_path, "w") as f:
-        json.dump(WORLD_BIOME_GRAPH, f, indent=2)
+    write_spec(biome_path, WORLD_BIOME_GRAPH)
     print(f"✅ Generated PCG World Biome Graph:  {biome_path}")
 
     exclusion_path = os.path.join(OUT_PCG_DIR, "Citadel_SafeZone_Exclusion_Volumes.json")
-    with open(exclusion_path, "w") as f:
-        json.dump(CITADEL_LOCATIONS, f, indent=2)
+    write_spec(exclusion_path, CITADEL_LOCATIONS)
     print(f"✅ Generated Exclusion Volumes:      {exclusion_path}")
 
     autotile_path = os.path.join(OUT_PCG_DIR, "Autotile_Terrain_32x32_Bitmask.json")
-    with open(autotile_path, "w") as f:
-        json.dump(AUTOTILE_BITMASK_32X32, f, indent=2)
+    write_spec(autotile_path, AUTOTILE_BITMASK_32X32)
     print(f"✅ Generated Autotile Bitmask:       {autotile_path}")
 
 
