@@ -1332,7 +1332,11 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 
 - **Ngày**: 2026-11-29.
 - **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code, 2026-11-29): "Sửa DECISIONS:241 thành ROADMAP:61".
-- **Nội dung thực hiện**: `DECISIONS.md:241` (§13 "Thứ tự ưu tiên") đổi tham chiếu điểm dừng test replication từ `ROADMAP.md:57` (nay là dòng trống, ngay dưới tiêu đề Giai đoạn 1.5) sang `ROADMAP.md:61` ("🛑 Chủ dự án tự chơi thử: 2 cửa sổ PIE…"), kèm ghi chú ngày sửa; cập nhật dòng Last Updated. Không đổi nội dung quyết định. Không sửa tham chiếu `ROADMAP.md:29` và `:33` ở `DECISIONS.md:227` (ghi lại việc đã làm ngày 2026-10-10, ngoài phạm vi được duyệt).
+- **Nội dung thực hiện**: `DECISIONS.md:241` (§13 "Thứ tự ưu tiên") đổi tham chiếu điểm dừng test replication từ `ROADMAP.md:57` (nay là dòng trống, ngay dưới tiêu đề Giai đoạn 1.5) sang `ROADMAP.md:61` ("🛑 Chủ dự án tự chơi thử: 2 cửa sổ PIE…"), kèm ghi chú ngày sửa; cập nhật dòng Last Updated. Không đổi nội dung quyết định. Không sửa tham chiếu `ROADMAP.md:29` và `:33` ở `DECISIONS.md:227` (ghi lại việc đã làm ngày 2026-10-10, ngoài phạm vi được duyệt). Commit `e4c1c5a8` và commit ghi kết luận reviewer.
 - **Log cổng tự động**: chỉ sửa tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 114 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, `[RESULT] Consistency Check PASSED`, exit 0.
-- **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`).
+- **Kết luận reviewer**:
+  - Vòng 1 (tại `e4c1c5a8`): **ĐỒNG Ý**, không lỗi chặn. `ROADMAP.md:61` đúng là điểm dừng §13 nói tới; tham chiếu `:57` được thêm ở PR #30 (`10332ac6`) khi dòng 57 còn là mục này, sau đó lệch vì ROADMAP thêm dòng. Chỉ đổi dòng 5 và 241, nội dung quyết định giữ nguyên; dữ kiện PR #77 đúng. Điều kiện: thêm commit, kết luận reviewer, xác nhận push vào mục này (đã làm).
+- **Câu hỏi còn chờ chủ dự án**:
+  - Câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`).
+  - Reviewer tìm thêm các tham chiếu số dòng ROADMAP đã lệch, chưa sửa: `production/PLAYTEST_CHECKLIST.md:19` (`ROADMAP.md:58` → nay `:61`), `design/art/vanguard-mood-board.md:8` (`:66` → nay `:69`), `THIRD_PARTY_ASSETS.md:182` (`:100` → nay `:103`), `DECISIONS.md:227` (`:29`, `:33` → nay `:32`, `:36`). Tham chiếu chỉ bằng số dòng sẽ lệch tiếp mỗi khi ROADMAP thêm dòng; có thể ghi kèm tên mục.
 - **Trạng thái**: push nhánh `docs/decisions-roadmap-line-ref` lên `origin` và mở PR; chưa merge.
