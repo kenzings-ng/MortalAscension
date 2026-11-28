@@ -1339,4 +1339,22 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 - **Câu hỏi còn chờ chủ dự án**:
   - Câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`).
   - Reviewer tìm thêm các tham chiếu số dòng ROADMAP đã lệch, chưa sửa: `production/PLAYTEST_CHECKLIST.md:19` (`ROADMAP.md:58` → nay `:61`), `design/art/vanguard-mood-board.md:8` (`:66` → nay `:69`), `THIRD_PARTY_ASSETS.md:182` (`:100` → nay `:103`), `DECISIONS.md:227` (`:29`, `:33` → nay `:32`, `:36`). Tham chiếu chỉ bằng số dòng sẽ lệch tiếp mỗi khi ROADMAP thêm dòng; có thể ghi kèm tên mục.
-- **Trạng thái**: push nhánh `docs/decisions-roadmap-line-ref` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/decisions-roadmap-line-ref` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #78; nhánh push tại `fdca5e92` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (33s) trên `fdca5e92`. Chủ dự án cho merge; squash-merge thành `069f861b` trên `main`; `git ls-remote origin refs/heads/main` trả `069f861b59dacc2a86f867f63582ae7ff3edd621`; cây của `069f861b` trùng cây của `fdca5e92`. Chủ dự án yêu cầu sửa 4 tham chiếu lệch ở trên, xem mục 33.
+
+---
+
+## 33. Nhật Ký Đầu Việc: Nhánh `docs/fix-stale-roadmap-line-refs` (sửa 4 tham chiếu số dòng ROADMAP đã lệch)
+
+- **Ngày**: 2026-11-29.
+- **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code, 2026-11-29): "Sửa 4 tham chiếu số dòng ROADMAP đã lệch" (danh sách do reviewer mục 32 tìm ra).
+- **Nội dung thực hiện** (đối chiếu với `ROADMAP.md` trên `main` `069f861b`):
+  - `production/PLAYTEST_CHECKLIST.md:19`: `ROADMAP.md:58` → `:61` (mục 🛑 chơi thử 2 cửa sổ PIE với `Net PktLag=150`, `Net PktLoss=2`; dòng 58 nay là mục PIE 2 client + Iris).
+  - `design/art/vanguard-mood-board.md:8`: `ROADMAP.md:66` → `:69` (mục Mood board; dòng 66 nay trống).
+  - `THIRD_PARTY_ASSETS.md:182`: `ROADMAP.md:100` → `:103` (mục ghi nguồn gốc asset; dòng 100 nay là mục Art Gate).
+  - `production/DECISIONS.md:227`: `ROADMAP.md:29` và `:33` → `:32` và `:36` (lúc viết ở PR #30 `10332ac6`, dòng 29 và 33 là mục "Cổng tự động" và "Job `ue-tests`"; nay ở dòng 32 và 36), kèm ghi chú ngày sửa; cập nhật dòng Last Updated.
+  - Chỉ đổi số dòng, không đổi nội dung nào khác.
+- **Tìm thêm, chưa sửa** (ngoài 4 tham chiếu được duyệt; là comment trong code nên sửa sẽ cần build lại): `Scripts/generate_phase3_vertical_slice_art.py:5` (`ROADMAP.md:90-102`, Giai đoạn 3 nay ở 93–104) và comment trong `Source/ProjectAscendant/**/Progression/` (`PAClassProgressionComponent.h/.cpp`, `PAClassProgressionTests.cpp`, `ClassPromotionScrollDefinition.h`) trỏ `ROADMAP.md:75-87`, `:80`–`:86` (Giai đoạn 2B nay ở 78–89).
+- **Log cổng tự động**: chỉ sửa tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 114 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, `[RESULT] Consistency Check PASSED`, exit 0.
+- **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`); có sửa các comment code ở trên không.
+- **Trạng thái**: push nhánh `docs/fix-stale-roadmap-line-refs` lên `origin` và mở PR; chưa merge.
