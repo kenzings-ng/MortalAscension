@@ -1308,4 +1308,19 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   1. Quy tắc mới cho agent đổi cả mục 🛑 từ `[ ]` → `[x]` (8 mục: `ROADMAP.md:61, 104, 123, 136, 152, 173, 174, 175`); bằng chứng yêu cầu chưa gồm xác nhận của chủ dự án, chỉ dòng 12 ("🛑 … bắt buộc dừng và hỏi") bảo vệ gián tiếp. Có thêm "mục 🛑 cần thêm xác nhận của chủ dự án" không?
   2. `ROADMAP.md:10` vẫn lỏng hơn dòng 3 (không cần reviewer, cho hạ `[~]` → `[ ]`); câu hỏi đã nêu ở dòng 528 từ 2026-10-10, chưa có trả lời.
   3. Các dòng `[x]` (N1–N3, B01) có thêm ghi chú bằng chứng "_(Xong …)_"; quy tắc chỉ cho đổi ô đánh dấu. Ghi chú bằng chứng trên dòng `[x]` có được phép không?
-- **Trạng thái**: push nhánh `docs/decisions-roadmap-checkbox-rule` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/decisions-roadmap-checkbox-rule` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #76; nhánh push tại `dfb69be2` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (32s) trên `dfb69be2`. Chủ dự án cho merge; squash-merge thành `57f1f3e5` trên `main`; `git ls-remote origin refs/heads/main` trả `57f1f3e520beada2a759c93e6f557626b8ea0c23`; cây của `57f1f3e5` trùng cây của `dfb69be2`. Câu hỏi 1 ở trên đã được chủ dự án trả lời, xem mục 31.
+
+---
+
+## 31. Nhật Ký Đầu Việc: Nhánh `docs/roadmap-stop-point-owner-confirm` (quy trình: mục 🛑 cần thêm xác nhận của chủ dự án)
+
+- **Ngày**: 2026-11-29.
+- **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code, 2026-11-29, cho câu hỏi 1 của mục 30): "Mục 🛑 cần thêm xác nhận của tôi".
+- **Nội dung thực hiện**: thêm vào `DECISIONS.md` §13 (dòng 231) và `ROADMAP.md:3` điều kiện "mục có 🛑 cần thêm xác nhận của chủ dự án" khi agent đổi một mục sang `[x]`; cập nhật ghi chú nguồn duyệt ở dòng 231 và dòng Last Updated của DECISIONS. Câu trả lời của chủ dự án không nêu riêng `ROADMAP.md:3`; dòng này được sửa theo vì nó chép lại quy tắc của DECISIONS và `ROADMAP.md:4` coi mâu thuẫn giữa hai file là điểm dừng (lần trước chủ dự án đã chọn "Sửa cả hai"); chủ dự án xác nhận lại khi cho merge. Quy tắc áp dụng từ nay; các mục 🛑 đã `[x]` (`ROADMAP.md:69, 72, 124, 170, 171, 172`) đều đã ghi lựa chọn hoặc duyệt của chủ dự án nên không đổi. Commit `d6a8f411`, `22670810` (sửa theo reviewer vòng 1) và commit ghi kết luận vòng 2.
+- **Log cổng tự động**: chỉ sửa tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 114 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, `[RESULT] Consistency Check PASSED`, exit 0.
+- **Kết luận reviewer**:
+  - Vòng 2 (tại `22670810`): **ĐỒNG Ý**. Hai lỗi chặn vòng 1 đã sửa; hai dòng quy tắc dùng đúng câu chữ của chủ dự án; danh sách 6 mục 🛑 đã `[x]` đầy đủ; validator đạt. Điều kiện: chủ dự án xác nhận việc sửa `ROADMAP.md:3` khi cho merge; ghi hash merge và `git ls-remote` vào cập nhật sau merge.
+  - Vòng 1 (tại `d6a8f411`): CHƯA. Hai dòng quy tắc trùng nghĩa, phạm vi đúng, dữ kiện PR #76 đúng, không quy tắc đang áp dụng nào khác mâu thuẫn. 2 lỗi chặn: danh sách mục 🛑 đã `[x]` thiếu dòng 170, 171; mục này thiếu log, kết luận reviewer, commit và trạng thái (đã sửa cả hai). Không chặn: bỏ chữ "trực tiếp" vốn không có trong câu trả lời của chủ dự án (đã bỏ); ghi rõ lý do sửa `ROADMAP.md:3` (đã ghi ở trên).
+- **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10` vẫn cho đổi `[~]` → `[x]` không cần reviewer hay xác nhận cho mục 🛑 — hiện không có mục 🛑 nào ở `[~]`; ghi chú bằng chứng trên dòng `[x]`). Thêm: `DECISIONS.md:241` trỏ điểm dừng test replication ở `ROADMAP.md:57`, nay nằm ở `ROADMAP.md:61`.
+- **Trạng thái**: push nhánh `docs/roadmap-stop-point-owner-confirm` lên `origin` và mở PR; chưa merge.
