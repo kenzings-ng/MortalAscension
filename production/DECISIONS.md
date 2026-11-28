@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên"); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -238,7 +238,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - **Thứ tự ưu tiên:**
   - Trên trang duyệt, chủ dự án chọn `i-next` là "Dựng test replication thật (1 server + 2 client)".
   - Sau đó, trong terminal, chủ dự án đổi ưu tiên, nguyên văn: *"làm tới giai đoạn hiện tại chỉ có phần BE không có UI/UX cũng chả có tác dùng gì cũng chả test được BE có hoặc động đúng k"*.
-  - Vì vậy test replication thật **vẫn được làm**, nhưng xếp sau bản chơi thử, nằm trong Giai đoạn 1.5 và vẫn giữ 🛑 ở `ROADMAP.md:57`.
+  - Vì vậy test replication thật **vẫn được làm**, nhưng xếp sau bản chơi thử, nằm trong Giai đoạn 1.5 và vẫn giữ 🛑 ở `ROADMAP.md:61`. _(Sửa số dòng 2026-11-29 theo yêu cầu của chủ dự án; trước đó ghi `:57`, nay là dòng trống vì ROADMAP đã thêm dòng.)_
   - **§11 vẫn áp dụng đầy đủ.** Các tính năng gameplay/combat trong vòng chơi được (boss/stagger, shop/forge) chưa được tính là Complete cho tới khi có test replication headless với 1 server và ít nhất 2 client.
 
 **Thẩm mỹ & asset**
