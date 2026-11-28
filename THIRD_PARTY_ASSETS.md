@@ -173,7 +173,7 @@
 - **Status**: **REJECTED**
 - **Lý do từ chối (Rejection Rationale)**:
   - *Không tương thích góc chiếu kỹ thuật (Perspective Incompatibility)*: Pack sử dụng góc nhìn Top-down phẳng $90^\circ$ của roguelike cổ điển, hoàn toàn xung đột với camera Isometric $2.5\text{D}$ nghiêng $45^\circ$ và trục sắp xếp độ sâu `TranslucentSortAxis=(X=0.5, Y=0.5, Z=-0.707107)`.
-  - Đã được thay thế hoàn toàn bởi hệ thống gạch nền $32 \times 32$ nguyên bản kèm Autotile Bitmask (`Content/Maps/PCG/Autotile_Terrain_32x32_Bitmask.json`) và quần xã PCG trong Giai đoạn 5.
+  - Đã được thay thế hoàn toàn bởi hệ thống gạch nền $32 \times 32$ nguyên bản kèm Autotile Bitmask (`Content/Maps/PCG/Autotile_Terrain_32x32_Bitmask.json`) và quần xã PCG trong Giai đoạn 5. _(Ghi chú 2026-11-29: từ 2026-11-28 chuẩn tile môi trường mới là $64 \times 64$ Wang corner — DECISIONS §13, §5.3 bên dưới; bộ $32 \times 32$ giữ tới khi PCG chuyển sang bộ mới.)_
 
 ---
 

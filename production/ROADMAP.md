@@ -7,7 +7,7 @@
 ## Quy ước trạng thái
 
 - `[x]` Đã xong **và có bằng chứng** (link PR đã merge, commit trên remote, log test).
-- `[~]` Được báo là xong nhưng **chưa có bằng chứng**. Agent phải kiểm chứng trước theo đủ điều kiện ở dòng 3 (PR đã merge, log test, kết luận reviewer; mục 🛑 thêm xác nhận của chủ dự án), ghi bằng chứng vào `PROGRESS.md`, rồi mới đổi thành `[x]`. Không kiểm chứng được → đổi về `[ ]`.
+- `[~]` Được báo là xong nhưng **chưa có bằng chứng**. Agent phải kiểm chứng trước theo đủ điều kiện ở phần "Trạng thái" đầu file và DECISIONS §13 (PR đã merge, log test, kết luận reviewer; mục 🛑 thêm xác nhận của chủ dự án), ghi bằng chứng vào `PROGRESS.md`, rồi mới đổi thành `[x]`. Không kiểm chứng được → đổi về `[ ]`.
 - `[ ]` Chưa làm.
 - 🛑 **Điểm dừng**: agent bắt buộc dừng và hỏi chủ dự án.
 

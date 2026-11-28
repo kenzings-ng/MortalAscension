@@ -224,7 +224,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 
 **ROADMAP & quy trình**
 - Phạm vi giai đoạn theo ROADMAP: **0 → 7**, gồm cả 1.5 và 2B. _(Bổ sung 2026-11-11, chủ dự án cho phép sửa dòng này: gồm cả **Giai đoạn N — Nền tảng Narrative**.)_
-- Các mục ở `ROADMAP.md:32` và `:36` hạ về `[~]` vì chưa có bằng chứng. Thêm vào Giai đoạn 0 mục "bảo vệ nhánh main", đánh `[x]` với bằng chứng từ X3. _(Sửa số dòng 2026-11-29 theo yêu cầu của chủ dự án; trước đó ghi `:29` và `:33`, là vị trí hai mục "Cổng tự động" và "Job `ue-tests`" lúc viết. Sau đó mục `:32` đã được đổi lại `[x]` với bằng chứng ghi trên dòng đó (PR #43, PR #45); mục `:36` vẫn `[~]`.)_
+- Các mục ở `ROADMAP.md:32` và `:36` hạ về `[~]` vì chưa có bằng chứng. Thêm vào Giai đoạn 0 mục "bảo vệ nhánh main", đánh `[x]` với bằng chứng từ X3. _(Sửa số dòng 2026-11-29 theo yêu cầu của chủ dự án; trước đó ghi `:29` và `:33`, là vị trí hai mục "Cổng tự động" và "Job `ue-tests`" lúc viết.)_ _(Ghi chú 2026-11-29, theo yêu cầu của chủ dự án "sửa hết vấn đề ở các file markdown": sau đó mục `:32` đã được đổi lại `[x]` ở PR #46 (`cf21830b`), bằng chứng PR #43, PR #45 ghi trên dòng đó; mục `:36` vẫn `[~]`.)_
 - Khi các file mâu thuẫn nhau:
   - Mâu thuẫn chạm tới DECISIONS hoặc ROADMAP: **dừng và hỏi**.
   - Các mâu thuẫn khác: chọn theo file và ghi vào PROGRESS.

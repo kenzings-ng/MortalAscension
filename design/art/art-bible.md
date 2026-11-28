@@ -111,9 +111,8 @@ Mọi màu sắc mang tính cảnh báo sống còn **tuyệt đối không đư
 ---
 
 ## 6. Environment Design Language
-- **Camera 2.5D Isometric**: Góc camera nghiêng $-45^\circ$ Pitch, $45^\circ$ Yaw.
-- **Tile môi trường**: ô $64 \times 64$ px, Wang corner (DECISIONS §13 "Môi trường — tile 64×64"; bảng chi tiết ở [`pixel-asset-specifications.md` §0.1](pixel-asset-specifications.md)). Mô tả cũ "Isometric Diamond $128 \times 64$" bỏ theo quyết định này.
-- **Gạch Địa Hình Chuyển Tiếp (Dual-Grid Autotiling 4x4)**: Atlas 16 ô gạch Blob/Wang chuyển tiếp tự nhiên giữa Cỏ - Đá, Đất - Nước, Tro tàn - Nham thạch.
+- **Camera 2.5D Isometric & tile môi trường**: Góc camera nghiêng $-45^\circ$ Pitch, $45^\circ$ Yaw. Tile môi trường là ô $64 \times 64$ px, Wang corner (DECISIONS §13 "Môi trường — tile 64×64"; bảng chi tiết ở [`pixel-asset-specifications.md` §0.1](pixel-asset-specifications.md#01-tile--prop-môi-trường)). _(Sửa 2026-11-29 cho khớp DECISIONS §13: mô tả cũ "Isometric Diamond $128 \times 64$" là hình thoi 2:1 của phép chiếu khoảng 30°, chưa từng khớp camera $-45^\circ$.)_
+- **Gạch Địa Hình Chuyển Tiếp (Dual-Grid Autotiling 4x4)**: Atlas 16 ô gạch Wang corner chuyển tiếp tự nhiên giữa Cỏ - Đá, Đất - Nước, Tro tàn - Nham thạch.
 - **Ánh Sáng Khối Thể Tích (Volumetric Grounding)**: Sử dụng Lumen và sương mù thể tích (Volumetric Fog) để tạo độ sâu thăm thẳm cho các hầm ngục và phế tích u tối.
 
 ---
