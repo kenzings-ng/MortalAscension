@@ -1323,4 +1323,16 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - Vòng 2 (tại `22670810`): **ĐỒNG Ý**. Hai lỗi chặn vòng 1 đã sửa; hai dòng quy tắc dùng đúng câu chữ của chủ dự án; danh sách 6 mục 🛑 đã `[x]` đầy đủ; validator đạt. Điều kiện: chủ dự án xác nhận việc sửa `ROADMAP.md:3` khi cho merge; ghi hash merge và `git ls-remote` vào cập nhật sau merge.
   - Vòng 1 (tại `d6a8f411`): CHƯA. Hai dòng quy tắc trùng nghĩa, phạm vi đúng, dữ kiện PR #76 đúng, không quy tắc đang áp dụng nào khác mâu thuẫn. 2 lỗi chặn: danh sách mục 🛑 đã `[x]` thiếu dòng 170, 171; mục này thiếu log, kết luận reviewer, commit và trạng thái (đã sửa cả hai). Không chặn: bỏ chữ "trực tiếp" vốn không có trong câu trả lời của chủ dự án (đã bỏ); ghi rõ lý do sửa `ROADMAP.md:3` (đã ghi ở trên).
 - **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10` vẫn cho đổi `[~]` → `[x]` không cần reviewer hay xác nhận cho mục 🛑 — hiện không có mục 🛑 nào ở `[~]`; ghi chú bằng chứng trên dòng `[x]`). Thêm: `DECISIONS.md:241` trỏ điểm dừng test replication ở `ROADMAP.md:57`, nay nằm ở `ROADMAP.md:61`.
-- **Trạng thái**: push nhánh `docs/roadmap-stop-point-owner-confirm` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `docs/roadmap-stop-point-owner-confirm` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-29)**: PR #77; nhánh push tại `bf0c4839` (commit ghi kết luận vòng 2; xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass (45s) trên `bf0c4839`. Chủ dự án cho merge ("Merge PR #77", qua đó xác nhận việc sửa `ROADMAP.md:3`); squash-merge thành `019643eb` trên `main`; `git ls-remote origin refs/heads/main` trả `019643ebe712edb694c71cc115e8e1b5e8b73d4d`; cây của `019643eb` trùng cây của `bf0c4839`. Câu hỏi về `DECISIONS.md:241` đã được chủ dự án trả lời, xem mục 32.
+
+---
+
+## 32. Nhật Ký Đầu Việc: Nhánh `docs/decisions-roadmap-line-ref` (sửa số dòng ROADMAP trong DECISIONS §13)
+
+- **Ngày**: 2026-11-29.
+- **Duyệt của chủ dự án** (trả lời trực tiếp trong phiên Claude Code, 2026-11-29): "Sửa DECISIONS:241 thành ROADMAP:61".
+- **Nội dung thực hiện**: `DECISIONS.md:241` (§13 "Thứ tự ưu tiên") đổi tham chiếu điểm dừng test replication từ `ROADMAP.md:57` (nay là dòng trống, ngay dưới tiêu đề Giai đoạn 1.5) sang `ROADMAP.md:61` ("🛑 Chủ dự án tự chơi thử: 2 cửa sổ PIE…"), kèm ghi chú ngày sửa; cập nhật dòng Last Updated. Không đổi nội dung quyết định. Không sửa tham chiếu `ROADMAP.md:29` và `:33` ở `DECISIONS.md:227` (ghi lại việc đã làm ngày 2026-10-10, ngoài phạm vi được duyệt).
+- **Log cổng tự động**: chỉ sửa tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 114 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, `[RESULT] Consistency Check PASSED`, exit 0.
+- **Câu hỏi còn chờ chủ dự án**: câu 2 và 3 của mục 30 (`ROADMAP.md:10`; ghi chú bằng chứng trên dòng `[x]`).
+- **Trạng thái**: push nhánh `docs/decisions-roadmap-line-ref` lên `origin` và mở PR; chưa merge.
