@@ -228,7 +228,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - Khi các file mâu thuẫn nhau:
   - Mâu thuẫn chạm tới DECISIONS hoặc ROADMAP: **dừng và hỏi**.
   - Các mâu thuẫn khác: chọn theo file và ghi vào PROGRESS.
-- Agent được đổi `[ ]` hoặc `[~]` → `[x]` trong ROADMAP, nhưng chỉ khi có đủ PR đã merge, log test và kết luận reviewer. Mục có 🛑 cần thêm xác nhận trực tiếp của chủ dự án. Phần nội dung còn lại của ROADMAP vẫn chỉ chủ dự án được sửa. _(Bổ sung 2026-11-29, chủ dự án cho phép sửa dòng này và `ROADMAP.md:3`: thêm trường hợp `[ ]` → `[x]`, cho khớp với cách đánh dấu mục Verdant Frontier B01 ở PR #75; sau đó, cùng ngày, chủ dự án thêm điều kiện cho mục 🛑.)_
+- Agent được đổi `[ ]` hoặc `[~]` → `[x]` trong ROADMAP, nhưng chỉ khi có đủ PR đã merge, log test và kết luận reviewer. Mục có 🛑 cần thêm xác nhận của chủ dự án. Phần nội dung còn lại của ROADMAP vẫn chỉ chủ dự án được sửa. _(Bổ sung 2026-11-29, chủ dự án cho phép sửa dòng này và `ROADMAP.md:3`: thêm trường hợp `[ ]` → `[x]`, cho khớp với cách đánh dấu mục Verdant Frontier B01 ở PR #75; sau đó, cùng ngày, chủ dự án thêm điều kiện cho mục 🛑.)_
 - Backend: **chưa chốt** NestJS. Để tới Giai đoạn 6 mới quyết, qua ADR-0006.
 - Ngày của sprint 5–7: đổi theo ngày commit thật.
 - **Chèn luồng "vòng chơi được" lên trước thứ tự ROADMAP.** Luồng gồm: UI login/đăng ký/chọn nhân vật/HUD/shop/forge, đánh boss Stone Golem, và chạy 2 client.
