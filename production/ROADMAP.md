@@ -128,7 +128,7 @@ Khối lượng theo 5 hướng + lật (story-004 → 007), 16 class:
 ## Giai đoạn 5 — Dựng thế giới (PCG)
 
 - [x] Tileset mặt đất 32×32 có autotile bitmask (`pixel-tileset`). _(Từ 2026-11-28 chuẩn mới là 64×64, DECISIONS §13; bộ 32×32 giữ tới khi PCG chuyển xong.)_
-- [ ] Chuyển `PCG_WorldBiomeGraph` / autotile sang bộ tile 64×64 Wang corner của Verdant Frontier B01.
+- [x] Chuyển `PCG_WorldBiomeGraph` / autotile sang bộ tile 64×64 Wang corner của Verdant Frontier B01. _(Xong 2026-11-29: PR #81, squash-merge thành `702c5036`; phạm vi "dữ liệu + C++ autotile" do chủ dự án chọn, chưa có đồ thị PCG thật; build Win64 thành công, automation 93/93 (chạy cục bộ), CI "Fast Gates" pass; reviewer đồng ý vòng 2 — PROGRESS.md mục 35. Chủ dự án cho đánh `[x]` với phạm vi này.)_
 - [x] Translucent Sort Policy = Sort Along Axis cho sắp xếp độ sâu isometric.
 - [x] Nạp asset môi trường M6 vào `PCG_WorldBiomeGraph`.
 - [x] Đường và thành bằng `PCG_CitadelRoadSplineGraph`.
