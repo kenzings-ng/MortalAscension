@@ -43,7 +43,9 @@
       "type": "PCGPaper2DSpriteSpawner",
       "properties": {
         "sprite_paths": [
-          "/Game/Art/Environment/Sprites/Tiles/TILE_Stone_Cobble_Path"
+          "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_01.SP_TILE_VF_Cobble_01",
+          "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_02.SP_TILE_VF_Cobble_02",
+          "/Game/Art/Environment/VerdantFrontier/Tiles/Base/SP_TILE_VF_Cobble_03.SP_TILE_VF_Cobble_03"
         ],
         "hism_enabled": true
       }
@@ -54,8 +56,9 @@
       "properties": {
         "interval_cm": 1500.0,
         "sprite_palette": [
-          "/Game/Art/Environment/Sprites/Props/PROP_Signpost_Waymarker_03",
-          "/Game/Art/Environment/Sprites/Props/PROP_Brazier_Torch_04_sheet"
+          "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_Signpost.SP_PROP_VF_Signpost",
+          "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_Milestone.SP_PROP_VF_Milestone",
+          "/Game/Art/Environment/VerdantFrontier/Props/Roadside/SP_PROP_VF_IronLantern.SP_PROP_VF_IronLantern"
         ]
       }
     }

@@ -54,6 +54,10 @@ jobs:
         run: |
           python Tools/QA/validate_gdd_consistency.py
 
+      - name: Check Wang 64x64 Autotile Spec
+        run: |
+          python Scripts/build_wang_autotile_64.py --check
+
       - name: Run Backend Service Unit Tests
         run: |
           python Tools/QA/test_backend_service_unit.py
