@@ -2,17 +2,17 @@
 
 > **Canon**: Established cho các mục 1–10, trừ chỗ ghi rõ "Provisional". Mục 11 là danh sách mâu thuẫn còn mở, chưa phải canon.
 > **Người chơi thấy**: Một phần. Mục "Sự thật ẩn" chỉ dành cho người làm game.
-> **Nguồn quyết định**: chủ dự án chọn qua hộp chọn trong terminal ngày 2026-11-11 (ROADMAP Giai đoạn N, mục N3): **Gói B — Xác Thần** (`1A · 2B · 3B · 4B · 5B · 6B · 7B · 8B`), tông `10A`; lượt hỏi thứ hai cùng ngày: từ vựng `9C`, danh sách cấm của tone guide, và đáp án sự thật ẩn "vì sao tia lửa thức dậy"; tên nhóm người chơi **Ascendant**; tên thế giới **chưa đặt** (kiểm tra trùng tên trước, hỏi lại ở N4). Ghi tại `production/DECISIONS.md` §13 "World bible (N3)".
+> **Nguồn quyết định**: chủ dự án chọn qua hộp chọn trong terminal ngày 2026-11-11 (ROADMAP Giai đoạn N, mục N3): **Gói B — Xác Thần** (`1A · 2B · 3B · 4B · 5B · 6B · 7B · 8B`), tông `10A`; lượt hỏi thứ hai cùng ngày: từ vựng `9C`, danh sách cấm của tone guide, và đáp án sự thật ẩn "vì sao tia lửa thức dậy"; tên nhóm người chơi **Ascendant** (phần N3 ghi tại `production/DECISIONS.md` §13 "World bible (N3)"); tên thế giới **Kelmarn** (bổ sung 2026-11-29, chủ dự án chọn ở N4). Ghi tại `production/DECISIONS.md` §13, khối N4 (2026-11-29).
 > **Tiền đề đã chốt** (DECISIONS §13, 2026-11-11): thế giới fantasy có thật; Hệ Thống là quy luật mà cư dân nhìn thấy.
 > **Tông**: theo `tone-guide.md` cùng thư mục.
 
-Tài liệu này là nguồn duy nhất cho thế giới. GDD trong `design/gdd/` trỏ về đây, không lặp lại nội dung. Tên vùng, thành, phe phái, NPC, boss mới thuộc N4 và N6; tài liệu này chỉ dùng tên đã có trong GDD.
+Tài liệu này là nguồn duy nhất cho thế giới. GDD trong `design/gdd/` trỏ về đây, không lặp lại nội dung. Tên thế giới, vùng, thành, địa điểm và phe phái mới đã chốt ở N4 (xem `geography.md` và `factions/`, cập nhật N4, 2026-11-29); tên NPC, boss, quái mới thuộc N6.
 
 ---
 
 ## 1. Core Concept
 
-Từ thuở xưa, một vị thần đã rơi xuống và chết. Nơi thần rơi nay là một lòng chảo khổng lồ; xác thần nằm ở tâm, nơi gọi là **Forbidden Sanctum** (Cấm Địa Thần Tích, theo đúng nghĩa đen: chỗ còn dấu thần).
+Từ thuở xưa, một vị thần đã rơi xuống và chết. Nơi thần rơi nay là một lòng chảo khổng lồ mang tên **Kelmarn** (bổ sung 2026-11-29, chủ dự án chọn ở N4); xác thần nằm ở tâm, nơi gọi là **Forbidden Sanctum** (Cấm Địa Thần Tích, theo đúng nghĩa đen: chỗ còn dấu thần).
 
 Thân xác ấy vẫn chưa nguội hẳn. **Hệ Thống** (cấp độ, class, kỹ năng) là **luật còn sót lại** của vị thần, vẫn chạy trên mọi sinh vật sống trong lòng chảo, như phản xạ của một cơ thể đã chết. Mọi cư dân nhìn thấy nó: ai cũng biết cấp và class của mình, thấy màu tên (Karma) của người khác.
 
@@ -38,20 +38,20 @@ Các luật dưới đây là tuyệt đối trong truyện. Muốn phá luật 
 
 ### 2.3 Người chơi (Ascendant)
 11. **Ascendant** là những người sinh ra mang một **tia lửa** tản mát của chính vị thần đã chết. Họ không phải người được chọn; tia lửa rơi vãi khắp các thế hệ sau khi thần chết, và gần đây ngày càng nhiều người "thức".
-12. **Ascendant chết rồi được nắn lại.** Lửa của mảnh thần trong Tòa Thành (cột hào quang, `zone-system.md:300`) nhận ra tia lửa cùng gốc và nắn người đó lại ở điểm lửa gần nhất. Vị trí hồi sinh cụ thể do N4 chốt; lore này dùng được cho cả Tòa Thành lẫn điểm lửa ngoài hoang dã.
+12. **Ascendant chết rồi được nắn lại.** Lửa của mảnh thần trong Tòa Thành (cột hào quang, `zone-system.md:300`) nhận ra tia lửa cùng gốc và nắn người đó lại ở Tòa Thành người đó ghé sau cùng (Last Visited Citadel, khớp `zone-system.md:15`, `:53`, `:124`; `PACitadelComponent.h:16`). Khi đăng xuất ngoài thế giới, tọa độ tại vị trí đăng xuất được đánh dấu để khi đăng nhập lại người chơi xuất hiện ở đúng vị trí đó; không có Lửa Trại hay điểm lửa ngoài hoang dã. *(Sửa 2026-11-29, chủ dự án chọn ở N4.)*
 13. **Vệt Tro Tàn (Ash Remnant).** Mỗi lần chết, phần chữ thần đang học dở (Tàn Trang) cháy thành tro ở chỗ chết. Chết lần nữa trước khi nhặt lại thì lửa ăn mất tro cũ (`zone-system.md:88-91`).
 14. **Cư dân thường không được nắn lại.** Họ không mang tia lửa. Đây là lý do NPC chết là chết hẳn.
 15. **Vì sao nhiều Ascendant cùng lúc**: tia lửa đã rơi vãi khắp các thế hệ sau khi thần chết; khi cơn đói Hư Không mạnh lên, những người mang tia lửa lần lượt thức dậy.
 
 ### 2.4 Luật giữa người với người
 16. **Karma là phản xạ vô tri của luật xác thần.** Không ai viết luật này. Khi một người mang tia lửa giết một người mang tia lửa chưa mang dấu (người vô tội), luật tự đánh dấu kẻ giết. Tự vệ và giết kẻ đã mang dấu không bị đánh dấu (`zone-system.md:135`, `:137`). Dấu hiện ra ở màu tên mà ai cũng thấy (`game-concept.md:60-66`).
-17. **Liên Minh** là chính thể của ba Tòa Thành (Verdant Bastion, Ashen Keep, Sanctum Fortress), dựng quanh ba mảnh thần lớn. Liên Minh **không viết** Karma; họ đọc dấu và thi hành. Tên tiếng Anh của Liên Minh do N4 đặt.
+17. **Liên Minh** (**The Beacon League**) là chính thể của ba Tòa Thành (Verdant Bastion, **Torchward** — mã kỹ thuật `Ashen Keep` giữ theo X4, Sanctum Fortress), dựng quanh ba mảnh thần lớn. Liên Minh **không viết** Karma; họ đọc dấu và thi hành. *(Cập nhật N4, 2026-11-29.)*
 18. **Vệ Binh** mượn sức mạnh mảnh thần trong Tòa Thành qua vũ khí và tháp canh. "Thần Uy Trấn Áp" và "Thần Phạt" (`zone-system.md:248`, `:252`) là sức mạnh mảnh thần thật, không phải cách gọi văn chương.
 19. **Gột dấu Karma**: dấu phai dần khi kẻ có tội sống xa người khác giữa xác thần (chuộc tội ngoài hoang dã); Chợ Đen cạo dấu bằng cổ vật cấm địa, tức mảnh thần lậu, giá cắt cổ (`merchant-economy.md:22`, `:122-125`). Con số gameplay giữ nguyên GDD.
 
 ## 3. History (lịch sử)
 
-> Mốc thời gian dưới đây chỉ có thứ tự, chưa có năm. Số năm và tên các thời kỳ là nội dung mới, chờ N4.
+> Mốc thời gian dưới đây chỉ có thứ tự, chưa có năm. Số năm và tên các thời kỳ chưa đặt, để sau (cập nhật N4, 2026-11-29).
 
 1. **Thần rơi.** Vị thần rơi xuống, tạo lòng chảo. Thần không bị ai bên ngoài giết (xem Sự thật ẩn).
 2. Thời kỳ mảnh thần văng ra: mảnh thần văng khắp lòng chảo. Sinh vật nuốt phải thành Lãnh Chúa. Chữ thần khắc trên tàn tích là nguồn của Sách Kỹ Năng.
@@ -69,7 +69,7 @@ Các luật dưới đây là tuyệt đối trong truyện. Muốn phá luật 
 ## 5. Mối đe dọa trung tâm
 
 - **Void Sovereign** (tên có sẵn, `character-visual-system.md:112`) là ý chí của cơn đói Hư Không. Mục tiêu: ăn hết mảnh thần, kể cả tia lửa trong các Ascendant. Mô tả của nó là thực thể Hư Không, **không phải thực thể vũ trụ** (xem `tone-guide.md`).
-- **Phe muốn dựng lại thần**: người gom Boss Soul và mảnh thần, tin rằng có thần thì có trật tự. Họ không biết dựng lại thần cũng là mở phong ấn cho cơn đói. Tên phe do N4 đặt.
+- **Phe muốn dựng lại thần** (**The Mending Choir**, cập nhật N4, 2026-11-29): người gom Boss Soul và mảnh thần, tin rằng có thần thì có trật tự. Họ không biết dựng lại thần cũng là mở phong ấn cho cơn đói.
 - **Màu xám**: Liên Minh cấm dựng lại thần, nhưng chính Liên Minh sống nhờ mảnh thần trong ba Tòa Thành.
 
 ## 6. God Slayer (Kẻ Diệt Thần)
@@ -115,13 +115,13 @@ Chuyển Sinh Linh Hồn (`systems-index.md:40`, `:78`) là việc một Ascenda
 
 | # | Mâu thuẫn | Xử lý |
 |---|---|---|
-| 1 | Hồi sinh: `zone-system.md:15` nói không dùng Lửa Trại, nhưng `:91`, `:96`, `:109`, `:247`, `:386`, `merchant-economy.md:21`, `:95`, `art-bible.md:26`, `:92` vẫn dùng. | Lore dùng "điểm lửa gần nhất", hợp cả hai. **N4** chốt vị trí. |
+| 1 | Hồi sinh: `zone-system.md:15` nói không dùng Lửa Trại, nhưng `:91`, `:96`, `:109`, `:247`, `:386`, `merchant-economy.md:21`, `:95`, `art-bible.md:26`, `:92` vẫn dùng. | **Đã chốt ở N4 (2026-11-29, X3)**: bỏ hẳn Lửa Trại và điểm lửa; chết → hồi sinh ở Tòa Thành người đó ghé sau cùng (Last Visited Citadel, khớp `zone-system.md:15`, `:53`, `:124`; `PACitadelComponent.h:16`); đăng xuất → vào lại đúng tọa độ đăng xuất. GDD/code còn nhắc Lửa Trại đang ở mức `Under Review` (xem `geography.md`). |
 | 2 | "World Boss Thần Linh" không có trong danh sách boss nào; điều kiện mở God Slayer lệch giữa DECISIONS:45, `game-concept.md:141`, `:174`, `advanced-classes.md:19`, `:27`. | Lore định nghĩa loại thực thể (mục 4). Boss cụ thể: **N6**. Sửa điều kiện mở chạm DECISIONS §2: 🛑 hỏi chủ dự án. |
 | 3 | "Lãnh Chúa" vừa là boss thường (`game-concept.md:173`) vừa là World Boss bậc 4 (`character-visual-system.md:100`, `:112`). | Lore: Lãnh Chúa = sinh vật đã nuốt mảnh thần, ở mọi bậc; bậc do lượng mảnh. Phân tầng boss: **N6**. |
 | 4 | Nguồn sức mạnh Vệ Binh. | Đã giải quyết: luật 18. |
-| 5 | "Liên Minh" vừa là chính thể (`merchant-economy.md:91`) vừa là tổ đội đột kích (`multiplayer-coop.md:314`). | Lore: Liên Minh = chính thể. Tổ đội đột kích cần tên khác: **N4** (ghi lại). |
+| 5 | "Liên Minh" vừa là chính thể (`merchant-economy.md:91`) vừa là tổ đội đột kích (`multiplayer-coop.md:314`). | Lore: Liên Minh (**The Beacon League**) = chính thể. Tổ đội đột kích cần tên khác (đã ghi lại ở N4 trong `beacon-league.md`, sửa ở việc GDD riêng; cập nhật N4, 2026-11-29). |
 | 6 | Từ vựng lệch tông (khí công, Chân Khí, plasma, vũ trụ). | Quy tắc ở `tone-guide.md`; sửa từng chỗ: **N5** (class) và các đầu việc sau. |
 | 7 | "chuyển sinh vào Ngục Tối" (`zone-system.md:397`) trùng tên hệ thống Chuyển Sinh. | Đã sửa trong N3 thành "áp giải vào Ngục Tối". |
 | 8 | Gần mô típ Dark Souls (lửa, tro, linh hồn, lãnh chúa). | Nét riêng bắt buộc: Hệ Thống là **chữ** của thần; người chơi là **mảnh của chính vị thần**. Art và văn bản không sao chép mô típ đống lửa/linh hồn của tác phẩm khác. |
 | 9 | Lãnh Chúa và boss bị nhiều người chơi hạ đi hạ lại (MMO), trong khi lore nói Lãnh Chúa chết thì rơi mảnh thần. | Chưa có lời giải trong truyện. **N6** quyết (ví dụ mảnh thần trở về và tái tụ). |
-| 10 | "Ascendant" chưa đăng ký trong `design/registry/entities.yaml` vì các `kind:` hiện có không có loại "nhóm người chơi". | **N4** quyết có thêm `kind` mới không. |
+| 10 | "Ascendant" chưa đăng ký trong `design/registry/entities.yaml` vì các `kind:` hiện có không có loại "nhóm người chơi". | **Đã chốt ở N4 (2026-11-29, W2-A)**: đã chọn `kind: group` và đăng ký `Ascendant` trong `design/registry/entities.yaml`. |

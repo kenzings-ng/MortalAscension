@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-29 (§13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -277,7 +277,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
   - Danh sách cấm trong văn bản trong game (lượt hỏi thứ hai): không bạo lực tình dục, không hại trẻ em; không meme, tiếng lóng hiện đại và không sao chép mô típ đặc trưng của tác phẩm khác. Từ ngữ meta ("server", "respawn"…) **không** bị cấm.
   - Sự thật ẩn (lượt hỏi thứ hai, "Cơn đói đánh thức tự vệ"): tia lửa thức dậy vì cơn đói bắt đầu gặm mảnh thần ở ba Tòa Thành, như phản xạ tự vệ của xác thần.
   - Tông: u tối có phẩm giá.
-  - Tên nhóm người chơi: **Ascendant**. Tên thế giới: chưa đặt; kiểm tra trùng tên trước, hỏi lại ở N4.
+  - Tên nhóm người chơi: **Ascendant**. Tên thế giới: chưa đặt; kiểm tra trùng tên trước, hỏi lại ở N4. _(Đã chốt ở N4, 2026-11-29: **Kelmarn** — xem khối "Địa lý và phe phái (N4)" bên dưới.)_
 
 **Môi trường — tile 64×64 (bổ sung 2026-11-28)**
 
@@ -287,3 +287,19 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - Bộ tile 32×32 cũ (`Content/Art/Environment/Sprites/Tiles/`, `Autotile_Terrain_32x32_Bitmask.json`) **giữ nguyên** cho tới khi PCG chuyển sang bộ 64×64 (mục Giai đoạn 5 trong ROADMAP); chỉ xóa sau đó, theo danh sách DELETE được duyệt.
 - Chuyển tiếp địa hình dùng **Wang corner** 16 tile mỗi cặp vật liệu (mask `[TL, TR, BL, BR]`), không dùng bitmask 4 hướng của bộ cũ.
 - **Lô AI Verdant Frontier B01 được duyệt cả 4 nhóm**: tile nền (12), bộ chuyển tiếp (4 × 16), props rừng (16), cầu và props ven đường (15). Nguồn gốc ghi ở `THIRD_PARTY_ASSETS.md` §5.3; metadata ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
+
+**Địa lý và phe phái — N4 (bổ sung 2026-11-29)**
+
+> **Nguồn**: chủ dự án chọn trực tiếp trong phiên Claude Code ngày 2026-11-29 trên trang đề xuất N4 (lượt 1 và lượt 2, do Antigravity soạn, Claude reviewer kiểm), theo thứ tự: "Theo gợi ý của agent"; qua hộp chọn W1 = Kelmarn, F5 = "Không, chỉ là mạng lưới", F6 = "Có, tách khỏi Liên Minh", các câu gợi ý hai phương án = "Lấy phương án đứng trước"; sau tra trùng tên, L2 đổi qua lượt 2; lượt 2: N2L2 = Tomb of Saint Osvan, N2F6 = The Amber See, X3 viết lại (nguyên văn dưới); rồi "Thành ghé sau cùng", "Ghi vào DECISIONS §13", "MVP bán NPC, sau MVP mới bán người chơi". Nội dung canon: `design/narrative/world/geography.md`, `design/narrative/factions/`.
+
+- **Thế giới**: Kelmarn. **Vùng** giữ tên: Verdant Frontier, Ashen Wilderness, Forbidden Sanctum. **Thành**: Verdant Bastion, **Torchward** (thay Ashen Keep), Sanctum Fortress. **Mã kỹ thuật** (enum, khóa biome PCG, đường dẫn asset, tên map) giữ nguyên, không đổi theo tên canon; chuỗi hiển thị đổi sang tên canon qua localization (N7). Ascendant đăng ký `kind: group` trong `design/registry/entities.yaml`.
+- **Địa điểm mở khóa class**: Redcleft (Berserker), Tomb of Saint Osvan (Templar), The Old Salle (Swordmaster), Mirewarren (Shadowblade), The Fourfold Fane (Elementalist), The Lightless Abbey (Inquisitor), Sandglass Spire (Chronomancer — chỉ tên tháp; boss và tên boss để N6). **Ngục Tối Khổ Sai**: The Toll Pits.
+- **Phe phái**: The Beacon League (Liên Minh), The Amber See (tín ngưỡng chính, tách khỏi Liên Minh), The Mire Knives (hội sát thủ), Order of the Bare Blade (Kiếm Tông), The Mending Choir (dị giáo muốn dựng lại thần). Chợ Đen không phải phe, chỉ là mạng lưới thương nhân.
+- **Lò rèn**: Tier 2 đặt trong thành (Torchward), Tier 3 ngoài hoang dã (Forbidden Sanctum). **Chợ Đen**: ngoài hoang dã vùng 3.
+- **Bỏ hẳn Lửa Trại, không có điểm hồi sinh ngoài hoang dã.** Nguyên văn chủ dự án: "không dùng lửa trại nữa mà kiểu như khi người chơi chết thì sẽ hồi sinh về thành được người chơi ghé qua gần nhất, còn khi đăng xuất thì sẽ đánh dấu toạ độ tại vị trí người chơi đăng xuất khi người chơi vào lại game thì sẽ xuất hiện ở vị trí đó". Cụ thể:
+  - Chết → hồi sinh ở **Tòa Thành ghé sau cùng** (Last Visited Citadel). Đăng xuất → vào lại đúng tọa độ đăng xuất.
+  - Đổi Action Deck và respec kỹ năng: **ở bất kỳ đâu** (thay vị trí Lửa Trại trong `skill-progression-system.md`; mục respec ở §12 vẫn giữ, chỉ đổi nơi làm). Đổi class vẫn chỉ ở Tòa Thành.
+  - **Bỏ rương tạm** (Hòm Đệm Lửa Trại): ba lô đầy thì về thành bán đồ; MVP bán cho NPC, bán cho người chơi khác chỉ sau MVP (giữ §6); ba lô nâng cấp được.
+  - Thương Nhân Lang Thang xuất hiện **ngẫu nhiên ở bất kỳ đâu**.
+  - Nội tại Acolyte "Bất Diệt Ý Chí" hồi theo **thời gian cố định** (số giây chốt khi cân bằng game).
+- GDD, code, test và story còn theo thiết kế cũ (Lửa Trại, rương tạm, lò rèn T2 ngoài hoang dã, Ashen Keep trong văn bản) phải sửa ở một đầu việc riêng; danh sách ở `design/narrative/world/geography.md` (Contradictions Check).
