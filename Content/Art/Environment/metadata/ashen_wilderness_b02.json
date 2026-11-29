@@ -1,0 +1,1521 @@
+{
+  "schema": "projectascendant.environment_batch.v1",
+  "batch": "ashen_wilderness_env_b02",
+  "approved_by": "Project owner 2026-11-29 (v2)",
+  "legal_status": "Accepted by Project owner 2026-11-29 (v2) for development use; legal review of model-output terms required before a commercial release (THIRD_PARTY_ASSETS.md §5.4)",
+  "decision": "DECISIONS.md §13 (2026-11-28): environment tiles 64x64",
+  "tile_size": 64,
+  "pixels_per_unit": 1.0,
+  "texture_filter": "Nearest",
+  "mipmaps": "none",
+  "ue_root": "/Game/Art/Environment/AshenWilderness",
+  "provenance": {
+    "art_source": "AI-generated (Codex built-in image_gen)",
+    "pipeline": "agent-sprite-forge generate2dmap/generate2dmedia; extract_terrain_tiles.py / extract_prop_pack.py",
+    "review_page": "Art_Gallery/ashen_wilderness_env_b02_review.html",
+    "batch_dir": "Art_Gallery/ai_batches/ashen_wilderness_env_b02"
+  },
+  "wang_convention": "wang = [TL, TR, BL, BR]; 0 = material_a, 1 = material_b; file suffix is 'M' + the 4 bits in that order (the 'M' keeps names out of Unreal's UDIM pattern _1001.._1999)",
+  "tiles": {
+    "base": [
+      {
+        "name": "TILE_AW_Ash_01",
+        "file": "Tiles/Base/TILE_AW_Ash_01.png",
+        "material": "ash",
+        "variant": 1,
+        "sha256": "2f66457f159275a85ff938811a2530ef2b1c92643ae395e96966e780c66d8868"
+      },
+      {
+        "name": "TILE_AW_Ash_02",
+        "file": "Tiles/Base/TILE_AW_Ash_02.png",
+        "material": "ash",
+        "variant": 2,
+        "sha256": "fc5d7396ea25b979ec0fec56ad5a22e5c811754f04edc5df0d61556d2fb58318"
+      },
+      {
+        "name": "TILE_AW_Ash_03",
+        "file": "Tiles/Base/TILE_AW_Ash_03.png",
+        "material": "ash",
+        "variant": 3,
+        "sha256": "ec26337b5a156619602718a117f28fd9d12a403a284fb96b1ccf33d2ae53db39"
+      },
+      {
+        "name": "TILE_AW_Scorched_01",
+        "file": "Tiles/Base/TILE_AW_Scorched_01.png",
+        "material": "scorched",
+        "variant": 1,
+        "sha256": "7195c2619106e7b5f929bf221838ddac86b2f0cae4ae535d61dd22a5a76b594a"
+      },
+      {
+        "name": "TILE_AW_Scorched_02",
+        "file": "Tiles/Base/TILE_AW_Scorched_02.png",
+        "material": "scorched",
+        "variant": 2,
+        "sha256": "99e96fa79805e50aa34f602101dc82e4cd2893c9f5d96c2ddc585e96154e7ac0"
+      },
+      {
+        "name": "TILE_AW_Scorched_03",
+        "file": "Tiles/Base/TILE_AW_Scorched_03.png",
+        "material": "scorched",
+        "variant": 3,
+        "sha256": "ca3a9ce8e09ab02143b099db028fc14ce43fa64ae2dbc0ecc44d8ade8dbf3159"
+      },
+      {
+        "name": "TILE_AW_Lava_01",
+        "file": "Tiles/Base/TILE_AW_Lava_01.png",
+        "material": "lava",
+        "variant": 1,
+        "sha256": "1d3344b8cc1ba700388fe416ccd1ccc7f385a317a6f0457cc5b7032fbf140e9c"
+      },
+      {
+        "name": "TILE_AW_Lava_02",
+        "file": "Tiles/Base/TILE_AW_Lava_02.png",
+        "material": "lava",
+        "variant": 2,
+        "sha256": "2d81ca0328de28271f2128bf94b51341e8cb858b87d71f5269857fb21dd15192"
+      },
+      {
+        "name": "TILE_AW_Lava_03",
+        "file": "Tiles/Base/TILE_AW_Lava_03.png",
+        "material": "lava",
+        "variant": 3,
+        "sha256": "41650530f8d0de1680d3a11ee3f983062eeb72f390416e1e26ae0649207f8de9"
+      },
+      {
+        "name": "TILE_AW_Basalt_01",
+        "file": "Tiles/Base/TILE_AW_Basalt_01.png",
+        "material": "basalt",
+        "variant": 1,
+        "sha256": "af4cf817c07df583f2d2572d8a9ce2100d336e7ac8c4d512c217d32e40bd24af"
+      },
+      {
+        "name": "TILE_AW_Basalt_02",
+        "file": "Tiles/Base/TILE_AW_Basalt_02.png",
+        "material": "basalt",
+        "variant": 2,
+        "sha256": "879b2c6200e94f9c04e1845d5d458ba8cbeb006e6c308415b87274169a122a3b"
+      },
+      {
+        "name": "TILE_AW_Basalt_03",
+        "file": "Tiles/Base/TILE_AW_Basalt_03.png",
+        "material": "basalt",
+        "variant": 3,
+        "sha256": "99ae2810b0b13f4f2dafac3ac3973687a9c6013208875d8dd926d5d1f1cafb8b"
+      }
+    ],
+    "transitions": {
+      "AshScorched": {
+        "material_a": "ash",
+        "material_b": "scorched",
+        "source": "terrain_transitions/ash_scorched",
+        "tiles": [
+          {
+            "name": "TILE_AW_AshScorched_M0000",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "2f66457f159275a85ff938811a2530ef2b1c92643ae395e96966e780c66d8868"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0001",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "6cd9f6d70e5705ba7d7d01d611293d02e4f53c970bbf0ccba3866c7bae309bdf"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0010",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "ca1c8620101029e22e305883cee001c0dedee9b52b7239dfa2c88c744bdd1f38"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0011",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "ea2a5ebbfe61bed663362ad2a8c45967b7e169d06513278f10d3059bb2f4f08a"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0100",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "656ce70a937d6c4dfcee538b31cb8ac07ae299ff68f121ebdd38f9f221188f75"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0101",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "f7dd6f3bc344b475cfadfa0268d76fa04ae5aac521cbe69430d21564f3b00cd6"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0110",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "787197fe1061d22deae098b25abfebdf0d32e880976c08fced41bef7c6b57560"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M0111",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "33d27d3e6ab5d18d037757ee907285183b98833eabfd8c174611524f1e3285f9"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1000",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "63fbcdea49a74b844ab94ad8ca501a8bd01e5e13a21d0ea27ac745e3f6643c07"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1001",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "bbb504a7897c574dfab9c2ffe847dda78282d6f2119e88196338c57847e411a6"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1010",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "9391a4affc8d278014340348227097534745c98e41a70929088557565278db7e"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1011",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "8b3f5d83b4beb0b6c60bbd7febf7be4d10f08a4af46420556ff24f1fc893fed9"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1100",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "3efa8998381801d0fff2e99cb4f46ba1b85c90d4782f550b3360719c774be4a2"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1101",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "aaba5847db0c29677cf11c206c1cf31d81b03bd3a57461349fb32197d3ea3d7e"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1110",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "a7f2a4e9cfab149080db8a6ccea5928260c0b9b86074c4d2d016bd3d971d348a"
+          },
+          {
+            "name": "TILE_AW_AshScorched_M1111",
+            "file": "Tiles/Transitions/AshScorched/TILE_AW_AshScorched_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "7195c2619106e7b5f929bf221838ddac86b2f0cae4ae535d61dd22a5a76b594a"
+          }
+        ]
+      },
+      "AshLava": {
+        "material_a": "ash",
+        "material_b": "lava",
+        "source": "terrain_transitions/ash_lava",
+        "tiles": [
+          {
+            "name": "TILE_AW_AshLava_M0000",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "2f66457f159275a85ff938811a2530ef2b1c92643ae395e96966e780c66d8868"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0001",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "022e92483a4a73733f7400edb2220c9546e5dc957230234ed3f88fe145e9b4f8"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0010",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "25525929504eff5a4f44cff46ecf1dada01a34a8b0f295487d319deb05570cca"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0011",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "bedaf9cde9084fc7126ad2b5fdcf1b474571c0d290507cebc11ed35ddd32ef08"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0100",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "0198282d407ca3942de6ecc4815da867b60d12f40c283a121cb2065b933bac99"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0101",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "c2b5049607b2b14341ba51789cb39ae3bab945a9b54e2ca7684c2aaf17333cd2"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0110",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "290a7531eb7fe4119f9935703eaff32c3ebc2ae0f9e5a9dc9377004a692c1e55"
+          },
+          {
+            "name": "TILE_AW_AshLava_M0111",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "2651b8fd3e8bf94e431c99d34213b0d593ca4eb920cd635bad97a4cb8edd2345"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1000",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "b563ef349ad13b2a07f2cc58444d815eade77ce040ed49e38d39951e3ee80f5d"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1001",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "4d5236e492d0a291745435898822496f7af074210f4b311f91b04a6ea34f7a20"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1010",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "a01571fd9534e23e4200c97f05998d68570acf8b606f3b36d0499102e014b532"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1011",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "009496ca8b4c2f89c25dbb77ac599534ab4eab2a0045bf58d8c34d0215f00d55"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1100",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "ddc7e95692ec3e4db90d8e01304ab0552506949e37cc9cdb61081db94262dce0"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1101",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "42993295da0718bb838cad93ee45f732bff1d0d40a0c65e8f54dd574f9fd971b"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1110",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "846ca6336cb0c9e7fe355212f7d5436af9bed2c6b07880c197525ed37793d55a"
+          },
+          {
+            "name": "TILE_AW_AshLava_M1111",
+            "file": "Tiles/Transitions/AshLava/TILE_AW_AshLava_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "1d3344b8cc1ba700388fe416ccd1ccc7f385a317a6f0457cc5b7032fbf140e9c"
+          }
+        ]
+      },
+      "BasaltAsh": {
+        "material_a": "basalt",
+        "material_b": "ash",
+        "source": "terrain_transitions/basalt_ash",
+        "tiles": [
+          {
+            "name": "TILE_AW_BasaltAsh_M0000",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "af4cf817c07df583f2d2572d8a9ce2100d336e7ac8c4d512c217d32e40bd24af"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0001",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "c3db17ad68c5c011d0936f217cf0bd68d3d288ba70a87c24b404bc46210f30eb"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0010",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "094ab750922cce0b3d38ee29f778cbc3674bc2981f86ce491973e9080f5fc933"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0011",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "712eac47bee9ca6af32383aba09e7b004c43f56890b8ac91f7b2b5251a8f9f42"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0100",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "59b2c6b95ad3cff87f4b39bf3c021c6961feaa8bdb65169f21758fb1bb2f9cf3"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0101",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "c1cc5ee63560105785e51862212c08f501ea29e24739f011e75176fe9eac8a7b"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0110",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "ac3de171fa59b4db83fc83203d962579beb7039eabada2fcb761b613c9c5f1eb"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M0111",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "6fe68ea6ffbf92697b4860b6a9b1ee4fe2499ea39e628149e6d9f983e542e9f0"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1000",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "7a3faeebb5ebfc3d71cf2c372e8914160489cac5984e96e35613fdfd0816ed72"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1001",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "a0cef53ffc8f208fdb1e9475a85896a7f2b9f23b10dbaf18f058e51fb55571c4"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1010",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "16f476d9fee804caebf866c987f3cd5aabae1960c000915af554017e3caa452d"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1011",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "232eb782ac950a74fa57481eaf89eb52a2c92b10a7da730697bafda5dd8c7ac1"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1100",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "c12fc0e2135ca54c3d5517af63babc15b86bf348ff5c7d03ee1468efc95da926"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1101",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "24a718f7fac1349ad2f23336f824913fbade14b13d20c4d84c75f0be92c28173"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1110",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "8e7a93ff7debcc93798df5c380e49d1163f58d449c63d3c8b7390624c569c8e7"
+          },
+          {
+            "name": "TILE_AW_BasaltAsh_M1111",
+            "file": "Tiles/Transitions/BasaltAsh/TILE_AW_BasaltAsh_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "2f66457f159275a85ff938811a2530ef2b1c92643ae395e96966e780c66d8868"
+          }
+        ]
+      },
+      "BasaltScorched": {
+        "material_a": "basalt",
+        "material_b": "scorched",
+        "source": "terrain_transitions/basalt_scorched",
+        "tiles": [
+          {
+            "name": "TILE_AW_BasaltScorched_M0000",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0000.png",
+            "wang": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "af4cf817c07df583f2d2572d8a9ce2100d336e7ac8c4d512c217d32e40bd24af"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0001",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0001.png",
+            "wang": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "sha256": "0e08c6c163e27a11b0083f8433011514ee67bd45122728c9da5c498d50612a8e"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0010",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0010.png",
+            "wang": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "sha256": "56025ecb7b22e5848200fa6bb7113d1f6a102332d5c4bf1fdc30c95a122d440b"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0011",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0011.png",
+            "wang": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "sha256": "0409fd013e47e26d2da6d45d8457bbcc77216b92ba7783ba83f69ffb2c409ba0"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0100",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0100.png",
+            "wang": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "sha256": "cc5570a4b861a8899c4f363a061fca9b69204e2231e5ff5650a687e31950fbae"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0101",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0101.png",
+            "wang": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "sha256": "5c0fa0528a66951ec44e59e3a20ad8ae968ec4eff862768563819d5874564e74"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0110",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0110.png",
+            "wang": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "sha256": "03268e1de7f251b6f2bc7dcd7ed1d43e65ce86be6af13d137cb0efa406e0d73a"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M0111",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M0111.png",
+            "wang": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "sha256": "cb7d2c0b287d073dca1bf3e733f7f5e5e17ff26337222e8b2176903b83d2d66d"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1000",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1000.png",
+            "wang": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "sha256": "f091d1a6bea2b3f87a138ea0590b3662392aca4e24bb9b72b26b9259df08ba2c"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1001",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1001.png",
+            "wang": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "sha256": "0275e6c690d3ba2c1d7eeb30228c776a86d8b2ec24323e12721bc686e3fbf719"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1010",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1010.png",
+            "wang": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "sha256": "3bdc664246b81ea2ee45e5a4fcd03bac94c5d615fc55b0cb8b7b7da974169a49"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1011",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1011.png",
+            "wang": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "sha256": "e0b171b165907c954358030b90116f9ea57709a8cfbb9eca26d8f0ce804abdce"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1100",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1100.png",
+            "wang": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "sha256": "618eaaf41d255ed5a0f9c9464b59b1e44c2e32cb334688b996f0437d88fa7f07"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1101",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1101.png",
+            "wang": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "sha256": "c6f285cd978e09378bb6d7ccf070430b6e8529ac54f84b127b7437ee59efaf9a"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1110",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1110.png",
+            "wang": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "sha256": "593a3c448817f0ba9b3727c6ddaa2c9a4d3df9ac255a3c2620f11b404414f24d"
+          },
+          {
+            "name": "TILE_AW_BasaltScorched_M1111",
+            "file": "Tiles/Transitions/BasaltScorched/TILE_AW_BasaltScorched_M1111.png",
+            "wang": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "sha256": "7195c2619106e7b5f929bf221838ddac86b2f0cae4ae535d61dd22a5a76b594a"
+          }
+        ]
+      }
+    }
+  },
+  "props": [
+    {
+      "name": "PROP_AW_BrokenOak",
+      "file": "Props/Large/PROP_AW_BrokenOak.png",
+      "group": "large",
+      "label": "broken-oak",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        87,
+        250
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 89,
+        "depth": 44.5,
+        "offset": [
+          0.5,
+          -22.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "3a71ebeb1ba23860d4177dd50fc4000abdd6cfb81de669a5df8d86ee37e3a9a1"
+    },
+    {
+      "name": "PROP_AW_PineSnag",
+      "file": "Props/Large/PROP_AW_PineSnag.png",
+      "group": "large",
+      "label": "pine-snag",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        96,
+        250
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 38,
+        "depth": 19,
+        "offset": [
+          4,
+          -9.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "4efd52c24d53453effbd33d2c4e094ee9987b06e3e3a79353aa323699737e28f"
+    },
+    {
+      "name": "PROP_AW_CharredTree",
+      "file": "Props/Large/PROP_AW_CharredTree.png",
+      "group": "large",
+      "label": "charred-tree",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        86,
+        250
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 46,
+        "depth": 23,
+        "offset": [
+          4,
+          -11.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "750f8c7921373ba4b031d6d5966663c88123b63d079dd8ab98078d0a72db6bec"
+    },
+    {
+      "name": "PROP_AW_BasaltSpire",
+      "file": "Props/Large/PROP_AW_BasaltSpire.png",
+      "group": "large",
+      "label": "basalt-spire",
+      "size": [
+        192,
+        256
+      ],
+      "anchor_px": [
+        96,
+        250
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 123,
+        "depth": 61.5,
+        "offset": [
+          2.5,
+          -30.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "4ee514d6e224fe4cf3c052ac02f687ea63144cb87ada44f5f20d02d6d9c75920"
+    },
+    {
+      "name": "PROP_AW_ThornBramble",
+      "file": "Props/Small/PROP_AW_ThornBramble.png",
+      "group": "small",
+      "label": "thorn-bramble",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        76
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 23,
+        "depth": 11.5,
+        "offset": [
+          -4.5,
+          -5.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "fda78dbaa6e6fa882ce410d28288cd1cb714169198a25bb1b4aa80d33e146934"
+    },
+    {
+      "name": "PROP_AW_AshMound",
+      "file": "Props/Small/PROP_AW_AshMound.png",
+      "group": "small",
+      "label": "ash-mound",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        49,
+        69
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 37,
+        "depth": 18.5,
+        "offset": [
+          2.5,
+          -9.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "16e52f921e62765aabe5d0d71151ed17411edf5065c08191a3544b769712b82b"
+    },
+    {
+      "name": "PROP_AW_ObsidianShards",
+      "file": "Props/Small/PROP_AW_ObsidianShards.png",
+      "group": "small",
+      "label": "obsidian-shards",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        73
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 43,
+        "depth": 21.5,
+        "offset": [
+          0.5,
+          -10.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "6325636506f17887389d11f63910ccd3f4d973a47f0d189080edbf923c2fc12b"
+    },
+    {
+      "name": "PROP_AW_EmberRock",
+      "file": "Props/Small/PROP_AW_EmberRock.png",
+      "group": "small",
+      "label": "ember-rock",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        75
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 47,
+        "depth": 23.5,
+        "offset": [
+          -4.5,
+          -11.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "54e0a3c446e5d06134580ccb4df7a62cc4b97259bd593e5a06d69fcaa00c1f4c"
+    },
+    {
+      "name": "PROP_AW_FallenLog",
+      "file": "Props/Small/PROP_AW_FallenLog.png",
+      "group": "small",
+      "label": "fallen-log",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        44,
+        78
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 20,
+        "depth": 10,
+        "offset": [
+          -14,
+          -5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "32bc6e5a50fc79c76625799b34466fabfc15bd5fad25b8a137d58d7506b0d9bf"
+    },
+    {
+      "name": "PROP_AW_BurntStump",
+      "file": "Props/Small/PROP_AW_BurntStump.png",
+      "group": "small",
+      "label": "burnt-stump",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        74
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 25,
+        "depth": 12.5,
+        "offset": [
+          -6.5,
+          -6.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "7949dc565143bfd5f1c71610f27f479fe34ece1ac7866c77ec40ca566f7e9d54"
+    },
+    {
+      "name": "PROP_AW_SulfurVent",
+      "file": "Props/Small/PROP_AW_SulfurVent.png",
+      "group": "small",
+      "label": "sulfur-vent",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        71
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 54,
+        "depth": 27,
+        "offset": [
+          0,
+          -13.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "cceb83b5a10d1cf76bacfe27d0a8c8d9820f89f66bf060f117bfc7241ad3ecce"
+    },
+    {
+      "name": "PROP_AW_DeadGrass",
+      "file": "Props/Small/PROP_AW_DeadGrass.png",
+      "group": "small",
+      "label": "dead-grass",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        73
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 31,
+        "depth": 15.5,
+        "offset": [
+          0.5,
+          -7.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "27e2ad88ebe8949759084730f649e726de6da1c2fe27c56e4c6c31c2b66eca63"
+    },
+    {
+      "name": "PROP_AW_MarshMushrooms",
+      "file": "Props/Small/PROP_AW_MarshMushrooms.png",
+      "group": "small",
+      "label": "marsh-mushrooms",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        46,
+        75
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 23,
+        "depth": 11.5,
+        "offset": [
+          0.5,
+          -5.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "bb0c9c68e38cc67a1bb29833eae1268338e38a7dbc60dd0918c7b70c465d2b08"
+    },
+    {
+      "name": "PROP_AW_MarshReeds",
+      "file": "Props/Small/PROP_AW_MarshReeds.png",
+      "group": "small",
+      "label": "marsh-reeds",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        45,
+        81
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 30,
+        "depth": 15,
+        "offset": [
+          -1,
+          -7.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "45985a1e24122a99cf4b8cf48dd8636595e1a4b3beadc96fc2915dbc825146aa"
+    },
+    {
+      "name": "PROP_AW_PillarStub",
+      "file": "Props/Small/PROP_AW_PillarStub.png",
+      "group": "small",
+      "label": "pillar-stub",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        45,
+        79
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 46,
+        "depth": 23,
+        "offset": [
+          1,
+          -11.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "2e0fd585d7aee37f5fad97453eac5a727c7d3e6c338a0056b473984b0c8a365d"
+    },
+    {
+      "name": "PROP_AW_CinderStones",
+      "file": "Props/Small/PROP_AW_CinderStones.png",
+      "group": "small",
+      "label": "cinder-stones",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        51,
+        69
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 12,
+        "depth": 6,
+        "offset": [
+          -4,
+          -3
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "693beb04718ec1f0036731b97cb7a92dadeecad4558a8610a71eb6e9ed9ecb92"
+    },
+    {
+      "name": "PROP_AW_IronBrazier",
+      "file": "Props/Roadside/PROP_AW_IronBrazier.png",
+      "group": "roadside",
+      "label": "iron-brazier",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        85
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 5,
+        "depth": 2.5,
+        "offset": [
+          19.5,
+          -1.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "7d602b0d25aabc4a8749ac1eee8bf1c01b70d23e6a0cb1f48cd6b31a966c5458"
+    },
+    {
+      "name": "PROP_AW_Palisade",
+      "file": "Props/Roadside/PROP_AW_Palisade.png",
+      "group": "roadside",
+      "label": "palisade",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        47,
+        84
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 43,
+        "depth": 21.5,
+        "offset": [
+          -12.5,
+          -10.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "3f89fd6f8e28c377a4565c4f354ce952a20805cc215353483aa68ed7f473f385"
+    },
+    {
+      "name": "PROP_AW_CartWreck",
+      "file": "Props/Roadside/PROP_AW_CartWreck.png",
+      "group": "roadside",
+      "label": "cart-wreck",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        83
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 22,
+        "depth": 11,
+        "offset": [
+          7,
+          -5.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "15cf6a682d0b7a25e106b93928b4faa47d3f68347e66ca530e1ea730ec1f7c45"
+    },
+    {
+      "name": "PROP_AW_Waymarker",
+      "file": "Props/Roadside/PROP_AW_Waymarker.png",
+      "group": "roadside",
+      "label": "waymarker",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        50,
+        87
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 13,
+        "depth": 6.5,
+        "offset": [
+          10.5,
+          -3.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "40c3068c65d99fbe6a0511e1979450f81a1fa35f308f480c94e6ac9b790682d3"
+    },
+    {
+      "name": "PROP_AW_TentFrame",
+      "file": "Props/Roadside/PROP_AW_TentFrame.png",
+      "group": "roadside",
+      "label": "tent-frame",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        46,
+        85
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 40,
+        "depth": 20,
+        "offset": [
+          -6,
+          -10
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "7b96951e7b2809e1782e09b8dd07a5a34c084a044fe3b863163142e1e1e84303"
+    },
+    {
+      "name": "PROP_AW_MiningOre",
+      "file": "Props/Roadside/PROP_AW_MiningOre.png",
+      "group": "roadside",
+      "label": "mining-ore",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        84
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 55,
+        "depth": 27.5,
+        "offset": [
+          -5.5,
+          -13.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "eaca613d02915eefb5fa7f876faf231d5aa689d7f88a43031484e015028fe785"
+    },
+    {
+      "name": "PROP_AW_LanternPost",
+      "file": "Props/Roadside/PROP_AW_LanternPost.png",
+      "group": "roadside",
+      "label": "lantern-post",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        49,
+        88
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 14,
+        "depth": 7,
+        "offset": [
+          -19,
+          -3.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "1ccc8b68d1e719053b845648adcce346ea2754a2d52de1d734f873f9bfee575e"
+    },
+    {
+      "name": "PROP_AW_SupplyCrates",
+      "file": "Props/Roadside/PROP_AW_SupplyCrates.png",
+      "group": "roadside",
+      "label": "supply-crates",
+      "size": [
+        96,
+        96
+      ],
+      "anchor_px": [
+        48,
+        85
+      ],
+      "footprint": {
+        "shape": "ellipse",
+        "width": 67,
+        "depth": 33.5,
+        "offset": [
+          1.5,
+          -16.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      },
+      "sha256": "b9d5cbb7daf986c7946e657af3ab20200ab6ce48edc63f8bc14848e5838b1096"
+    }
+  ],
+  "counts": {
+    "base_tiles": 12,
+    "transition_tiles": 64,
+    "props": 24,
+    "total_png": 100
+  }
+}

@@ -41,6 +41,7 @@
 ### 0.1 Tile & prop môi trường
 
 > Chốt ngày 2026-11-28 (DECISIONS §13 "Môi trường — tile 64×64"). Bộ tham chiếu: lô Verdant Frontier B01, metadata `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
+> Bộ tham chiếu thứ hai: Ashen Wilderness B02 (v2), metadata `Content/Art/Environment/metadata/ashen_wilderness_b02.json`.
 
 | Thông số | Giá trị chuẩn | Nguồn |
 | :--- | :--- | :--- |

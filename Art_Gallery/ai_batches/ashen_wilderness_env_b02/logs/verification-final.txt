@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "$HOME/MortalAscension/art_ashen_b02/verify_batch.py", line 126, in <module>
+    audit()
+    ~~~~~^^
+  File "$HOME/MortalAscension/art_ashen_b02/verify_batch.py", line 57, in audit
+    assert all(colours[str(folder / v['path'])] == 5 for v in variants)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

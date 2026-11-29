@@ -1,0 +1,722 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "de8dc707e50b4d533c37f205706b9a94c600a6226d0a9398125ce23446db58e9",
+    "bytes": 23097,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "exact",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "ash-scorched": {
+      "display_name": "ash_scorched",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "ash-scorched-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.375849,
+          "contrast": 0.130869,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ac24ca7958aae713caa62f0b1e345d436489b2f22962979d0180f8fa0f939468"
+        },
+        {
+          "path": "ash-scorched-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.333095,
+          "contrast": 0.136963,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "db4c115193ef0a72954b840d237a5472fe55a03d68cd8c29e3eabf63ec0f6c23"
+        },
+        {
+          "path": "ash-scorched-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.34991,
+          "contrast": 0.139699,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "16bb10487714b19db3ce65aa4152c6fbadd6b6f59b52427f52d8a5ceb9ee2b78"
+        },
+        {
+          "path": "ash-scorched-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.309474,
+          "contrast": 0.131561,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "e48a0fdff8ac076ad466eb2030a6da1e7da26add6331a4bf3f4a3eb5664d5a51"
+        },
+        {
+          "path": "ash-scorched-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.328312,
+          "contrast": 0.137206,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "8129ce5ec93d140bbc1875943076bbe85a31b359bd1a4e0b91982ab36ed3c7d7"
+        },
+        {
+          "path": "ash-scorched-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.308844,
+          "contrast": 0.136245,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "4f62e33fe9f77e1157f5d1ae5cad4b2641d5a77c82a477ddf97718e0175e938d"
+        },
+        {
+          "path": "ash-scorched-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.322816,
+          "contrast": 0.134175,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "04f148eeb5c21c80283df0494436f0ada954d0a658ef4bc1eb4c0877c6278def"
+        },
+        {
+          "path": "ash-scorched-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.264949,
+          "contrast": 0.113529,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "1675c6bb552e178d556123bdd2dcdf2ad8f4febee62a54d39a40b64681e90775"
+        },
+        {
+          "path": "ash-scorched-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.35276,
+          "contrast": 0.138962,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "39044443338e8d6abf3073dfb2ffcd8947e8febc9e18a0352d3b949713d18947"
+        },
+        {
+          "path": "ash-scorched-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.323923,
+          "contrast": 0.133125,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "9e7538ebf30a156bc9a3af9807329a08fc34ddabc80f4425ef9f55318dce515b"
+        },
+        {
+          "path": "ash-scorched-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.300567,
+          "contrast": 0.126898,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "cbcb20f7a8b2ed2c25329d60146aaa7e1966f9405e185687fbbbc72c55191d0a"
+        },
+        {
+          "path": "ash-scorched-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.267727,
+          "contrast": 0.115008,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "137ebda23f5ee199ec5033ea6f7ee69534c43ff7c50be7bc5f95c439c75fa665"
+        },
+        {
+          "path": "ash-scorched-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.308529,
+          "contrast": 0.133494,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "6c62b4508f1df7d76a2fbe65f8092c4c8f0a9d04126c925a886c415a0099fb03"
+        },
+        {
+          "path": "ash-scorched-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.269182,
+          "contrast": 0.114791,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "2cf7a3d6ebe56468d63211d0d33e3685c0d1073743aa6c996d588ff8aa163a12"
+        },
+        {
+          "path": "ash-scorched-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.268631,
+          "contrast": 0.115921,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "67562b841cd8ed684f39fa6ec811e7a2092289bef9ec7ad87033a34317a3f378"
+        },
+        {
+          "path": "ash-scorched-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.239892,
+          "contrast": 0.090858,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "3a0becda3245865d7e34f8ab857a3f3d0383513b2e19f3de12526ff2ed7e1d74"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "ash",
+        "scorched"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "exact",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.090858,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "de8dc707e50b4d533c37f205706b9a94c600a6226d0a9398125ce23446db58e9",
+        "bytes": 23097
+      }
+    ],
+    "outputs": [
+      {
+        "path": "ash-scorched-1.png",
+        "sha256": "ac24ca7958aae713caa62f0b1e345d436489b2f22962979d0180f8fa0f939468",
+        "bytes": 3311
+      },
+      {
+        "path": "ash-scorched-2.png",
+        "sha256": "db4c115193ef0a72954b840d237a5472fe55a03d68cd8c29e3eabf63ec0f6c23",
+        "bytes": 3745
+      },
+      {
+        "path": "ash-scorched-3.png",
+        "sha256": "16bb10487714b19db3ce65aa4152c6fbadd6b6f59b52427f52d8a5ceb9ee2b78",
+        "bytes": 3799
+      },
+      {
+        "path": "ash-scorched-4.png",
+        "sha256": "e48a0fdff8ac076ad466eb2030a6da1e7da26add6331a4bf3f4a3eb5664d5a51",
+        "bytes": 3739
+      },
+      {
+        "path": "ash-scorched-5.png",
+        "sha256": "8129ce5ec93d140bbc1875943076bbe85a31b359bd1a4e0b91982ab36ed3c7d7",
+        "bytes": 3710
+      },
+      {
+        "path": "ash-scorched-6.png",
+        "sha256": "4f62e33fe9f77e1157f5d1ae5cad4b2641d5a77c82a477ddf97718e0175e938d",
+        "bytes": 4209
+      },
+      {
+        "path": "ash-scorched-7.png",
+        "sha256": "04f148eeb5c21c80283df0494436f0ada954d0a658ef4bc1eb4c0877c6278def",
+        "bytes": 4021
+      },
+      {
+        "path": "ash-scorched-8.png",
+        "sha256": "1675c6bb552e178d556123bdd2dcdf2ad8f4febee62a54d39a40b64681e90775",
+        "bytes": 3666
+      },
+      {
+        "path": "ash-scorched-9.png",
+        "sha256": "39044443338e8d6abf3073dfb2ffcd8947e8febc9e18a0352d3b949713d18947",
+        "bytes": 3904
+      },
+      {
+        "path": "ash-scorched-10.png",
+        "sha256": "9e7538ebf30a156bc9a3af9807329a08fc34ddabc80f4425ef9f55318dce515b",
+        "bytes": 4118
+      },
+      {
+        "path": "ash-scorched-11.png",
+        "sha256": "cbcb20f7a8b2ed2c25329d60146aaa7e1966f9405e185687fbbbc72c55191d0a",
+        "bytes": 3880
+      },
+      {
+        "path": "ash-scorched-12.png",
+        "sha256": "137ebda23f5ee199ec5033ea6f7ee69534c43ff7c50be7bc5f95c439c75fa665",
+        "bytes": 3864
+      },
+      {
+        "path": "ash-scorched-13.png",
+        "sha256": "6c62b4508f1df7d76a2fbe65f8092c4c8f0a9d04126c925a886c415a0099fb03",
+        "bytes": 3766
+      },
+      {
+        "path": "ash-scorched-14.png",
+        "sha256": "2cf7a3d6ebe56468d63211d0d33e3685c0d1073743aa6c996d588ff8aa163a12",
+        "bytes": 3771
+      },
+      {
+        "path": "ash-scorched-15.png",
+        "sha256": "67562b841cd8ed684f39fa6ec811e7a2092289bef9ec7ad87033a34317a3f378",
+        "bytes": 3876
+      },
+      {
+        "path": "ash-scorched-16.png",
+        "sha256": "3a0becda3245865d7e34f8ab857a3f3d0383513b2e19f3de12526ff2ed7e1d74",
+        "bytes": 3387
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

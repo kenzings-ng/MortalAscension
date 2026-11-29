@@ -1,0 +1,6 @@
+{
+  "source": "$CODEX_HOME/generated_images/01a224a1-a91e-70e2-9ac0-6dc9ebebb7bb/exec-06e70863-ca3b-4b14-9c5d-688293221453.png",
+  "copy": "terrain_base/source/generated.png",
+  "sha256": "01561e0a247988c5acd1e4e122f23bb4facf4800518fc2f954845191902b2f5e",
+  "route": "Codex built-in image_gen"
+}

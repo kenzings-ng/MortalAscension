@@ -1,0 +1,1 @@
+{"output": "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/basalt_scorched/tiles", "manifest": "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/basalt_scorched/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}

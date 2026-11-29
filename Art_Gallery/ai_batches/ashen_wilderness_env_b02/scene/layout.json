@@ -1,0 +1,2175 @@
+{
+  "tile_px": 64,
+  "size_tiles": [
+    14,
+    10
+  ],
+  "origin": "upper-left",
+  "camera": {
+    "pitch": -45,
+    "yaw": 45
+  },
+  "render_order": "terrain then ascending prop anchor y",
+  "corner_grid": [
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ],
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ],
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ],
+    [
+      "ash",
+      "ash",
+      "lava",
+      "lava",
+      "lava",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ],
+    [
+      "ash",
+      "ash",
+      "lava",
+      "lava",
+      "lava",
+      "lava",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched"
+    ],
+    [
+      "ash",
+      "ash",
+      "lava",
+      "lava",
+      "lava",
+      "lava",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt"
+    ],
+    [
+      "ash",
+      "ash",
+      "lava",
+      "lava",
+      "lava",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt",
+      "basalt"
+    ],
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched"
+    ],
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ],
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ],
+    [
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "ash",
+      "basalt",
+      "basalt",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "scorched",
+      "ash",
+      "ash"
+    ]
+  ],
+  "cells": [
+    {
+      "x": 0,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 1
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 10,
+      "y": 0,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 12,
+      "y": 0,
+      "corners": [
+        "scorched",
+        "ash",
+        "scorched",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 0,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 3
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 11,
+      "y": 1,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 12,
+      "y": 1,
+      "corners": [
+        "scorched",
+        "ash",
+        "scorched",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 1,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "lava",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "lava",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "lava",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "ash"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "corners": [
+        "basalt",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "corners": [
+        "scorched",
+        "scorched",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 10,
+      "y": 2,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 11,
+      "y": 2,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 12,
+      "y": 2,
+      "corners": [
+        "scorched",
+        "ash",
+        "scorched",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 2,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "corners": [
+        "ash",
+        "lava",
+        "ash",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 3
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 1
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "corners": [
+        "lava",
+        "ash",
+        "lava",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "corners": [
+        "ash",
+        "ash",
+        "lava",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 2
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 10,
+      "y": 3,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 11,
+      "y": 3,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 12,
+      "y": 3,
+      "corners": [
+        "scorched",
+        "ash",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "corners": [
+        "ash",
+        "ash",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "corners": [
+        "ash",
+        "lava",
+        "ash",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 2
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 3
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 2
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "corners": [
+        "lava",
+        "ash",
+        "lava",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 1
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "corners": [
+        "scorched",
+        "scorched",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 11,
+      "y": 4,
+      "corners": [
+        "scorched",
+        "scorched",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "corners": [
+        "scorched",
+        "scorched",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "corners": [
+        "scorched",
+        "scorched",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "corners": [
+        "ash",
+        "lava",
+        "ash",
+        "lava"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 1
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "lava"
+      ],
+      "base": "lava",
+      "variant": 2
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "corners": [
+        "lava",
+        "lava",
+        "lava",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "corners": [
+        "lava",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "corners": [
+        "ash",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 2
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 3
+    },
+    {
+      "x": 10,
+      "y": 5,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 1
+    },
+    {
+      "x": 11,
+      "y": 5,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 2
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 3
+    },
+    {
+      "x": 13,
+      "y": 5,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 2
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "corners": [
+        "ash",
+        "lava",
+        "ash",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "corners": [
+        "lava",
+        "lava",
+        "ash",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "corners": [
+        "lava",
+        "lava",
+        "ash",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "corners": [
+        "lava",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "pair": "ash_lava",
+      "wang": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 1
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 11,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "corners": [
+        "basalt",
+        "basalt",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "corners": [
+        "ash",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "corners": [
+        "basalt",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 7,
+      "corners": [
+        "scorched",
+        "scorched",
+        "ash",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 3
+    },
+    {
+      "x": 7,
+      "y": 8,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 10,
+      "y": 8,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 11,
+      "y": 8,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "corners": [
+        "scorched",
+        "ash",
+        "scorched",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 8,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 2
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 3
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "corners": [
+        "ash",
+        "basalt",
+        "ash",
+        "basalt"
+      ],
+      "pair": "basalt_ash",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 6,
+      "y": 9,
+      "corners": [
+        "basalt",
+        "basalt",
+        "basalt",
+        "basalt"
+      ],
+      "base": "basalt",
+      "variant": 1
+    },
+    {
+      "x": 7,
+      "y": 9,
+      "corners": [
+        "basalt",
+        "scorched",
+        "basalt",
+        "scorched"
+      ],
+      "pair": "basalt_scorched",
+      "wang": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "x": 8,
+      "y": 9,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 9,
+      "y": 9,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 1
+    },
+    {
+      "x": 10,
+      "y": 9,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 2
+    },
+    {
+      "x": 11,
+      "y": 9,
+      "corners": [
+        "scorched",
+        "scorched",
+        "scorched",
+        "scorched"
+      ],
+      "base": "scorched",
+      "variant": 3
+    },
+    {
+      "x": 12,
+      "y": 9,
+      "corners": [
+        "scorched",
+        "ash",
+        "scorched",
+        "ash"
+      ],
+      "pair": "ash_scorched",
+      "wang": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "x": 13,
+      "y": 9,
+      "corners": [
+        "ash",
+        "ash",
+        "ash",
+        "ash"
+      ],
+      "base": "ash",
+      "variant": 1
+    }
+  ],
+  "unsupported_cells": []
+}

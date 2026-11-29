@@ -1,0 +1,853 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../atlas.png",
+    "sha256": "0f5691f0c2eb0b648d41ebedc3cebc18c317e0e8cacc6d9c7eba8fedb068fb89",
+    "bytes": 43650,
+    "size": [
+      768,
+      1024
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "prompt": {
+    "path": "../prompt.txt",
+    "sha256": "2dfcca3252983b830f8defa103f99557a0d4e800bb49f8ccec47301148450089",
+    "bytes": 1412
+  },
+  "grid": {
+    "rows": 4,
+    "cols": 3,
+    "rounding": "exact",
+    "source_cell_size": [
+      256,
+      256
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "ash": {
+      "display_name": "ash",
+      "row": 0,
+      "kind": "fill",
+      "variants": [
+        {
+          "path": "ash-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "resized": true,
+          "mean_luminance": 0.516207,
+          "contrast": 0.080333,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 3.945312,
+              "adjacent_median": 4.347656,
+              "adjacent_p95": 5.864258,
+              "adjacent_max": 6.933594,
+              "seam_over_median": 0.907457,
+              "seam_over_p95": 0.672773,
+              "seam_ratio": 0.661765,
+              "near_median": 4.347656,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 7.933594,
+              "adjacent_median": 6.535156,
+              "adjacent_p95": 7.505859,
+              "adjacent_max": 8.167969,
+              "seam_over_median": 1.213987,
+              "seam_over_p95": 1.056987,
+              "seam_ratio": 0.971306,
+              "near_median": 6.330078,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "3f771388433c49b0142153eb160adaf568724c815c41bfd206ddd9cef5dabfae"
+        },
+        {
+          "path": "ash-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            256,
+            0,
+            512,
+            256
+          ],
+          "resized": true,
+          "mean_luminance": 0.508326,
+          "contrast": 0.082653,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 3.945312,
+              "adjacent_median": 4.300781,
+              "adjacent_p95": 6.732422,
+              "adjacent_max": 7.054688,
+              "seam_over_median": 0.917348,
+              "seam_over_p95": 0.586017,
+              "seam_ratio": 0.661765,
+              "near_median": 4.230469,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 7.933594,
+              "adjacent_median": 6.164062,
+              "adjacent_p95": 8.237305,
+              "adjacent_max": 8.28125,
+              "seam_over_median": 1.287072,
+              "seam_over_p95": 0.96313,
+              "seam_ratio": 0.958019,
+              "near_median": 6.378906,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "2f173888aa318fb9c172445328234456c0304b8be3168fe3b898b8f24b16f627"
+        },
+        {
+          "path": "ash-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            512,
+            0,
+            768,
+            256
+          ],
+          "resized": true,
+          "mean_luminance": 0.500011,
+          "contrast": 0.083708,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 3.945312,
+              "adjacent_median": 4.464844,
+              "adjacent_p95": 5.979492,
+              "adjacent_max": 6.046875,
+              "seam_over_median": 0.88364,
+              "seam_over_p95": 0.659807,
+              "seam_ratio": 0.661765,
+              "near_median": 4.123047,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 7.933594,
+              "adjacent_median": 6.041016,
+              "adjacent_p95": 7.294922,
+              "adjacent_max": 7.382812,
+              "seam_over_median": 1.313288,
+              "seam_over_p95": 1.08755,
+              "seam_ratio": 1.074603,
+              "near_median": 6.496094,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "782568220247339283ed7607452b90c64ae4bcb0d0be98024879b654bf63106c"
+        }
+      ],
+      "variant_difference_min": 0.052709,
+      "cross_variant_seams": {
+        "pairs": 12,
+        "max_seam_ratio": 1.074603,
+        "not_continuous": [],
+        "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+      }
+    },
+    "scorched": {
+      "display_name": "scorched",
+      "row": 1,
+      "kind": "fill",
+      "variants": [
+        {
+          "path": "scorched-1.png",
+          "source_cell": [
+            1,
+            0
+          ],
+          "source_box": [
+            0,
+            256,
+            256,
+            512
+          ],
+          "resized": true,
+          "mean_luminance": 0.244073,
+          "contrast": 0.096141,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 7.613281,
+              "adjacent_median": 9.175781,
+              "adjacent_p95": 11.063477,
+              "adjacent_max": 11.96875,
+              "seam_over_median": 0.829715,
+              "seam_over_p95": 0.688145,
+              "seam_ratio": 0.636097,
+              "near_median": 9.679688,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 15.339844,
+              "adjacent_median": 9.822266,
+              "adjacent_p95": 12.910156,
+              "adjacent_max": 13.566406,
+              "seam_over_median": 1.561742,
+              "seam_over_p95": 1.1882,
+              "seam_ratio": 1.130723,
+              "near_median": 11.947266,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "7195c2619106e7b5f929bf221838ddac86b2f0cae4ae535d61dd22a5a76b594a"
+        },
+        {
+          "path": "scorched-2.png",
+          "source_cell": [
+            1,
+            1
+          ],
+          "source_box": [
+            256,
+            256,
+            512,
+            512
+          ],
+          "resized": true,
+          "mean_luminance": 0.240839,
+          "contrast": 0.089363,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 7.613281,
+              "adjacent_median": 9.507812,
+              "adjacent_p95": 11.466797,
+              "adjacent_max": 11.707031,
+              "seam_over_median": 0.80074,
+              "seam_over_p95": 0.663941,
+              "seam_ratio": 0.650317,
+              "near_median": 9.359375,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 15.339844,
+              "adjacent_median": 10.408203,
+              "adjacent_p95": 12.910156,
+              "adjacent_max": 13.566406,
+              "seam_over_median": 1.473822,
+              "seam_over_p95": 1.1882,
+              "seam_ratio": 1.130723,
+              "near_median": 11.615234,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "99e96fa79805e50aa34f602101dc82e4cd2893c9f5d96c2ddc585e96154e7ac0"
+        },
+        {
+          "path": "scorched-3.png",
+          "source_cell": [
+            1,
+            2
+          ],
+          "source_box": [
+            512,
+            256,
+            768,
+            512
+          ],
+          "resized": true,
+          "mean_luminance": 0.23942,
+          "contrast": 0.090004,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 7.613281,
+              "adjacent_median": 8.744141,
+              "adjacent_p95": 10.34375,
+              "adjacent_max": 10.367188,
+              "seam_over_median": 0.870672,
+              "seam_over_p95": 0.736027,
+              "seam_ratio": 0.734363,
+              "near_median": 9.798828,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 15.339844,
+              "adjacent_median": 10.923828,
+              "adjacent_p95": 12.910156,
+              "adjacent_max": 13.566406,
+              "seam_over_median": 1.404255,
+              "seam_over_p95": 1.1882,
+              "seam_ratio": 1.130723,
+              "near_median": 11.896484,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "ca3a9ce8e09ab02143b099db028fc14ce43fa64ae2dbc0ecc44d8ade8dbf3159"
+        }
+      ],
+      "variant_difference_min": 0.061087,
+      "cross_variant_seams": {
+        "pairs": 12,
+        "max_seam_ratio": 1.130723,
+        "not_continuous": [],
+        "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+      }
+    },
+    "lava": {
+      "display_name": "lava",
+      "row": 2,
+      "kind": "fill",
+      "variants": [
+        {
+          "path": "lava-1.png",
+          "source_cell": [
+            2,
+            0
+          ],
+          "source_box": [
+            0,
+            512,
+            256,
+            768
+          ],
+          "resized": true,
+          "mean_luminance": 0.345489,
+          "contrast": 0.18005,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 8.308594,
+              "adjacent_median": 12.738281,
+              "adjacent_p95": 14.616211,
+              "adjacent_max": 14.964844,
+              "seam_over_median": 0.652254,
+              "seam_over_p95": 0.568451,
+              "seam_ratio": 0.556188,
+              "near_median": 12.462891,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 11.632812,
+              "adjacent_median": 18.798828,
+              "adjacent_p95": 24.109375,
+              "adjacent_max": 25.960938,
+              "seam_over_median": 0.618805,
+              "seam_over_p95": 0.482502,
+              "seam_ratio": 0.5,
+              "near_median": 21.070312,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "1d3344b8cc1ba700388fe416ccd1ccc7f385a317a6f0457cc5b7032fbf140e9c"
+        },
+        {
+          "path": "lava-2.png",
+          "source_cell": [
+            2,
+            1
+          ],
+          "source_box": [
+            256,
+            512,
+            512,
+            768
+          ],
+          "resized": true,
+          "mean_luminance": 0.352496,
+          "contrast": 0.168391,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 8.308594,
+              "adjacent_median": 12.007812,
+              "adjacent_p95": 14.779297,
+              "adjacent_max": 15.746094,
+              "seam_over_median": 0.691932,
+              "seam_over_p95": 0.562178,
+              "seam_ratio": 0.556188,
+              "near_median": 12.28125,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 11.632812,
+              "adjacent_median": 18.269531,
+              "adjacent_p95": 22.62207,
+              "adjacent_max": 23.492188,
+              "seam_over_median": 0.636733,
+              "seam_over_p95": 0.514224,
+              "seam_ratio": 0.495178,
+              "near_median": 20.703125,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "2d81ca0328de28271f2128bf94b51341e8cb858b87d71f5269857fb21dd15192"
+        },
+        {
+          "path": "lava-3.png",
+          "source_cell": [
+            2,
+            2
+          ],
+          "source_box": [
+            512,
+            512,
+            768,
+            768
+          ],
+          "resized": true,
+          "mean_luminance": 0.344126,
+          "contrast": 0.17728,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 8.308594,
+              "adjacent_median": 12.792969,
+              "adjacent_p95": 17.518555,
+              "adjacent_max": 21.652344,
+              "seam_over_median": 0.649466,
+              "seam_over_p95": 0.474274,
+              "seam_ratio": 0.518568,
+              "near_median": 12.462891,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 11.632812,
+              "adjacent_median": 17.201172,
+              "adjacent_p95": 22.62207,
+              "adjacent_max": 23.492188,
+              "seam_over_median": 0.67628,
+              "seam_over_p95": 0.514224,
+              "seam_ratio": 0.495178,
+              "near_median": 20.117188,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "41650530f8d0de1680d3a11ee3f983062eeb72f390416e1e26ae0649207f8de9"
+        }
+      ],
+      "variant_difference_min": 0.114461,
+      "cross_variant_seams": {
+        "pairs": 12,
+        "max_seam_ratio": 0.573006,
+        "not_continuous": [],
+        "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+      }
+    },
+    "basalt": {
+      "display_name": "basalt",
+      "row": 3,
+      "kind": "fill",
+      "variants": [
+        {
+          "path": "basalt-1.png",
+          "source_cell": [
+            3,
+            0
+          ],
+          "source_box": [
+            0,
+            768,
+            256,
+            1024
+          ],
+          "resized": true,
+          "mean_luminance": 0.2302,
+          "contrast": 0.081033,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 12.9375,
+              "adjacent_median": 9.521484,
+              "adjacent_p95": 10.586914,
+              "adjacent_max": 10.8125,
+              "seam_over_median": 1.358769,
+              "seam_over_p95": 1.222027,
+              "seam_ratio": 1.196532,
+              "near_median": 9.701172,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 12.355469,
+              "adjacent_median": 11.199219,
+              "adjacent_p95": 13.87793,
+              "adjacent_max": 14.109375,
+              "seam_over_median": 1.103244,
+              "seam_over_p95": 0.890296,
+              "seam_ratio": 0.923636,
+              "near_median": 10.980469,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "af4cf817c07df583f2d2572d8a9ce2100d336e7ac8c4d512c217d32e40bd24af"
+        },
+        {
+          "path": "basalt-2.png",
+          "source_cell": [
+            3,
+            1
+          ],
+          "source_box": [
+            256,
+            768,
+            512,
+            1024
+          ],
+          "resized": true,
+          "mean_luminance": 0.227864,
+          "contrast": 0.079298,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 12.9375,
+              "adjacent_median": 9.427734,
+              "adjacent_p95": 11.356445,
+              "adjacent_max": 12.027344,
+              "seam_over_median": 1.372281,
+              "seam_over_p95": 1.139221,
+              "seam_ratio": 1.075674,
+              "near_median": 9.701172,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 12.355469,
+              "adjacent_median": 10.953125,
+              "adjacent_p95": 13.294922,
+              "adjacent_max": 13.6875,
+              "seam_over_median": 1.128031,
+              "seam_over_p95": 0.929337,
+              "seam_ratio": 0.902683,
+              "near_median": 10.980469,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "879b2c6200e94f9c04e1845d5d458ba8cbeb006e6c308415b87274169a122a3b"
+        },
+        {
+          "path": "basalt-3.png",
+          "source_cell": [
+            3,
+            2
+          ],
+          "source_box": [
+            512,
+            768,
+            768,
+            1024
+          ],
+          "resized": true,
+          "mean_luminance": 0.226249,
+          "contrast": 0.080327,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "wrap": {
+            "x": {
+              "seam": 12.9375,
+              "adjacent_median": 9.048828,
+              "adjacent_p95": 10.948242,
+              "adjacent_max": 11.15625,
+              "seam_over_median": 1.429743,
+              "seam_over_p95": 1.181697,
+              "seam_ratio": 1.159664,
+              "near_median": 9.701172,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            },
+            "y": {
+              "seam": 12.355469,
+              "adjacent_median": 10.90625,
+              "adjacent_p95": 13.339844,
+              "adjacent_max": 14.382812,
+              "seam_over_median": 1.13288,
+              "seam_over_p95": 0.926208,
+              "seam_ratio": 1.022133,
+              "near_median": 10.980469,
+              "verdict": "continuous",
+              "method": "premultiplied RGBA column steps (0-255); join vs interior steps within 8 columns per side, whole edge and worst 4-row window"
+            }
+          },
+          "sha256": "99ae2810b0b13f4f2dafac3ac3973687a9c6013208875d8dd926d5d1f1cafb8b"
+        }
+      ],
+      "variant_difference_min": 0.057013,
+      "cross_variant_seams": {
+        "pairs": 12,
+        "max_seam_ratio": 1.196532,
+        "not_continuous": [],
+        "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "exact",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.079298,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 0.052709,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "pass",
+        "value": 1.196532,
+        "threshold": 1.25
+      },
+      {
+        "id": "wang_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../atlas.png",
+        "sha256": "0f5691f0c2eb0b648d41ebedc3cebc18c317e0e8cacc6d9c7eba8fedb068fb89",
+        "bytes": 43650
+      },
+      {
+        "path": "../prompt.txt",
+        "sha256": "2dfcca3252983b830f8defa103f99557a0d4e800bb49f8ccec47301148450089",
+        "bytes": 1412
+      }
+    ],
+    "outputs": [
+      {
+        "path": "ash-1.png",
+        "sha256": "3f771388433c49b0142153eb160adaf568724c815c41bfd206ddd9cef5dabfae",
+        "bytes": 1659
+      },
+      {
+        "path": "ash-2.png",
+        "sha256": "2f173888aa318fb9c172445328234456c0304b8be3168fe3b898b8f24b16f627",
+        "bytes": 1571
+      },
+      {
+        "path": "ash-3.png",
+        "sha256": "782568220247339283ed7607452b90c64ae4bcb0d0be98024879b654bf63106c",
+        "bytes": 1636
+      },
+      {
+        "path": "scorched-1.png",
+        "sha256": "7195c2619106e7b5f929bf221838ddac86b2f0cae4ae535d61dd22a5a76b594a",
+        "bytes": 2880
+      },
+      {
+        "path": "scorched-2.png",
+        "sha256": "99e96fa79805e50aa34f602101dc82e4cd2893c9f5d96c2ddc585e96154e7ac0",
+        "bytes": 2867
+      },
+      {
+        "path": "scorched-3.png",
+        "sha256": "ca3a9ce8e09ab02143b099db028fc14ce43fa64ae2dbc0ecc44d8ade8dbf3159",
+        "bytes": 2923
+      },
+      {
+        "path": "lava-1.png",
+        "sha256": "1d3344b8cc1ba700388fe416ccd1ccc7f385a317a6f0457cc5b7032fbf140e9c",
+        "bytes": 2468
+      },
+      {
+        "path": "lava-2.png",
+        "sha256": "2d81ca0328de28271f2128bf94b51341e8cb858b87d71f5269857fb21dd15192",
+        "bytes": 2194
+      },
+      {
+        "path": "lava-3.png",
+        "sha256": "41650530f8d0de1680d3a11ee3f983062eeb72f390416e1e26ae0649207f8de9",
+        "bytes": 2650
+      },
+      {
+        "path": "basalt-1.png",
+        "sha256": "af4cf817c07df583f2d2572d8a9ce2100d336e7ac8c4d512c217d32e40bd24af",
+        "bytes": 3026
+      },
+      {
+        "path": "basalt-2.png",
+        "sha256": "879b2c6200e94f9c04e1845d5d458ba8cbeb006e6c308415b87274169a122a3b",
+        "bytes": 2872
+      },
+      {
+        "path": "basalt-3.png",
+        "sha256": "99ae2810b0b13f4f2dafac3ac3973687a9c6013208875d8dd926d5d1f1cafb8b",
+        "bytes": 3022
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

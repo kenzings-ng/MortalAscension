@@ -1,0 +1,17 @@
+{"output": "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/ash_scorched/tiles", "manifest": "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/ash_scorched/tiles/terrain-bundle.json", "schema": "generate2dmap.terrain_tile_bundle.v2", "status": "pass", "qc": {"passed": true, "warnings": []}}
+error: Terrain atlas QC failed:
+- Wang join ash-lava-12 below ash-lava-3 has a seam (ratio 1.58 > 1.25).
+- Wang join ash-lava-12 below ash-lava-7 has a seam (ratio 1.29 > 1.25).
+- Wang join ash-lava-12 below ash-lava-11 has a seam (ratio 1.49 > 1.25).
+- Wang join ash-lava-12 below ash-lava-15 has a seam (ratio 1.28 > 1.25).
+Traceback (most recent call last):
+  File "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/build.py", line 74, in <module>
+    build(name)
+    ~~~~~^^^^^^
+  File "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/build.py", line 56, in build
+    subprocess.run(args,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$HOME/agent-sprite-forge/.venv/bin/python', '$CODEX_HOME/skills/generate2dmap/scripts/extract_terrain_tiles.py', '--input', '$HOME/MortalAscension/art_ashen_b02/terrain_transitions/ash_lava/extraction-strip.png', '--rows', '1', '--cols', '16', '--terrain-row', 'ash_lava=0', '--wang', 'ash_lava=ash/lava:0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111', '--resampler', 'nearest', '--edge-policy', 'seamless', '--strict-qc', '--tile-size', '64', '--output-dir', '$HOME/MortalAscension/art_ashen_b02/terrain_transitions/ash_lava/tiles']' returned non-zero exit status 1.

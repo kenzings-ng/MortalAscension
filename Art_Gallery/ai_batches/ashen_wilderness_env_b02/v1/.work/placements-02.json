@@ -1,0 +1,290 @@
+[
+  {
+    "label": "tent-frame",
+    "image": "props_roadside/pack/tent-frame/prop.png",
+    "anchor_px": [
+      47,
+      83
+    ],
+    "at": [
+      602,
+      125
+    ]
+  },
+  {
+    "label": "dead-grass",
+    "image": "props_small/pack/dead-grass/prop.png",
+    "anchor_px": [
+      48,
+      77
+    ],
+    "at": [
+      196,
+      141
+    ]
+  },
+  {
+    "label": "obsidian-shards",
+    "image": "props_small/pack/obsidian-shards/prop.png",
+    "anchor_px": [
+      47,
+      76
+    ],
+    "at": [
+      530,
+      175
+    ]
+  },
+  {
+    "label": "ash-mound",
+    "image": "props_small/pack/ash-mound/prop.png",
+    "anchor_px": [
+      50,
+      75
+    ],
+    "at": [
+      335,
+      177
+    ]
+  },
+  {
+    "label": "broken-oak",
+    "image": "props_large/pack/broken-oak/prop.png",
+    "anchor_px": [
+      94,
+      250
+    ],
+    "at": [
+      97,
+      184
+    ]
+  },
+  {
+    "label": "pine-snag",
+    "image": "props_large/pack/pine-snag/prop.png",
+    "anchor_px": [
+      96,
+      250
+    ],
+    "at": [
+      781,
+      257
+    ]
+  },
+  {
+    "label": "iron-brazier",
+    "image": "props_roadside/pack/iron-brazier/prop.png",
+    "anchor_px": [
+      48,
+      82
+    ],
+    "at": [
+      586,
+      260
+    ]
+  },
+  {
+    "label": "palisade",
+    "image": "props_roadside/pack/palisade/prop.png",
+    "anchor_px": [
+      45,
+      83
+    ],
+    "at": [
+      829,
+      320
+    ]
+  },
+  {
+    "label": "sulfur-vent",
+    "image": "props_small/pack/sulfur-vent/prop.png",
+    "anchor_px": [
+      46,
+      73
+    ],
+    "at": [
+      377,
+      328
+    ]
+  },
+  {
+    "label": "thorn-bramble",
+    "image": "props_small/pack/thorn-bramble/prop.png",
+    "anchor_px": [
+      49,
+      79
+    ],
+    "at": [
+      48,
+      350
+    ]
+  },
+  {
+    "label": "ember-rock",
+    "image": "props_small/pack/ember-rock/prop.png",
+    "anchor_px": [
+      47,
+      76
+    ],
+    "at": [
+      688,
+      361
+    ]
+  },
+  {
+    "label": "marsh-reeds",
+    "image": "props_small/pack/marsh-reeds/prop.png",
+    "anchor_px": [
+      45,
+      85
+    ],
+    "at": [
+      56,
+      382
+    ]
+  },
+  {
+    "label": "waymarker",
+    "image": "props_roadside/pack/waymarker/prop.png",
+    "anchor_px": [
+      49,
+      83
+    ],
+    "at": [
+      460,
+      384
+    ]
+  },
+  {
+    "label": "pillar-stub",
+    "image": "props_small/pack/pillar-stub/prop.png",
+    "anchor_px": [
+      47,
+      80
+    ],
+    "at": [
+      573,
+      388
+    ]
+  },
+  {
+    "label": "marsh-mushrooms",
+    "image": "props_small/pack/marsh-mushrooms/prop.png",
+    "anchor_px": [
+      48,
+      77
+    ],
+    "at": [
+      375,
+      418
+    ]
+  },
+  {
+    "label": "burnt-stump",
+    "image": "props_small/pack/burnt-stump/prop.png",
+    "anchor_px": [
+      47,
+      73
+    ],
+    "at": [
+      107,
+      439
+    ]
+  },
+  {
+    "label": "cart-wreck",
+    "image": "props_roadside/pack/cart-wreck/prop.png",
+    "anchor_px": [
+      49,
+      82
+    ],
+    "at": [
+      781,
+      442
+    ]
+  },
+  {
+    "label": "mining-ore",
+    "image": "props_roadside/pack/mining-ore/prop.png",
+    "anchor_px": [
+      50,
+      78
+    ],
+    "at": [
+      687,
+      459
+    ]
+  },
+  {
+    "label": "fallen-log",
+    "image": "props_small/pack/fallen-log/prop.png",
+    "anchor_px": [
+      30,
+      80
+    ],
+    "at": [
+      170,
+      556
+    ]
+  },
+  {
+    "label": "cinder-stones",
+    "image": "props_small/pack/cinder-stones/prop.png",
+    "anchor_px": [
+      49,
+      68
+    ],
+    "at": [
+      649,
+      556
+    ]
+  },
+  {
+    "label": "supply-crates",
+    "image": "props_roadside/pack/supply-crates/prop.png",
+    "anchor_px": [
+      49,
+      80
+    ],
+    "at": [
+      840,
+      569
+    ]
+  },
+  {
+    "label": "lantern-post",
+    "image": "props_roadside/pack/lantern-post/prop.png",
+    "anchor_px": [
+      33,
+      84
+    ],
+    "at": [
+      390,
+      571
+    ]
+  },
+  {
+    "label": "petrified-tree",
+    "image": "props_large/pack/petrified-tree/prop.png",
+    "anchor_px": [
+      91,
+      250
+    ],
+    "at": [
+      719,
+      602
+    ]
+  },
+  {
+    "label": "basalt-spire",
+    "image": "props_large/pack/basalt-spire/prop.png",
+    "anchor_px": [
+      96,
+      250
+    ],
+    "at": [
+      265,
+      610
+    ]
+  }
+]

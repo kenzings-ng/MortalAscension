@@ -1,0 +1,566 @@
+{
+  "status": "pass",
+  "generated": {
+    "base": 12,
+    "wang": 64,
+    "props": 24
+  },
+  "source_originals": {
+    "terrain_base": {
+      "source": "$CODEX_HOME/generated_images/01a224a1-a91e-70e2-9ac0-6dc9ebebb7bb/exec-06e70863-ca3b-4b14-9c5d-688293221453.png",
+      "copy": "terrain_base/source/generated.png",
+      "sha256": "01561e0a247988c5acd1e4e122f23bb4facf4800518fc2f954845191902b2f5e",
+      "route": "Codex built-in image_gen"
+    },
+    "props_large": {
+      "source": "$CODEX_HOME/generated_images/01a224a1-a91e-70e2-9ac0-6dc9ebebb7bb/exec-d2ee42ed-05cb-4f03-85ab-e71cdbe0be5e.png",
+      "copy": "props_large/source/generated.png",
+      "sha256": "5de34f5983699c8f31dca9d36af3bb0380caec13c5278b699539e23d9fc36a77",
+      "route": "Codex built-in image_gen"
+    },
+    "props_small": {
+      "source": "$CODEX_HOME/generated_images/01a224a1-a91e-70e2-9ac0-6dc9ebebb7bb/exec-21e3ce3c-dd7b-4175-b4ac-de24f2ac0cb4.png",
+      "copy": "props_small/source/generated.png",
+      "sha256": "2723cf98ec47278625f9c6b07c7bcf41686b5d1f7b63deb1b41a04a446cde26b",
+      "route": "Codex built-in image_gen"
+    },
+    "props_roadside": {
+      "source": "$CODEX_HOME/generated_images/01a224a1-a91e-70e2-9ac0-6dc9ebebb7bb/exec-72bb68b3-4cad-4b81-8a4a-316656fdbda4.png",
+      "copy": "props_roadside/source/generated.png",
+      "sha256": "9e11210216f8b8bbca50ec81018efeb0f7d54e711c7ae87821e0e7212702f2b3",
+      "route": "Codex built-in image_gen"
+    }
+  },
+  "manifest_checks": {
+    "terrain_base/tiles/terrain-bundle.json": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.079298,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 0.054378,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "pass",
+        "value": 1.196532,
+        "threshold": 1.25
+      },
+      {
+        "id": "wang_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      }
+    ],
+    "terrain_transitions/ash_scorched/tiles/terrain-bundle.json": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.081948,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "terrain_transitions/ash_lava/tiles/terrain-bundle.json": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.081948,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "terrain_transitions/basalt_ash/tiles/terrain-bundle.json": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.081033,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "terrain_transitions/basalt_scorched/tiles/terrain-bundle.json": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.080539,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "props_large/pack/prop-pack.json": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 4,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "props_small/pack/prop-pack.json": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 12,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "props_roadside/pack/prop-pack.json": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 8,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ]
+  },
+  "wang_seams": {
+    "terrain_transitions/ash_scorched": {
+      "legal_joins": 128,
+      "failed": []
+    },
+    "terrain_transitions/ash_lava": {
+      "legal_joins": 128,
+      "failed": []
+    },
+    "terrain_transitions/basalt_ash": {
+      "legal_joins": 128,
+      "failed": []
+    },
+    "terrain_transitions/basalt_scorched": {
+      "legal_joins": 128,
+      "failed": []
+    }
+  },
+  "endpoint_matches": 8,
+  "terrain_colours": {
+    "terrain_base/tiles/ash-1.png": 5,
+    "terrain_base/tiles/ash-2.png": 5,
+    "terrain_base/tiles/ash-3.png": 5,
+    "terrain_base/tiles/scorched-1.png": 5,
+    "terrain_base/tiles/scorched-2.png": 5,
+    "terrain_base/tiles/scorched-3.png": 5,
+    "terrain_base/tiles/lava-1.png": 5,
+    "terrain_base/tiles/lava-2.png": 5,
+    "terrain_base/tiles/lava-3.png": 5,
+    "terrain_base/tiles/basalt-1.png": 5,
+    "terrain_base/tiles/basalt-2.png": 5,
+    "terrain_base/tiles/basalt-3.png": 5,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-1.png": 5,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-2.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-3.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-4.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-5.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-6.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-7.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-8.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-9.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-10.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-11.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-12.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-13.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-14.png": 10,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-15.png": 9,
+    "terrain_transitions/ash_scorched/tiles/ash-scorched-16.png": 5,
+    "terrain_transitions/ash_lava/tiles/ash-lava-1.png": 5,
+    "terrain_transitions/ash_lava/tiles/ash-lava-2.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-3.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-4.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-5.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-6.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-7.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-8.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-9.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-10.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-11.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-12.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-13.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-14.png": 11,
+    "terrain_transitions/ash_lava/tiles/ash-lava-15.png": 10,
+    "terrain_transitions/ash_lava/tiles/ash-lava-16.png": 5,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-1.png": 5,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-2.png": 9,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-3.png": 9,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-4.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-5.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-6.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-7.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-8.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-9.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-10.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-11.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-12.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-13.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-14.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-15.png": 10,
+    "terrain_transitions/basalt_ash/tiles/basalt-ash-16.png": 5,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-1.png": 5,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-2.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-3.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-4.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-5.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-6.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-7.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-8.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-9.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-10.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-11.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-12.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-13.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-14.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-15.png": 10,
+    "terrain_transitions/basalt_scorched/tiles/basalt-scorched-16.png": 5
+  },
+  "prop_pixel_counts": "pixel-counts.tsv",
+  "prop_alpha": "binary; each sprite contains transparency; zero opaque key pixels",
+  "scene": {
+    "size_tiles": [
+      14,
+      10
+    ],
+    "cells": 140,
+    "unsupported_cells": [],
+    "placements": 24
+  },
+  "visual_review": [
+    "terrain previews",
+    "all props on checkerboard",
+    "composed scene"
+  ],
+  "limitations": [
+    "Gameplay collision for the suggested footprints has not been playtested."
+  ],
+  "history": {
+    "logs/base-03.txt": [
+      "error: Terrain atlas QC failed:",
+      "- lava-3 has a seam (ratio 1.35 > 1.25) where its top/bottom edges wrap."
+    ],
+    "logs/wang-01.txt": [
+      "error: Terrain atlas QC failed:",
+      "- Wang join ash-lava-12 below ash-lava-3 has a seam (ratio 1.58 > 1.25).",
+      "- Wang join ash-lava-12 below ash-lava-7 has a seam (ratio 1.29 > 1.25).",
+      "- Wang join ash-lava-12 below ash-lava-11 has a seam (ratio 1.49 > 1.25).",
+      "- Wang join ash-lava-12 below ash-lava-15 has a seam (ratio 1.28 > 1.25)."
+    ],
+    "logs/wang-02.txt": [
+      "error: Terrain atlas QC failed:",
+      "- Wang join ash-lava-12 below ash-lava-3 has a seam (ratio 1.58 > 1.25).",
+      "- Wang join ash-lava-12 below ash-lava-7 has a seam (ratio 1.29 > 1.25)."
+    ],
+    "logs/wang-04.txt": [
+      "error: Terrain atlas QC failed:",
+      "- Wang join ash-scorched-9 below ash-scorched-3 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-10 below ash-scorched-3 has a seam (ratio 1.41 > 1.25).",
+      "- Wang join ash-scorched-11 below ash-scorched-3 has a seam (ratio 1.47 > 1.25).",
+      "- Wang join ash-scorched-12 below ash-scorched-3 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-9 below ash-scorched-7 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-10 below ash-scorched-7 has a seam (ratio 1.41 > 1.25).",
+      "- Wang join ash-scorched-11 below ash-scorched-7 has a seam (ratio 1.47 > 1.25).",
+      "- Wang join ash-scorched-12 below ash-scorched-7 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-9 below ash-scorched-11 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-10 below ash-scorched-11 has a seam (ratio 1.41 > 1.25).",
+      "- Wang join ash-scorched-11 below ash-scorched-11 has a seam (ratio 1.47 > 1.25).",
+      "- Wang join ash-scorched-12 below ash-scorched-11 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-9 below ash-scorched-15 has a seam (ratio 1.44 > 1.25).",
+      "- Wang join ash-scorched-10 below ash-scorched-15 has a seam (ratio 1.41 > 1.25).",
+      "- Wang join ash-scorched-11 below ash-scorched-15 has a seam (ratio 1.47 > 1.25).",
+      "- Wang join ash-scorched-12 below ash-scorched-15 has a seam (ratio 1.44 > 1.25)."
+    ],
+    "logs/wang-05.txt": [
+      "error: Terrain atlas QC failed:",
+      "- Wang join basalt-ash-9 right of basalt-ash-5 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-10 right of basalt-ash-5 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-13 right of basalt-ash-5 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-9 right of basalt-ash-7 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-10 right of basalt-ash-7 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-13 right of basalt-ash-7 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-9 right of basalt-ash-13 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-10 right of basalt-ash-13 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-13 right of basalt-ash-13 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-9 right of basalt-ash-15 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-10 right of basalt-ash-15 has a seam (ratio 1.25 > 1.25).",
+      "- Wang join basalt-ash-13 right of basalt-ash-15 has a seam (ratio 1.25 > 1.25)."
+    ],
+    "logs/wang-06.txt": [
+      "error: Terrain atlas QC failed:",
+      "- Wang join basalt-scorched-10 below basalt-scorched-3 has a seam (ratio 1.29 > 1.25).",
+      "- Wang join basalt-scorched-11 below basalt-scorched-3 has a seam (ratio 1.27 > 1.25).",
+      "- Wang join basalt-scorched-10 below basalt-scorched-7 has a seam (ratio 1.29 > 1.25).",
+      "- Wang join basalt-scorched-11 below basalt-scorched-7 has a seam (ratio 1.27 > 1.25).",
+      "- Wang join basalt-scorched-10 below basalt-scorched-11 has a seam (ratio 1.29 > 1.25).",
+      "- Wang join basalt-scorched-11 below basalt-scorched-11 has a seam (ratio 1.27 > 1.25).",
+      "- Wang join basalt-scorched-10 below basalt-scorched-15 has a seam (ratio 1.29 > 1.25).",
+      "- Wang join basalt-scorched-11 below basalt-scorched-15 has a seam (ratio 1.27 > 1.25)."
+    ],
+    "logs/verification-final.txt": [
+      "Traceback (most recent call last):",
+      "  File \"$HOME/MortalAscension/art_ashen_b02/verify_batch.py\", line 126, in <module>",
+      "    audit()",
+      "    ~~~~~^^",
+      "  File \"$HOME/MortalAscension/art_ashen_b02/verify_batch.py\", line 57, in audit",
+      "    assert all(colours[str(folder / v['path'])] == 5 for v in variants)",
+      "           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "AssertionError"
+    ],
+    "logs/verification.txt": [
+      "Traceback (most recent call last):",
+      "  File \"$HOME/MortalAscension/art_ashen_b02/verify_batch.py\", line 126, in <module>",
+      "    audit()",
+      "    ~~~~~^^",
+      "  File \"$HOME/MortalAscension/art_ashen_b02/verify_batch.py\", line 57, in audit",
+      "    assert all(colours[str(folder / v['path'])] == 5 for v in variants)",
+      "           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "AssertionError"
+    ]
+  },
+  "linear_srgb_mean_luminance": {
+    "ash": 0.22403765631809822,
+    "basalt": 0.04699656491473234
+  },
+  "basalt_darker_fraction": 0.790229170903285,
+  "lava_scene_variants": [
+    3,
+    1,
+    2,
+    3,
+    2,
+    1,
+    2
+  ],
+  "lava_rim_masks_verified": 14
+}

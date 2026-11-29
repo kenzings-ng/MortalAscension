@@ -1,0 +1,6 @@
+{
+  "source": "$CODEX_HOME/generated_images/01a22482-184c-7c30-8825-3608b0a0b3ec/exec-d24ba874-8f36-4f8d-bd2e-e4b10a6ab375.png",
+  "copy": "props_roadside/source/generated.png",
+  "sha256": "d77d6aa882b247f746507d963b7267ed4b5684d12b3c4adc2197a81007ec8e6c",
+  "route": "Codex built-in image_gen"
+}

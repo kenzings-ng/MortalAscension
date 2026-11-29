@@ -1,0 +1,22 @@
+{
+  "route": "Codex built-in image_gen",
+  "art_source": "host_image",
+  "model_requested": null,
+  "estimateUsd": null,
+  "prompt": {
+    "path": "$HOME/MortalAscension/art_ashen_b02/prompts/terrain_base.txt",
+    "sha256": "20890446ff1800b68bb3142d30a34180c163d300192491c5431749a476796f82"
+  },
+  "style_references": [
+    {
+      "path": "$HOME/MortalAscension/art_ashen_b02/terrain_base/style.png",
+      "sha256": "37d7857145de4b552f6dd1ab3418048003cd7c57759c9f0b1efe449eec38c693"
+    },
+    {
+      "path": "$HOME/MortalAscension/art_new/terrain_transitions/cobble_grass/atlas.png",
+      "sha256": "12b43f1fa383b4478225beb8fcc6d6400e450c6135d5dcc73194de8c1d78a81d"
+    }
+  ],
+  "raw_destination": "source/generated.png",
+  "transparent_background": false
+}

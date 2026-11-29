@@ -1,0 +1,6 @@
+{
+  "source": "$CODEX_HOME/generated_images/01a224a1-a91e-70e2-9ac0-6dc9ebebb7bb/exec-21e3ce3c-dd7b-4175-b4ac-de24f2ac0cb4.png",
+  "copy": "props_small/source/generated.png",
+  "sha256": "2723cf98ec47278625f9c6b07c7bcf41686b5d1f7b63deb1b41a04a446cde26b",
+  "route": "Codex built-in image_gen"
+}

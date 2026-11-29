@@ -1,0 +1,13 @@
+error: Terrain atlas QC failed:
+- lava-3 has a seam (ratio 1.35 > 1.25) where its top/bottom edges wrap.
+Traceback (most recent call last):
+  File "$HOME/MortalAscension/art_ashen_b02/terrain_base/build.py", line 68, in <module>
+    build()
+    ~~~~~^^
+  File "$HOME/MortalAscension/art_ashen_b02/terrain_base/build.py", line 43, in build
+    subprocess.run(command,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$HOME/agent-sprite-forge/.venv/bin/python', '$CODEX_HOME/skills/generate2dmap/scripts/extract_terrain_tiles.py', '--input', '$HOME/MortalAscension/art_ashen_b02/terrain_base/atlas.png', '--rows', '4', '--cols', '3', '--tile-size', '64', '--resampler', 'nearest', '--edge-policy', 'seamless', '--strict-qc', '--output-dir', '$HOME/MortalAscension/art_ashen_b02/terrain_base/tiles', '--prompt', '$HOME/MortalAscension/art_ashen_b02/terrain_base/prompt.txt', '--terrain-row', 'ash=0', '--terrain-row', 'scorched=1', '--terrain-row', 'lava=2', '--terrain-row', 'basalt=3']' returned non-zero exit status 1.

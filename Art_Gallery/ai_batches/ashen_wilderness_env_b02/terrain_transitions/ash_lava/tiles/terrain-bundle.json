@@ -1,0 +1,722 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "55c8d966e5347055bdf2864479e9e89b02764b0454dc3dcd0e1451c9599e33f1",
+    "bytes": 18540,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "exact",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "ash-lava": {
+      "display_name": "ash_lava",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "ash-lava-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.51472,
+          "contrast": 0.081948,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "2f66457f159275a85ff938811a2530ef2b1c92643ae395e96966e780c66d8868"
+        },
+        {
+          "path": "ash-lava-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.478401,
+          "contrast": 0.142532,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "022e92483a4a73733f7400edb2220c9546e5dc957230234ed3f88fe145e9b4f8"
+        },
+        {
+          "path": "ash-lava-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.46388,
+          "contrast": 0.136607,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "25525929504eff5a4f44cff46ecf1dada01a34a8b0f295487d319deb05570cca"
+        },
+        {
+          "path": "ash-lava-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.422151,
+          "contrast": 0.176194,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "bedaf9cde9084fc7126ad2b5fdcf1b474571c0d290507cebc11ed35ddd32ef08"
+        },
+        {
+          "path": "ash-lava-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.473102,
+          "contrast": 0.142446,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "0198282d407ca3942de6ecc4815da867b60d12f40c283a121cb2065b933bac99"
+        },
+        {
+          "path": "ash-lava-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.411505,
+          "contrast": 0.176403,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "c2b5049607b2b14341ba51789cb39ae3bab945a9b54e2ca7684c2aaf17333cd2"
+        },
+        {
+          "path": "ash-lava-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.43033,
+          "contrast": 0.178406,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "290a7531eb7fe4119f9935703eaff32c3ebc2ae0f9e5a9dc9377004a692c1e55"
+        },
+        {
+          "path": "ash-lava-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.389825,
+          "contrast": 0.179402,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "2651b8fd3e8bf94e431c99d34213b0d593ca4eb920cd635bad97a4cb8edd2345"
+        },
+        {
+          "path": "ash-lava-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.474264,
+          "contrast": 0.131736,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "b563ef349ad13b2a07f2cc58444d815eade77ce040ed49e38d39951e3ee80f5d"
+        },
+        {
+          "path": "ash-lava-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.43776,
+          "contrast": 0.179337,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "4d5236e492d0a291745435898822496f7af074210f4b311f91b04a6ea34f7a20"
+        },
+        {
+          "path": "ash-lava-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.41507,
+          "contrast": 0.169189,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "a01571fd9534e23e4200c97f05998d68570acf8b606f3b36d0499102e014b532"
+        },
+        {
+          "path": "ash-lava-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.376079,
+          "contrast": 0.187802,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "009496ca8b4c2f89c25dbb77ac599534ab4eab2a0045bf58d8c34d0215f00d55"
+        },
+        {
+          "path": "ash-lava-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.427469,
+          "contrast": 0.182582,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ddc7e95692ec3e4db90d8e01304ab0552506949e37cc9cdb61081db94262dce0"
+        },
+        {
+          "path": "ash-lava-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.381216,
+          "contrast": 0.18222,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "42993295da0718bb838cad93ee45f732bff1d0d40a0c65e8f54dd574f9fd971b"
+        },
+        {
+          "path": "ash-lava-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.376592,
+          "contrast": 0.185237,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "846ca6336cb0c9e7fe355212f7d5436af9bed2c6b07880c197525ed37793d55a"
+        },
+        {
+          "path": "ash-lava-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.345489,
+          "contrast": 0.18005,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "1d3344b8cc1ba700388fe416ccd1ccc7f385a317a6f0457cc5b7032fbf140e9c"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "ash",
+        "lava"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "exact",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.081948,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "55c8d966e5347055bdf2864479e9e89b02764b0454dc3dcd0e1451c9599e33f1",
+        "bytes": 18540
+      }
+    ],
+    "outputs": [
+      {
+        "path": "ash-lava-1.png",
+        "sha256": "2f66457f159275a85ff938811a2530ef2b1c92643ae395e96966e780c66d8868",
+        "bytes": 2019
+      },
+      {
+        "path": "ash-lava-2.png",
+        "sha256": "022e92483a4a73733f7400edb2220c9546e5dc957230234ed3f88fe145e9b4f8",
+        "bytes": 2347
+      },
+      {
+        "path": "ash-lava-3.png",
+        "sha256": "25525929504eff5a4f44cff46ecf1dada01a34a8b0f295487d319deb05570cca",
+        "bytes": 2444
+      },
+      {
+        "path": "ash-lava-4.png",
+        "sha256": "bedaf9cde9084fc7126ad2b5fdcf1b474571c0d290507cebc11ed35ddd32ef08",
+        "bytes": 2488
+      },
+      {
+        "path": "ash-lava-5.png",
+        "sha256": "0198282d407ca3942de6ecc4815da867b60d12f40c283a121cb2065b933bac99",
+        "bytes": 2321
+      },
+      {
+        "path": "ash-lava-6.png",
+        "sha256": "c2b5049607b2b14341ba51789cb39ae3bab945a9b54e2ca7684c2aaf17333cd2",
+        "bytes": 2790
+      },
+      {
+        "path": "ash-lava-7.png",
+        "sha256": "290a7531eb7fe4119f9935703eaff32c3ebc2ae0f9e5a9dc9377004a692c1e55",
+        "bytes": 2816
+      },
+      {
+        "path": "ash-lava-8.png",
+        "sha256": "2651b8fd3e8bf94e431c99d34213b0d593ca4eb920cd635bad97a4cb8edd2345",
+        "bytes": 2584
+      },
+      {
+        "path": "ash-lava-9.png",
+        "sha256": "b563ef349ad13b2a07f2cc58444d815eade77ce040ed49e38d39951e3ee80f5d",
+        "bytes": 2390
+      },
+      {
+        "path": "ash-lava-10.png",
+        "sha256": "4d5236e492d0a291745435898822496f7af074210f4b311f91b04a6ea34f7a20",
+        "bytes": 2719
+      },
+      {
+        "path": "ash-lava-11.png",
+        "sha256": "a01571fd9534e23e4200c97f05998d68570acf8b606f3b36d0499102e014b532",
+        "bytes": 2732
+      },
+      {
+        "path": "ash-lava-12.png",
+        "sha256": "009496ca8b4c2f89c25dbb77ac599534ab4eab2a0045bf58d8c34d0215f00d55",
+        "bytes": 2847
+      },
+      {
+        "path": "ash-lava-13.png",
+        "sha256": "ddc7e95692ec3e4db90d8e01304ab0552506949e37cc9cdb61081db94262dce0",
+        "bytes": 2414
+      },
+      {
+        "path": "ash-lava-14.png",
+        "sha256": "42993295da0718bb838cad93ee45f732bff1d0d40a0c65e8f54dd574f9fd971b",
+        "bytes": 2566
+      },
+      {
+        "path": "ash-lava-15.png",
+        "sha256": "846ca6336cb0c9e7fe355212f7d5436af9bed2c6b07880c197525ed37793d55a",
+        "bytes": 2792
+      },
+      {
+        "path": "ash-lava-16.png",
+        "sha256": "1d3344b8cc1ba700388fe416ccd1ccc7f385a317a6f0457cc5b7032fbf140e9c",
+        "bytes": 2468
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

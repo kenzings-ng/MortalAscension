@@ -1,0 +1,26 @@
+{
+  "ash": {
+    "pairs": 12,
+    "max_seam_ratio": 0.881817,
+    "not_continuous": [],
+    "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+  },
+  "scorched": {
+    "pairs": 12,
+    "max_seam_ratio": 0.77698,
+    "not_continuous": [],
+    "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+  },
+  "lava": {
+    "pairs": 12,
+    "max_seam_ratio": 0.809543,
+    "not_continuous": [],
+    "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+  },
+  "basalt": {
+    "pairs": 12,
+    "max_seam_ratio": 1.024099,
+    "not_continuous": [],
+    "note": "diagnostic only: variants are verified to wrap with themselves, not with each other"
+  }
+}

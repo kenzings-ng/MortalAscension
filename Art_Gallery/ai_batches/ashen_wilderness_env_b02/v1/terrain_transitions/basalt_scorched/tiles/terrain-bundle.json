@@ -1,0 +1,722 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "dd5bcb1c24b5e044e05f2369f2d67b606ba26f53eb551e234511b538e69b0dc2",
+    "bytes": 22633,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "exact",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "basalt-scorched": {
+      "display_name": "basalt_scorched",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "basalt-scorched-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.299035,
+          "contrast": 0.111129,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "07475590acc8edb567af9bc9d301ea6434dbb1ba3d7c4e7b93f15bde49cf23a0"
+        },
+        {
+          "path": "basalt-scorched-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.286128,
+          "contrast": 0.112137,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "04675dcdc20f8fb5536f5f049043dbbb4906cb236df487412964f580c440526c"
+        },
+        {
+          "path": "basalt-scorched-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.296154,
+          "contrast": 0.114451,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "c624d7bc7ae9d18cb8b52c49ffb47653a9c356a43b948d8c0085f68e56ab5a4b"
+        },
+        {
+          "path": "basalt-scorched-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.268353,
+          "contrast": 0.106976,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "cb7926f0201d0be8ff5f1f3450284e67c68fb5731c44de32d30ed85709fb15b0"
+        },
+        {
+          "path": "basalt-scorched-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.283711,
+          "contrast": 0.109752,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "c9f10fc0fef219d4d965448771c9a055431f62a4d4e5556bee08f6f5e0b449ae"
+        },
+        {
+          "path": "basalt-scorched-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.27781,
+          "contrast": 0.114203,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "30ecbe731e4a4780d4068a94fcba0a5a61f1006d2ead281c8d6b4a1e915c3e25"
+        },
+        {
+          "path": "basalt-scorched-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.277277,
+          "contrast": 0.106812,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "75f75529efb442e30bbc1996bb28d09b32b1c335b1b37ecdeff86f8e9f70ad0a"
+        },
+        {
+          "path": "basalt-scorched-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.252916,
+          "contrast": 0.099319,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "42938f429f6dc16f75ee2527785c92275f83b0a247144ad8acbf53ab9c6c973e"
+        },
+        {
+          "path": "basalt-scorched-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.301647,
+          "contrast": 0.115846,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "35d935b306c337a0cb67ee1d1c52e51809f96a6df5e9a6088a80a2baad52d8d8"
+        },
+        {
+          "path": "basalt-scorched-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.277251,
+          "contrast": 0.108376,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ebb6bf096450463ee458c526b4fb4bc0ced79f4fa5cb73d6565a38cab9c455d9"
+        },
+        {
+          "path": "basalt-scorched-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.272493,
+          "contrast": 0.106173,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "0c67922c8045fcd59a6817dc1dbd6b0daecd5a6b58cf5c941b9812141bc8be30"
+        },
+        {
+          "path": "basalt-scorched-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.253583,
+          "contrast": 0.101355,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "008b65285a3afa4f788ad945a7c3f4368868edcfaa56b736891c81d11b810767"
+        },
+        {
+          "path": "basalt-scorched-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.271032,
+          "contrast": 0.104551,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "19d873c3f447eaa9ac00a5a2031bbf3b24f1e9cfdf3991a3356f62d9ea141aca"
+        },
+        {
+          "path": "basalt-scorched-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.255419,
+          "contrast": 0.100606,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "f0d80a24184d3417c17d57a5268aebef197c1985984daba88948d9524c557b57"
+        },
+        {
+          "path": "basalt-scorched-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.258327,
+          "contrast": 0.103143,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "17345f3cb7acae10d223adc6c856ab826fc0834f3ac3a5ee8d6d9171e5e5f623"
+        },
+        {
+          "path": "basalt-scorched-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.239892,
+          "contrast": 0.090858,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "3a0becda3245865d7e34f8ab857a3f3d0383513b2e19f3de12526ff2ed7e1d74"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "basalt",
+        "scorched"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "exact",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.090858,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "dd5bcb1c24b5e044e05f2369f2d67b606ba26f53eb551e234511b538e69b0dc2",
+        "bytes": 22633
+      }
+    ],
+    "outputs": [
+      {
+        "path": "basalt-scorched-1.png",
+        "sha256": "07475590acc8edb567af9bc9d301ea6434dbb1ba3d7c4e7b93f15bde49cf23a0",
+        "bytes": 3276
+      },
+      {
+        "path": "basalt-scorched-2.png",
+        "sha256": "04675dcdc20f8fb5536f5f049043dbbb4906cb236df487412964f580c440526c",
+        "bytes": 3706
+      },
+      {
+        "path": "basalt-scorched-3.png",
+        "sha256": "c624d7bc7ae9d18cb8b52c49ffb47653a9c356a43b948d8c0085f68e56ab5a4b",
+        "bytes": 3836
+      },
+      {
+        "path": "basalt-scorched-4.png",
+        "sha256": "cb7926f0201d0be8ff5f1f3450284e67c68fb5731c44de32d30ed85709fb15b0",
+        "bytes": 3738
+      },
+      {
+        "path": "basalt-scorched-5.png",
+        "sha256": "c9f10fc0fef219d4d965448771c9a055431f62a4d4e5556bee08f6f5e0b449ae",
+        "bytes": 3609
+      },
+      {
+        "path": "basalt-scorched-6.png",
+        "sha256": "30ecbe731e4a4780d4068a94fcba0a5a61f1006d2ead281c8d6b4a1e915c3e25",
+        "bytes": 4145
+      },
+      {
+        "path": "basalt-scorched-7.png",
+        "sha256": "75f75529efb442e30bbc1996bb28d09b32b1c335b1b37ecdeff86f8e9f70ad0a",
+        "bytes": 3931
+      },
+      {
+        "path": "basalt-scorched-8.png",
+        "sha256": "42938f429f6dc16f75ee2527785c92275f83b0a247144ad8acbf53ab9c6c973e",
+        "bytes": 3593
+      },
+      {
+        "path": "basalt-scorched-9.png",
+        "sha256": "35d935b306c337a0cb67ee1d1c52e51809f96a6df5e9a6088a80a2baad52d8d8",
+        "bytes": 3951
+      },
+      {
+        "path": "basalt-scorched-10.png",
+        "sha256": "ebb6bf096450463ee458c526b4fb4bc0ced79f4fa5cb73d6565a38cab9c455d9",
+        "bytes": 4178
+      },
+      {
+        "path": "basalt-scorched-11.png",
+        "sha256": "0c67922c8045fcd59a6817dc1dbd6b0daecd5a6b58cf5c941b9812141bc8be30",
+        "bytes": 3855
+      },
+      {
+        "path": "basalt-scorched-12.png",
+        "sha256": "008b65285a3afa4f788ad945a7c3f4368868edcfaa56b736891c81d11b810767",
+        "bytes": 3941
+      },
+      {
+        "path": "basalt-scorched-13.png",
+        "sha256": "19d873c3f447eaa9ac00a5a2031bbf3b24f1e9cfdf3991a3356f62d9ea141aca",
+        "bytes": 3892
+      },
+      {
+        "path": "basalt-scorched-14.png",
+        "sha256": "f0d80a24184d3417c17d57a5268aebef197c1985984daba88948d9524c557b57",
+        "bytes": 3788
+      },
+      {
+        "path": "basalt-scorched-15.png",
+        "sha256": "17345f3cb7acae10d223adc6c856ab826fc0834f3ac3a5ee8d6d9171e5e5f623",
+        "bytes": 3898
+      },
+      {
+        "path": "basalt-scorched-16.png",
+        "sha256": "3a0becda3245865d7e34f8ab857a3f3d0383513b2e19f3de12526ff2ed7e1d74",
+        "bytes": 3387
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

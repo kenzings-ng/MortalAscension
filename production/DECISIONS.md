@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-29 (§13 lô AI Ashen Wilderness B02 v2; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -287,3 +287,4 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - Bộ tile 32×32 cũ (`Content/Art/Environment/Sprites/Tiles/`, `Autotile_Terrain_32x32_Bitmask.json`) **giữ nguyên** cho tới khi PCG chuyển sang bộ 64×64 (mục Giai đoạn 5 trong ROADMAP); chỉ xóa sau đó, theo danh sách DELETE được duyệt.
 - Chuyển tiếp địa hình dùng **Wang corner** 16 tile mỗi cặp vật liệu (mask `[TL, TR, BL, BR]`), không dùng bitmask 4 hướng của bộ cũ.
 - **Lô AI Verdant Frontier B01 được duyệt cả 4 nhóm**: tile nền (12), bộ chuyển tiếp (4 × 16), props rừng (16), cầu và props ven đường (15). Nguồn gốc ghi ở `THIRD_PARTY_ASSETS.md` §5.3; metadata ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
+- **Lô AI Ashen Wilderness B02 được duyệt bản v2** (bổ sung 2026-11-29; chủ dự án trả lời "Duyệt v2" sau khi xem trang duyệt v2 trong phiên Claude Code; bản v1 bị trả lại với góp ý: cây cháy đen như than gần dung nham/trên tro, dung nham, tile tro, đường đá bazan, toàn bộ props): tile nền (12: tro, đất cháy xém, dung nham, bazan), bộ chuyển tiếp Wang (4 × 16), props (24). Nguồn gốc ở `THIRD_PARTY_ASSETS.md` §5.4; metadata ở `Content/Art/Environment/metadata/ashen_wilderness_b02.json`.

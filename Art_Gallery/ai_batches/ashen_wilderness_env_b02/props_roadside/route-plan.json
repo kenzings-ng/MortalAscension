@@ -1,0 +1,18 @@
+{
+  "route": "Codex built-in image_gen",
+  "art_source": "host_image",
+  "model_requested": null,
+  "estimateUsd": null,
+  "prompt": {
+    "path": "$HOME/MortalAscension/art_ashen_b02/prompts/props_roadside.txt",
+    "sha256": "065c60421ddb8e049e188e67eb5c3d687b615adf317e7a768b484fcf42ebdf0e"
+  },
+  "style_references": [
+    {
+      "path": "$HOME/MortalAscension/art_new/props_forest/small/sheet.png",
+      "sha256": "31f1388003b21d47de4e19822ec295b24aa9a2f12797563bdc7f5db66787e82d"
+    }
+  ],
+  "raw_destination": "source/generated.png",
+  "transparent_background": false
+}

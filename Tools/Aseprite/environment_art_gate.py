@@ -102,11 +102,11 @@ def validate_environment_package(env_dir="Content/Art/Environment"):
             continue
 
         # Dimensions check
-        # Legacy M6 tiles are 32x32; the Verdant Frontier set (DECISIONS §13, 2026-11-28) is 64x64.
+        # Legacy M6 tiles are 32x32; the Verdant Frontier and Ashen Wilderness sets (DECISIONS §13, 2026-11-28) are 64x64.
         w, h = img.size
         norm = "/" + rel_name.replace("\\", "/")  # relative to env_dir, so env_dir itself never matches
         if "/Tiles/" in norm:
-            expected = (64, 64) if "/VerdantFrontier/" in norm else (32, 32)
+            expected = (64, 64) if ("/VerdantFrontier/" in norm or "/AshenWilderness/" in norm) else (32, 32)
             if (w, h) != expected:
                 issues.append(f"{rel_name}: tile dimensions {w}x{h} != expected {expected[0]}x{expected[1]}")
                 continue

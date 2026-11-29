@@ -1,0 +1,722 @@
+{
+  "schema": "generate2dmap.terrain_tile_bundle.v2",
+  "source": {
+    "path": "../extraction-strip.png",
+    "sha256": "db7c59dfcb8a2dfbb02f5e6f56c1c0661b1b733e7cb4307a597a677a355a6c94",
+    "bytes": 23355,
+    "size": [
+      1024,
+      64
+    ],
+    "mode": "RGB",
+    "bit_depth": 8,
+    "conversion": "RGB -> RGBA"
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 16,
+    "rounding": "exact",
+    "source_cell_size": [
+      64,
+      64
+    ],
+    "output_tile_size": [
+      64,
+      64
+    ]
+  },
+  "tile": {
+    "shape": "square",
+    "layer": "base",
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        64.0,
+        0.0
+      ],
+      [
+        64.0,
+        64.0
+      ],
+      [
+        0.0,
+        64.0
+      ]
+    ]
+  },
+  "terrains": {
+    "basalt-ash": {
+      "display_name": "basalt_ash",
+      "row": 0,
+      "kind": "wang_corner",
+      "variants": [
+        {
+          "path": "basalt-ash-1.png",
+          "source_cell": [
+            0,
+            0
+          ],
+          "source_box": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.299035,
+          "contrast": 0.111129,
+          "wang": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "07475590acc8edb567af9bc9d301ea6434dbb1ba3d7c4e7b93f15bde49cf23a0"
+        },
+        {
+          "path": "basalt-ash-2.png",
+          "source_cell": [
+            0,
+            1
+          ],
+          "source_box": [
+            64,
+            0,
+            128,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.307141,
+          "contrast": 0.118987,
+          "wang": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "e1d9ce403569cf19a2cc52ad788be1d1f27c627d9d62476554a5809ecd5bdfba"
+        },
+        {
+          "path": "basalt-ash-3.png",
+          "source_cell": [
+            0,
+            2
+          ],
+          "source_box": [
+            128,
+            0,
+            192,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.321716,
+          "contrast": 0.122393,
+          "wang": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "e74bcda6c8fcd0880a86a663cc1797101142e89bc44697204d533b5b77688cd0"
+        },
+        {
+          "path": "basalt-ash-4.png",
+          "source_cell": [
+            0,
+            3
+          ],
+          "source_box": [
+            192,
+            0,
+            256,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.334728,
+          "contrast": 0.12931,
+          "wang": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ca2848029e6a81ddf8becdd20cf7a9d626277a3467edf55ac3ff9fa79b3f245b"
+        },
+        {
+          "path": "basalt-ash-5.png",
+          "source_cell": [
+            0,
+            4
+          ],
+          "source_box": [
+            256,
+            0,
+            320,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.309507,
+          "contrast": 0.117853,
+          "wang": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "97d9af2c57ccff06f7f5aafaaaef2e816828ce708b09bce93a8b21e7b597eb14"
+        },
+        {
+          "path": "basalt-ash-6.png",
+          "source_cell": [
+            0,
+            5
+          ],
+          "source_box": [
+            320,
+            0,
+            384,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.344438,
+          "contrast": 0.131391,
+          "wang": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "bf92cc69c485a5e874da2c096bb994dab30183158dce92349a347941ea40a295"
+        },
+        {
+          "path": "basalt-ash-7.png",
+          "source_cell": [
+            0,
+            6
+          ],
+          "source_box": [
+            384,
+            0,
+            448,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.33031,
+          "contrast": 0.123946,
+          "wang": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "3ac98bfe313fba473dd7e46ecb142a24d8c726c71cec05ab365c7a75cb236d39"
+        },
+        {
+          "path": "basalt-ash-8.png",
+          "source_cell": [
+            0,
+            7
+          ],
+          "source_box": [
+            448,
+            0,
+            512,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.342075,
+          "contrast": 0.132248,
+          "wang": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "100657bd1f6df08e7fd01595ed34a90441d5b20c497eb2632298a477bc6a84f0"
+        },
+        {
+          "path": "basalt-ash-9.png",
+          "source_cell": [
+            0,
+            8
+          ],
+          "source_box": [
+            512,
+            0,
+            576,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.324359,
+          "contrast": 0.122801,
+          "wang": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ffb47f54388ba7d2036e57e578a9bfe4d17f0bfe898b8a36fda50d1887cfd7e1"
+        },
+        {
+          "path": "basalt-ash-10.png",
+          "source_cell": [
+            0,
+            9
+          ],
+          "source_box": [
+            576,
+            0,
+            640,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.329177,
+          "contrast": 0.126478,
+          "wang": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "a650afb5fbddc7ce8109fecb3a08dfe5c252609568c6736e4c077534b0d71f5d"
+        },
+        {
+          "path": "basalt-ash-11.png",
+          "source_cell": [
+            0,
+            10
+          ],
+          "source_box": [
+            640,
+            0,
+            704,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.326035,
+          "contrast": 0.128623,
+          "wang": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "8c9057c94cd96169978a40d27388d2052b5d5acfe436b39f9167c6bc92e35d36"
+        },
+        {
+          "path": "basalt-ash-12.png",
+          "source_cell": [
+            0,
+            11
+          ],
+          "source_box": [
+            704,
+            0,
+            768,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.361328,
+          "contrast": 0.136902,
+          "wang": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ca38c7b57e2028a26b9619874cc6461120c862520e908d767a756b8254fe6ce4"
+        },
+        {
+          "path": "basalt-ash-13.png",
+          "source_cell": [
+            0,
+            12
+          ],
+          "source_box": [
+            768,
+            0,
+            832,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.338352,
+          "contrast": 0.123635,
+          "wang": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "b21f31e0f1204705f587243878603e7c8e3dbbed7aed390b7908e63de8020610"
+        },
+        {
+          "path": "basalt-ash-14.png",
+          "source_cell": [
+            0,
+            13
+          ],
+          "source_box": [
+            832,
+            0,
+            896,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.340345,
+          "contrast": 0.132856,
+          "wang": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "768b44c1656f6e88aabe282c72cd51bdf270aacc3d9bb86afe68bef150a373c2"
+        },
+        {
+          "path": "basalt-ash-15.png",
+          "source_cell": [
+            0,
+            14
+          ],
+          "source_box": [
+            896,
+            0,
+            960,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.365167,
+          "contrast": 0.134355,
+          "wang": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "cd237ff597b7d8495627209ea7a6eb4141720423c3c93e243395c2bd546dfbda"
+        },
+        {
+          "path": "basalt-ash-16.png",
+          "source_cell": [
+            0,
+            15
+          ],
+          "source_box": [
+            960,
+            0,
+            1024,
+            64
+          ],
+          "resized": false,
+          "mean_luminance": 0.375849,
+          "contrast": 0.130869,
+          "wang": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "variant": 0,
+          "border": {
+            "checked": true,
+            "frame": false,
+            "frames": [],
+            "max_delta": 0.0
+          },
+          "sha256": "ac24ca7958aae713caa62f0b1e345d436489b2f22962979d0180f8fa0f939468"
+        }
+      ],
+      "variant_difference_min": 1.0,
+      "materials": [
+        "basalt",
+        "ash"
+      ],
+      "wang_coverage": {
+        "masks": 16,
+        "of": 16,
+        "complete": true,
+        "missing_count": 0,
+        "missing": []
+      },
+      "wang_seams": {
+        "legal_joins": 128,
+        "failed": []
+      }
+    }
+  },
+  "processing": {
+    "background_mode": "opaque",
+    "background_mode_requested": "auto",
+    "cell_shape": "square",
+    "resampler": "nearest",
+    "grid_rounding": "exact",
+    "edge_policy": "seamless",
+    "wrap_aware_resize": false
+  },
+  "qc": {
+    "min_contrast": 0.035,
+    "min_variant_difference": 0.025,
+    "max_border_delta": 0.1,
+    "min_shape_coverage": 0.97,
+    "max_shape_spill": 0.03,
+    "max_seam_ratio": 1.25,
+    "warnings": [],
+    "passed": true,
+    "seamless_verified": false
+  },
+  "qa": {
+    "status": "pass",
+    "method": "Grid slices of the atlas, background handled per --background-mode, resized to the tile size (Lanczos or nearest; wrap-aware for the seamless policy). Luminance contrast and mean thumbnail differences; drawn frames along opposite edges; footprint coverage and spill for iso/hex base tiles; for the seamless policy, premultiplied wrap and Wang-join steps normalised by the art's own steps near each edge.",
+    "notProven": [
+      "visual quality, style match and readability at game zoom",
+      "that each variant reads as the named terrain",
+      "seamlessness: no exact seam proof exists for image tiles (seamless_verified stays false)",
+      "joins between different variants of a fill row (measured as diagnostics only)"
+    ],
+    "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "value": 0.111129,
+        "threshold": 0.035
+      },
+      {
+        "id": "variant_difference",
+        "status": "pass",
+        "value": 1.0,
+        "threshold": 0.025
+      },
+      {
+        "id": "border_frame",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0.1
+      },
+      {
+        "id": "shape_coverage",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.97
+      },
+      {
+        "id": "shape_spill",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.03
+      },
+      {
+        "id": "wrap_seams",
+        "status": "skipped",
+        "value": null,
+        "threshold": null
+      },
+      {
+        "id": "wang_seams",
+        "status": "pass",
+        "value": 0,
+        "threshold": 1.25
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extraction-strip.png",
+        "sha256": "db7c59dfcb8a2dfbb02f5e6f56c1c0661b1b733e7cb4307a597a677a355a6c94",
+        "bytes": 23355
+      }
+    ],
+    "outputs": [
+      {
+        "path": "basalt-ash-1.png",
+        "sha256": "07475590acc8edb567af9bc9d301ea6434dbb1ba3d7c4e7b93f15bde49cf23a0",
+        "bytes": 3276
+      },
+      {
+        "path": "basalt-ash-2.png",
+        "sha256": "e1d9ce403569cf19a2cc52ad788be1d1f27c627d9d62476554a5809ecd5bdfba",
+        "bytes": 3608
+      },
+      {
+        "path": "basalt-ash-3.png",
+        "sha256": "e74bcda6c8fcd0880a86a663cc1797101142e89bc44697204d533b5b77688cd0",
+        "bytes": 3884
+      },
+      {
+        "path": "basalt-ash-4.png",
+        "sha256": "ca2848029e6a81ddf8becdd20cf7a9d626277a3467edf55ac3ff9fa79b3f245b",
+        "bytes": 3641
+      },
+      {
+        "path": "basalt-ash-5.png",
+        "sha256": "97d9af2c57ccff06f7f5aafaaaef2e816828ce708b09bce93a8b21e7b597eb14",
+        "bytes": 3551
+      },
+      {
+        "path": "basalt-ash-6.png",
+        "sha256": "bf92cc69c485a5e874da2c096bb994dab30183158dce92349a347941ea40a295",
+        "bytes": 4122
+      },
+      {
+        "path": "basalt-ash-7.png",
+        "sha256": "3ac98bfe313fba473dd7e46ecb142a24d8c726c71cec05ab365c7a75cb236d39",
+        "bytes": 4089
+      },
+      {
+        "path": "basalt-ash-8.png",
+        "sha256": "100657bd1f6df08e7fd01595ed34a90441d5b20c497eb2632298a477bc6a84f0",
+        "bytes": 3692
+      },
+      {
+        "path": "basalt-ash-9.png",
+        "sha256": "ffb47f54388ba7d2036e57e578a9bfe4d17f0bfe898b8a36fda50d1887cfd7e1",
+        "bytes": 3932
+      },
+      {
+        "path": "basalt-ash-10.png",
+        "sha256": "a650afb5fbddc7ce8109fecb3a08dfe5c252609568c6736e4c077534b0d71f5d",
+        "bytes": 4143
+      },
+      {
+        "path": "basalt-ash-11.png",
+        "sha256": "8c9057c94cd96169978a40d27388d2052b5d5acfe436b39f9167c6bc92e35d36",
+        "bytes": 4002
+      },
+      {
+        "path": "basalt-ash-12.png",
+        "sha256": "ca38c7b57e2028a26b9619874cc6461120c862520e908d767a756b8254fe6ce4",
+        "bytes": 3910
+      },
+      {
+        "path": "basalt-ash-13.png",
+        "sha256": "b21f31e0f1204705f587243878603e7c8e3dbbed7aed390b7908e63de8020610",
+        "bytes": 3771
+      },
+      {
+        "path": "basalt-ash-14.png",
+        "sha256": "768b44c1656f6e88aabe282c72cd51bdf270aacc3d9bb86afe68bef150a373c2",
+        "bytes": 3712
+      },
+      {
+        "path": "basalt-ash-15.png",
+        "sha256": "cd237ff597b7d8495627209ea7a6eb4141720423c3c93e243395c2bd546dfbda",
+        "bytes": 3860
+      },
+      {
+        "path": "basalt-ash-16.png",
+        "sha256": "ac24ca7958aae713caa62f0b1e345d436489b2f22962979d0180f8fa0f939468",
+        "bytes": 3311
+      }
+    ],
+    "tool": {
+      "name": "extract_terrain_tiles.py",
+      "version": "0.6.0"
+    }
+  }
+}

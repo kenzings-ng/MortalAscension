@@ -1,0 +1,13 @@
+{
+  "art_source": "host_image",
+  "tool": "Codex image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "palette": {
+    "ash": "302b39 504952 70686a 938b83 b9ab94",
+    "scorched": "211b2a 382b32 513b39 6f5142 a17c58",
+    "lava": "2f2538 663132 b5492c e47b36 f5bf65",
+    "basalt": "242334 3d3b49 57565f 747373 979483"
+  },
+  "source_sha256": "cad3d6274149ad06c892a63b6dfafa4cda7bc9e15cb38734a6c3b8cfca2efaa0"
+}

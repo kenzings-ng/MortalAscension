@@ -1,0 +1,1 @@
+{"status": "ok", "output_dir": "$HOME/MortalAscension/art_ashen_b02/props_small/pack", "manifest": "$HOME/MortalAscension/art_ashen_b02/props_small/pack/prop-pack.json", "accepted": 12, "placeholders": 0, "rejected": 0, "qa": "warn", "warnings": ["props dropped more than 1% of their cell's visible pixels (see dropped_components and dropped_area): {'dead-grass': 0.025}"]}

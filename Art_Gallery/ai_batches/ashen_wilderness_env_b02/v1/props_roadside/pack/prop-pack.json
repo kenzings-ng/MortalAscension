@@ -1,0 +1,816 @@
+{
+  "schema": "generate2dmap.prop_pack.v2",
+  "tool": {
+    "name": "extract_prop_pack",
+    "version": "0.6.0"
+  },
+  "input": "../sheet.png",
+  "source_size": [
+    384,
+    192
+  ],
+  "source_sha256": "9f040aec0667bc5a551e0487aaf5461fc4d17e0a169fecddf327d8a95ffdf9d4",
+  "source_mode": "RGBA",
+  "layout_mode": "explicit_boxes",
+  "boxes_file": "../boxes.json",
+  "labels_file": null,
+  "background_mode": "native_alpha",
+  "art_source": "host_image",
+  "rows": null,
+  "cols": null,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "despill_radius": 0,
+  "despill": {
+    "mode": "off",
+    "applied": "off",
+    "radius": 0,
+    "margin": 12,
+    "changed_px": 0
+  },
+  "hygiene": {
+    "mode": "none",
+    "floor": 4,
+    "solid_min": 32,
+    "attach_radius": 2,
+    "connectivity": 8,
+    "floor_px": 0,
+    "detached_px": 0,
+    "detached_components": 0,
+    "max_removed_alpha": 0
+  },
+  "alpha_floor": 0,
+  "alpha_floor_pixels_removed": 0,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": "auto",
+  "edge_touch_margin": 0,
+  "geometry": {
+    "connectivity": 8,
+    "alpha_geometry_threshold": 16,
+    "anchor_mode": "stance",
+    "support_band_fraction": 0.25,
+    "anchor_rounding": "whole pixels, half-up",
+    "grid_rounding": null,
+    "keep_canvas": true,
+    "world_scale": null
+  },
+  "accepted": [
+    {
+      "index": 0,
+      "label": "iron-brazier",
+      "display_name": "iron-brazier",
+      "status": "accepted",
+      "image": "iron-brazier/prop.png",
+      "sha256": "6d8c519b023d26a7e3083e867d9a613148b22487201b3c595e27d382be56b198",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "source_box": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "source_rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        21,
+        15,
+        21,
+        14
+      ],
+      "anchor_px": [
+        48,
+        82
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        21,
+        15,
+        75,
+        82
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2183,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 8,
+        "depth": 4,
+        "offset": [
+          -17,
+          -2
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 1,
+      "label": "palisade",
+      "display_name": "palisade",
+      "status": "accepted",
+      "image": "palisade/prop.png",
+      "sha256": "04eeca8af3ddfd34f040749ea51dfc1252ab4e1413b05b96ba9f5e79fa50f409",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        96,
+        0,
+        192,
+        96
+      ],
+      "source_box": [
+        96,
+        0,
+        192,
+        96
+      ],
+      "source_rect": [
+        96,
+        0,
+        192,
+        96
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        10,
+        11,
+        13,
+        13
+      ],
+      "anchor_px": [
+        45,
+        83
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 2,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        10,
+        11,
+        83,
+        83
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2799,
+      "dropped_components": 2,
+      "dropped_area": 2,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 31,
+        "depth": 15.5,
+        "offset": [
+          -17.5,
+          -7.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 2,
+      "label": "cart-wreck",
+      "display_name": "cart-wreck",
+      "status": "accepted",
+      "image": "cart-wreck/prop.png",
+      "sha256": "b4b22275a8905c037e3dc79d59e8f869482184a8c5d4a814ffc3ac4c0fad675c",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        192,
+        0,
+        288,
+        96
+      ],
+      "source_box": [
+        192,
+        0,
+        288,
+        96
+      ],
+      "source_rect": [
+        192,
+        0,
+        288,
+        96
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        8,
+        22,
+        8,
+        14
+      ],
+      "anchor_px": [
+        49,
+        82
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 5,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        8,
+        22,
+        88,
+        82
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2799,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 15,
+        "depth": 7.5,
+        "offset": [
+          -6.5,
+          -3.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 3,
+      "label": "waymarker",
+      "display_name": "waymarker",
+      "status": "accepted",
+      "image": "waymarker/prop.png",
+      "sha256": "1e1699604e579c0f2ddbb7c284fbe4b100107e81608e2eee49b78c04022016c5",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        288,
+        0,
+        384,
+        96
+      ],
+      "source_box": [
+        288,
+        0,
+        384,
+        96
+      ],
+      "source_rect": [
+        288,
+        0,
+        384,
+        96
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        24,
+        14,
+        23,
+        13
+      ],
+      "anchor_px": [
+        49,
+        83
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        24,
+        14,
+        73,
+        83
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2430,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 46,
+        "depth": 23,
+        "offset": [
+          -2,
+          -11.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 4,
+      "label": "tent-frame",
+      "display_name": "tent-frame",
+      "status": "accepted",
+      "image": "tent-frame/prop.png",
+      "sha256": "45befae646a0a0fbafd805a27824e10507e5f402682baa19e4e2d0b032b087ba",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        0,
+        96,
+        96,
+        192
+      ],
+      "source_box": [
+        0,
+        96,
+        96,
+        192
+      ],
+      "source_rect": [
+        0,
+        96,
+        96,
+        192
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        8,
+        11,
+        8,
+        13
+      ],
+      "anchor_px": [
+        47,
+        83
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        8,
+        11,
+        88,
+        83
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2537,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 13,
+        "depth": 6.5,
+        "offset": [
+          3.5,
+          -3.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 5,
+      "label": "mining-ore",
+      "display_name": "mining-ore",
+      "status": "accepted",
+      "image": "mining-ore/prop.png",
+      "sha256": "58ffb352c9621f26ac80ea86ccbe496ebfa5584ffe779276c301a1e32c2c5ec0",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        96,
+        96,
+        192,
+        192
+      ],
+      "source_box": [
+        96,
+        96,
+        192,
+        192
+      ],
+      "source_rect": [
+        96,
+        96,
+        192,
+        192
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        10,
+        18,
+        10,
+        18
+      ],
+      "anchor_px": [
+        50,
+        78
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 4,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        10,
+        18,
+        86,
+        78
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2632,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 51,
+        "depth": 25.5,
+        "offset": [
+          3.5,
+          -12.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 6,
+      "label": "lantern-post",
+      "display_name": "lantern-post",
+      "status": "accepted",
+      "image": "lantern-post/prop.png",
+      "sha256": "60fe86f0e0be15c1fa7e62910c434dd6bf0c59f9272a75924460919b01e9957e",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        192,
+        96,
+        288,
+        192
+      ],
+      "source_box": [
+        192,
+        96,
+        288,
+        192
+      ],
+      "source_rect": [
+        192,
+        96,
+        288,
+        192
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        22,
+        10,
+        20,
+        12
+      ],
+      "anchor_px": [
+        33,
+        84
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        22,
+        10,
+        76,
+        84
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2059,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 20,
+        "depth": 10,
+        "offset": [
+          0,
+          -5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 7,
+      "label": "supply-crates",
+      "display_name": "supply-crates",
+      "status": "accepted",
+      "image": "supply-crates/prop.png",
+      "sha256": "0bdf8976f121a9c4078913bf2b9bf7018157eb090f5d159b33563b6b68d7ef87",
+      "output_size": [
+        96,
+        96
+      ],
+      "grid": null,
+      "cell_box": [
+        288,
+        96,
+        384,
+        192
+      ],
+      "source_box": [
+        288,
+        96,
+        384,
+        192
+      ],
+      "source_rect": [
+        288,
+        96,
+        384,
+        192
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        13,
+        16,
+        12,
+        16
+      ],
+      "anchor_px": [
+        49,
+        80
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 5,
+      "trim_applied": 0,
+      "crop_bbox": [
+        13,
+        16,
+        84,
+        80
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 3091,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 70,
+        "depth": 35,
+        "offset": [
+          -1,
+          -17.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [],
+  "warnings": [],
+  "qa": {
+    "status": "pass",
+    "method": "native alpha, not keyed; alpha hygiene none; 8-connected components (all); checks measured on the published pixels",
+    "notProven": [
+      "that each label names the art in its cell or box",
+      "that a prop is complete: clipping is detected only where art meets the cell edge",
+      "keyed-edge quality beyond the edge fringe count",
+      "that anchors and suggested footprints match gameplay contact (both are measured from alpha)",
+      "runtime placement, collision or occlusion"
+    ],
+    "checks": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 8,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {
+          "palisade": 0.0007
+        },
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../sheet.png",
+        "sha256": "9f040aec0667bc5a551e0487aaf5461fc4d17e0a169fecddf327d8a95ffdf9d4",
+        "bytes": 49952
+      },
+      {
+        "path": "../boxes.json",
+        "sha256": "24b20080ba73c84f89b5131b474f979aeb62dae43e0886b7019b6c11c15090b9",
+        "bytes": 903
+      }
+    ],
+    "outputs": [
+      {
+        "path": "iron-brazier/prop.png",
+        "sha256": "6d8c519b023d26a7e3083e867d9a613148b22487201b3c595e27d382be56b198",
+        "bytes": 5634
+      },
+      {
+        "path": "palisade/prop.png",
+        "sha256": "04eeca8af3ddfd34f040749ea51dfc1252ab4e1413b05b96ba9f5e79fa50f409",
+        "bytes": 7151
+      },
+      {
+        "path": "cart-wreck/prop.png",
+        "sha256": "b4b22275a8905c037e3dc79d59e8f869482184a8c5d4a814ffc3ac4c0fad675c",
+        "bytes": 7679
+      },
+      {
+        "path": "waymarker/prop.png",
+        "sha256": "1e1699604e579c0f2ddbb7c284fbe4b100107e81608e2eee49b78c04022016c5",
+        "bytes": 5339
+      },
+      {
+        "path": "tent-frame/prop.png",
+        "sha256": "45befae646a0a0fbafd805a27824e10507e5f402682baa19e4e2d0b032b087ba",
+        "bytes": 6868
+      },
+      {
+        "path": "mining-ore/prop.png",
+        "sha256": "58ffb352c9621f26ac80ea86ccbe496ebfa5584ffe779276c301a1e32c2c5ec0",
+        "bytes": 6938
+      },
+      {
+        "path": "lantern-post/prop.png",
+        "sha256": "60fe86f0e0be15c1fa7e62910c434dd6bf0c59f9272a75924460919b01e9957e",
+        "bytes": 5488
+      },
+      {
+        "path": "supply-crates/prop.png",
+        "sha256": "0bdf8976f121a9c4078913bf2b9bf7018157eb090f5d159b33563b6b68d7ef87",
+        "bytes": 7010
+      }
+    ],
+    "tool": {
+      "name": "extract_prop_pack",
+      "version": "0.6.0"
+    }
+  }
+}

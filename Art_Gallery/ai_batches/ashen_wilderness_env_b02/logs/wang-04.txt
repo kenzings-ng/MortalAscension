@@ -1,0 +1,28 @@
+error: Terrain atlas QC failed:
+- Wang join ash-scorched-9 below ash-scorched-3 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-10 below ash-scorched-3 has a seam (ratio 1.41 > 1.25).
+- Wang join ash-scorched-11 below ash-scorched-3 has a seam (ratio 1.47 > 1.25).
+- Wang join ash-scorched-12 below ash-scorched-3 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-9 below ash-scorched-7 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-10 below ash-scorched-7 has a seam (ratio 1.41 > 1.25).
+- Wang join ash-scorched-11 below ash-scorched-7 has a seam (ratio 1.47 > 1.25).
+- Wang join ash-scorched-12 below ash-scorched-7 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-9 below ash-scorched-11 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-10 below ash-scorched-11 has a seam (ratio 1.41 > 1.25).
+- Wang join ash-scorched-11 below ash-scorched-11 has a seam (ratio 1.47 > 1.25).
+- Wang join ash-scorched-12 below ash-scorched-11 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-9 below ash-scorched-15 has a seam (ratio 1.44 > 1.25).
+- Wang join ash-scorched-10 below ash-scorched-15 has a seam (ratio 1.41 > 1.25).
+- Wang join ash-scorched-11 below ash-scorched-15 has a seam (ratio 1.47 > 1.25).
+- Wang join ash-scorched-12 below ash-scorched-15 has a seam (ratio 1.44 > 1.25).
+Traceback (most recent call last):
+  File "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/build.py", line 83, in <module>
+    build(name)
+    ~~~~~^^^^^^
+  File "$HOME/MortalAscension/art_ashen_b02/terrain_transitions/build.py", line 65, in build
+    subprocess.run(args,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$HOME/agent-sprite-forge/.venv/bin/python', '$CODEX_HOME/skills/generate2dmap/scripts/extract_terrain_tiles.py', '--input', '$HOME/MortalAscension/art_ashen_b02/terrain_transitions/ash_scorched/extraction-strip.png', '--rows', '1', '--cols', '16', '--terrain-row', 'ash_scorched=0', '--wang', 'ash_scorched=ash/scorched:0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111', '--resampler', 'nearest', '--edge-policy', 'seamless', '--strict-qc', '--tile-size', '64', '--output-dir', '$HOME/MortalAscension/art_ashen_b02/terrain_transitions/ash_scorched/tiles']' returned non-zero exit status 1.

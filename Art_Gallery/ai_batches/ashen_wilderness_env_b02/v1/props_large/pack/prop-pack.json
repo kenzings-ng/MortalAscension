@@ -1,0 +1,470 @@
+{
+  "schema": "generate2dmap.prop_pack.v2",
+  "tool": {
+    "name": "extract_prop_pack",
+    "version": "0.6.0"
+  },
+  "input": "../sheet.png",
+  "source_size": [
+    768,
+    256
+  ],
+  "source_sha256": "780bcd33480be5e03274d83a8287cf361d22fed899c239eb2e5fa668575443b5",
+  "source_mode": "RGBA",
+  "layout_mode": "explicit_boxes",
+  "boxes_file": "../boxes.json",
+  "labels_file": null,
+  "background_mode": "native_alpha",
+  "art_source": "host_image",
+  "rows": null,
+  "cols": null,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "despill_radius": 0,
+  "despill": {
+    "mode": "off",
+    "applied": "off",
+    "radius": 0,
+    "margin": 12,
+    "changed_px": 0
+  },
+  "hygiene": {
+    "mode": "none",
+    "floor": 4,
+    "solid_min": 32,
+    "attach_radius": 2,
+    "connectivity": 8,
+    "floor_px": 0,
+    "detached_px": 0,
+    "detached_components": 0,
+    "max_removed_alpha": 0
+  },
+  "alpha_floor": 0,
+  "alpha_floor_pixels_removed": 0,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "geometry": {
+    "connectivity": 8,
+    "alpha_geometry_threshold": 16,
+    "anchor_mode": "stance",
+    "support_band_fraction": 0.25,
+    "anchor_rounding": "whole pixels, half-up",
+    "grid_rounding": null,
+    "keep_canvas": true,
+    "world_scale": null
+  },
+  "accepted": [
+    {
+      "index": 0,
+      "label": "broken-oak",
+      "display_name": "broken-oak",
+      "status": "accepted",
+      "image": "broken-oak/prop.png",
+      "sha256": "07ce9b5c04d13d298ae7dcb8bdfb5836989f19378cecb56da06937d4449818f3",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "source_box": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "source_rect": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        4,
+        50,
+        4,
+        6
+      ],
+      "anchor_px": [
+        94,
+        250
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 47,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        4,
+        50,
+        188,
+        250
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 14026,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 104,
+        "depth": 52,
+        "offset": [
+          -4,
+          -26
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 1,
+      "label": "pine-snag",
+      "display_name": "pine-snag",
+      "status": "accepted",
+      "image": "pine-snag/prop.png",
+      "sha256": "da147f96ab657111a77431789ec04d154f2c7f6837fa160efa087f84c5656c3a",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        192,
+        0,
+        384,
+        256
+      ],
+      "source_box": [
+        192,
+        0,
+        384,
+        256
+      ],
+      "source_rect": [
+        192,
+        0,
+        384,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        37,
+        6,
+        38,
+        6
+      ],
+      "anchor_px": [
+        96,
+        250
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 9,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        37,
+        6,
+        154,
+        250
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 8823,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 54,
+        "depth": 27,
+        "offset": [
+          0,
+          -13.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 2,
+      "label": "petrified-tree",
+      "display_name": "petrified-tree",
+      "status": "accepted",
+      "image": "petrified-tree/prop.png",
+      "sha256": "690b216306ec99b3a542a2671089f74ea074639b7852d225900091218d63b020",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        384,
+        0,
+        576,
+        256
+      ],
+      "source_box": [
+        384,
+        0,
+        576,
+        256
+      ],
+      "source_rect": [
+        384,
+        0,
+        576,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        4,
+        38,
+        4,
+        6
+      ],
+      "anchor_px": [
+        91,
+        250
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 59,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        4,
+        38,
+        188,
+        250
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 10321,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 79,
+        "depth": 39.5,
+        "offset": [
+          0.5,
+          -19.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 3,
+      "label": "basalt-spire",
+      "display_name": "basalt-spire",
+      "status": "accepted",
+      "image": "basalt-spire/prop.png",
+      "sha256": "f206cde872271035a0ed96d5ad1c7be0e993203347722a3c83b9dc7d3154da1b",
+      "output_size": [
+        192,
+        256
+      ],
+      "grid": null,
+      "cell_box": [
+        576,
+        0,
+        768,
+        256
+      ],
+      "source_box": [
+        576,
+        0,
+        768,
+        256
+      ],
+      "source_rect": [
+        576,
+        0,
+        768,
+        256
+      ],
+      "trim_offset": [
+        0,
+        0
+      ],
+      "padding": [
+        22,
+        6,
+        22,
+        6
+      ],
+      "anchor_px": [
+        96,
+        250
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        22,
+        6,
+        170,
+        250
+      ],
+      "padded_crop_bbox": [
+        0,
+        0,
+        192,
+        256
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 19794,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 117,
+        "depth": 58.5,
+        "offset": [
+          3.5,
+          -29.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [],
+  "warnings": [],
+  "qa": {
+    "status": "pass",
+    "method": "native alpha, not keyed; alpha hygiene none; 8-connected components (all); checks measured on the published pixels",
+    "notProven": [
+      "that each label names the art in its cell or box",
+      "that a prop is complete: clipping is detected only where art meets the cell edge",
+      "keyed-edge quality beyond the edge fringe count",
+      "that anchors and suggested footprints match gameplay contact (both are measured from alpha)",
+      "runtime placement, collision or occlusion"
+    ],
+    "checks": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 4,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../sheet.png",
+        "sha256": "780bcd33480be5e03274d83a8287cf361d22fed899c239eb2e5fa668575443b5",
+        "bytes": 92678
+      },
+      {
+        "path": "../boxes.json",
+        "sha256": "7ef52d0ca13a838dc7d3b2fb598623924bad961ca12c39122d17553c3c9ff611",
+        "bytes": 466
+      }
+    ],
+    "outputs": [
+      {
+        "path": "broken-oak/prop.png",
+        "sha256": "07ce9b5c04d13d298ae7dcb8bdfb5836989f19378cecb56da06937d4449818f3",
+        "bytes": 25611
+      },
+      {
+        "path": "pine-snag/prop.png",
+        "sha256": "da147f96ab657111a77431789ec04d154f2c7f6837fa160efa087f84c5656c3a",
+        "bytes": 16749
+      },
+      {
+        "path": "petrified-tree/prop.png",
+        "sha256": "690b216306ec99b3a542a2671089f74ea074639b7852d225900091218d63b020",
+        "bytes": 24262
+      },
+      {
+        "path": "basalt-spire/prop.png",
+        "sha256": "f206cde872271035a0ed96d5ad1c7be0e993203347722a3c83b9dc7d3154da1b",
+        "bytes": 20957
+      }
+    ],
+    "tool": {
+      "name": "extract_prop_pack",
+      "version": "0.6.0"
+    }
+  }
+}

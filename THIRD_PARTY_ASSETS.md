@@ -223,10 +223,10 @@ Nhật ký ghi nhận nguồn gốc và xuất xứ của bộ art mẫu Vertica
 - **Phạm vi sử dụng**:
   - Nghiên cứu ý niệm nhân vật sơ khởi (Concept exploration) và mood board phong cách nghệ thuật (`design/art/vanguard-mood-board.md`).
   - Hỗ trợ phác thảo dáng đứng cơ sở trước khi đưa vào Aseprite căn chỉnh thủ công từng điểm ảnh (Pixel Art Manual Refinement) để đảm bảo chuẩn 1:1 pixel grid và bảng màu 4-tone ramp.
-  - **Ngoại lệ**: asset môi trường runtime của lô Verdant Frontier B01 (§5.3) do mô hình sinh rồi xử lý tự động, **không** qua chỉnh tay trong Aseprite.
+  - **Ngoại lệ**: asset môi trường runtime của hai lô Verdant Frontier B01 (§5.3) và Ashen Wilderness B02 (§5.4) do mô hình sinh rồi xử lý tự động, **không** qua chỉnh tay trong Aseprite.
 - **Cam kết pháp lý & Bản quyền**:
-  - Không sử dụng dữ liệu huấn luyện vi phạm bản quyền hoặc hình ảnh có watermark/sở hữu trí tuệ của bên thứ ba. Với lô §5.3, dự án không kiểm chứng được dữ liệu huấn luyện của mô hình bên thứ ba (OpenAI); điểm này nằm trong phần rà soát pháp lý còn chờ.
-  - Toàn bộ sprite và flipbook runtime trong game đã qua cổng kiểm duyệt mỹ thuật tự động (100% Binary Alpha, không mixels, không nhiễu hạt) và kiểm tra pháp lý, **trừ lô §5.3**: lô này chỉ qua các kiểm tra liệt kê ở §5.3 (alpha nhị phân, không còn màu key `#FF00FF`, ≤32 màu, kích thước tile; không có kiểm mixel hay nhiễu hạt), và rà soát pháp lý còn chờ.
+  - Không sử dụng dữ liệu huấn luyện vi phạm bản quyền hoặc hình ảnh có watermark/sở hữu trí tuệ của bên thứ ba. Với hai lô §5.3 và §5.4, dự án không kiểm chứng được dữ liệu huấn luyện của mô hình bên thứ ba (OpenAI); điểm này nằm trong phần rà soát pháp lý còn chờ.
+  - Toàn bộ sprite và flipbook runtime trong game đã qua cổng kiểm duyệt mỹ thuật tự động (100% Binary Alpha, không mixels, không nhiễu hạt) và kiểm tra pháp lý, **trừ hai lô §5.3 và §5.4**: hai lô này có phạm vi kiểm tra ghi ở từng mục (alpha nhị phân, không còn màu key `#FF00FF`, ≤32 màu, kích thước tile; không có kiểm mixel hay nhiễu hạt), và rà soát pháp lý còn chờ.
 
 ### 5.2. Nội Dung Tạo Trực Tiếp Khi Chơi Game (Live / Runtime-Generated Content)
 - **Hoàn toàn KHÔNG CÓ (NONE)**:
@@ -246,3 +246,13 @@ Nhật ký ghi nhận nguồn gốc và xuất xứ của bộ art mẫu Vertica
 - **Nội dung**: 12 tile nền, 64 tile chuyển tiếp Wang (cỏ↔đất, cỏ↔nước, đá↔cỏ, đá↔đất), 16 props rừng, 7 mảnh cầu, 8 props ven đường — 107 PNG.
 - **Vị trí**: ảnh sinh gốc, prompt và QA ở `Art_Gallery/ai_batches/verdant_frontier_env_b01/` (route/log đầy đủ với props rừng; bộ cầu và đợt chuyển tiếp đầu có kế hoạch route, log lỗi và biên nhận adopt; tile nền và bộ đá↔đất chỉ có biên nhận/provenance và lệnh khôi phục `*.recovered.txt`, không có log route/strict-qc riêng); asset runtime ở `Content/Art/Environment/Sprites/VerdantFrontier/`; SHA-256 từng file ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
 - **Kiểm tra**: `Tools/Aseprite/environment_art_gate.py` (alpha nhị phân, không còn màu nền key `#FF00FF`, ≤32 màu, tile 64×64); import Paper2D được kiểm từng asset bằng `Scripts/import_verdant_frontier_env.py` (bằng chứng ở `Tests/evidence/vf-b01-*`).
+
+### 5.4. Lô AI Môi Trường — Ashen Wilderness B02 (2026-11-29)
+- **Trạng thái**: ngày 2026-11-29, sau khi xem [trang duyệt v2](Art_Gallery/ashen_wilderness_env_b02_review.html), chủ dự án trả lời “Duyệt v2”, chấp thuận dùng trong phát triển theo DECISIONS §13.
+- **Giấy phép / quyền sở hữu**: bốn sheet gốc là đầu ra của công cụ OpenAI. Quyền sử dụng đầu ra theo điều khoản của mô hình và quyền sở hữu còn chờ rà soát pháp lý trước bản thương mại.
+- **Công cụ và tham chiếu**: Codex built-in `image_gen` sinh lại cả bốn sheet. Route plan lưu prompt, ảnh tham chiếu và SHA-256. Thư mục nguồn mang tên `art_new` trong các script tương ứng với `Art_Gallery/ai_batches/verdant_frontier_env_b01/` trong repo (tile nền, atlas CobbleGrass và sheet props lớn/nhỏ).
+- **Xử lý**: `terrain_base/build.py` chuyển sheet nền thành atlas bốn dải màu và xử lý mép trước khi cắt tile. `terrain_transitions/build.py` ghép các biến thể nền theo mask bốn góc, thêm viền vỏ nguội cho tro–dung nham và chạy `extract_terrain_tiles.py` với strict QC. `build_props.py` tách nền magenta, thu nhỏ nearest, ánh xạ bảng màu và chạy `extract_prop_pack.py` để ghi ảnh, anchor và footprint.
+- **Nội dung**: 12 tile nền (tro, đất cháy, dung nham, basalt), 64 tile thuộc bốn bộ Wang, 4 props lớn, 12 nhỏ và 8 ven đường. Tổng cộng 100 PNG. ID nguồn `petrified-tree` được nhập với tên `PROP_AW_CharredTree`.
+- **Vị trí**: [nguồn, prompt, route và lịch sử QA](Art_Gallery/ai_batches/ashen_wilderness_env_b02/) gồm cả các lần xử lý lại trong `attempts/` và bản bị bác trong `v1/`. PNG dùng để nhập nằm ở `Content/Art/Environment/Sprites/AshenWilderness/`; [metadata](Content/Art/Environment/metadata/ashen_wilderness_b02.json) ghi SHA-256, mask và pivot.
+- **Kiểm tra**: [QA v2](Art_Gallery/ai_batches/ashen_wilderness_env_b02/qa.json) ghi nhận 512/512 mối nối đạt, 8 tile đầu mút khớp nền, basalt tối hơn tro 79,02%. Cổng `environment_art_gate.py` kiểm alpha nhị phân, màu key, ngân sách 32 màu và tile 64×64. Bước nhập Paper2D trên Windows dùng `Scripts/import_ashen_wilderness_env.py`, ghi kết quả ở `Saved/AshenWilderness/import_report.json`. Footprint còn chờ thử va chạm trong game.
+- **V1 bị bác**: chủ dự án yêu cầu cây đen như than, dung nham bớt lặp và có viền vỏ nguội, tro mịn thay cho nét giống cỏ, đường basalt tương phản rõ hơn và vẽ lại toàn bộ props.
