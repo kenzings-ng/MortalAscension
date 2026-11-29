@@ -1519,4 +1519,5 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - Không chốt thiết kế màn tạo/chọn nhân vật (chờ luồng chọn nghề mới). Còn mở: mã hex Mythic (Q4), phím tay cầm, G ưu tiên tương tác hay kết liễu khi trùng.
   - Log cổng: `python Tools/QA/validate_gdd_consistency.py` 128 file, 0 lỗi, 0 cảnh báo, PASSED, exit 0.
   - Reviewer: vòng 1 KHÔNG ĐỒNG Ý (1 chặn: Q5 Space ghi khi chưa báo xung đột với `stagger-system.md:45,39`; 4 lớn: trích `interaction-patterns.md:102` sai dòng → `:101`, quy tắc Space tự mâu thuẫn, danh sách đồng bộ thiếu, Q8 bỏ sót `accessibility-requirements.md:123`); vòng 2 KHÔNG ĐỒNG Ý (1 lớn: sót 3 chỗ `[E]` và `interaction-patterns.md:111`); vòng 3 **ĐỒNG Ý**.
-- **Trạng thái**: push nhánh `docs/ui-redesign-audit` lên `origin`, PR #89 mở; chưa merge.
+- **Trạng thái**: đã merge.
+- **Cập nhật sau merge (2026-11-30)**: PR #89; nhánh push tại `1d6be747` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass trên `1d6be747`; "Run UE Automation Tests" skipped (chỉ chạy tay; PR chỉ có tài liệu + HTML). Chủ dự án nói "Merge PR #89"; squash merge với `--match-head-commit 1d6be747dcf7a084dcc0b6d6424cfb1c65f952bb`, commit trên main `074558946b166f8f6f3e3f6da823ef1f61646340` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `07455894` trùng cây của `1d6be747`.
