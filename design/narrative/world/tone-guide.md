@@ -44,7 +44,7 @@ Không đổi tên class nào (DECISIONS §2). Việc sửa từng chỗ trong G
 
 - Sci-fi, súng, máy móc cơ khí lạc thời, bánh răng lộ ra (`production/qa/art-gate-criteria.md`).
 - Hình ảnh vũ trụ, sao, thiên hà, plasma.
-- Meme, tiếng lóng hiện đại, tham chiếu văn hóa đại chúng trong văn bản trong game. Lưu ý: tên chiêu "Judgement Cut" (`game-concept.md:131`, `advanced-classes.md:63`) trùng tên chiêu của một tác phẩm khác; N5 xem lại.
+- Meme, tiếng lóng hiện đại, tham chiếu văn hóa đại chúng trong văn bản trong game. Lưu ý: tên chiêu "Judgement Cut" (`game-concept.md:131`, `advanced-classes.md:63`) trùng tên chiêu của một tác phẩm khác — **đã xử lý ở N5 lô 1 (đổi thành `Rift Sever`, VB3-A, 2026-11-29)**.
 - Thành ngữ không dịch được (`.claude/rules/narrative.md`).
 - Sao chép mô típ đặc trưng của tác phẩm khác (ví dụ đống lửa nghỉ chân, "linh hồn" làm tiền tệ). *(Hai mục meme và mô típ tác phẩm khác: chủ dự án chọn 2026-11-11.)* Nét riêng của game: Hệ Thống là **chữ** của thần, người chơi là **mảnh của chính vị thần**.
 
