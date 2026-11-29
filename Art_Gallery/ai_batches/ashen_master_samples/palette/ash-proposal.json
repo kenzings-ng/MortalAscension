@@ -1,0 +1,29 @@
+{
+  "status": "Proposed for owner review",
+  "families": {
+    "Charcoal and ash": [
+      "#17171C",
+      "#24232A",
+      "#33313A",
+      "#46434D",
+      "#5B5761",
+      "#6A6470",
+      "#807985",
+      "#96909A"
+    ],
+    "Fracture light": [
+      "#B0A6A0"
+    ],
+    "Dead organics": [
+      "#393027",
+      "#514033",
+      "#6C503A",
+      "#826343",
+      "#9C8057"
+    ]
+  },
+  "reserved_accent": [
+    "#CE5D3E"
+  ],
+  "rationale": "A shared charcoal ramp ties root shadows to basalt. Cool greys describe the ash crust. Muted earth hues separate exposed fibres and dried blades from stone. The pale stone value is reserved for a broken lip. Ember orange is reserved for a future local heat source. All five samples are unlit."
+}

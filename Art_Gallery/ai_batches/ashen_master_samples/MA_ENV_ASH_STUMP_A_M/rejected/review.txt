@@ -1,0 +1,1 @@
+Round 1 failed gate 5 with 229 connected colour regions of one or two pixels. The cleanup pass merged each into a neighbouring colour and verified a minimum region size of three.

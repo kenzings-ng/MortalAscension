@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-29 (§13 chuẩn pixel art cho asset môi trường v1.0; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -287,3 +287,17 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - Bộ tile 32×32 cũ (`Content/Art/Environment/Sprites/Tiles/`, `Autotile_Terrain_32x32_Bitmask.json`) **giữ nguyên** cho tới khi PCG chuyển sang bộ 64×64 (mục Giai đoạn 5 trong ROADMAP); chỉ xóa sau đó, theo danh sách DELETE được duyệt.
 - Chuyển tiếp địa hình dùng **Wang corner** 16 tile mỗi cặp vật liệu (mask `[TL, TR, BL, BR]`), không dùng bitmask 4 hướng của bộ cũ.
 - **Lô AI Verdant Frontier B01 được duyệt cả 4 nhóm**: tile nền (12), bộ chuyển tiếp (4 × 16), props rừng (16), cầu và props ven đường (15). Nguồn gốc ghi ở `THIRD_PARTY_ASSETS.md` §5.3; metadata ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
+
+**Chuẩn pixel art cho asset môi trường — v1.0 (bổ sung 2026-11-29)**
+
+> **Nguồn**: chủ dự án chia sẻ cuộc trò chuyện ChatGPT "Mortal Ascension — Pixel Art Asset Standard" (https://chatgpt.com/share/6b0b934a-ba60-83ec-afd8-717998598ce0) kèm yêu cầu: giữ định hướng Dark Fantasy Isometric Pixel Art, không tự thay đổi camera, palette, pixel density hoặc lighting rules, điểm chưa rõ thì hỏi lại. Sau đó trả lời trong phiên Claude Code ngày 2026-11-29 (hộp chọn và một yêu cầu chỉnh sửa viết tay); toàn bộ câu trả lời nguyên văn ở `production/plans/art-standard-source-2026-11-29.md`. Nội dung chuẩn: `design/art/pixel-art-asset-standard.md`.
+
+- **Chuẩn chính thức cho mọi asset môi trường mới, kể cả asset pack mua ngoài**: `design/art/pixel-art-asset-standard.md`. Khi khác `art-bible.md`, chuẩn này thắng đối với asset môi trường; `art-bible.md` vẫn áp dụng cho nhân vật, icon, UI.
+- **Camera**: props và vật thể đứng theo góc 3/4 isometric nhìn thấy mặt trên, ánh sáng trên-trái; **tile mặt đất vẫn vẽ thẳng từ trên xuống, 64×64, Wang corner** (khối "Môi trường — tile 64×64" ở trên giữ nguyên), xuất kín ô, không nền trong suốt.
+- **Bảng màu**: bảng lõi 20 màu (4 nhóm Neutral/Shadow, Stone/Surface, Earth/Organic, Accent/Corruption) dùng chung; mỗi biome được thêm một ít màu riêng, mã hex chốt khi chủ dự án duyệt mẫu của biome đó. **Ashen Wilderness đã chốt** (2026-11-29): tập con của bảng lõi + `#FFC45C` vàng ember cho điểm nóng dung nham và than hồng — `design/art/approved-samples/ashen/palette-ash.json`.
+- **Số màu**: theo bảng nhóm asset của chủ dự án (guideline, không phải giới hạn cứng): small props/debris 4–8; individual props 5–12; large environment assets 8–16; basic ground tiles 6–12; complex ground tiles 10–18; ground transition tiles 8–16; special terrain tiles 10–20. Bảng màu chung và tính nhất quán ưu tiên hơn số màu tuyệt đối.
+- **Kích thước**: S 32–64, M 64–128, L 128–256, XL 256–512 px; PPU 1.0; tile 64.
+- **Đặt tên asset mới**: `MA_[CATEGORY]_[BIOME]_[NAME]_[VARIANT]_[SIZE]` (mã biome đã dùng: `ASH`). Tile mặt đất: `MA_TILE_[BIOME]_[NAME]_[VARIANT]`, không có phần cỡ; tile chuyển tiếp Wang thêm `_M<mask>` (ví dụ `MA_TILE_ASH_ASHLAVA_M0110`). Lô Verdant Frontier B01 giữ tên cũ (`TILE_VF_*`, `PROP_VF_*`).
+- **Cổng duyệt**: checklist 15 mục, cần ≥ 13/15; sai camera, alpha lỗi, blur, artifact, silhouette yếu → loại ngay; 3 bài test silhouette (đen, thu nhỏ, đặt chung cảnh). Tile mặt đất không làm 3 bài test silhouette mà phải đạt 7 tiêu chí ghép liền (kiểm bằng lưới ít nhất 3×3); checklist 15 mục vẫn áp dụng, mục silhouette tính là đạt.
+- **Sản xuất**: Codex sinh ảnh, script làm sạch, chỉnh trong Aseprite qua MCP `aseprite-ai-artist`; asset AI vẫn duyệt theo lô (khối "Thẩm mỹ & asset" ở trên). **5 mẫu chuẩn Ashen Wilderness được chủ dự án duyệt ngày 2026-11-29** ("Duyệt 5 mẫu"): `design/art/approved-samples/ashen/`; nguồn gốc ở `THIRD_PARTY_ASSETS.md` §5.5.
+- **Lô AI Ashen Wilderness B02**: bản v2 đã được duyệt rồi **tạm dừng**; sau khi có mẫu chuẩn, chủ dự án chọn **làm lại B02 theo chuẩn mới** ("Làm lại theo chuẩn mới"); B02 v2 chỉ lưu tham khảo trên nhánh `art/ashen-wilderness-env-b02` (commit `63340473`, không merge).

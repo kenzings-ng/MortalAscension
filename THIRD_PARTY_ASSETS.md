@@ -246,3 +246,12 @@ Nhật ký ghi nhận nguồn gốc và xuất xứ của bộ art mẫu Vertica
 - **Nội dung**: 12 tile nền, 64 tile chuyển tiếp Wang (cỏ↔đất, cỏ↔nước, đá↔cỏ, đá↔đất), 16 props rừng, 7 mảnh cầu, 8 props ven đường — 107 PNG.
 - **Vị trí**: ảnh sinh gốc, prompt và QA ở `Art_Gallery/ai_batches/verdant_frontier_env_b01/` (route/log đầy đủ với props rừng; bộ cầu và đợt chuyển tiếp đầu có kế hoạch route, log lỗi và biên nhận adopt; tile nền và bộ đá↔đất chỉ có biên nhận/provenance và lệnh khôi phục `*.recovered.txt`, không có log route/strict-qc riêng); asset runtime ở `Content/Art/Environment/Sprites/VerdantFrontier/`; SHA-256 từng file ở `Content/Art/Environment/metadata/verdant_frontier_b01.json`.
 - **Kiểm tra**: `Tools/Aseprite/environment_art_gate.py` (alpha nhị phân, không còn màu nền key `#FF00FF`, ≤32 màu, tile 64×64); import Paper2D được kiểm từng asset bằng `Scripts/import_verdant_frontier_env.py` (bằng chứng ở `Tests/evidence/vf-b01-*`).
+
+### 5.5. Lô AI Mẫu Chuẩn — Ashen Wilderness master samples (2026-11-29)
+- **Trạng thái**: Chủ dự án duyệt 5 mẫu ngày 2026-11-29 (trả lời "Duyệt 5 mẫu" sau khi xem trang duyệt `review.html` của lô); là mẫu chuẩn theo `design/art/pixel-art-asset-standard.md` (DECISIONS §13 "Chuẩn pixel art cho asset môi trường — v1.0"). Chưa import vào Unreal.
+- **Giấy phép / quyền sở hữu**: như §5.3 — đầu ra mô hình OpenAI do chủ dự án tạo bằng tài khoản của mình, **chờ rà soát pháp lý** trước bản thương mại.
+- **Công cụ**: Codex CLI (Windows) với image generation tích hợp; làm sạch bằng script Python (gộp đốm màu 1–2 pixel, alpha nhị phân, ép về bảng màu lõi 20 màu); Aseprite MCP `aseprite-ai-artist` 0.8.4 chỉ được gọi `preflight` (extension mất kết nối) nên **chưa có lượt chỉnh tay trong Aseprite**.
+- **Quy trình**: mỗi mẫu 3 silhouette ứng viên → chọn một → tô mảng màu bằng bảng lõi → lượt cluster (cả 5 mẫu trượt lượt đầu, đã sửa; bản bị loại giữ trong `*/rejected/`) → xuất PNG RGBA alpha nhị phân, pivot chạm đất → test silhouette đen, thu nhỏ, cảnh chung trên nền xám và nền tối → tự chấm checklist 15 mục (13–14/15).
+- **Nội dung**: `MA_ENV_ASH_DEADTREE_A_L`, `MA_ENV_ASH_ROCK_A_M`, `MA_ENV_ASH_DEADGRASS_A_S`, `MA_ENV_ASH_STUMP_A_M`, `MA_PROP_ASH_RUINPILLAR_A_L` — 5 PNG.
+- **Vị trí**: ảnh sinh gốc, prompt, silhouette ứng viên, bản bị loại, script và trang duyệt ở `Art_Gallery/ai_batches/ashen_master_samples/`; bản xuất, manifest, bảng màu Ashen đã chốt và ảnh cảnh thử ở `design/art/approved-samples/ashen/`.
+- **Chưa kiểm**: chỉnh tay trong Aseprite, kiểm tra trong UE5.8 ở khoảng cách camera gameplay.
