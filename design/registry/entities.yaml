@@ -38,7 +38,7 @@
 #   Narrative entities (N0, 2026-11-11) also carry: kind, canon, and replaced_by on deprecated names
 
 version: 1
-last_updated: ""
+last_updated: "2026-11-29"
 
 # ─── ENTITIES ────────────────────────────────────────────────────────────────
 # Named game-world objects: enemies, NPCs, characters, factions, bosses.
@@ -433,20 +433,515 @@ entities:
 #     revised: ""
 
 
-  # ─── NARRATIVE ENTITIES (N0, 2026-11-11) ─────────────────────────
-  # Chưa có mục nào. Chỉ đăng ký tên đã được chủ dự án chọn (ROADMAP Giai đoạn N;
+  # ─── NARRATIVE ENTITIES (N0, 2026-11-11; cập nhật N4, 2026-11-29) ──
+  # Chỉ đăng ký tên đã được chủ dự án chọn (ROADMAP Giai đoạn N;
   # nguồn: design/narrative/**). Không tự đặt tên mới.
-  # Vùng, thành, địa điểm, phe phái, NPC, boss, quái đều đăng ký trong `entities`
+  # Vùng, thành, địa điểm, phe phái, nhóm, NPC, boss, quái đều đăng ký trong `entities`
   # (không tạo section riêng, để /consistency-check đọc được) và thêm hai trường:
-  #   kind:  region | citadel | site | faction | npc | boss | enemy
+  #   kind:  world | region | citadel | site | faction | group | npc | boss | enemy
+  #          (W2-A 2026-11-29: bổ sung `group` cho Ascendant;
+  #           rà soát N4 vòng 1 2026-11-29: bổ sung `world` cho thế giới Kelmarn)
   #   canon: Established | Provisional | Under Review   (xem design/narrative/README.md)
+  # Lưu ý `vn_gloss` ở các mục N4 mang `canon: Established`: chỉ `canonical_name` là
+  # `Established`; các chú thích tiếng Việt (`vn_gloss`) của địa danh và phe phái là
+  # `Provisional` (đề xuất của agent, chủ dự án chưa xác nhận riêng).
   # Nguồn (source) theo kind:
-  #   region | citadel | site -> design/narrative/world/<slug>.md      (N4)
-  #   faction                 -> design/narrative/factions/<slug>.md   (N4)
-  #   npc                     -> design/narrative/npcs/<slug>.md       (N6)
-  #   boss | enemy            -> design/narrative/bestiary/<slug>.md   (N6)
+  #   world | region | citadel | site -> design/narrative/world/<slug>.md      (N4)
+  #   group                           -> design/narrative/world/world-bible.md (N3/N4)
+  #   faction                         -> design/narrative/factions/<slug>.md   (N4)
+  #   npc                             -> design/narrative/npcs/<slug>.md       (N6; nhân vật lịch sử N4 trỏ world/geography.md)
+  #   boss | enemy                    -> design/narrative/bestiary/<slug>.md   (N6)
   # Tên cũ bị loại: giữ thành một mục riêng với `status: deprecated` và
   # `replaced_by: <name>`, theo quy tắc "Never delete entries" ở đầu file.
+
+  # N4 rà soát vòng 1 (2026-11-29): đổi từ `kind: region` sang `kind: world` (cả lòng chảo thế giới).
+  - name: world_kelmarn
+    display_name: "Kelmarn"
+    canonical_name: "Kelmarn"
+    vn_gloss: "Kelmarn"
+    kind: world
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/factions/mending-choir.md
+    attributes:
+      scope: "world_basin"
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  - name: group_ascendant
+    display_name: "Ascendant"
+    canonical_name: "Ascendant"
+    kind: group
+    canon: Established
+    status: active
+    source: design/narrative/world/world-bible.md
+    referenced_by:
+      - design/narrative/world/world-bible.md
+      - design/narrative/world/geography.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mire-knives.md
+      - design/narrative/factions/mending-choir.md
+      - design/gdd/game-concept.md
+    attributes:
+      role: "player_group"
+    added: 2026-11-29
+    revised: ""
+
+  # ─── 3 REGIONS (N4, 2026-11-29) ──────────────────────────────────
+  - name: region_verdant_frontier
+    display_name: "Verdant Frontier (Tiền Trạm Sơ Khai)"
+    canonical_name: "Verdant Frontier"
+    vn_gloss: "Tiền Trạm Sơ Khai"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: region
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/gdd/zone-system.md
+      - design/gdd/merchant-economy.md
+      - design/gdd/character-visual-system.md
+    attributes:
+      zone_tier: 1
+      level_range: "1-15"
+      citadel: "Verdant Bastion"
+      technical_enum: "Tier1_VerdantFrontier"
+      pcg_biome_key: "VerdantBastion"
+    added: 2026-11-29
+    revised: ""
+
+  - name: region_ashen_wilderness
+    display_name: "Ashen Wilderness (Hoang Dã Tàn Tích)"
+    canonical_name: "Ashen Wilderness"
+    vn_gloss: "Hoang Dã Tàn Tích"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: region
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/mire-knives.md
+      - design/gdd/zone-system.md
+      - design/gdd/merchant-economy.md
+      - design/gdd/character-visual-system.md
+    attributes:
+      zone_tier: 2
+      level_range: "16-30"
+      citadel: "Torchward"
+      technical_enum: "Tier2_AshenWilderness"
+      pcg_biome_key: "AshenKeep"
+    added: 2026-11-29
+    revised: ""
+
+  - name: region_forbidden_sanctum
+    display_name: "Forbidden Sanctum (Cấm Địa Thần Tích)"
+    canonical_name: "Forbidden Sanctum"
+    vn_gloss: "Cấm Địa Thần Tích"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: region
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/mending-choir.md
+      - design/gdd/zone-system.md
+      - design/gdd/merchant-economy.md
+      - design/gdd/character-visual-system.md
+    attributes:
+      zone_tier: 3
+      level_range: "31-50"
+      citadel: "Sanctum Fortress"
+      technical_enum: "Tier3_ForbiddenSanctum"
+      pcg_biome_key: "SanctumFortress"
+    added: 2026-11-29
+    revised: ""
+
+  # ─── 3 CITADELS & DEPRECATED NAME (N4, 2026-11-29) ───────────────
+  - name: citadel_verdant_bastion
+    display_name: "Verdant Bastion (Thành Tiền Trạm)"
+    canonical_name: "Verdant Bastion"
+    vn_gloss: "Thành Tiền Trạm"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: citadel
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/gdd/zone-system.md
+    attributes:
+      region: "Verdant Frontier"
+      forge_tier_inside: 1
+      controlling_faction: "The Beacon League"
+    added: 2026-11-29
+    revised: ""
+
+  - name: citadel_torchward
+    display_name: "Torchward (Thành Giữ Đuốc)"
+    canonical_name: "Torchward"
+    vn_gloss: "Thành Giữ Đuốc"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: citadel
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+    attributes:
+      region: "Ashen Wilderness"
+      forge_tier_inside: 2
+      controlling_faction: "The Beacon League"
+      legacy_technical_key: "AshenKeep"
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  # N4 2026-11-29 (C2-B, README quy tắc 4): tên thành 2 cũ bị thay bởi Torchward; khóa kỹ thuật PCG giữ nguyên theo X4-C.
+  - name: citadel_ashen_keep
+    display_name: "Ashen Keep (deprecated)"
+    canonical_name: "Ashen Keep"
+    kind: citadel
+    canon: Established
+    status: deprecated
+    replaced_by: Torchward
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+      - design/gdd/zone-system.md
+      - design/gdd/character-visual-system.md
+      - docs/architecture/pcg-environment-architecture.md
+    attributes:
+      replaced_by_id: "citadel_torchward"
+      technical_key_retained: true
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  - name: citadel_sanctum_fortress
+    display_name: "Sanctum Fortress (Thánh Điện Thần Tích)"
+    canonical_name: "Sanctum Fortress"
+    vn_gloss: "Thánh Điện Thần Tích"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: citadel
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/gdd/zone-system.md
+    attributes:
+      region: "Forbidden Sanctum"
+      controlling_faction: "The Beacon League"
+    added: 2026-11-29
+    revised: ""
+
+  # ─── 7 CLASS-UNLOCK SITES & PRISON (N4, 2026-11-29) ──────────────
+  - name: site_redcleft
+    display_name: "Redcleft (Hẻm Núi Máu)"
+    canonical_name: "Redcleft"
+    vn_gloss: "Hẻm Núi Máu"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Berserker"
+      class_rank: "T2"
+      suggested_region: "Ashen Wilderness"
+    added: 2026-11-29
+    revised: ""
+
+  - name: site_tomb_of_saint_osvan
+    display_name: "Tomb of Saint Osvan (Lăng Mộ Thánh Osvan)"
+    canonical_name: "Tomb of Saint Osvan"
+    vn_gloss: "Lăng Mộ Thánh Osvan"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mending-choir.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Templar"
+      class_rank: "T2"
+      occupying_faction: "The Mending Choir"
+      historical_figure_ref: "npc_saint_osvan"
+      historical_figure_note: "Saint Osvan (Provisional — historical deceased figure, not living NPC/boss N6)"
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  - name: site_the_old_salle
+    display_name: "The Old Salle (Kiếm Đường Cũ)"
+    canonical_name: "The Old Salle"
+    vn_gloss: "Kiếm Đường Cũ"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mending-choir.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Swordmaster"
+      class_rank: "T2"
+      associated_faction: "Order of the Bare Blade"
+    added: 2026-11-29
+    revised: ""
+
+  - name: site_mirewarren
+    display_name: "Mirewarren (Hang Ổ Đầm Lầy)"
+    canonical_name: "Mirewarren"
+    vn_gloss: "Hang Ổ Đầm Lầy"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/mire-knives.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Shadowblade"
+      class_rank: "T2"
+      associated_faction: "The Mire Knives"
+      suggested_region: "Ashen Wilderness"
+    added: 2026-11-29
+    revised: ""
+
+  - name: site_the_fourfold_fane
+    display_name: "The Fourfold Fane (Đền Tứ Trụ)"
+    canonical_name: "The Fourfold Fane"
+    vn_gloss: "Đền Tứ Trụ"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Elementalist"
+      class_rank: "T2"
+    added: 2026-11-29
+    revised: ""
+
+  - name: site_the_lightless_abbey
+    display_name: "The Lightless Abbey (Tu Viện Tắt Đèn)"
+    canonical_name: "The Lightless Abbey"
+    vn_gloss: "Tu Viện Tắt Đèn"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mending-choir.md
+      - design/narrative/factions/mire-knives.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Inquisitor"
+      class_rank: "T2"
+      occupying_faction: "The Mending Choir"
+    added: 2026-11-29
+    revised: ""
+
+  - name: site_sandglass_spire
+    display_name: "Sandglass Spire (Tháp Đồng Hồ Cát)"
+    canonical_name: "Sandglass Spire"
+    vn_gloss: "Tháp Đồng Hồ Cát"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/world/tone-guide.md
+      - design/gdd/game-concept.md
+      - design/gdd/skill-progression-system.md
+    attributes:
+      class_unlock: "Chronomancer"
+      class_rank: "T3"
+      suggested_region: "Forbidden Sanctum"
+      n6_boundary: "Tower name only; boss presence and boss name deferred to N6"
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  - name: site_the_toll_pits
+    display_name: "The Toll Pits (Hố Trả Nợ)"
+    canonical_name: "The Toll Pits"
+    vn_gloss: "Hố Trả Nợ"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: site
+    canon: Established
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/beacon-league.md
+      - design/gdd/zone-system.md
+      - design/gdd/game-concept.md
+    attributes:
+      role: "labor_prison"
+      controlling_faction: "The Beacon League"
+    added: 2026-11-29
+    revised: ""
+
+  # ─── 5 FACTIONS (N4, 2026-11-29) ─────────────────────────────────
+  - name: faction_beacon_league
+    display_name: "The Beacon League (Liên Minh Hải Đăng)"
+    canonical_name: "The Beacon League"
+    vn_gloss: "Liên Minh Hải Đăng"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: faction
+    canon: Established
+    status: active
+    source: design/narrative/factions/beacon-league.md
+    referenced_by:
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mire-knives.md
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/factions/mending-choir.md
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+    attributes:
+      territory: ["Verdant Bastion", "Torchward", "Sanctum Fortress", "The Toll Pits"]
+    added: 2026-11-29
+    revised: ""
+
+  - name: faction_amber_see
+    display_name: "The Amber See (Giáo Tòa Hổ Phách)"
+    canonical_name: "The Amber See"
+    vn_gloss: "Giáo Tòa Hổ Phách"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: faction
+    canon: Established
+    status: active
+    source: design/narrative/factions/amber-see.md
+    referenced_by:
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/mire-knives.md
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/factions/mending-choir.md
+      - design/narrative/world/geography.md
+    attributes:
+      role: "main_faith_independent"
+    added: 2026-11-29
+    revised: ""
+
+  - name: faction_mire_knives
+    display_name: "The Mire Knives (Dao Đầm Lầy)"
+    canonical_name: "The Mire Knives"
+    vn_gloss: "Dao Đầm Lầy"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: faction
+    canon: Established
+    status: active
+    source: design/narrative/factions/mire-knives.md
+    referenced_by:
+      - design/narrative/factions/mire-knives.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/factions/mending-choir.md
+      - design/narrative/world/geography.md
+    attributes:
+      base: "Mirewarren"
+    added: 2026-11-29
+    revised: ""
+
+  - name: faction_order_of_the_bare_blade
+    display_name: "Order of the Bare Blade (Dòng Kiếm Trần)"
+    canonical_name: "Order of the Bare Blade"
+    vn_gloss: "Dòng Kiếm Trần"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: faction
+    canon: Established
+    status: active
+    source: design/narrative/factions/order-of-the-bare-blade.md
+    referenced_by:
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mire-knives.md
+      - design/narrative/factions/mending-choir.md
+      - design/narrative/world/geography.md
+      - design/narrative/world/tone-guide.md
+    attributes:
+      state: "extinct"
+      ruins: "The Old Salle"
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  - name: faction_mending_choir
+    display_name: "The Mending Choir (Ca Đoàn Hàn Gắn)"
+    canonical_name: "The Mending Choir"
+    vn_gloss: "Ca Đoàn Hàn Gắn"  # Provisional (chú thích VN chưa chốt riêng)
+    kind: faction
+    canon: Established
+    status: active
+    source: design/narrative/factions/mending-choir.md
+    referenced_by:
+      - design/narrative/factions/mending-choir.md
+      - design/narrative/factions/beacon-league.md
+      - design/narrative/factions/amber-see.md
+      - design/narrative/factions/mire-knives.md
+      - design/narrative/factions/order-of-the-bare-blade.md
+      - design/narrative/world/geography.md
+      - design/narrative/world/world-bible.md
+    attributes:
+      role: "heretical_god_rebuilders"
+      occupied_sites: ["The Lightless Abbey", "Tomb of Saint Osvan"]
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  # ─── HISTORICAL FIGURES (N4 rà soát vòng 1, 2026-11-29) ─────────
+  # Nhân vật lịch sử đã chết trong lore nền (không phải NPC sống hay boss N6); dùng `kind: npc` theo danh sách kind hiện có.
+  - name: npc_saint_osvan
+    display_name: "Saint Osvan (Thánh Osvan)"
+    canonical_name: "Saint Osvan"
+    vn_gloss: "Thánh Osvan"  # Provisional
+    kind: npc
+    canon: Provisional
+    status: active
+    source: design/narrative/world/geography.md
+    referenced_by:
+      - design/narrative/world/geography.md
+      - design/narrative/factions/amber-see.md
+    attributes:
+      role: "historical_deceased_figure"
+      associated_faction: "The Amber See"
+      associated_site: "Tomb of Saint Osvan"
+      n6_boundary: "Historical deceased figure in background lore only; not a living NPC or boss (N5/N6 keep consistent)"
+    added: 2026-11-29
+    revised: ""
 
 
 # ─── ITEMS ───────────────────────────────────────────────────────────────────
