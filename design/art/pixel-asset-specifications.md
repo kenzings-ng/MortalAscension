@@ -18,16 +18,16 @@
 | :--- | :--- | :--- |
 | Hướng nhìn | Vẽ 5 hướng S, SE, E, NE, N; lật ngang ra SW, W, NW. Chấp nhận vũ khí/khiên đổi tay khi lật. Ngắm và di chuyển 8 hướng là logic, hiển thị bằng 5 hướng này. | DECISIONS §10 |
 | Canvas | $128 \times 128$ | `art-gate-criteria.md` |
-| Chiều cao nhân vật | **75 px** (đỉnh đầu/mũ $Y = 40$, chân $Y = 114$), đo trên design sheet Vanguard đã duyệt. Các nhóm class lệch trong khoảng $\pm 4$ px; số từng nhóm ở `character-visual-system.md` §5 là **tạm**, duyệt hình ở N5. | Chủ dự án chọn 2026-11-11 |
+| Chiều cao nhân vật | **75 px** (Vanguard Nam chuẩn đã đo: đỉnh mũ $Y = 40$, chân $Y = 114$). Cập nhật **G1 + G2-A (2026-11-29)**: cả Nam và Nữ ở 16 class, chia **3 kiểu thân** (Nặng / Nhanh nhẹn / Cân đối–Áo choàng) trong biên **71–79 px** ($75 \pm 4$ px), giữ chung eo $Y = 80$ và pivot `(64, 114)` — xem **Phụ lục A** ở cuối file (6 class nhánh Hộ Vệ đã chốt ở N5 lô 1; các nhánh khác tạm chờ N5 lô 2–3). | Chủ dự án chọn 2026-11-11 & 2026-11-29 (G1, G2-A) |
 | Tỷ lệ | 3.2–3.5 đầu, **không chibi**. | `vanguard-mood-board.md` §1.4; `art-gate-criteria.md` |
 | Pivot chân | `(64, 114)` | `art-gate-criteria.md` |
-| Mốc giải phẫu | Mắt / vành mũ $Y = 44$; cổ áo / giáp ngực $Y = 56$; thắt lưng $Y = 80$. | `art-gate-criteria.md`; mood board |
-| Socket mào (Crest) | `(64, 40)`, vùng $32 \times 32$ | `art-gate-criteria.md`; `PAPaperdollComponent.cpp` |
+| Mốc giải phẫu | Thắt lưng $Y = 80$ (khóa cứng chung); cổ áo / giáp ngực $Y = 56$; mắt / vành mũ lấy $Y = 44$ làm mốc Vanguard Nam 75 px và dịch theo metadata nhóm/giới ở **Phụ lục A** cuối file. | `art-gate-criteria.md`; mood board; G2-A (2026-11-29) |
+| Socket mào (Crest) | Vùng $32 \times 32$; `(64, 40)` là mốc Vanguard Nam 75 px và nay trở thành **dữ liệu metadata theo nhóm/giới** (xem **Phụ lục A** cuối file). *Ghi chú code*: test `Source/ProjectAscendant/Private/Character/PACharacterVisualIdentityTests.cpp:36` và code (`PAPaperdollTypes.h:101`) còn dùng `(64, 40)` cố định → sửa ở đầu việc code riêng. | `art-gate-criteria.md`; `PAPaperdollComponent.cpp`; G2-A (2026-11-29) |
 | Socket tabard | `(64, 60)`, vùng $48 \times 64$ | `art-gate-criteria.md`; `PAPaperdollComponent.cpp` |
 | Socket tay | `HandSocket_R (96, 76)` / `HandSocket_L (32, 76)` là **mốc tham chiếu**; vị trí thật đọc theo từng frame từ metadata (Vanguard đã duyệt: `(80, 76)` / `(48, 76)` ở frame 0). | Chủ dự án chọn 2026-11-11 |
 | Pixels per unit | **1.0** | Mood board §1.1; chủ dự án xác nhận 2026-11-11 |
 | Lớp render paperdoll | **5 lớp** `EPAPaperdollLayer` (BaseBody, ChestArmor, Helmet, MainhandWeapon, OffhandShield) **+ 2 lớp phủ theo class** (HelmCrest, Tabard). Slot trang bị là dữ liệu, không phải lớp vẽ: theo `inventory-system.md`. | Chủ dự án chọn 2026-11-11 |
-| Tư thế | Mặc định đường cong S/C, trọng tâm 80/20. Class có dáng thẳng hoặc cân bằng 50/50 trong `character-visual-system.md` §2.1 là **ngoại lệ có chủ đích**, nhưng vẫn cần một lệch nhỏ (đầu, vai hoặc vạt áo) để không đơ. | Chủ dự án chọn 2026-11-11 |
+| Tư thế | Mặc định đường cong S/C, trọng tâm 80/20. Class có dáng thẳng, cân bằng 50/50, hoặc trọng tâm 60/40 của Vanguard (`character-visual-system.md:76`, V4-A, 2026-11-29) trong `character-visual-system.md` §2.1 là **ngoại lệ có chủ đích**, nhưng vẫn cần một lệch nhỏ (đầu, vai hoặc vạt áo) để không đơ. | Chủ dự án chọn 2026-11-11 & 2026-11-29 (V4-A) |
 | Viền ngoài | **Không bắt buộc** viền tối 1 px. Silhouette tách khỏi nền bằng tông tối nhất của ramp ở mép khuất sáng (như design sheet Vanguard đã duyệt). | Chủ dự án chọn 2026-11-11 |
 | Ramp màu | 4 nấc có hue-shift (§5.3 mục 3). | `art-gate-criteria.md` |
 | Nguồn sáng | Key light hướng 10 giờ (trên-trái). | `art-gate-criteria.md` |
@@ -36,7 +36,7 @@
 | Atlas | Tối đa $2048 \times 2048$ mỗi bộ flipbook nhân vật; sheet dài hơn xuất nhiều hàng. | `control-manifest.md`; chủ dự án xác nhận 2026-11-11 |
 | Lọc texture | Nearest, không mipmap. | `art-bible.md` §8 |
 | Khung độ hiếm | Màu theo `inventory-system.md` §1. Viền 2 px. | DECISIONS §13 (màu); §6.2 (viền) |
-| Vanguard | Khiên Sắt Vuông `Item.Shield.Square`; tabard navy "Worn Azure" (asset `Tabard_Vanguard_CrimsonSash` màu đỏ phải làm lại); mào lông đỏ thẫm (cần chủ dự án duyệt hình có mào). | DECISIONS §7, §10; mood board §2; chủ dự án chọn 2026-11-11 (tabard, mào) |
+| Vanguard | Khiên Sắt Vuông `Item.Shield.Square`; tabard navy "Worn Azure" (asset `Tabard_Vanguard_CrimsonSash` màu đỏ phải làm lại); mào lông bờm ngựa gọn 5–6 px đỏ gỉ trầm `#A23D37`/`#762C32`/`#4C2429` (V3-A, C6-A — cấm `#9E1A1A`; cần chủ dự án duyệt thẩm mỹ cả Bản Nam & Bản Nữ có mào trước Phase 4). | DECISIONS §7, §10; mood board §2; chủ dự án chọn 2026-11-11 & 2026-11-29 (G1, V3-A, C6-A) |
 
 ### 0.1 Tile & prop môi trường
 
@@ -394,3 +394,26 @@ Trước khi bất kỳ file đồ họa nào được chấp thuận đưa vào
 - [ ] **4. Mixel-Free Audit**: Kiểm tra kích thước pixel trên toàn màn hình $\rightarrow$ Kích thước hạt pixel của vũ khí trên tay phải đồng nhất $1:1$ với cơ thể nhân vật.
 - [ ] **5. Landmark Lockstep Test**: Ghép thử trang phục lên khung nhân vật $\rightarrow$ Khớp $100\%$ tại các mốc và socket ở bảng §0, không lòi da thịt.
 - [ ] **6. HD-2D Lumen Test**: Chiếu đèn thời gian thực trong UE5 $\rightarrow$ Khối phản xạ ánh sáng nổi khối chân thực, không bị phẳng lì.
+
+---
+
+## Phụ Lục A: Bảng 3 Kiểu Thân, Chiều Cao Nam/Nữ & Metadata `Socket_HelmCrest` (G1 + G2-A, 2026-11-29)
+
+> **Nguồn duy nhất**: Bảng §0 và Phụ lục A này là **nguồn duy nhất** cho thông số chiều cao và tọa độ socket; các character sheet trong `design/narrative/characters/` chỉ phản chiếu lại, không thay thế bảng này (khớp §0 dòng 15). Khóa cứng chung đường ghép eo `Y = 80` và pivot `(64, 114)` cho mọi nhóm/giới. 6 class nhánh Hộ Vệ (Guard Line) đã chốt ở N5 lô 1; ký hiệu `*` = **tạm** (số liệu các nhánh ngoài Guard Line, chờ duyệt chi tiết ở N5 lô 2–3).
+
+| Kiểu thân (Body Type) | Master Rig & Class | Bản Nam (Vai / Cao) | Bản Nữ (Vai / Cao) |
+| :--- | :--- | :--- | :--- |
+| **1. Kiểu Nặng (`Heavy / Broad`)** | Rig 1 Heavy Tank: `Vanguard`, `Berserker`, `Templar`, `Dragon Knight` *(+ `Inquisitor`\*)* | Vai 26–28 px · **75–79 px** (`Vanguard 75`, `Berserker 75` [khom 25°], `Inquisitor 77`*, `Templar 79`, `Dragon Knight 79`) | Vai 23–25 px · **73–77 px** (`Vanguard 73`, `Berserker 73` [khom 25°], `Inquisitor 75`*, `Templar 77`, `Dragon Knight 77`) |
+| **2. Kiểu Nhanh nhẹn (`Lean / Agile`)** | Rig 2 Agility: `Swordmaster`, `Void Blade` *(+ `Ranger`\*, `Shadowblade`\*, `Phantom Stalker`\*, `God Slayer`\*)* | Vai 20–23 px · **72–76 px** (`Ranger 72`*, `Shadowblade 72`* [khom ~75%], `Phantom Stalker 72`*, `Swordmaster 75`, `Void Blade 75`, `God Slayer 76`*) | Vai 18–21 px · **71–74 px** (`Ranger 71`*, `Shadowblade 71`* [khom ~75%], `Phantom Stalker 71`*, `Swordmaster 73`, `Void Blade 73`, `God Slayer 74`*) |
+| **3. Kiểu Cân đối – Áo choàng (`Balanced / Robed`)** | Rig 3 Caster & Rig 4 Faith: `Arcanist`\*, `Elementalist`\*, `Chronomancer`\*, `Acolyte`\*, `Seraph`\* | Vai 20–23 px · **75–78 px** (`Acolyte 75`*, `Arcanist 77`*, `Elementalist 77`*, `Chronomancer 77`*, `Seraph 78`*) | Vai 18–21 px · **73–76 px** (`Acolyte 73`*, `Arcanist 75`*, `Elementalist 75`*, `Chronomancer 75`*, `Seraph 76`*) |
+
+*Tọa độ metadata đã chốt cho 6 class nhánh Hộ Vệ (Guard Line — N5 lô 1; dấu `*` ở bảng trên = tạm chờ N5 lô 2–3):*
+
+| Class | Nam (Cao / Vai / Đỉnh mũ / Mắt / `Socket_HelmCrest`) | Nữ (Cao / Vai / Đỉnh mũ / Mắt / `Socket_HelmCrest`) |
+| :--- | :---: | :---: |
+| **Vanguard** | 75 px / 28 px / `Y=40` / `Y=44` / `(64, 40)` | 73 px / 25 px / `Y=42` / `Y=46` / `(64, 42)` |
+| **Templar** | 79 px / 26 px / `Y=36` / `Y=41` / `(64, 36)` | 77 px / 23 px / `Y=38` / `Y=43` / `(64, 38)` |
+| **Berserker** *(khom 25°)* | 75 px / 28 px / `Y=40` / — / `(64, 40)` | 73 px / 25 px / `Y=42` / — / `(64, 42)` |
+| **Swordmaster** | 75 px / 22 px / `Y=40` / — / `(64, 40)` | 73 px / 20 px / `Y=42` / — / `(64, 42)` |
+| **Dragon Knight** | 79 px / 26 px / `Y=36` / `Y=41` / `(64, 36)` | 77 px / 24 px / `Y=38` / `Y=43` / `(64, 38)` |
+| **Void Blade** | 75 px / 21 px / `Y=40` / — / `(64, 40)` | 73 px / 19 px / `Y=42` / — / `(64, 42)` |

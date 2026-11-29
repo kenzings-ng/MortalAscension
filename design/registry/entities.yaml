@@ -70,10 +70,11 @@ entities:
       - design/gdd/game-concept.md
       - design/gdd/foundational-classes.md
       - design/gdd/advanced-classes.md
+      - design/narrative/characters/vanguard.md
     weapon: "Khiên Sắt Vuông (`Item.Shield.Square`) + Kiếm 1 tay (`Weapon.1H.Blade`)."
     role: "Parry & Frontline Defense"
     added: 2026-09-14
-    revised: 2026-11-11
+    revised: 2026-11-29
 
   # N1 2026-11-11 (DECISIONS §1, §2, §7): giá trị cũ display_name deprecated "Thánh Hiệp Sĩ (Templar)", tier "Rare", weapon "Chiến Chùy & Đại Thuẫn".
   - name: class_templar
@@ -88,10 +89,11 @@ entities:
     referenced_by:
       - design/gdd/game-concept.md
       - design/gdd/advanced-classes.md
+      - design/narrative/characters/templar.md
     weapon: "Đại Thuẫn / Khiên Tháp (`Item.Shield.Tower`) + Chùy 1 tay (`Weapon.1H.Mace`)."
     role: "Aggro Tank & Radiant Retaliation"
     added: 2026-09-14
-    revised: 2026-11-11
+    revised: 2026-11-29
 
   # N1 2026-11-11 (DECISIONS §1, §2, §7): giá trị cũ display_name deprecated "Cuồng Chiến Sĩ (Berserker)", tier "Rare", weapon "Song Rìu / Búa Tạ".
   - name: class_berserker
@@ -106,10 +108,11 @@ entities:
     referenced_by:
       - design/gdd/game-concept.md
       - design/gdd/advanced-classes.md
+      - design/narrative/characters/berserker.md
     weapon: "Vũ khí 2 tay hạng nặng (`Weapon.2H.Heavy` - Đại Đao)."
     role: "High-Risk High-Reward & Hyper-Armor"
     added: 2026-09-14
-    revised: 2026-11-11
+    revised: 2026-11-29
 
   # N1 2026-11-11: mục mới; role trích nguyên văn cột "Phong Cách Chiến Đấu Cốt Lõi" của design/gdd/advanced-classes.md.
   - name: class_swordmaster
@@ -124,10 +127,11 @@ entities:
     referenced_by:
       - design/gdd/game-concept.md
       - design/gdd/advanced-classes.md
+      - design/narrative/characters/swordmaster.md
     weapon: "Kiếm 1 tay (`Weapon.1H.Blade`), không dùng khiên. Tay trái tự do (Paperdoll tách biệt `Layer_Arms/Hands` khỏi `Layer_Equipment_Offhand`)."
     role: "Kiếm đạo tốc độ, bộ pháp lướt né thanh thoát, phản kích chuẩn xác từng khung hình."
     added: 2026-11-11
-    revised: 2026-11-11
+    revised: 2026-11-29
 
   # N1 2026-11-11 (DECISIONS §1, §2, §7): giá trị cũ display_name deprecated "Long Kỵ Sĩ (Dragon Knight)", tier "Epic", weapon "Thương Dài (Halberd)".
   - name: class_dragon_knight
@@ -142,10 +146,11 @@ entities:
     referenced_by:
       - design/gdd/game-concept.md
       - design/gdd/advanced-classes.md
+      - design/narrative/characters/dragon-knight.md
     weapon: "Vũ khí cán dài (`Weapon.2H.Polearm` - Chiến Kích). (§13: chỉ `Weapon.2H.Polearm`, không dùng 2H Heavy.)"
     role: "Aerial Dive & Massive Posture Break"
     added: 2026-09-14
-    revised: 2026-11-11
+    revised: 2026-11-29
 
   # N1 2026-11-11 (DECISIONS §1, §2, §7): giá trị cũ display_name deprecated "Hư Không Kiếm Sư (Void Blade)", tier "Epic", weapon "Kiếm Katana Hư Không".
   - name: class_void_blade
@@ -160,10 +165,11 @@ entities:
     referenced_by:
       - design/gdd/game-concept.md
       - design/gdd/advanced-classes.md
+      - design/narrative/characters/void-blade.md
     weapon: "Kiếm đơn Hư Không (`Weapon.1H.Blade`)."
     role: "Blink Dash & Dimensional Slashes"
     added: 2026-09-14
-    revised: 2026-11-11
+    revised: 2026-11-29
 
   # N1 2026-11-11 (DECISIONS §1, §2, §7): giá trị cũ display_name deprecated "Du Hiệp (Ranger)", tier "Normal", weapon "Cung Tên / Song Đao".
   - name: class_ranger
@@ -440,9 +446,10 @@ entities:
   # nguồn: design/narrative/**). Không tự đặt tên mới.
   # Vùng, thành, địa điểm, phe phái, nhóm, NPC, boss, quái đều đăng ký trong `entities`
   # (không tạo section riêng, để /consistency-check đọc được) và thêm hai trường:
-  #   kind:  world | region | citadel | site | faction | group | npc | boss | enemy
+  #   kind:  world | region | citadel | site | faction | group | skill | npc | boss | enemy
   #          (W2-A 2026-11-29: bổ sung `group` cho Ascendant;
-  #           rà soát N4 vòng 1 2026-11-29: bổ sung `world` cho thế giới Kelmarn)
+  #           rà soát N4 vòng 1 2026-11-29: bổ sung `world` cho thế giới Kelmarn;
+  #           N5 lô 1 2026-11-29: bổ sung `skill` cho kỹ năng đổi tên/đăng ký chéo)
   #   canon: Established | Provisional | Under Review   (xem design/narrative/README.md)
   # Lưu ý `vn_gloss` ở các mục N4 mang `canon: Established`: chỉ `canonical_name` là
   # `Established`; các chú thích tiếng Việt (`vn_gloss`) của địa danh và phe phái là
@@ -958,6 +965,86 @@ entities:
     added: 2026-11-29
     revised: ""
 
+  # ─── GUARD LINE SKILLS (N5 lô 1, 2026-11-29) ──────────────────────
+  - name: skill_rift_sever
+    display_name: "Rift Sever (Vết Cắt Rãnh Vực)"
+    canonical_name: "Rift Sever"
+    vn_gloss: "Vết Cắt Rãnh Vực"
+    kind: skill
+    canon: Established
+    status: active
+    source: design/narrative/characters/void-blade.md
+    referenced_by:
+      - design/narrative/characters/void-blade.md
+      - design/gdd/advanced-classes.md
+      - design/gdd/game-concept.md
+    attributes:
+      class: "Void Blade"
+      class_tag: "Class.Line.Guard.VoidBlade"
+      delay_seconds: 1.0
+      replaces: "Judgement Cut"
+    added: 2026-11-29
+    revised: ""
+
+  # N5 lô 1 2026-11-29 (VB3-A, tone-guide.md:47): tên chiêu cũ trùng tác phẩm khác, đổi sang Rift Sever.
+  - name: skill_judgement_cut
+    display_name: "Judgement Cut (deprecated)"
+    canonical_name: "Judgement Cut"
+    kind: skill
+    canon: Established
+    status: deprecated
+    replaced_by: Rift Sever
+    source: design/narrative/characters/void-blade.md
+    referenced_by:
+      - design/narrative/characters/void-blade.md
+      - design/narrative/world/tone-guide.md
+    attributes:
+      replaced_by_id: "skill_rift_sever"
+      reason: "Trùng tên chiêu của tác phẩm khác (tone-guide.md:47; VB3-A 2026-11-29)"
+    added: 2026-11-29
+    revised: "2026-11-29"
+
+  # N5 lô 1 2026-11-29 (C4-A): tên VN cũ bị loại (trái tone-guide.md:33), chuẩn hóa thành Trảm Vòng Cung.
+  - name: skill_blade_arc
+    display_name: "Blade Arc (Trảm Vòng Cung)"
+    canonical_name: "Blade Arc"
+    vn_gloss: "Trảm Vòng Cung"
+    kind: skill
+    canon: Established
+    status: active
+    source: design/gdd/foundational-classes.md
+    referenced_by:
+      - design/gdd/foundational-classes.md
+      - design/gdd/blacksmithing-system.md
+      - design/gdd/itemization.md
+      - design/gdd/skill-progression-system.md
+      - design/narrative/characters/vanguard.md
+    attributes:
+      class: "Vanguard"
+      class_tag: "Class.Line.Guard.Vanguard"
+      slot: "Active E"
+    added: 2026-11-29
+    revised: ""
+
+  # N5 lô 1 2026-11-29 (C4-A): tên VN cũ bị loại (trái tone-guide.md:33), chuẩn hóa thành Ý Chí Thép.
+  - name: skill_iron_resolve
+    display_name: "Iron Resolve (Ý Chí Thép)"
+    canonical_name: "Iron Resolve"
+    vn_gloss: "Ý Chí Thép"
+    kind: skill
+    canon: Established
+    status: active
+    source: design/gdd/foundational-classes.md
+    referenced_by:
+      - design/gdd/foundational-classes.md
+      - design/narrative/characters/vanguard.md
+    attributes:
+      class: "Vanguard"
+      class_tag: "Class.Line.Guard.Vanguard"
+      slot: "Passive 3"
+    added: 2026-11-29
+    revised: ""
+
 
 # ─── ITEMS ───────────────────────────────────────────────────────────────────
 # Named collectables, equipment, consumables, crafting materials, currency.
@@ -1200,15 +1287,18 @@ items:
     referenced_by:
       - design/gdd/itemization.md
       - design/gdd/foundational-classes.md
+      - design/narrative/characters/swordmaster.md
+      - design/narrative/characters/void-blade.md
     category: equipment_armor
     stackable: false
     attributes:
       weight_class: "Medium"
-      classes: ["Ranger", "Shadowblade", "God Slayer"]
+      # 2026-11-29 (N5 lô 1, C10-A): bổ sung Swordmaster và Void Blade (cũ: ["Ranger", "Shadowblade", "God Slayer"]).
+      classes: ["Ranger", "Shadowblade", "Swordmaster", "Void Blade", "God Slayer"]
       damage_reduction_phys: 0.20
       dash_stamina_bonus: 0.10
     added: 2026-09-24
-    revised: ""
+    revised: "2026-11-29"
 
   - name: armor_base_light_cloth
     display_name: "Pháp Y Hạng Nhẹ (Light Cloth Base)"

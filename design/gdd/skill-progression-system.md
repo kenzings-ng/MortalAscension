@@ -37,7 +37,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 #### Bộ Starter Kit Tiêu Biểu:
 - **Tiên Phong (Vanguard):** 
   - Active 1: *Khiên Kích (Shield Bash)* — Tích 25% Posture lên mục tiêu (Tốn 20 Mana).
-  - Active 2: *Kiếm Khí Trảm (Blade Arc)* — Vung kiếm quét rộng đẩy lùi quái (Tốn 15 Stamina + 10 Mana).
+  - Active 2: *Trảm Vòng Cung (Blade Arc)* — Vung kiếm quét rộng đẩy lùi quái (Tốn 15 Stamina + 10 Mana).
   - Passive: *Thế Đứng Kiên Định* — Giảm 20% sát thương Posture nhận phải khi đang Block.
 - **Xạ Thủ (Ranger):**
   - Active 1: *Xuyên Tâm Tiễn (Piercing Shot)* — Tên bắn xuyên thẳng nhiều mục tiêu (Tốn 20 Mana).

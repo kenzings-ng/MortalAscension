@@ -73,18 +73,18 @@ flowchart TD
 
 | Class & Bậc | Weapon Family Mặc Định | Khối Hình Học Cơ Sở (Shape Grammar) | Trọng Tâm & Dáng Đứng (Line of Action & Stance) | Silhouette Anchor Độc Nhất (Nhận Diện Mù Màu) | Thử Nghiệm Thumbnail (16x16 / 32x32) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Vanguard**<br>*(Bậc 1 - Sơ cấp)* | Family 1: `1H.Blade` + Khiên Sắt Vuông | **Hình thang đáy lớn (Heavy Trapezoid)** | Chân tấn rộng, trọng tâm thấp (60% chân trước), cột sống hơi khum đón lực. *(Lệch mặc định 80/20; chờ chủ dự án xác nhận khi duyệt hình Vanguard có mào — SPEC §0.)* | Khiên sắt vuông vức che trọn 40% thân trái; mũi kiếm hạ thấp hướng $45^\circ$ xuống đất. | Một khối vuông dày dặn, nổi bật mảng nhô góc trái của khiên. |
+| **1. Vanguard**<br>*(Bậc 1 - Sơ cấp)* | Family 1: `1H.Blade` + Khiên Sắt Vuông | **Hình thang đáy lớn (Heavy Trapezoid)** | Chân tấn rộng, trọng tâm thấp (60% chân trước), cột sống hơi khum đón lực. *(Ngoại lệ có chủ đích 60/40 đã chốt N5 lô 1, V4-A — chi tiết Nam/Nữ xem [`vanguard.md`](../narrative/characters/vanguard.md).)* | Khiên sắt vuông vức che trọn 40% thân trái; mũi kiếm hạ thấp hướng $45^\circ$ xuống đất. | Một khối vuông dày dặn, nổi bật mảng nhô góc trái của khiên. |
 | **2. Ranger**<br>*(Bậc 1 - Sơ cấp)* | Family 4: `2H.Bow` | **Tam giác ngược xiên nhọn (Slanted Triangle)** | Đứng nghiêng $30^\circ$, chân sau kiễng nhẹ, thân người thanh mảnh, hướng nhìn căng cước. | Cánh cung dài vươn cao vượt đỉnh đầu 12px; tà khăn choàng dã ngoại bay lệch về sau. | Đường xiên chéo dài xé toạc hình elip thân người. |
 | **3. Arcanist**<br>*(Bậc 1 - Sơ cấp)* | Family 6: `2H.Staff` | **Trụ đứng thẳng (Vertical Column)** | Đứng thẳng $90^\circ$, kiêu hãnh, chân khép hẹp, tà áo chùng buông thẳng xuống đất. *(Ngoại lệ có chủ đích về tư thế — SPEC §0.)* | Trượng ma pháp cao hơn đầu 16px cắm đất; 2 viên đá phép bay lơ lửng quanh vai trái. | Dáng cột thon dài có điểm nhô sáng ở đầu trượng. |
 | **4. Acolyte**<br>*(Bậc 1 - Sơ cấp)* | Family 7: `1H.Mace` / Relic | **Đồng hồ cát / Chữ thập (Hourglass)** | Trọng tâm cân bằng 50/50, mã bộ tĩnh, ngực ưỡn thẳng, hai tay mở rộng đón nhận. *(Ngoại lệ có chủ đích về tư thế — SPEC §0.)* | Cầu vai rộng đối xứng, dải kinh sách thả dài dọc 2 bên hông; tay cầm chùy thả lỏng. | Khối thắt eo rõ rệt giữa vai rộng và tà váy pháp sư xòe. |
-| **5. Berserker**<br>*(Bậc 2 - Trung cấp)* | Family 2: `2H.Heavy` (Đại Đao) | **Tam giác phình ngang (Bulky Wedge)** | Lưng còng gù về phía trước $25^\circ$, đầu rụt giữa hai vai cuồn cuộn, tư thế như dã thú săn mồi. | Phiến đại đao khổng lồ vác chéo ngang vai nhô ra ngoài cơ thể 18px; tóc/bờm xõa dài. | Khối gai góc, lệch trọng tâm dữ dội về bên vác vũ khí. |
-| **6. Templar**<br>*(Bậc 2 - Trung cấp)* | Family 7: `1H.Mace` + Đại Thuẫn | **Tòa tháp Gothic (Gothic Spire)** | Đứng thẳng tắp, ngực ưỡn cao, chân giáp thép đóng đinh xuống nền đá. *(Ngoại lệ có chủ đích về tư thế — SPEC §0.)* | Đại thuẫn tháp (Tower Shield) dựng đứng từ cằm xuống đất; chóp mũ Greathelm hình chóp nhọn. | Cạnh dựng đứng tuyệt đối ở mạn khiên, chóp đỉnh mũ nhọn hoắt. |
-| **7. Swordmaster (Kiếm Sư)**<br>*(Bậc 2 - Trung cấp)* | Family 1: `1H.Blade` (Kiếm đơn, bỏ khiên) | **Đường kiếm thanh thoát (Sharp Stance)** | Chân trước kiễng nhẹ, thân người nghiêng $15^\circ$, tay trái thủ thế sau lưng. | Kiếm đơn chúc đất $45^\circ$, không mang khiên, bờ vai trái tự do thanh thoát. | Dáng hình thanh mảnh, lưỡi kiếm đơn vát chéo sắc bén. |
+| **5. Berserker**<br>*(Bậc 2 - Trung cấp)* | Family 2: `2H.Heavy` (Đại Đao) | **Tam giác phình ngang (Bulky Wedge)** | Lưng còng gù về phía trước $25^\circ$, đầu rụt giữa hai vai cuồn cuộn, tư thế như dã thú săn mồi. *(Chi tiết Nam/Nữ xem [`berserker.md`](../narrative/characters/berserker.md).)* | Phiến đại đao khổng lồ vác chéo ngang vai nhô ra ngoài cơ thể 18px; tóc/bờm xõa dài. | Khối gai góc, lệch trọng tâm dữ dội về bên vác vũ khí. |
+| **6. Templar**<br>*(Bậc 2 - Trung cấp)* | Family 7: `1H.Mace` + Đại Thuẫn | **Tòa tháp Gothic (Gothic Spire)** | Đứng thẳng tắp, ngực ưỡn cao, chân giáp thép đóng đinh xuống nền đá. *(Ngoại lệ có chủ đích về tư thế — SPEC §0; chi tiết Nam/Nữ xem [`templar.md`](../narrative/characters/templar.md).)* | Đại thuẫn tháp (Tower Shield) dựng đứng từ cằm xuống đất; chóp mũ Greathelm hình chóp nhọn. | Cạnh dựng đứng tuyệt đối ở mạn khiên, chóp đỉnh mũ nhọn hoắt. |
+| **7. Swordmaster (Kiếm Sư)**<br>*(Bậc 2 - Trung cấp)* | Family 1: `1H.Blade` (Kiếm đơn, bỏ khiên) | **Đường kiếm thanh thoát (Sharp Stance)** | Chân trước kiễng nhẹ, thân người nghiêng $15^\circ$, tay trái thủ thế sau lưng. *(Chi tiết Nam/Nữ xem [`swordmaster.md`](../narrative/characters/swordmaster.md).)* | Kiếm đơn chúc đất $45^\circ$, không mang khiên, bờ vai trái tự do thanh thoát. | Dáng hình thanh mảnh, lưỡi kiếm đơn vát chéo sắc bén. |
 | **8. Shadowblade**<br>*(Bậc 2 - Trung cấp)* | Family 5: `Dual.Daggers` | **Mũi tên dốc thấp (Low-Slung Chevron)** | Hạ thấp sát đất (dáng khom: đỉnh đầu chỉ bằng khoảng 75% chiều cao đứng; chiều cao thân vẫn theo nhóm ở §5), chân gập sâu, tư thế sẵn sàng bật lò xo. | Cặp song đao bắt chéo chữ X trước ngực hoặc chỉa ngược về sau; khăn trùm kín mặt. | Khối bóng dẹt, bề ngang bè rộng hơn bề cao, hai mũi dao sắc lẹm. |
 | **9. Elementalist**<br>*(Bậc 2 - Trung cấp)* | Family 6: `2H.Staff` / Orbs | **Hình thoi lơ lửng (Floating Diamond)** | Hai chân không chạm đất (hovering 4px), thân trên nghiêng nhẹ theo luồng khí động. | Hai quả cầu nguyên tố bay vòng tròn tạo thành quỹ đạo elip lớn bao quanh thân. | Bóng chân lơ lửng cách mặt bóng đổ (Cast Shadow) 4px. |
 | **10. Inquisitor (Thẩm Phán Dị Giáo)**<br>*(Bậc 2 - Trung cấp)* | Family 7: `1H.Mace` (Chiến Chùy) | **Hình khối phán quyết (Rigid Monolith)** | Đứng thẳng nghiêm cẩn, ngực ưỡn đón bão, chùy sắt giơ ngang ngực sẵn sàng giáng tội. *(Ngoại lệ có chủ đích về tư thế — SPEC §0.)* | Mũ trùm che nửa khuôn mặt bí ẩn; chùy gai sắt nhô cao sẵn sàng đập nện. | Khối tam giác chóp nhọn của mũ trùm và đầu chùy nhô cao. |
-| **11. Dragon Knight**<br>*(Bậc 3 - Cao cấp)* | Family 3: `2H.Polearm` (Chiến Kích) | **Mũi thương chọc trời (Ascending Lance)** | Đứng chéo chân kiên cố, ngực vươn cao, tay cầm thương dựng đứng góc $75^\circ$. | Mũi chiến kích lưỡi trăng khuyết vươn cao vượt đầu 24px; đuôi mũ giáp vảy rồng dài. | Điểm cao nhất trong tất cả các class, đỉnh nhọn áp đảo khung hình. |
-| **12. Void Blade**<br>*(Bậc 3 - Cao cấp)* | Family 1: `1H.Blade` (Kiếm đơn Hư Không) | **Đường zigzag bất ổn (Fractured Zigzag)** | Thân người chao đảo nhẹ như tàn ảnh, một tay giấu sau lưng, một tay cầm kiếm dốc ngược. | Tà áo choàng hư không rách xơ xác bay ngược chiều gió; lưỡi kiếm dài mảnh như đường chỉ. | Vạt áo xé răng cưa bay hỗn loạn, tạo cảm giác phi vật lý. |
+| **11. Dragon Knight**<br>*(Bậc 3 - Cao cấp)* | Family 3: `2H.Polearm` (Chiến Kích) | **Mũi thương chọc trời (Ascending Lance)** | Đứng chéo chân kiên cố, ngực vươn cao, tay cầm thương dựng đứng góc $75^\circ$. *(Chi tiết Nam/Nữ xem [`dragon-knight.md`](../narrative/characters/dragon-knight.md).)* | Mũi chiến kích lưỡi trăng khuyết vươn cao vượt đầu 24px; đuôi mũ giáp vảy rồng dài. | Điểm cao nhất trong tất cả các class, đỉnh nhọn áp đảo khung hình. |
+| **12. Void Blade**<br>*(Bậc 3 - Cao cấp)* | Family 1: `1H.Blade` (Kiếm đơn Hư Không) | **Đường zigzag bất ổn (Fractured Zigzag)** | Thân người chao đảo nhẹ như tàn ảnh, một tay giấu sau lưng, một tay cầm kiếm dốc ngược. *(Chi tiết Nam/Nữ xem [`void-blade.md`](../narrative/characters/void-blade.md).)* | Tà áo choàng hư không rách xơ xác bay ngược chiều gió; lưỡi kiếm dài mảnh như đường chỉ. | Vạt áo xé răng cưa bay hỗn loạn, tạo cảm giác phi vật lý. |
 | **13. Chronomancer**<br>*(Bậc 3 - Cao cấp)* | Family 7: `Relic` (Đồng Hồ Cát) | **Con lắc dao động (Pendulum Asymmetry)** | Dáng đứng thong thả, bước chân lệch nhịp, tay nâng pháp bảo lơ lửng ngang tầm mắt. | Vòng kim cô thời gian xoay lơ lửng sau lưng; dây xích đồng hồ cát rủ dài đung đưa. | Vòng hào quang tròn rỗng bao quanh đầu và vai. |
 | **14. Phantom Stalker**<br>*(Bậc 3 - Cao cấp)* | Family 5: `Dual.Daggers` / Cung ám khí | **Bóng mờ u linh (Shadow Silhouette)** | Dáng đứng mờ ảo, trọng tâm chìm sâu trong làn khói đen hư vô. | Vệt tàn ảnh đen bốc lên sau lưng; mặt nạ u linh phát quang le lói. | Khối bóng mờ nhòe với viền răng cưa sương khói. |
 | **15. Seraph (Thiên Sứ Lục Dực)**<br>*(Bậc 3 - Cao cấp)* | Family 7: `1H.Mace` / Thánh Tích | **Thánh giá phát quang (Radiant Cross)** | Chân chạm đất kiên định (kế thừa Rig 4), thân người thẳng tắp trong ánh hào quang. *(Ngoại lệ có chủ đích về tư thế — SPEC §0.)* | Đôi cánh ánh sáng 6 cánh (Wings Overlay) vươn rộng sau lưng qua Socket_Back. | Đôi cánh lớn đối xứng tạo thành hình chữ thập thánh áp đảo. |
@@ -194,8 +194,8 @@ Làm thế nào để các class cùng dùng chung 1 Rig hoặc 1 Weapon Family 
 3. **Niagara 2D Slash Trails & Shaders Tùy Biến**:
    - Cùng là đòn chém `Weapon.1H.Blade`:
      - Vanguard: Vệt chém màu thép xám văng tia lửa cam.
-     - Swordmaster: Vệt chém kiếm khí sắc bén ngân vang trong vắt (Pure Silver Arc).
-     - Void Blade: Vệt chém xé rách không gian màu tím than kèm tàn tro hư không.
+     - Swordmaster: Vệt chém ánh bạc sắc bén trong vắt (Pure Silver Arc).
+     - Void Blade: Vệt chém Hư Không màu tím than kèm tàn tro (không dùng hiệu ứng sao/vũ trụ/plasma).
      - God Slayer: Vệt chém đen tuyền nuốt chửng ánh sáng.
    - Toàn bộ vệt chém này được render bằng Niagara Mesh Ribbon, không tốn bất kỳ một frame pixel vẽ tay nào của nhân vật.
 
@@ -229,11 +229,11 @@ Khi người chơi mặc full bộ giáp `Armor_Heavy_T1` (Sắt thô dã chiế
 ```
 
 1. **Vùng 1: Socket Phụ Kiện Đầu & Mào Giáp (Headwear / Crest Profile)**:
-   - Dù mũ giáp là nồi sắt tròn trơn (Greathelm T1) hay giáp rồng hắc thạch (T3), slot `Helm` luôn chừa một điểm gắn socket phụ kiện độc quyền của Class:
-     - Vanguard: Luôn có chùm lông bờm ngựa màu đỏ thẫm dựng đứng. *(Chốt 2026-11-11; design sheet đã duyệt chưa có mào, nên cần chủ dự án duyệt hình Vanguard có mào.)*
-     - Berserker: Luôn có cặp sừng thú thô ráp chĩa ngang.
-     - Templar: Luôn có cánh thép thiên thần nhỏ gắn 2 bên mang tai.
-     - Dragon Knight: Luôn có sừng rồng vươn dài nhọn hoắt về phía sau.
+   - Dù mũ giáp là nồi sắt tròn trơn (Greathelm T1) hay giáp rồng hắc thạch (T3), slot `Helm` luôn chừa một điểm gắn socket phụ kiện độc quyền của Class *(tọa độ `Socket_HelmCrest` theo metadata nhóm/giới tại `pixel-asset-specifications.md` §0 & Phụ lục A)*:
+     - Vanguard: Bờm lông ngựa gọn vát ngược màu đỏ gỉ trầm (cần chủ dự án duyệt thẩm mỹ cả Bản Nam & Bản Nữ có mào — xem [`vanguard.md`](../narrative/characters/vanguard.md)).
+     - Berserker: Cặp sừng thú xương cũ thô ráp chĩa ngang (xem [`berserker.md`](../narrative/characters/berserker.md)).
+     - Templar: Đôi cánh thép nhỏ vát lên hai bên thái dương (xem [`templar.md`](../narrative/characters/templar.md)).
+     - Dragon Knight: Cặp sừng rồng thép rèn vuốt dài nhọn về phía sau (xem [`dragon-knight.md`](../narrative/characters/dragon-knight.md)). *(Bổ sung C8-A: **Swordmaster** — băng trán thép mảnh có đuôi vải Worn Azure bay sau gáy, xem [`swordmaster.md`](../narrative/characters/swordmaster.md); **Void Blade** — nửa mặt nạ / vòng trán thép đen rạn nứt tỏa ánh tím mảnh, không dùng sừng, xem [`void-blade.md`](../narrative/characters/void-blade.md).)*
 2. **Vùng 2: Dáng Vũ Khí & Góc Vươn (Weapon Stance Profile)**:
    - Vũ khí và vũ khí phụ nằm ở các slot `MainHand` và `OffHand` luôn chìa ra ngoài biên độ cơ thể tối thiểu $15 - 25\text{ px}$.
    - Góc cầm vũ khí cố định theo bản sắc Class:
@@ -242,7 +242,7 @@ Khi người chơi mặc full bộ giáp `Armor_Heavy_T1` (Sắt thô dã chiế
      - Ranger: Cung luôn vắt chéo qua vai tạo đường xiên $45^\circ$.
 3. **Vùng 3: Lớp Cờ Áo & Ấn Chú (Class Tabard / Sash Overlay)**:
    - Lớp `Chest Armor` trong thiết kế pixel luôn có một khoảng trống cắt dọc giữa ngực (Cutout Channel).
-   - Component `Amulet` hoặc một lớp phụ kiện trang phục độc quyền của Class sẽ hiển thị đè lên trên giáp ngực:
+   - Component `Amulet` hoặc một lớp phụ kiện trang phục độc quyền của Class sẽ hiển thị đè lên trên giáp ngực *(6 class nhánh Hộ Vệ `Vanguard`, `Templar`, `Berserker`, `Swordmaster`, `Dragon Knight`, `Void Blade` xem đặc tả Tabard, màu sắc và Bản Nam/Nữ tại [`design/narrative/characters/`](../narrative/characters/), N5 lô 1, 2026-11-29)*:
      - Acolyte: Dải khăn thánh giá thả dài từ cổ xuống đầu gối.
      - Ranger: Khăn choàng len du mục quấn 2 vòng cổ, đuôi khăn bay theo gió.
      - Arcanist: Dải cổ ngữ ma thuật lấp lánh thả giữa ngực.
@@ -259,13 +259,13 @@ Khi người chơi mặc full bộ giáp `Armor_Heavy_T1` (Sắt thô dã chiế
 
 Thay vì dùng Engine Scale, sự khác biệt về vóc dáng giữa các nhóm Class được **thể hiện thuần túy qua nét vẽ thủ công (Handcrafted Pixel Anatomy) bên trong cùng canvas $128 \times 128$**:
 
-> Cột chiều cao (cập nhật 2026-11-11, SPEC §0): chuẩn 75 px theo design sheet Vanguard đã duyệt; các nhóm lệch trong $\pm 4$ px, Templar/Dragon Knight cao hơn, Ranger/Shadowblade thấp hơn (theo lựa chọn của chủ dự án ngày 2026-11-11; bảng cũ ghi đỉnh đầu $Y = 56 / 50 / 56 / 52$). Chỉ 75 px của Vanguard là đã đo; mọi số khác là **tạm**, duyệt hình ở N5.
+> Cột chiều cao (cập nhật 2026-11-29 — N5 lô 1, G1 + G2-A): nguồn số liệu duy nhất nằm tại [`pixel-asset-specifications.md` §0](../art/pixel-asset-specifications.md#0-bảng-thông-số-sprite-nhân-vật-nguồn-duy-nhất) & Phụ lục A (3 kiểu thân, cả Bản Nam và Bản Nữ trong biên 71–79 px, eo `Y=80`, socket mào theo metadata nhóm/giới). **6 class nhánh Hộ Vệ (Guard Line) đã chốt** — bảng dưới chỉ trỏ về các character sheet mới (không lặp số liệu); các nhánh còn lại vẫn là **tạm**, duyệt ở N5 lô 2–3.
 
 | Nhóm Class | Chiều Rộng Vai (Vẽ Tay) | Chiều Cao Nhân Vật (Vẽ Tay) | Phân Bổ Khối Cơ Thể Trên Sprite | Bản Sắc Vóc Dáng |
 | :--- | :---: | :---: | :--- | :--- |
-| **Vanguard / Berserker** | $28\text{ px}$ (Bè rộng) | $75\text{ px}$ (Vanguard đã đo; Berserker tạm) (Tấn chìm) | Thân trên cơ bắp, chân tấn choãi rộng sang hai bên. | Vững chãi, đầm chắc như khối đá. |
-| **Templar / Dragon Knight** | $26\text{ px}$ (Vuông vức) | $79\text{ px}$, tạm (Cao sừng sững) | Lưng thẳng tắp $90^\circ$ (ngoại lệ có chủ đích — SPEC §0), cổ cao, giáp vai dựng đứng. | Uy nghiêm, bệ vệ, khí chất hộ vệ. |
-| **Ranger / Shadowblade** | $20\text{ px}$ (Thon gọn) | $72\text{ px}$, tạm (Thấp hơn chuẩn) | Thắt eo hẹp, chân thu gọn, thân người nghiêng $15^\circ$. | Thanh mảnh, cơ động, khí động học. |
+| **Vanguard / Berserker** *(Guard Line — Kiểu Nặng)* | Xem `SPEC §0` & sheet | Xem [`vanguard.md`](../narrative/characters/vanguard.md), [`berserker.md`](../narrative/characters/berserker.md) | Thân trên cơ bắp, chân tấn choãi rộng (Vanguard 60/40; Berserker khom 25°). | Vững chãi, đầm chắc như khối đá. |
+| **Templar / Dragon Knight** *(Guard Line — Kiểu Nặng)* | Xem `SPEC §0` & sheet | Xem [`templar.md`](../narrative/characters/templar.md), [`dragon-knight.md`](../narrative/characters/dragon-knight.md) | Lưng thẳng tắp $90^\circ$ (ngoại lệ có chủ đích — SPEC §0), ngực ưỡn cao / vươn cao theo Đại Thuẫn và Chiến Kích. | Uy nghiêm, bệ vệ, khí chất hộ vệ. |
+| **Ranger / Shadowblade**<br>**Swordmaster / Void Blade** *(Guard Line — Kiểu Nhanh nhẹn, C8-A)* | $20\text{ px}$ (Thon gọn)<br>Xem `SPEC §0` & sheet | $72\text{ px}$, tạm (Thấp hơn chuẩn)<br>Xem [`swordmaster.md`](../narrative/characters/swordmaster.md), [`void-blade.md`](../narrative/characters/void-blade.md) | Thắt eo hẹp, chân thu gọn, thân người nghiêng $15^\circ$.<br>Rig 2 Agility: vai thon gọn, nghiêng sắc nét không khiên (Swordmaster) / zigzag lệch trục (Void Blade). | Thanh mảnh, cơ động, khí động học.<br>Thanh thoát, sắc bén, cơ động cao. |
 | **Arcanist / Chronomancer** | $20\text{ px}$ (Thanh thoát) | $77\text{ px}$, tạm (Thon dài) | Tà áo chùng buông thẳng, vai xuôi nhẹ, tay vươn mở. | Khí chất học giả thông thái, thoát tục. |
 
 

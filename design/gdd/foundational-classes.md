@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
+> **Last Updated**: 2026-11-29 (N5 lô 1, C4-A: sửa từ vựng kỹ năng Vanguard — Trảm Vòng Cung, Ý Chí Thép); 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS & Enhanced Input)
 
@@ -70,13 +70,13 @@ Tất cả 4 Class cơ bản được mở khóa miễn phí ngay từ màn hìn
     - Gây choáng nhẹ (Stun) **0.6 giây** lên quái thường, tạo hiệu ứng âm thanh *"KENG!"* vang dội và lóe sáng Niagara VFX.
 - **Bộ Kỹ Năng Khởi Đầu (Starter Kit):**
   - *Active 1 (Slot Q) — Khiên Kích (Shield Bash):* Lao nhanh 300cm húc khiên, gây 30 sát thương vật lý và tích lũy 25% Posture lên mục tiêu (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
-  - *Active 2 (Slot E) — Kiếm Khí Trảm (Blade Arc):* Vung kiếm quét hình nón 120° phía trước, chém lùi đàn quái 250cm (Tiêu hao: 15 Stamina + 10 Mana, Hồi chiêu: 5.0s).
+  - *Active 2 (Slot E) — Trảm Vòng Cung (Blade Arc):* Vung kiếm quét hình nón 120° phía trước, chém lùi đàn quái 250cm (Tiêu hao: 15 Stamina + 10 Mana, Hồi chiêu: 5.0s).
   - *Passive 1 — Thế Đứng Kiên Định (Unyielding Stance):* Giảm 20% sát thương Posture nhận phải khi đang trong trạng thái Block.
 - **Cây Kỹ Năng Mở Rộng (Skill Tree qua Sách Kỹ Năng):**
   - *Active 3 (Slot R) — Khiên Phản Chấn (Shield Reflect):* Tạo vòm hào quang quanh khiên trong 0.8s, phản ngược 100% đòn đánh ma pháp/đạn đạo tầm xa về phía kẻ bắn (Tiêu hao: 25 Mana, CD: 10.0s).
   - *Active 4 (Slot F) — Đại Địa Trảm (Earth Splitter):* Nhảy lên không trung giáng mạnh lưỡi kiếm xuống đất, tạo rãnh nứt địa chấn gây 50 Posture Damage trên diện rộng (Tiêu hao: 35 Mana, CD: 14.0s).
   - *Passive 2 — Phản Đòn Sấm Sét (Thunderous Riposte):* Khi kích hoạt Perfect Parry thành công, phát ra luồng điện giật làm tê liệt toàn bộ quái xung quanh trong 1.0s.
-  - *Passive 3 — Huyết Khí Thép (Iron Resolve):* Khi Máu tụt xuống dưới 30%, tự động nhận +30% Giáp vật lý và miễn nhiễm hoàn toàn hiệu ứng hất ngã/choáng nhẹ.
+  - *Passive 3 — Ý Chí Thép (Iron Resolve):* Khi Máu tụt xuống dưới 30%, tự động nhận +30% Giáp vật lý và miễn nhiễm hoàn toàn hiệu ứng hất ngã/choáng nhẹ.
 
 ---
 

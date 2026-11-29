@@ -57,10 +57,10 @@ Hệ thống chức nghiệp trong Mortal Ascension được tổ chức theo c�
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **Guard** | T1 | **Vanguard (Tiên Phong)** | `Class.Line.Guard.Vanguard` | `1H.Blade` + Khiên Sắt Vuông | Cận chiến cân bằng, phản đòn chớp nhoáng (Parry), càn lướt vững chắc. |
 | **Guard** | T2 | **Templar (Thánh Hiệp Sĩ)** | `Class.Line.Guard.Templar` | `1H.Mace` + Đại Thuẫn | Tanker thuần túy, thu hút hận thù (Taunt), tạo khiên thánh hóa, phản sát thương. |
-| **Guard** | T2 | **Berserker (Cuồng Chiến Sĩ)** | `Class.Line.Guard.Berserker` | `2H.Heavy` (Đại Đao/Đại Rìu) | Liều mạng đổi sát thương, Super Armor không ngắt chiêu, máu càng thấp đánh càng nhanh. |
+| **Guard** | T2 | **Berserker (Cuồng Chiến Sĩ)** | `Class.Line.Guard.Berserker` | `2H.Heavy` (Đại Đao) | Liều mạng đổi sát thương, Super Armor không ngắt chiêu, máu càng thấp đánh càng nhanh. |
 | **Guard** | T2 | **Swordmaster (Kiếm Sư)** | `Class.Line.Guard.Swordmaster` | `1H.Blade` (Kiếm đơn, bỏ khiên) | Kiếm đạo tốc độ, bộ pháp lướt né thanh thoát, phản kích chuẩn xác từng khung hình. |
 | **Guard** | T3 | **Dragon Knight (Long Kỵ Sĩ)** | `Class.Line.Guard.DragonKnight` | `2H.Polearm` (Chiến Kích) | Bật nhảy không chiến, giáng đòn phá vỡ thế đứng cực mạnh (Posture Crush), hơi thở rồng lửa. |
-| **Guard** | T3 | **Void Blade (Hư Không Kiếm)** | `Class.Line.Guard.VoidBlade` | `1H.Blade` (Kiếm đơn Hư Không) | Trảm kích không thời gian (*Judgement Cut*), lướt dịch chuyển tức thời, tàn ảnh hư vô. |
+| **Guard** | T3 | **Void Blade (Hư Không Kiếm)** | `Class.Line.Guard.VoidBlade` | `1H.Blade` (Kiếm đơn Hư Không) | Vết cắt Hư Không nổ trễ (**Rift Sever** — *Vết Cắt Rãnh Vực*), lướt dịch chuyển tức thời, tàn ảnh Hư Không. |
 | **Scout** | T1 | **Ranger (Xạ Thủ)** | `Class.Line.Scout.Ranger` | `2H.Bow` (Cung hai tay) | Xạ kích tầm xa, thả diều cơ động, đặt bẫy chông làm chậm mục tiêu. |
 | **Scout** | T2 | **Shadowblade (Ảnh Nhẫn)** | `Class.Line.Scout.Shadowblade` | `Dual.Daggers` (Song đoản đao) | Ám sát tàng hình, lướt để lại phân thân đánh lừa quái, đòn đánh sau lưng (Backstab) x3 bạo kích. |
 | **Scout** | T3 | **Phantom Stalker (U Hồn Đoạt Mệnh)** | `Class.Line.Scout.PhantomStalker` | `Dual.Daggers` / Cung ám khí | Bẫy hư không bóng tối, phân thân liên hoàn cùng tấn công, biến mất vào màn đêm. |

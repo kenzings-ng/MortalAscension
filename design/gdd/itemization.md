@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Lead Systems Designer & Lead Technical Architect  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: vị trí lò rèn T2/T3); 2026-10-10 (Y1: Dragon Knight bỏ khỏi `Weapon.2H.Heavy` (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-24  
+> **Last Updated**: 2026-11-29 (N5 lô 1: C7-A xóa `C11 --> F2` khỏi sơ đồ, chuẩn chữ Berserker chỉ Đại Đao; C10-A xếp Swordmaster & Void Blade vào Hạng Vừa `Medium Leather`); 2026-11-29 (N4, DECISIONS §13: vị trí lò rèn T2/T3); 2026-10-10 (Y1: Dragon Knight bỏ khỏi `Weapon.2H.Heavy` (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-24  
 > **Implements Pillar**: Meaningful Progression, True Skill Expression, High-Risk High-Reward Exploration  
 > **Target Engine**: Unreal Engine 5.7 (Gameplay Ability System, `FFastArraySerializer`, DataTables)
 
@@ -183,7 +183,7 @@ graph TD
     C9 --> F1
     C10 --> F7
     C11 --> F3
-    C11 --> F2
+    %% C11 --> F2 đã bỏ (C7-A; DECISIONS.md:219)
     C12 --> F1
     C12 --> F3
     C13 --> F1
@@ -197,14 +197,14 @@ graph TD
 | Dòng Vũ Khí (Weapon Family) | Archetype Kỹ Thuật | Đặc Điểm Hoạt Ảnh & Hitbox | Các Class Sử Dụng Được | Vũ Khí Phụ (Offhand) Tương Thích |
 | :--- | :--- | :--- | :--- | :--- |
 | **1. One-Handed Blades** | `Weapon.1H.Blade` | Chém ngang góc $120^\circ$, tầm 220cm, tốc độ 1.1 đòn/s. | **Vanguard, Swordmaster, Void Blade, God Slayer** | Khiên Sắt, Khiên Phản Đòn, hoặc Bỏ trống (Song đấu, Kiếm Sư không dùng khiên). |
-| **2. Two-Handed Heavy** | `Weapon.2H.Heavy` | Bổ dọc 180cm, quét nặng $160^\circ$, tầm 300cm, tốc độ 0.75 đòn/s, Hyper-Armor. | **Berserker** | Khóa cứng 2 tay (`bIsTwoHanded = true`). Không mang khiên. |
+| **2. Two-Handed Heavy** | `Weapon.2H.Heavy` | Bổ dọc 180cm, quét nặng $160^\circ$, tầm 300cm, tốc độ 0.75 đòn/s, Hyper-Armor. | **Berserker** *(chỉ Đại Đao, DECISIONS §7)* | Khóa cứng 2 tay (`bIsTwoHanded = true`). Không mang khiên. |
 | **3. Polearms & Halberds** | `Weapon.2H.Polearm`| Đâm thẳng tầm xa 400cm, quét vòng tròn $360^\circ$ trên không, phá Posture cực lớn. | **Dragon Knight, God Slayer** | Khóa cứng 2 tay. |
 | **4. Ranged Bows** | `Weapon.2H.Bow` | Bắn đạn đạo tầm xa 1200–1600cm, sạc lực (Hold to Charge), tốc độ 0.9 phát/s. | **Ranger** | Khóa cứng 2 tay (Tự động nạp ống tên Quiver). |
 | **5. Twin Light Blades** | `Weapon.Dual.Daggers`| Đâm chém liên hoàn cực nhanh 2.2 đòn/s, hitbox hẹp 150cm, dồn tích tụ Xuất huyết. | **Shadowblade, Ranger (Sub-set)** | Tay thuận: Đoản đao. Tay nghịch: Dao găm hoặc Phi tiêu. |
 | **6. Magic Staves** | `Weapon.2H.Staff` | Phóng quả cầu ma pháp 900cm, giộng trượng kích hoạt AoE, tăng mạnh Spell Damage. | **Arcanist, Elementalist** | Cổ Thư Grimoire hoặc Cầu Phép (Orb) bổ trợ. |
 | **7. Blunt Maces & Relics** | `Weapon.1H.Mace` / `Relic` | Đập nện 180cm, gây choáng nhẹ (Stagger), sóng xung kích Holy/Time/Ki. | **Acolyte, Templar, Inquisitor, Chronomancer, Seraph** | Đại Thuẫn (Tower Shield), Tràng Hạt Khí Công, Đồng Hồ Cát. |
 
-*(2026-10-10, Y1, chủ dự án duyệt): dòng 2 (Two-Handed Heavy) bỏ Long Kỵ Sĩ — class này chỉ dùng `Weapon.2H.Polearm` (DECISIONS.md:122).*
+*(2026-10-10, Y1, chủ dự án duyệt; cập nhật 2026-11-29, N5 lô 1 C7-A): dòng 2 (Two-Handed Heavy) bỏ Long Kỵ Sĩ — class này chỉ dùng `Weapon.2H.Polearm` (`DECISIONS.md:122,219`; đã bỏ mũi tên `C11 --> F2` thừa ở sơ đồ trên); Templar dùng `Weapon.1H.Mace`; Berserker chỉ dùng Đại Đao `Weapon.2H.Heavy` (`DECISIONS.md:119-120`).*
 
 ---
 
@@ -233,7 +233,7 @@ Trang bị chỉ thay đổi model/silhouette khi được rèn hoặc nâng c�
 | Nhóm Giáp (Armor Weight) | Cấp 1: Tiền Trạm (Outpost) | Cấp 2: Dã Ngoại (Field) | Cấp 3: Cấm Địa (Forbidden) | Các Class Thích Ứng Chính |
 | :--- | :--- | :--- | :--- | :--- |
 | **Hạng Nặng (Heavy Plate)** | `Armor_Heavy_T1`<br>Giáp sắt đúc tấm thô, mũ nồi hở mặt. | `Armor_Heavy_T2`<br>Giáp thép tôi đen, giáp vai sư tử, mũ Greathelm đóng kín. | `Armor_Heavy_T3`<br>Giáp rồng hắc thạch, gai vai nham thạch, hào quang lửa. | Vanguard, Templar, Berserker, Dragon Knight |
-| **Hạng Vừa (Medium Leather)**| `Armor_Medium_T1`<br>Áo giáp da bò thô, bao tay da nâu, mũ trùm thợ săn. | `Armor_Medium_T2`<br>Giáp da vảy dã thú khâu chỉ nổi, nẹp giáp cẳng chân thép. | `Armor_Medium_T3`<br>Áo da bóng ma viền lông chồn tuyết, tàn ảnh tàng hình. | Ranger, Shadowblade, God Slayer |
+| **Hạng Vừa (Medium Leather)**| `Armor_Medium_T1`<br>Áo giáp da bò thô, bao tay da nâu, mũ trùm thợ săn. | `Armor_Medium_T2`<br>Giáp da vảy dã thú khâu chỉ nổi, nẹp giáp cẳng chân thép. | `Armor_Medium_T3`<br>Áo da bóng ma viền lông chồn tuyết, tàn ảnh tàng hình. | Ranger, Shadowblade, Swordmaster, Void Blade, God Slayer |
 | **Hạng Nhẹ (Light Cloth)** | `Armor_Light_T1`<br>Áo sơ mi vải gai, quần vải thô mộc, thắt lưng dây thừng. | `Armor_Light_T2`<br>Pháp bào nhung xanh thẫm, thêu cổ ngữ lam ngọc, nẹp cổ cao. | `Armor_Light_T3`<br>Pháp phục vũ trụ viền vàng ròng, tà áo chuyển màu thiên hà. | Arcanist, Elementalist, Chronomancer, Acolyte |
 | **Phụ Kiện Bổ Trợ (Tabards)**| *Tabard 1: Khăn Choàng Thánh Giá (Acolyte)* | *Tabard 2: Khăn Quàng Du Mục (Ranger)* | *Tabard 3: Cầu Vai Rồng (Dragon Knight)* | Gắn đè lên lớp Chest Armor (Paperdoll Overlay) |
 
