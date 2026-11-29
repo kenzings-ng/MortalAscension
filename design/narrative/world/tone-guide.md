@@ -27,7 +27,7 @@ U tối có phẩm giá (grim-heroic), cùng họ với các tham chiếu art đ
 
 **Giữ** (có tương đương trung cổ):
 - **Tràng Hạt**: chuỗi hạt cầu nguyện.
-- **Kiếm Tông**: một dòng kiếm thuật, hội kiếm sĩ. Tên tiếng Anh do N4 đặt.
+- **Kiếm Tông** (**Order of the Bare Blade**, cập nhật N4, 2026-11-29): một dòng kiếm thuật, hội kiếm sĩ.
 
 **Loại** khỏi văn bản trong game và mô tả thiết kế mới:
 - Khí công, Chân Khí, các từ tiên hiệp.
@@ -35,7 +35,7 @@ U tối có phẩm giá (grim-heroic), cùng họ với các tham chiếu art đ
 
 **Đổi mô tả, không đổi tên**:
 - **Void Sovereign**: thực thể Hư Không (cơn đói từ xác thần), không phải thực thể vũ trụ.
-- **Chronomancer**: thời gian gãy quanh xác thần (`world-bible.md` luật 10). Không lộ bánh răng hay máy móc (`production/qa/art-gate-criteria.md`). *(Provisional, đề xuất cho N4/N5: Tháp Đồng Hồ Vĩnh Hằng vẽ thành tháp chuông, đồng hồ cát hoặc đồng hồ mặt trời.)*
+- **Chronomancer**: thời gian gãy quanh xác thần (`world-bible.md` luật 10). Không lộ bánh răng hay máy móc (`production/qa/art-gate-criteria.md`). Địa điểm mở khóa: **Sandglass Spire** — tháp đồng hồ cát, đồng bộ vũ khí Đồng Hồ Cát của Chronomancer (cập nhật N4, 2026-11-29; chỉ tên tháp, việc có boss hay không và tên boss để N6).
 - **Seraph**: cánh là ánh sáng của mảnh thần; chân chạm đất (DECISIONS §2).
 
 Không đổi tên class nào (DECISIONS §2). Việc sửa từng chỗ trong GDD làm ở N5 (class) và các đầu việc sau; danh sách chỗ lệch tông ở `world-bible.md` mục 11.
