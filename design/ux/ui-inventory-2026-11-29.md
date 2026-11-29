@@ -89,6 +89,8 @@
 
 ### 2.2 Màn Chọn Nhân Vật
 
+> **Phụ thuộc (ghi chú 2026-11-30)**: ngày 2026-11-29 chủ dự án đề xuất luồng chọn nghề mới: tạo nhân vật **không chọn nghề**, người chơi chọn nghề qua nhiệm vụ sau đoạn mở đầu. Quyết định này sẽ được ghi ở một PR tài liệu riêng (nhánh `docs/class-choice-quest-flow`), chưa push lúc viết ghi chú. Nếu được merge, màn này chỉ còn tạo nhân vật (tên, giới tính, ngoại hình) và liệt kê nhân vật đã có. Các mục dưới đây về thẻ class, Acolyte, biểu đồ radar và độ khó mô tả code hiện tại theo thiết kế cũ, phải xem lại theo luồng mới trước khi làm. Xem `production/plans/ui-direction-owner-choices-2026-11-29.md` mục 4.
+
 - **File / Asset & Lớp cha**:
   - `Source/ProjectAscendant/Public/UI/PACharacterSelectWidget.h:22`: `class PROJECTASCENDANT_API UPACharacterSelectWidget : public UUserWidget`.
   - `Source/ProjectAscendant/Private/UI/PACharacterSelectWidget.cpp:1-491`.
