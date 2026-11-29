@@ -385,12 +385,13 @@ entities:
       canonical_name: "Field Forge"
       alias: ["Wilderness Forge"]
       zone: "Ashen Wilderness"
-      location: "Ashen Keep"
+      # 2026-11-29 (N4, DECISIONS §13 / geography.md): đổi vị trí từ "Ashen Keep" sang "Torchward" (tên thành 2 canon; Lò rèn Tier 2 đặt trong thành Torchward theo X1-C). Tên lò T2 (Field Forge / Doanh Trại Thợ Rèn / Thợ Rèn Pháo Đài) giữ nguyên chờ chủ dự án thống nhất.
+      location: "Torchward"
       max_enhance: 6
       allowed_rarities: ["Common", "Uncommon", "Rare", "Epic"]
       max_gem_sockets: 2
     added: 2026-09-24
-    revised: "2026-09-24"
+    revised: "2026-11-29"
 
   - name: facility_forge_tier3_forbidden
     display_name: "Lò Rèn Cấm Địa (Forbidden Forge)"
@@ -406,13 +407,14 @@ entities:
       canonical_name: "Forbidden Forge"
       alias: ["Ancient Sanctuary Forge", "Sanctum Forge"]
       zone: "Forbidden Sanctum"
-      location: "Sanctum Fortress"
+      # 2026-11-29 (N4, DECISIONS §13 / geography.md): đổi từ "Sanctum Fortress" sang ngoài hoang dã Forbidden Sanctum (tách khỏi thành theo X1-C).
+      location: "Forbidden Sanctum (Wilderness)"
       max_enhance: 10
       allowed_rarities: ["Common", "Uncommon", "Rare", "Epic", "Legendary"]
       max_gem_sockets: 3
       special_services: ["Boss Soul Forging", "Prismatic Socketing"]
     added: 2026-09-24
-    revised: ""
+    revised: "2026-11-29"
 
 # Example (remove when first real entry is added):
 #
@@ -581,12 +583,17 @@ entities:
       - design/narrative/factions/beacon-league.md
       - design/narrative/factions/amber-see.md
       - design/gdd/zone-system.md
+      - design/gdd/character-visual-system.md
+      - design/gdd/blacksmithing-system.md
+      - design/gdd/itemization.md
+      - design/gdd/core-game-loop.md
+      - design/gdd/game-concept.md
     attributes:
       region: "Verdant Frontier"
       forge_tier_inside: 1
       controlling_faction: "The Beacon League"
     added: 2026-11-29
-    revised: ""
+    revised: "2026-11-29"
 
   - name: citadel_torchward
     display_name: "Torchward (Thành Giữ Đuốc)"
@@ -601,6 +608,12 @@ entities:
       - design/narrative/world/world-bible.md
       - design/narrative/factions/beacon-league.md
       - design/narrative/factions/amber-see.md
+      - design/gdd/zone-system.md
+      - design/gdd/character-visual-system.md
+      - design/gdd/blacksmithing-system.md
+      - design/gdd/itemization.md
+      - design/gdd/core-game-loop.md
+      - design/gdd/game-concept.md
     attributes:
       region: "Ashen Wilderness"
       forge_tier_inside: 2
@@ -621,8 +634,7 @@ entities:
     referenced_by:
       - design/narrative/world/geography.md
       - design/narrative/world/world-bible.md
-      - design/gdd/zone-system.md
-      - design/gdd/character-visual-system.md
+      - design/narrative/factions/beacon-league.md
       - docs/architecture/pcg-environment-architecture.md
     attributes:
       replaced_by_id: "citadel_torchward"
@@ -644,11 +656,14 @@ entities:
       - design/narrative/factions/beacon-league.md
       - design/narrative/factions/amber-see.md
       - design/gdd/zone-system.md
+      - design/gdd/character-visual-system.md
+      - design/gdd/blacksmithing-system.md
+      - design/gdd/itemization.md
     attributes:
       region: "Forbidden Sanctum"
       controlling_faction: "The Beacon League"
     added: 2026-11-29
-    revised: ""
+    revised: "2026-11-29"
 
   # ─── 7 CLASS-UNLOCK SITES & PRISON (N4, 2026-11-29) ──────────────
   - name: site_redcleft
@@ -2291,15 +2306,17 @@ constants:
     added: 2026-09-15
     revised: ""
 
+  # 2026-11-29 (N4, DECISIONS §13 / geography.md, X3): bỏ hoàn toàn Rương Tạm / Overflow Stash
+  # (design/gdd/inventory-system.md). Giữ entry ở trạng thái deprecated theo quy tắc "Never delete entries".
   - name: overflow_stash_limit
-    status: active
+    status: deprecated
     source: design/gdd/inventory-system.md
     referenced_by:
       - design/gdd/inventory-system.md
     value: 20
     unit: slots
     added: 2026-09-15
-    revised: ""
+    revised: "2026-11-29"
 
   - name: potion_use_duration
     status: active
@@ -2521,8 +2538,11 @@ constants:
     added: 2026-09-15
     revised: ""
 
+  # 2026-11-29 (N4, DECISIONS §13 / geography.md, X3): bỏ hoàn toàn Lửa Trại ngoài hoang dã
+  # (design/gdd/zone-system.md); Safe Zone gắn với Tòa Thành. Giữ entry ở trạng thái deprecated
+  # theo quy tắc "Never delete entries".
   - name: campfire_sanctuary_radius
-    status: active
+    status: deprecated
     source: design/gdd/zone-system.md
     referenced_by:
       - design/gdd/zone-system.md
@@ -2530,7 +2550,7 @@ constants:
     value: 1000.0
     unit: cm
     added: 2026-09-15
-    revised: ""
+    revised: "2026-11-29"
 
   - name: fast_travel_cast_time
     status: active

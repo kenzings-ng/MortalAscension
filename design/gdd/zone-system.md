@@ -1,8 +1,8 @@
-# Non-gated Open Zones & Checkpoints
+# Non-gated Open Zones & Citadel Sanctuaries
 
 > **Status**: In Design  
 > **Author**: Systems Designer & World Builder  
-> **Last Updated**: 2026-10-10 (Y1: "điểm kỹ năng" → cấp kỹ năng trong Grimoire (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15  
+> **Last Updated**: 2026-11-29 (đồng bộ quyết định N4, DECISIONS §13: bỏ Lửa Trại, relog đúng tọa độ, Torchward, vị trí lò rèn T2/T3 và Chợ Đen); 2026-10-10 (Y1: "điểm kỹ năng" → cấp kỹ năng trong Grimoire (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15  
 > **Implements Pillar**: True Skill Expression & High-Risk High-Reward Exploration  
 > **Target Engine**: Unreal Engine 5.7 (World Partition, Data Layers, Navigation Invokers)
 
@@ -12,7 +12,7 @@
 
 Hệ thống Bản Đồ Mở & Tòa Thành An Toàn (Non-gated Open Zones & Citadel Sanctuaries) định hình cấu trúc không gian thế giới, phân tầng địa lý và nhịp độ thám hiểm cốt lõi trong Mortal Ascension, kết nối trực tiếp cơ chế điều khiển góc nhìn 2.5D Isometric ([`isometric-controller.md`](file:///mnt/Data/Projects/project-games/design/gdd/isometric-controller.md)) với vòng lặp kinh tế dã ngoại và thợ rèn phân vùng ([`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md)). Khác biệt hoàn toàn với các tựa game nhập vai tuyến tính khóa đường bằng rào cản cấp độ nhân vật (Level-gating) hay tường vô hình, thế giới trò chơi được kiến trúc hoàn toàn mở và kết nối liền mạch qua 3 bậc nguy hiểm—từ *Tiền Trạm Sơ Khai* (Tier 1: Verdant Frontier), *Hoang Dã Tàn Tích* (Tier 2: Ashen Wilderness) cho đến *Cấm Địa Thần Tích* (Tier 3: Forbidden Sanctum). Thiết kế này trao trọn quyền tự quyết cho người chơi: những ai sở hữu phản xạ và kỹ năng né tránh i-frame ([`dash-evasion.md`](file:///mnt/Data/Projects/project-games/design/gdd/dash-evasion.md)) điêu luyện có thể vượt cấp thâm nhập sào huyệt nguy hiểm ngay từ những phút đầu tiên.
 
-Trọng tâm an toàn và bảo toàn tiến trình của thế giới là hệ thống **Tòa Thành Kiên Cố (Citadels / Strongholds / Safe Cities)**—những đại bản doanh an toàn tuyệt đối của từng phân vùng. Trò chơi **không sử dụng hệ thống Lửa Trại dã ngoại** mà toàn bộ các mốc bảo vệ và lưu trữ gắn liền với Tòa Thành. Người chơi khi bước vào cổng Tòa Thành (vùng an toàn) sẽ lập tức kích hoạt cơ chế **Tự Động Lưu (Auto-Save)** toàn bộ tiến trình, được hồi phục trọn vẹn Sinh Lực, Nội Lực và Thể Lực ([`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md)), đầy bình dược phẩm, và ghim Tòa Thành này làm mốc xuất hiện gần nhất. **Đặc biệt, khi người chơi thoát game (quit/disconnect) ở bất kỳ đâu ngoài hoang dã, khi đăng nhập lại sẽ luôn luôn được đưa về Tòa Thành mà họ đã ghé thăm gần nhất**, đảm bảo không bao giờ bị rơi vào bẫy quái cắn trộm hay tử nạn lúc vừa nạp dữ liệu.
+Trọng tâm an toàn và bảo toàn tiến trình của thế giới là hệ thống **Tòa Thành Kiên Cố (Citadels / Strongholds / Safe Cities)**—những đại bản doanh an toàn tuyệt đối của từng phân vùng. Trò chơi **không sử dụng hệ thống Lửa Trại dã ngoại** mà toàn bộ các mốc bảo vệ và hồi sinh gắn liền với Tòa Thành. Người chơi khi bước vào cổng Tòa Thành (vùng an toàn) sẽ lập tức kích hoạt cơ chế **Tự Động Lưu (Auto-Save)** toàn bộ tiến trình, được hồi phục trọn vẹn Sinh Lực, Nội Lực và Thể Lực ([`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md)), đầy bình dược phẩm, và ghim Tòa Thành này làm mốc hồi sinh khi tử trận (**Tòa Thành ghé sau cùng — Last Visited Citadel**). **Khi người chơi đăng xuất (quit/disconnect) ngoài thế giới, hệ thống đánh dấu tọa độ tại vị trí đăng xuất để khi đăng nhập lại nhân vật xuất hiện đúng tại tọa độ đó** (không đưa về Tòa Thành).
 
 ## Player Fantasy
 
@@ -38,8 +38,8 @@ Thế giới Mortal Ascension được xây dựng bằng công nghệ Unreal En
 | Bậc Vùng Đất | Tên Khu Vực Địa Lý | Cấp Độ Quái Khuyến Nghị | Đặc Điểm Môi Trường & Địa Hình | Tòa Thành An Toàn & Cơ Sở Dịch Vụ | Cơ Chế PvP / Cạnh Tranh |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **Tier 1** | **Tiền Trạm Sơ Khai** *(Verdant Frontier)* | Cấp 1–15 | Rừng thưa ôn hòa, lối mòn rộng, ít cạm bẫy địa hình. Quái đơn lẻ hoặc nhóm nhỏ 2–3 con. | **Thành Tiền Trạm (Verdant Bastion)** (Vệ Binh NPC cấp 50; Safe Zone tuyệt đối; Auto-Save khi vào cổng; Thợ Rèn Tier 1; Thương Nhân Cơ Bản). | **Khu Vực Bảo Hộ**: Cấm PvP hoàn toàn trong bán kính Tòa Thành; ngoài hoang dã PvP tự do có áp dụng Karma. |
-| **Tier 2** | **Hoang Dã Tàn Tích** *(Ashen Wilderness)* | Cấp 16–30 | Rừng rậm tro tàn, đầm lầy độc tố, hẻm núi dung nham. Quái tinh anh tuần tra theo bầy 4–6 con. | **Pháo Đài Tro Tàn (Ashen Keep)** (Vùng An Toàn kiên cố; Auto-Save khi vào cổng; Doanh Trại Thợ Rèn Tier 2 lên +6; Thương Nhân Lang Thang). | **PvP Hoang Dã Tự Do**: Cạnh tranh Boss dã ngoại khốc liệt; hạ sát người vô tội trừ -30 Karma; bước vào Ashen Keep được bảo vệ tuyệt đối. |
-| **Tier 3** | **Cấm Địa Thần Tích** *(Forbidden Sanctum)* | Cấp 31–50 | Vùng tử địa sương mù dày đặc, rãnh vực không thời gian, bẫy sét và nham thạch phun trào. Quái cấp cao mang kháng hiệu ứng và sát thương hủy diệt. | **Thánh Điện Thần Tích (Sanctum Fortress)** (Đại bản doanh cuối cùng; Auto-Save khi vào; Lò Rèn Cấm Địa Tier 3 đúc Thần Binh Bậc 5 từ Linh Hồn Boss; Chợ Đen bí mật). | **Vùng Đất Tử Thần (High-Risk)**: Điểm nóng của các trận săn World Boss và thanh trừng Outlaw; trong Sanctum Fortress an toàn tuyệt đối. |
+| **Tier 2** | **Hoang Dã Tàn Tích** *(Ashen Wilderness)* | Cấp 16–30 | Rừng rậm tro tàn, đầm lầy độc tố, hẻm núi dung nham. Quái tinh anh tuần tra theo bầy 4–6 con. | **Torchward** (Vùng An Toàn kiên cố; Auto-Save khi vào cổng; Doanh Trại Thợ Rèn Tier 2 lên +6). | **PvP Hoang Dã Tự Do**: Cạnh tranh Boss dã ngoại khốc liệt; hạ sát người vô tội trừ -30 Karma; bước vào Torchward được bảo vệ tuyệt đối. |
+| **Tier 3** | **Cấm Địa Thần Tích** *(Forbidden Sanctum)* | Cấp 31–50 | Vùng tử địa sương mù dày đặc, rãnh vực không thời gian, bẫy sét và nham thạch phun trào. Quái cấp cao mang kháng hiệu ứng và sát thương hủy diệt. | **Thánh Điện Thần Tích (Sanctum Fortress)** (Đại bản doanh cuối cùng; Auto-Save khi vào). *Ngoài hoang dã Forbidden Sanctum (không đặt trong thành)*: Lò Rèn Cấm Địa Tier 3 đúc Thần Binh Legendary từ Linh Hồn Boss; Chợ Đen bí mật. | **Vùng Đất Tử Thần (High-Risk)**: Điểm nóng của các trận săn World Boss và thanh trừng Outlaw; trong Sanctum Fortress an toàn tuyệt đối. |
 
 ---
 
@@ -50,17 +50,17 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * **Cấm Giao Tranh PvP Tuyệt Đối**: Toàn bộ kỹ năng và vũ khí của người chơi tự động đưa vào trạng thái Pacified (`State.Pacified`), ngăn chặn hoàn toàn các hành vi PK, gank điểm dịch chuyển hoặc quấy phá.
 2. **Cơ Chế Tự Động Lưu (Citadel Auto-Save on Entry)**:
    * **Kích hoạt tức thì**: Ngay khi người chơi vượt qua cổng thành và bước vào vùng an toàn, máy chủ tự động kích hoạt `ExecuteAutoSave()`.
-   * **Dữ liệu được lưu trữ**: Ghi nhận `LastVisitedCitadelId` (Tòa thành người chơi vào gần nhất), lưu vị trí xuất hiện, cấp độ, kinh nghiệm, túi đồ (Inventory), trang bị, số lượng tiền tệ (Vàng & Tàn Trang Kỹ Năng `item_skill_shard`), cấp kỹ năng trong Grimoire và Karma. *(2026-10-10, Y1, chủ dự án duyệt): trước đây ghi "điểm kỹ năng" — game không có điểm kỹ năng; cấp kỹ năng gắn vĩnh viễn với kỹ năng trong Grimoire (`skill-progression-system.md:210`, `foundational-classes.md` AC-7).*
+   * **Dữ liệu được lưu trữ**: Ghi nhận `LastVisitedCitadelId` (Tòa Thành người chơi ghé sau cùng), lưu vị trí xuất hiện, cấp độ, kinh nghiệm, túi đồ (Inventory), trang bị, số lượng tiền tệ (Vàng & Tàn Trang Kỹ Năng `item_skill_shard`), cấp kỹ năng trong Grimoire và Karma. *(2026-10-10, Y1, chủ dự án duyệt): trước đây ghi "điểm kỹ năng" — game không có điểm kỹ năng; cấp kỹ năng gắn vĩnh viễn với kỹ năng trong Grimoire (`skill-progression-system.md:210`, `foundational-classes.md` AC-7).*
    * **Hồi phục tài nguyên trọn vẹn**: Tức thì khôi phục 100% Max HP, 100% Max Mana, 100% Max Stamina, và nạp đầy số lượt dùng của Bình Dược Phẩm (5/5 Flask charges).
-3. **Cơ Chế Thoát Game & Đăng Nhập Lại (Relog Return to Last Visited Citadel)**:
-   * Khi người chơi thoát game (Quit, Disconnect, ngắt kết nối mạng hoặc treo máy) ở bất kỳ đâu ngoài hoang dã hay trong dungeon:
-   * **Khi đăng nhập lại vào game (Login / Relog)**: Hệ thống luôn luôn đưa nhân vật xuất hiện an toàn tại **Tòa Thành mà người chơi đã ghé thăm gần nhất (Last Visited Citadel)** với 100% máu, mana và thể lực.
-   * Ngăn chặn triệt để tình trạng người chơi bị quái vật tấn công trong lúc đang tải màn hình, hoặc bị kẹt chết giữa bầy quái dã ngoại.
+3. **Cơ Chế Thoát Game & Đăng Nhập Lại (Logout & Relog at Exact Coordinates)**:
+   * Khi người chơi đăng xuất (Quit, Disconnect hoặc ngắt kết nối mạng) ở bất kỳ đâu trong thế giới: hệ thống đánh dấu chính xác tọa độ tại vị trí người chơi đăng xuất.
+   * **Khi đăng nhập lại vào game (Login / Relog)**: Nhân vật xuất hiện lại **đúng tại tọa độ lúc đăng xuất** (không bị đưa về Tòa Thành).
+   * Riêng khi tử trận, nhân vật vẫn hồi sinh tại **Tòa Thành ghé sau cùng (Last Visited Citadel)**.
 4. **Cổng Dịch Chuyển Nhanh Giữa Các Thành Trì (Citadel Waygate Fast Travel)**:
    * Người chơi có thể dịch chuyển tức thời giữa các Tòa Thành đã từng khám phá (Discovered).
    * Thời gian niệm chú 2.0 giây; hoàn toàn miễn phí; bị ngắt quãng nếu nhận sát thương hoặc di chuyển.
-5. **Thay Đổi Class & Action Deck Tại Tòa Thành**:
-   * Cho phép người chơi tự do hoán đổi 4 Active Skills + 3 Passive Skills (Action Deck từ [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md)) và chuyển đổi linh hoạt giữa 16 Chức nghiệp đã mở khóa ([`foundational-classes.md`](file:///mnt/Data/Projects/project-games/design/gdd/foundational-classes.md)).
+5. **Thay Đổi Class Tại Tòa Thành (và Quy Tắc Action Deck)**:
+   * **Đổi Class**: Chỉ thực hiện tại Tòa Thành, cho phép chuyển đổi linh hoạt giữa 16 Chức nghiệp đã mở khóa ([`foundational-classes.md`](file:///mnt/Data/Projects/project-games/design/gdd/foundational-classes.md)). **Đổi Action Deck & Respec kỹ năng**: Người chơi có thể tự do hoán đổi 4 Active Skills + 3 Passive Skills (Action Deck từ [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md)) và respec kỹ năng **ở bất kỳ đâu** (không bắt buộc phải về Tòa Thành).
 
 ---
 
@@ -88,12 +88,12 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * Người chơi đánh rơi **50% số Vàng** đang mang và **100% Tàn Trang Kỹ Năng** (`item_skill_shard`) tại vị trí tử nạn dưới dạng một **Vệt Tro Tàn (Ash Remnant)**.
    * Toàn bộ Trang Bị và Sách Kỹ Năng được bảo toàn 100%.
    * **Khóa Quyền Sở Hữu (Owner Lock)**: Vệt Tro Tàn được khóa độc quyền cho chính chủ trong **30 phút**. Người chơi khác không thể nhặt hôi tro tàn của bạn.
-   * Người chơi hồi sinh tại Lửa Trại gần nhất. Nếu chết lần thứ 2 trước khi chạm vào Vệt Tro Tàn cũ, vệt cũ sẽ tan biến vĩnh viễn (Soulslike mechanic).
+   * Người chơi hồi sinh tại **Tòa Thành ghé sau cùng (Last Visited Citadel)**. Nếu chết lần thứ 2 trước khi chạm vào Vệt Tro Tàn cũ, vệt cũ sẽ tan biến vĩnh viễn (Soulslike mechanic).
 2. **Nạn Nhân Vô Tội Bị PK (Victim PvP Death)**:
    * Người chơi mang tên Trắng/Xanh (Karma $\ge 0$) bị kẻ khác hạ sát: **CHỈ MẤT 25% VÀNG** (chuyển thẳng vào túi của kẻ giết người làm chiến lợi phẩm).
    * **Bảo toàn 100% Tàn Trang Kỹ Năng (`item_skill_shard`) và 100% Trang Bị**.
    * Không sinh ra Vệt Tro Tàn (nạn nhân không phải chạy lại nhặt xác trong ức chế).
-   * Được lựa chọn hồi sinh an toàn ngay tại Lửa Trại gần nhất.
+   * Hồi sinh an toàn tại **Tòa Thành ghé sau cùng (Last Visited Citadel)**.
 3. **Kẻ Bị Truy Nã (Wanted Outlaw / Red Name) Bị Tiêu Diệt**:
    * Kẻ có Karma $< -50$ khi bị Vệ Binh hoặc Thợ Săn Tiền Thưởng tiêu diệt:
      * Đánh rơi **100% Vàng** và **100% Tàn Trang** hoàn toàn tự do trên mặt đất (**Free-For-All**, ai cũng có thể nhặt).
@@ -106,7 +106,7 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
 
 #### 5. Cơ Chế Ranh Giới Quái Vật (AI Leash Boundary & Aggro Leash)
 1. **Bán Kính Truy Đuổi Tối Đa (Max Leash Distance = 2500 cm)**:
-   * Mỗi quái vật dã ngoại có tọa độ điểm sinh ban đầu (Spawn Origin). Nếu bị người chơi kéo xa quá 2500 cm tính từ điểm sinh, hoặc khi người chơi bước vào Sanctuary Radius của Lửa Trại:
+   * Mỗi quái vật dã ngoại có tọa độ điểm sinh ban đầu (Spawn Origin). Nếu bị người chơi kéo xa quá 2500 cm tính từ điểm sinh, hoặc khi người chơi bước vào `SafeZoneRadius` của Tòa Thành:
      * Quái vật lập tức nhận thẻ trạng thái Bất Khả Xâm Phạm (`State.Invulnerable`), xóa toàn bộ bảng Aggro.
      * Quái vật lập tức quay đầu chạy về Spawn Origin với tốc độ $+50\%$ Movement Speed.
      * Trong suốt quá trình rút lui, quái vật không nhận bất kỳ sát thương nào và hồi phục đầy 100% Max HP / Posture khi về tới tổ.
@@ -121,7 +121,7 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
 | Trạng Thái | Điều Kiện Vào (Entry Condition) | Điều Kiện Thoát (Exit Condition) | Hành Vi & Quyền Năng |
 | :--- | :--- | :--- | :--- |
 | **Undiscovered (Chưa Khám Phá)** | Trạng thái mặc định của Tòa Thành khi người chơi chưa từng đặt chân tới. | Người chơi bước qua cổng thành (vào SafeZoneRadius). | Hiển thị sương mù trên bản đồ; không thể chọn làm đích đến của Cổng Dịch Chuyển. |
-| **Discovered & Active (Đã Khám Phá)** | Bước vào phạm vi SafeZoneRadius của Tòa Thành. | Rời khỏi phạm vi Safe Zone ra ngoài hoang dã. | **Kích hoạt Auto-Save tức thì**; ghim làm `LastVisitedCitadel`; hồi 100% HP/Mana/Stamina/Flasks; quái bị drop aggro không thể vào; cấm PvP (`State.Pacified`); mở Cổng Dịch Chuyển giữa các thành đã mở khóa; cho phép đổi Class & Action Deck. |
+| **Discovered & Active (Đã Khám Phá)** | Bước vào phạm vi SafeZoneRadius của Tòa Thành. | Rời khỏi phạm vi Safe Zone ra ngoài hoang dã. | **Kích hoạt Auto-Save tức thì**; ghim làm `LastVisitedCitadel`; hồi 100% HP/Mana/Stamina/Flasks; quái bị drop aggro không thể vào; cấm PvP (`State.Pacified`); mở Cổng Dịch Chuyển giữa các thành đã mở khóa; cho phép đổi Class *(đổi Action Deck và respec kỹ năng làm được ở bất kỳ đâu)*. |
 | **Fast Traveling (Đang Niệm Dịch Chuyển)** | Người chơi tương tác Cổng Dịch Chuyển chọn 1 Tòa Thành đích đã khám phá. | Niệm chú thành công sau 2.0s HOẶC bị di chuyển/ngắt chiêu. | Kích hoạt hiệu ứng ma thuật dịch chuyển; đưa nhân vật tới quảng trường Tòa Thành đích và kích hoạt Auto-Save tại thành mới. |
 
 ---
@@ -143,10 +143,10 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
 | Hệ Thống Liên Quan | Luồng Dữ Liệu Vào (Data In) | Luồng Dữ Liệu Ra (Data Out) | Trách Nhiệm Giao Diện |
 | :--- | :--- | :--- | :--- |
 | **`isometric-controller.md`** | Tọa độ nhân vật, góc ngắm, hướng di chuyển 8 hướng. | Tín hiệu dịch chuyển tức thời (Teleport transform), áp dụng Dither Opacity Mask lên tường thành/mái vòm chắn camera. | Controller quản lý camera arm 1200 cm; Zone System kích hoạt Safe Zone và Dither Occlusion. |
-| **`attributes-system.md`** | Chỉ số Max HP/Mana/Stamina hiện tại của nhân vật. | GAS GameplayEffect `GE_CitadelRestoration` hồi đầy 100% tài nguyên khi vào thành; xử lý respawn / relog về Tòa Thành gần nhất. | Zone System phát trigger Auto-Save; Attributes System áp dụng GameplayEffect. |
-| **`skill-progression-system.md`** | Danh sách các kỹ năng Active/Passive đã học của nhân vật. | Cập nhật Action Deck Loadout mới (4 Active + 3 Passive) khi người chơi cấu hình tại Tòa Thành. | Skill System quản lý dữ liệu kỹ năng; Zone System cung cấp Safe Zone cho phép đổi chiêu an toàn. |
+| **`attributes-system.md`** | Chỉ số Max HP/Mana/Stamina hiện tại của nhân vật. | GAS GameplayEffect `GE_CitadelRestoration` hồi đầy 100% tài nguyên khi vào thành; xử lý respawn khi chết về Tòa Thành ghé sau cùng (`LastVisitedCitadel`); đăng xuất/relog xuất hiện lại đúng tọa độ đăng xuất. | Zone System phát trigger Auto-Save; Attributes System áp dụng GameplayEffect. |
+| **`skill-progression-system.md`** | Danh sách các kỹ năng Active/Passive đã học của nhân vật. | Cập nhật Action Deck Loadout mới (4 Active + 3 Passive) và respec kỹ năng ở bất kỳ đâu (không giới hạn tại Tòa Thành). | Skill System quản lý dữ liệu và thao tác đổi chiêu; không còn phụ thuộc vị trí Safe Zone của Zone System. |
 | **`foundational-classes.md`** | Danh sách 16 Chức nghiệp đã được người chơi mở khóa. | Hoán đổi Class ID hiện tại của nhân vật tại Tòa Thành. | Class System cập nhật bộ thuộc tính cơ sở và passive nội tại; Zone System cung cấp trạm hoán đổi an toàn. |
-| **`blacksmithing-system.md`** | Cấp độ Lò Rèn (Tier 1, Tier 2, Tier 3) đặt tại các Tòa Thành tương ứng. | Kích hoạt menu rèn trang bị, đục lỗ ngọc hoặc đúc Thần Binh từ Linh Hồn Boss. | Blacksmithing System quản lý công thức và tỷ lệ; Zone System quản lý vị trí NPC trong Tòa Thành. |
+| **`blacksmithing-system.md`** | Cấp độ Lò Rèn theo vùng: Tier 1 trong Verdant Bastion, Tier 2 trong **Torchward**, Tier 3 ngoài hoang dã **Forbidden Sanctum**. | Kích hoạt menu rèn trang bị, đục lỗ ngọc hoặc đúc Thần Binh từ Linh Hồn Boss. | Blacksmithing System quản lý công thức và tỷ lệ; Zone System quản lý vị trí lò rèn trong thành (T1/T2) và ngoài hoang dã (T3). |
 | **`inventory-system.md`** | Số lượng Vàng, Tàn Trang và Trang Bị hiện có trong kho đồ. | Trừ 50% Vàng / 100% Tàn Trang (PvE) tạo Vệt Tro Tàn; nạp đầy số lần dùng Bình Dược Phẩm khi vào Tòa Thành; lưu dữ liệu vào bản ghi Auto-Save. | Inventory System trừ/cộng vật phẩm; Zone System kích hoạt Auto-Save. |
 
 ## Formulas
@@ -244,7 +244,7 @@ The `pvp_victim_gold_loss` formula is defined as:
 
 ## Edge Cases
 
-- **Nếu người chơi ngắt kết nối mạng hoặc cố tình tắt game (Disconnect / Combat Alt-F4) khi đang giao tranh ngoài hoang dã**: Nhân vật được máy chủ duy trì dưới dạng "Hình nhân thế mạng" (`Server_CombatGhost`) tại vị trí hiện tại trong **15.0 giây** trước khi biến mất hoàn toàn. Nếu bị quái vật hoặc người chơi khác tiêu diệt trong 15.0s này, xử lý tử trận bình thường theo quy tắc PvE hoặc PvP tương ứng. Nếu sống sót sau 15.0s, nhân vật tự động được lưu tọa độ an toàn và đưa về Lửa Trại gần nhất khi đăng nhập lại (triệt tiêu hoàn toàn thủ thuật Alt-F4 trốn chết hoặc trốn thợ săn tiền thưởng).
+- **Nếu người chơi ngắt kết nối mạng hoặc cố tình tắt game (Disconnect / Combat Alt-F4) khi đang giao tranh ngoài hoang dã**: Nhân vật được máy chủ duy trì dưới dạng "Hình nhân thế mạng" (`Server_CombatGhost`) tại vị trí hiện tại trong **15.0 giây** trước khi biến mất hoàn toàn. Nếu bị quái vật hoặc người chơi khác tiêu diệt trong 15.0s này, xử lý tử trận bình thường theo quy tắc PvE hoặc PvP tương ứng. Nếu sống sót sau 15.0s, hệ thống đánh dấu tọa độ hiện tại và nhân vật sẽ xuất hiện lại đúng tại tọa độ đó khi đăng nhập lại (triệt tiêu hoàn toàn thủ thuật Alt-F4 trốn chết hoặc trốn thợ săn tiền thưởng).
 - **Nếu người chơi cố tình kéo Boss thế giới hoặc quái tinh anh vượt cấp về cổng Thị Trấn Tiền Trạm**: Ngay khi quái vật chạm vào ranh giới Sanctuary (1000 cm) của Thị Trấn, dàn Vệ Binh NPC Cấp 50 lập tức kích hoạt kỹ năng *Thần Uy Trấn Áp* gây $50\%$ Max HP sát thương chuẩn mỗi đòn lên quái vật; đồng thời quái vật bị cưỡng chế nhận thẻ `State.Invulnerable`, xóa sạch bảng Aggro và bị dịch chuyển tức thời (teleport) về lại Spawn Origin với 100% HP.
 - **Nếu người chơi tử trận lần thứ hai khi Vệt Tro Tàn cũ (Ash Remnant) chưa được thu hồi**: Vệt Tro Tàn cũ lập tức tan biến vĩnh viễn vào không gian (toàn bộ 50% Vàng và 100% Tàn Trang cũ bị mất vĩnh viễn); máy chủ sinh ra một Vệt Tro Tàn mới tại vị trí vừa chết chứa lượng Vàng và Tàn Trang đánh rơi của lần chết thứ hai.
 - **Nếu người chơi bị quái vật tấn công khi đang ngoài hoang dã**: Người chơi có thể lướt né chạy về phía Tòa Thành. Ngay khi vượt qua ranh giới SafeZoneRadius, toàn bộ quái vật sẽ lập tức ngừng truy sát và quay đầu (drop aggro), đồng thời kích hoạt Auto-Save.
@@ -260,7 +260,7 @@ The `pvp_victim_gold_loss` formula is defined as:
 | Hệ Thống Thượng Nguồn | Bản Tả Thiết Kế (GDD) | Bản Chất Phụ Thuộc | Dữ Liệu & Giao Diện Tiếp Nhận |
 | :--- | :--- | :---: | :--- |
 | **Input & Isometric Controller** | [`isometric-controller.md`](file:///mnt/Data/Projects/project-games/design/gdd/isometric-controller.md) | **Bắt Buộc (Hard)** | Nhận tọa độ vị trí nhân vật, góc quay camera SpringArm 1200 cm, độ mở rộng tầm nhìn Lookahead 250 cm; cung cấp tín hiệu kích hoạt Dither Opacity Mask lên các tường thành/vách đá che khuất camera. |
-| **Attributes & Stats (GAS)** | [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | **Bắt Buộc (Hard)** | Nhận các thuộc tính sinh tồn (HP, Mana, Stamina) để thực thi hồi phục trọn vẹn qua `GE_CitadelRestoration` khi bước vào Tòa Thành; xử lý sự kiện tử trận hoặc thoát game/relog để xuất hiện an toàn tại Tòa Thành gần nhất. |
+| **Attributes & Stats (GAS)** | [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | **Bắt Buộc (Hard)** | Nhận các thuộc tính sinh tồn (HP, Mana, Stamina) để thực thi hồi phục trọn vẹn qua `GE_CitadelRestoration` khi bước vào Tòa Thành; xử lý sự kiện tử trận để hồi sinh tại Tòa Thành ghé sau cùng (`LastVisitedCitadel`), còn khi thoát game/relog thì xuất hiện lại đúng tọa độ đăng xuất. |
 | **Kiến Trúc Mạng & Combat MMO** | [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | **Bắt Buộc (Hard)** | Ràng buộc 100% logic máy chủ (Server Authority); cung cấp công thức Dynamic Difficulty Scaling, quy tắc Instanced Loot ngưỡng 5%, cửa sổ ưu tiên Stagger Execution 1.5s, và cờ trạng thái Karma/Wanted. |
 | **Core Combat & Combo** | [`combat-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/combat-system.md) | **Tương Thích (Soft)** | Xác định trạng thái Vào Giao Tranh (`State.InCombat`) để khóa các tính năng Dịch Chuyển Nhanh (Fast Travel) và chuyển đổi Chức nghiệp. |
 
@@ -270,9 +270,9 @@ The `pvp_victim_gold_loss` formula is defined as:
 
 | Hệ Thống Hạ Nguồn | Bản Tả Thiết Kế (GDD) | Bản Chất Phụ Thuộc | Kỳ Vọng Zone System Cung Cấp |
 | :--- | :--- | :---: | :--- |
-| **Zone-tiered Blacksmithing** | [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | **Bắt Buộc (Hard)** | Cung cấp vị trí địa lý cố định và bối cảnh an toàn cho 3 cấp lò rèn đặt trong các Tòa Thành: Thợ Rèn Tiền Trạm (Verdant Bastion), Thợ Rèn Pháo Đài (Ashen Keep), và Lò Rèn Cấm Địa (Sanctum Fortress). |
-| **Merchant & Currency Economy** | `design/gdd/merchant-economy.md` | **Bắt Buộc (Hard)** | Cung cấp các điểm đỗ an toàn cho Thương Nhân trong Tòa Thành, Thương Nhân Lang Thang dã ngoại và Chợ Đen bí mật; áp dụng thuế suất hoặc danh mục hàng hóa theo từng bậc vùng đất. |
-| **Open World MMO Netcode** | `design/gdd/multiplayer-coop.md` | **Bắt Buộc (Hard)** | Cung cấp lưới tọa độ World Partition, ranh giới Leash Range của quái vật dã ngoại, và dữ liệu tự động lưu (Auto-Save) kèm Tòa Thành gần nhất (`LastVisitedCitadel`) của từng người chơi trên máy chủ. |
+| **Zone-tiered Blacksmithing** | [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | **Bắt Buộc (Hard)** | Cung cấp vị trí địa lý cho 3 cấp lò rèn: Thợ Rèn Tiền Trạm trong **Verdant Bastion** (Tier 1), Thợ Rèn Pháo Đài trong **Torchward** (Tier 2), và Lò Rèn Cấm Địa ngoài hoang dã **Forbidden Sanctum** (Tier 3, không đặt trong thành). |
+| **Merchant & Currency Economy** | `design/gdd/merchant-economy.md` | **Bắt Buộc (Hard)** | Cung cấp vị trí cho Thương Nhân trong Tòa Thành (Tier 1), cơ chế xuất hiện ngẫu nhiên ở bất kỳ đâu ngoài thế giới cho Thương Nhân Lang Thang (Tier 2), và vị trí ngoài hoang dã **Forbidden Sanctum** cho Chợ Đen bí mật (Tier 3, không đặt trong thành); áp dụng thuế suất hoặc danh mục hàng hóa theo từng bậc vùng đất. |
+| **Open World MMO Netcode** | `design/gdd/multiplayer-coop.md` | **Bắt Buộc (Hard)** | Cung cấp lưới tọa độ World Partition, ranh giới Leash Range của quái vật dã ngoại, và dữ liệu tự động lưu (Auto-Save) kèm Tòa Thành ghé sau cùng (`LastVisitedCitadel`) và tọa độ lúc đăng xuất của từng người chơi trên máy chủ. |
 | **World Boss Raids** | `design/gdd/world-bosses.md` | **Bắt Buộc (Hard)** | Cung cấp đấu trường mở không rào chắn tại Vùng 3 (Cấm Địa Thần Tích) và tích hợp công thức Dynamic HP / Posture Scaling khi hàng chục người cùng tham chiến. |
 
 ## Tuning Knobs
@@ -319,7 +319,7 @@ Bảng tổng hợp các biến số thiết kế được cấu hình qua `Data
 
 * **Hệ Thống Bản Đồ Thế Giới & Bản Đồ Mini (World Map & Minimap):**
   * Sương mù chiến tranh (Fog of War) che phủ địa hình, tự động giải phóng trong bán kính $1500\text{ cm}$ khi người chơi thám hiểm qua.
-  * Biểu tượng Tòa Thành hiển thị trực quan: Pháo đài xám (chưa khám phá), Pháo đài vàng kim kiên cố (đã khám phá), Biểu tượng Ngôi sao (Tòa Thành ghé thăm gần nhất / Điểm lưu Relog).
+  * Biểu tượng Tòa Thành hiển thị trực quan: Pháo đài xám (chưa khám phá), Pháo đài vàng kim kiên cố (đã khám phá), Biểu tượng Ngôi sao (Tòa Thành ghé sau cùng / Điểm hồi sinh khi tử trận).
   * Cho phép bấm trực tiếp vào biểu tượng Tòa Thành đã khám phá trên bản đồ để bắt đầu niệm Dịch Chuyển Nhanh.
 * **Thanh Trạng Thái Danh Dự & Tên Nhân Vật (Karma HUD):**
   * Tên người chơi đổi màu động theo 5 bậc: Xanh Lá (Chính Nghĩa) $\rightarrow$ Trắng (Trung Lập) $\rightarrow$ Xám (Kẻ Tấn Công) $\rightarrow$ Cam (Tội Đồ) $\rightarrow$ Đỏ Thẫm (Kẻ Bị Truy Nã).
@@ -351,15 +351,15 @@ Mọi tiêu chí kiểm thử đều được cấu trúc theo định dạng **
   - **WHEN** người chơi bước qua cổng Tòa Thành (Safe Zone),
   - **THEN** máy chủ tự động kích hoạt `ExecuteAutoSave()` lưu vị trí và dữ liệu người chơi; ghim Tòa Thành này làm `LastVisitedCitadel`; đồng thời HP, Mana, Stamina và 5/5 bình dược phẩm hồi phục $100\%$ ngay lập tức.
 
-- **AC-04 (Thoát Game & Đăng Nhập Lại Về Tòa Thành Gần Nhất - Relog Return to Last Citadel):**
-  - **GIVEN** người chơi đã từng ghé thăm Pháo Đài Tro Tàn (Ashen Keep) và sau đó đi thám hiểm ngoài hoang dã rồi thoát game (Quit/Disconnect),
+- **AC-04 (Thoát Game & Đăng Nhập Lại Đúng Tọa Độ - Relog at Exact Logout Coordinates):**
+  - **GIVEN** người chơi đã từng ghé thăm **Torchward** và sau đó đi thám hiểm tới tọa độ $(X, Y, Z)$ ngoài hoang dã rồi đăng xuất (Quit/Disconnect ngoài giao tranh),
   - **WHEN** người chơi đăng nhập lại vào game (Login / Relog),
-  - **THEN** máy chủ luôn luôn đưa nhân vật xuất hiện an toàn tại Pháo Đài Tro Tàn (Tòa Thành ghé thăm gần nhất) với $100\%$ máu, mana và thể lực.
+  - **THEN** máy chủ đưa nhân vật xuất hiện lại đúng tại tọa độ $(X, Y, Z)$ lúc đăng xuất (không đưa về Tòa Thành); mốc hồi sinh khi tử trận vẫn giữ là **Torchward** (Tòa Thành ghé sau cùng).
 
 - **AC-05 (Dịch Chuyển Nhanh Giữa Các Tòa Thành - Citadel Fast Travel):**
-  - **GIVEN** người chơi đã khám phá Thành Tiền Trạm và Pháo Đài Tro Tàn,
-  - **WHEN** người chơi đứng tại Cổng Dịch Chuyển của Thành Tiền Trạm, chọn Pháo Đài Tro Tàn và niệm chú thành công trong $2.0\text{s}$ mà không bị gián đoạn,
-  - **THEN** nhân vật được dịch chuyển tức thời tới đứng tại quảng trường Pháo Đài Tro Tàn và kích hoạt Auto-Save tại thành mới mà không bị trừ chi phí Vàng.
+  - **GIVEN** người chơi đã khám phá Thành Tiền Trạm và **Torchward**,
+  - **WHEN** người chơi đứng tại Cổng Dịch Chuyển của Thành Tiền Trạm, chọn **Torchward** và niệm chú thành công trong $2.0\text{s}$ mà không bị gián đoạn,
+  - **THEN** nhân vật được dịch chuyển tức thời tới đứng tại quảng trường **Torchward** và kích hoạt Auto-Save tại thành mới mà không bị trừ chi phí Vàng.
 
 - **AC-05 (Ngưỡng Đóng Góp Nhận Instanced Loot - Contested Drop):**
   - **GIVEN** một Boss thế giới có $10,000$ HP đang bị 3 người chơi xa lạ cùng tấn công,
@@ -383,7 +383,7 @@ Mọi tiêu chí kiểm thử đều được cấu trúc theo định dạng **
 
 - **AC-09 (Tử Trận PvE & Khóa Vệt Tro Tàn - Ash Remnant Owner Lock):**
   - **GIVEN** người chơi mang $1,000$ Vàng và $50$ Tàn Trang (`item_skill_shard`) bị quái vật cắn chết,
-  - **WHEN** nhân vật hồi sinh tại Lửa Trại,
+  - **WHEN** nhân vật hồi sinh tại Tòa Thành ghé sau cùng (Last Visited Citadel),
   - **THEN** nhân vật giữ lại $500$ Vàng; tại vị trí chết xuất hiện Vệt Tro Tàn chứa $500$ Vàng và $50$ Tàn Trang được khóa quyền nhặt độc quyền cho chính chủ trong $30$ phút; người chơi khác đi ngang qua không thể nhặt được.
 
 - **AC-10 (Bảo Vệ Nạn Nhân Bị PK - Victim PvP Protection):**

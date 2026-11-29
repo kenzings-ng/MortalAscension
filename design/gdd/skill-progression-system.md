@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-09-15  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15  
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS GameplayAbility & Item Data Assets)
 
@@ -94,7 +94,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 * **Class Chính (Primary Class)**: Chiếm **3 Ô Chủ Động (`[Q]`, `[E]`, `[R]`)** + **2 Ô Nội Tại (`P1`, `P2`)**.
 * **Class Phụ (Secondary Sub-Class)**: Chiếm **1 Ô Chủ Động (`[F]`)** + **1 Ô Nội Tại (`P3`)**.
   - *Quy tắc tương thích vũ khí (Quy tắc B1)*: Ô `[F]` của Class Phụ chỉ chấp nhận kỹ năng Không Phụ Thuộc Vũ Khí (Weapon-Agnostic) nếu khác dòng vũ khí với Class Chính.
-* *Quy tắc đổi Skill:* Chỉ được hoán đổi kỹ năng trong Loadout khi đứng gần Lửa Trại, Điểm Lưu (Checkpoint) hoặc tại Tòa Thành an toàn (Sanctuary).
+* *Quy tắc đổi Skill:* Người chơi có thể tự do hoán đổi kỹ năng trong Action Deck (Loadout) **ở bất kỳ đâu** (không giới hạn tại Tòa Thành).
 
 #### Cơ Chế Cường Hóa Kỹ Năng (Level 1 → Level 5):
 * **Cấp 1 → 3 (Cơ Bản → Thành Thạo):** 
@@ -207,7 +207,7 @@ flowchart TD
 - **Đọc sách khi đang bị quái truy đuổi:** Nếu người chơi bị đánh trúng trong lúc đang mở màn hình học sách, hành động lập tức bị hủy, sách không bị mất. Sách chỉ được dùng khi nhân vật có trạng thái `!State.InCombat`.
 - **Học trùng kỹ năng đã có trong Grimoire:** Nếu người chơi đã học kỹ năng đó ở Level 1 mà nhấp chuột phải vào cuốn sách thứ hai: Hệ thống sẽ tự động hỏi: *"Bạn có muốn dùng cuốn sách này làm nguyên liệu để nâng cấp kỹ năng lên Cấp 4/5 không?"*, tránh việc tiêu hao lãng phí.
 - **Kỹ năng đang trong thời gian hồi chiêu (Cooldown) mà tháo ra khỏi Slot:** Thời gian hồi chiêu vẫn tiếp tục đếm ngầm trên `FGameplayAbilitySpec`. Nếu gắn lại kỹ năng đó vào thanh phím nóng, nó vẫn phải chờ hết thời gian cooldown mới được dùng tiếp (ngăn chặn hành vi tháo lắp để reset cooldown).
-- **Hệ thống Tẩy Kỹ Năng (Respec):** Người chơi có thể tự do gỡ bỏ kỹ năng khỏi thanh Active/Passive bất kỳ lúc nào tại Lửa trại mà không tốn phí. Điểm nâng cấp Level của kỹ năng gắn liền với kỹ năng đó vĩnh viễn trong Grimoire.
+- **Hệ thống Tẩy Kỹ Năng (Respec):** Người chơi có thể tự do gỡ bỏ hoặc thay đổi kỹ năng khỏi thanh Active/Passive **ở bất kỳ đâu** mà không tốn phí. Điểm nâng cấp Level của kỹ năng gắn liền với kỹ năng đó vĩnh viễn trong Grimoire.
 
 ---
 

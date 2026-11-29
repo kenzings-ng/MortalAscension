@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Created**: 2026-09-14  
-> **Last Updated**: 2026-09-14  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: tên zone-system, lò rèn phân vùng); 2026-09-14  
 > **Source Concept**: `design/gdd/game-concept.md`  
 > **Target Engine**: Unreal Engine 5 (C++, Gameplay Ability System, Niagara)
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Mortal Ascension là một tựa game 2.5D Isometric Action RPG hardcore nơi kỹ năng người chơi là trung tâm. Vòng lặp gameplay cốt lõi (Core Loop) được vận hành bởi sự kết hợp giữa: **Tránh né i-frame chuẩn xác**, **cơ chế Phá vỡ thế đứng (Stagger) để đánh Boss vượt cấp**, **cây tiến trình 16 Chức nghiệp** với 4 Class khởi đầu làm nền tảng và các Class nâng cao mở khóa qua kỳ ngộ/kỹ năng, cùng **hệ thống Thợ rèn dã ngoại phân vùng** thúc đẩy người chơi mạo hiểm thám hiểm các vùng đất không giới hạn cấp độ.
+Mortal Ascension là một tựa game 2.5D Isometric Action RPG hardcore nơi kỹ năng người chơi là trung tâm. Vòng lặp gameplay cốt lõi (Core Loop) được vận hành bởi sự kết hợp giữa: **Tránh né i-frame chuẩn xác**, **cơ chế Phá vỡ thế đứng (Stagger) để đánh Boss vượt cấp**, **cây tiến trình 16 Chức nghiệp** với 4 Class khởi đầu làm nền tảng và các Class nâng cao mở khóa qua kỳ ngộ/kỹ năng, cùng **hệ thống Thợ rèn phân vùng** thúc đẩy người chơi mạo hiểm thám hiểm các vùng đất không giới hạn cấp độ.
 
 ---
 
@@ -30,7 +30,7 @@ Mortal Ascension là một tựa game 2.5D Isometric Action RPG hardcore nơi k�
 | 9 | Inventory & 5-Rarity Item Database *(inferred)* | Economy | Vertical Slice | Approved | `design/gdd/inventory-system.md` | — |
 | 10 | 4 Foundational Classes & Skill Trees | Progression | Vertical Slice | Approved | `design/gdd/foundational-classes.md` | Attributes (1), Combat (4), Skills (8) |
 | 11 | Zone-tiered Blacksmithing System | Economy | Vertical Slice | Approved | `design/gdd/blacksmithing-system.md` | Inventory (9), Zones (12) |
-| 12 | Non-gated Open Zones & Checkpoints | World | Vertical Slice | Approved | `design/gdd/zone-system.md` | Controller (2) |
+| 12 | Non-gated Open Zones & Citadel Sanctuaries | World | Vertical Slice | Approved | `design/gdd/zone-system.md` | Controller (2) |
 | 13 | Merchant & Currency Economy Loop | Economy | Vertical Slice | Approved | `design/gdd/merchant-economy.md` | Inventory (9) |
 | 14 | Open World MMO Netcode & Contested Aggro Sync | Multiplayer | Vertical Slice | Approved | `design/gdd/multiplayer-coop.md` | Controller (2), Combat (4) |
 | 15 | Advanced Classes & Dual-Class Specialization System | Progression | Vertical Slice | Approved | `design/gdd/advanced-classes.md` | Foundational Classes (10), Skills (8) |

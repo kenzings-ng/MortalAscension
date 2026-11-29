@@ -273,7 +273,7 @@ Thay vì dùng Engine Scale, sự khác biệt về vóc dáng giữa các nhóm
 
 ## 6. Hệ Thống NPC Dân Thường Khu Vực An Toàn (Civilian & Townsfolk Identity)
 
-Khu vực an toàn tại 3 Tòa Thành (*Verdant Bastion*, *Ashen Keep*, *Sanctum Fortress*) cần một quần thể NPC dân sự sống động nhằm truyền tải thế giới sống (*Living World*). Hệ thống NPC dân sự được thiết kế tách biệt hoàn toàn khỏi 16 Class chiến đấu và 4 bậc quái vật, tuân thủ nguyên tắc tối ưu ngân sách nghiêm ngặt.
+Khu vực an toàn tại 3 Tòa Thành (*Verdant Bastion*, *Torchward*, *Sanctum Fortress*) cần một quần thể NPC dân sự sống động nhằm truyền tải thế giới sống (*Living World*). Hệ thống NPC dân sự được thiết kế tách biệt hoàn toàn khỏi 16 Class chiến đấu và 4 bậc quái vật, tuân thủ nguyên tắc tối ưu ngân sách nghiêm ngặt.
 
 ### 6.1 Bốn Nguyên Tắc Ràng Buộc Bắt Buộc
 
@@ -303,7 +303,7 @@ Khu vực an toàn tại 3 Tòa Thành (*Verdant Bastion*, *Ashen Keep*, *Sanctu
 
 Cùng 1 bộ sprite dân làng, khi xuất hiện ở 3 phân vùng thế giới sẽ tự động nạp Dynamic Material Instance để đồng điệu với môi trường:
 - **Verdant Bastion (Vùng 1 - Tiền Trạm)**: Bảng màu nông dân/lính thô mộc: Nâu da bò (`#8D6E63`), Xanh rêu (`#4E6E58`), Vải lanh mộc (`#D7CCC8`).
-- **Ashen Keep (Vùng 2 - Hoang Dã Tro Tàn)**: Bảng màu thợ mỏ/lính đánh thuê: Xám tro (`#424242`), Đỏ gạch nung (`#8D2B2B`), Thép rỉ sét (`#78909C`).
+- **Torchward (Vùng 2 - Hoang Dã Tro Tàn)**: Bảng màu thợ mỏ/lính đánh thuê: Xám tro (`#424242`), Đỏ gạch nung (`#8D2B2B`), Thép rỉ sét (`#78909C`).
 - **Sanctum Fortress (Vùng 3 - Cấm Địa)**: Bảng màu tu sĩ cao cấp/học giả hoàng gia: Trắng ngà (`#F5F5F5`), Lam ngọc thẫm (`#1A237E`), Chỉ vàng kim (`#FFD54F`).
 
 ---

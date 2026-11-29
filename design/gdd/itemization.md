@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Lead Systems Designer & Lead Technical Architect  
-> **Last Updated**: 2026-10-10 (Y1: Dragon Knight bỏ khỏi `Weapon.2H.Heavy` (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-24  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: vị trí lò rèn T2/T3); 2026-10-10 (Y1: Dragon Knight bỏ khỏi `Weapon.2H.Heavy` (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-24  
 > **Implements Pillar**: Meaningful Progression, True Skill Expression, High-Risk High-Reward Exploration  
 > **Target Engine**: Unreal Engine 5.7 (Gameplay Ability System, `FFastArraySerializer`, DataTables)
 
@@ -12,7 +12,7 @@
 
 Hệ thống Vật Phẩm & Trang Bị (Itemization & Equipment System) là xương sống vận hành cơ chế phát triển sức mạnh nhân vật, vòng lặp phần thưởng (Loot Loop), và cân bằng kinh tế trong Mortal Ascension (MMO 2.5D ARPG). Hệ thống kết nối trực tiếp giữa:
 1. **Tiến trình cấp độ nhân vật Cấp 1–50** với chỉ số Item Level ($iLvl$).
-2. **Cơ chế Thợ Rèn 3 Bậc (3-Tier Forge)**: Lò Rèn Tiền Trạm (Outpost), Lò Rèn Dã Ngoại (Field), và Lò Rèn Cấm Địa (Forbidden).
+2. **Cơ chế Thợ Rèn 3 Bậc (3-Tier Forge)**: Lò Rèn Tiền Trạm (Outpost — trong thành Verdant Bastion), Lò Rèn Dã Ngoại (Field — Tier 2 trong thành **Torchward**), và Lò Rèn Cấm Địa (Forbidden — Tier 3 ngoài hoang dã **Forbidden Sanctum**).
 3. **Kinh tế Song Tiền Tệ (Dual-Currency)**: Vàng (`currency_gold`) kết hợp Tàn Trang Kỹ Năng (`item_skill_shard`).
 4. **Kiến trúc đồng bộ mạng hiệu năng cao**: Sử dụng `FFastArraySerializer` của Unreal Engine 5 để tối ưu hóa băng thông delta-replication cho hàng ngàn người chơi trong thế giới mở.
 
@@ -43,9 +43,9 @@ Mọi trang bị trong Mortal Ascension được phân loại thành **5 Độ H
 | :--- | :---: | :--- | :---: | :--- | :---: |
 | **Common (Thường)** | `#9CA3AF`<br>(Xám Slate) | **0 Affix**.<br>Chỉ mang chỉ số gốc (Implicit Base Stat) sạch theo $iLvl$. | 0 | Không hào quang, bề mặt kim loại mộc mạc. | $1.0\times$ |
 | **Uncommon (Khá)** | `#22C55E`<br>(Xanh Lục) | **1–2 Affixes** (1 Prefix hoặc 1 Suffix).<br>Chỉ số ngẫu nhiên trong dải Tier 1–2. | 0 | Viền sáng xanh ngọc nhẹ trên giao diện, không phát hạt. | $2.5\times$ |
-| **Rare (Hiếm)** | `#3B82F6`<br>(Xanh Lam) | **3 Affixes** (2 Prefixes + 1 Suffix).<br>Chỉ số lăn trong dải Tier 2–3. | 1 Lỗ thường<br>*(tại Field Forge)* | Đường viền phát quang lam ngọc, lưỡi vũ khí có ánh sáng mờ. | $6.0\times$ |
-| **Epic (Sử Thi)** | `#A855F7`<br>(Tím Bí Ẩn) | **4 Affixes** (2 Prefixes + 2 Suffixes).<br>Mở khóa dòng nội tại nhóm (Family Trait). | 2 Lỗ thường<br>*(tại Field Forge)* | Khói ma thuật tím mỏng uốn lượn quanh thân vũ khí / cầu vai. | $15.0\times$ |
-| **Legendary (Huyền Thoại)** | `#F59E0B`<br>(Hoàng Kim) | **4 Affixes (Tier Max)** + **1 Dòng Cải Biến Kỹ Năng Độc Quyền (Class Combat Perk)**. | 2 Lỗ thường + 1 Lỗ Prismatic *(tại Forbidden Forge)* | Hào quang rực lửa vàng kim, hạt tro bụi phát sáng, vệt chém (Trail VFX). | $40.0\times$ |
+| **Rare (Hiếm)** | `#3B82F6`<br>(Xanh Lam) | **3 Affixes** (2 Prefixes + 1 Suffix).<br>Chỉ số lăn trong dải Tier 2–3. | 1 Lỗ thường<br>*(tại Field Forge — thành Torchward)* | Đường viền phát quang lam ngọc, lưỡi vũ khí có ánh sáng mờ. | $6.0\times$ |
+| **Epic (Sử Thi)** | `#A855F7`<br>(Tím Bí Ẩn) | **4 Affixes** (2 Prefixes + 2 Suffixes).<br>Mở khóa dòng nội tại nhóm (Family Trait). | 2 Lỗ thường<br>*(tại Field Forge — thành Torchward)* | Khói ma thuật tím mỏng uốn lượn quanh thân vũ khí / cầu vai. | $15.0\times$ |
+| **Legendary (Huyền Thoại)** | `#F59E0B`<br>(Hoàng Kim) | **4 Affixes (Tier Max)** + **1 Dòng Cải Biến Kỹ Năng Độc Quyền (Class Combat Perk)**. | 2 Lỗ thường + 1 Lỗ Prismatic *(tại Forbidden Forge — hoang dã Forbidden Sanctum)* | Hào quang rực lửa vàng kim, hạt tro bụi phát sáng, vệt chém (Trail VFX). | $40.0\times$ |
 
 ---
 
@@ -219,13 +219,13 @@ TỔNG NGÂN SÁCH MỸ THUẬT TOÀN GAME:
 ```
 
 ### 4.1 Quy Chuẩn Tiến Hóa Ngoại Trang Theo Bậc Thợ Rèn (Forge-Tier Visual Evolution)
-Trang bị chỉ thay đổi model/silhouette khi được rèn hoặc nâng cấp qua **3 Cấp Độ Lò Rèn Dã Ngoại**:
+Trang bị chỉ thay đổi model/silhouette khi được rèn hoặc nâng cấp qua **3 Cấp Độ Lò Rèn Phân Vùng**:
 
-1. **Cấp 1: Tiền Trạm (Outpost Forge — $iLvl$ 1–20):**
+1. **Cấp 1: Tiền Trạm (Outpost Forge — trong thành Verdant Bastion, $iLvl$ 1–20):**
    - *Phong cách:* Thép thô mộc, da thuộc xỉn màu, lưỡi kiếm mài phẳng cơ bản, vải bố thô, nẹp đinh tán đơn giản. Đậm chất trang bị dã chiến của lính đánh thuê.
-2. **Cấp 2: Dã Ngoại (Field Forge — $iLvl$ 21–35):**
+2. **Cấp 2: Dã Ngoại (Field Forge — trong thành Torchward, $iLvl$ 21–35):**
    - *Phong cách:* Thép đen tôi luyện (Dark Iron), nẹp ngọc nguyên tố phát quang nhẹ, khớp giáp đa tầng linh hoạt, da thú cường lực có lông thú giữ ấm, hoa văn khắc sâu dọc thân kiếm.
-3. **Cấp 3: Cấm Địa (Forbidden Forge — $iLvl$ 36–50):**
+3. **Cấp 3: Cấm Địa (Forbidden Forge — ngoài hoang dã Forbidden Sanctum, $iLvl$ 36–50):**
    - *Phong cách:* Tinh thể rèn từ Linh hồn Lãnh chúa (Boss Soul), kim loại hắc thạch vũ trụ, rãnh plasma phát sáng rực rỡ, gai nhọn phong ấn, tà áo choàng hư không uốn lượn.
 
 ### 4.2 Ngân Sách 9–12 Bộ Giáp Cơ Sở (Armor Base Matrix)
@@ -241,7 +241,7 @@ Trang bị chỉ thay đổi model/silhouette khi được rèn hoặc nâng c�
 
 ## 5. Thang Cấp Độ Vật Phẩm & Mối Liên Kết Lò Rèn ($iLvl$ Scaling 1–50)
 
-Hệ thống liên kết chặt chẽ giữa **Cấp độ người chơi (Level 1–50)**, **Item Level ($iLvl$)**, và **3 Bậc Lò Rèn Dã Ngoại**:
+Hệ thống liên kết chặt chẽ giữa **Cấp độ người chơi (Level 1–50)**, **Item Level ($iLvl$)**, và **3 Bậc Lò Rèn Phân Vùng**:
 
 ```mermaid
 gantt
@@ -249,9 +249,9 @@ gantt
     dateFormat  X
     axisFormat %s
     section Thợ Rèn
-    Tier 1 Outpost Forge (An Toàn)       :0, 20
-    Tier 2 Field Forge (Nguy Hiểm Cấp 20+) :20, 35
-    Tier 3 Forbidden Forge (Cấm Địa Cấp 35+) :35, 50
+    Tier 1 Outpost Forge (Thành Verdant Bastion) :0, 20
+    Tier 2 Field Forge (Thành Torchward) :20, 35
+    Tier 3 Forbidden Forge (Hoang Dã Forbidden Sanctum) :35, 50
     section Cấp Độ & Độ Hiếm
     iLvl 1-20 (Common & Rare)             :0, 20
     iLvl 21-35 (Mở Khóa Epic & Legendary) :20, 35
@@ -274,9 +274,9 @@ $$\text{BaseArmor}(iLvl) = \text{ArchetypeArmor}_{\text{Base}} \times \left(1.0 
 
 | Bậc Lò Rèn (Forge Tier) | Vị Trí Phân Bố | Ngưỡng $iLvl$ Trang Bị | Giới Hạn Cường Hóa (+N) | Quy Tắc Khảm Ngọc (Gem Sockets) | Tỷ Lệ Rớt Độ Hiếm Tự Nhiên |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| **Tier 1: Outpost** | Thành trấn an toàn, Tiền trạm bìa rừng | **$iLvl$ 1–20** | Tối đa **+3** (Tỷ lệ 100%) | Không hỗ trợ đục lỗ. Chỉ sửa chữa & rã sách. | Common: 70%<br>Uncommon: 25%<br>Rare: 5% |
-| **Tier 2: Field** | Rừng sâu, Đầm lầy quái Cấp 20+ | **$iLvl$ 21–35** | Tối đa **+6** (Tỷ lệ 70% $\rightarrow$ 50%) | Mở đục tối đa **2 Lỗ Thường** trên đồ Rare/Epic. | Common: 35%<br>Uncommon: 40%<br>Rare: 20%<br>Epic: 5% |
-| **Tier 3: Forbidden** | Hang Lãnh Chúa, Núi Lửa Cấp 35+ | **$iLvl$ 36–50** | Đỉnh phong **+10** (Tỷ lệ 40% $\rightarrow$ 15%) | Đục **Lỗ Prismatic thứ 3** & Đúc Boss Soul Forging. | Uncommon: 30%<br>Rare: 45%<br>Epic: 20%<br>Legendary: 5% |
+| **Tier 1: Outpost** | Trong thành **Verdant Bastion** (vùng Verdant Frontier — an toàn) | **$iLvl$ 1–20** | Tối đa **+3** (Tỷ lệ 100%) | Không hỗ trợ đục lỗ. Chỉ sửa chữa & rã sách. | Common: 70%<br>Uncommon: 25%<br>Rare: 5% |
+| **Tier 2: Field** | Trong thành **Torchward** (vùng Ashen Wilderness — an toàn) | **$iLvl$ 21–35** | Tối đa **+6** (Tỷ lệ 70% $\rightarrow$ 50%) | Mở đục tối đa **2 Lỗ Thường** trên đồ Rare/Epic. | Common: 35%<br>Uncommon: 40%<br>Rare: 20%<br>Epic: 5% |
+| **Tier 3: Forbidden** | Ngoài hoang dã **Forbidden Sanctum** (tách khỏi Sanctum Fortress, Cấp 35+) | **$iLvl$ 36–50** | Đỉnh phong **+10** (Tỷ lệ 40% $\rightarrow$ 15%) | Đục **Lỗ Prismatic thứ 3** & Đúc Boss Soul Forging. | Uncommon: 30%<br>Rare: 45%<br>Epic: 20%<br>Legendary: 5% |
 
 ---
 

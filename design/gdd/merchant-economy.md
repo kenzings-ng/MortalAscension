@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Economy Designer  
-> **Last Updated**: 2026-09-15  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, Thương Nhân Lang Thang xuất hiện ngẫu nhiên, Chợ Đen ngoài hoang dã vùng 3); 2026-09-15  
 > **Implements Pillar**: Meaningful Progression & Zone-tiered Wilderness Economy  
 > **Target Engine**: Unreal Engine 5.7 (Economy DataTables, Merchant Inventory DataAssets)
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Hệ thống Vòng Lặp Kinh Tế Tiền Tệ & Mạng Lưới Thương Nhân Dã Ngoại (Merchant & Currency Economy Loop) đóng vai trò là xương sống điều tiết tài nguyên, kiểm soát lạm phát và kiến tạo huyết mạch sinh tồn trong thế giới mở Mortal Ascension. Hệ thống hiện thực hóa trực tiếp Trụ cột 3 ("Kinh tế dã ngoại & Thám hiểm rủi ro cao - phần thưởng lớn") và liên kết chặt chẽ với Hệ thống Túi Đồ ([`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md)), Hệ thống Bản Đồ Mở & Lửa Trại ([`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md)), cùng Hệ thống Thợ Rèn Dã Ngoại ([`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md)). Kinh tế trong trò chơi vận hành xoay quanh hai loại tiền tệ chính với cơ chế cung-cầu tách biệt rõ ràng: **Vàng (Gold - `currency_gold`)**—tiền tệ giao thương vĩ mô dùng để mua nhu yếu phẩm dã ngoại, chi trả phí sửa chữa trang bị hao mòn (`repair_cost_formula`), tháo khảm ngọc (`gem_unsocket_fee = 100 gold`), và chuộc lại tội danh Karma; cùng **Tàn Trang Kỹ Năng / Skill Shards (`item_skill_shard`)**—tiền tệ linh hồn quý hiếm thu thập từ quái Tinh anh và Thủ lĩnh hoặc phân rã Sách Kỹ Năng (`item_skill_book`), dùng cho các nâng cấp thợ rèn tối thượng và đột phá kỹ năng.
+Hệ thống Vòng Lặp Kinh Tế Tiền Tệ & Mạng Lưới Thương Nhân Dã Ngoại (Merchant & Currency Economy Loop) đóng vai trò là xương sống điều tiết tài nguyên, kiểm soát lạm phát và kiến tạo huyết mạch sinh tồn trong thế giới mở Mortal Ascension. Hệ thống hiện thực hóa trực tiếp Trụ cột 3 ("Kinh tế dã ngoại & Thám hiểm rủi ro cao - phần thưởng lớn") và liên kết chặt chẽ với Hệ thống Túi Đồ ([`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md)), Hệ thống Bản Đồ Mở & Tòa Thành An Toàn ([`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md)), cùng Hệ thống Thợ Rèn Phân Vùng ([`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md)). Kinh tế trong trò chơi vận hành xoay quanh hai loại tiền tệ chính với cơ chế cung-cầu tách biệt rõ ràng: **Vàng (Gold - `currency_gold`)**—tiền tệ giao thương vĩ mô dùng để mua nhu yếu phẩm dã ngoại, chi trả phí sửa chữa trang bị hao mòn (`repair_cost_formula`), tháo khảm ngọc (`gem_unsocket_fee = 100 gold`), và chuộc lại tội danh Karma; cùng **Tàn Trang Kỹ Năng / Skill Shards (`item_skill_shard`)**—tiền tệ linh hồn quý hiếm thu thập từ quái Tinh anh và Thủ lĩnh hoặc phân rã Sách Kỹ Năng (`item_skill_book`), dùng cho các nâng cấp thợ rèn tối thượng và đột phá kỹ năng.
 
 Người chơi tương tác với hệ thống qua hai kênh:
 1. **Tương tác chủ động**: Tiếp cận các NPC Thương nhân phân bố theo 3 bậc nguy hiểm của thế giới để mua sắm vật tư, thanh lý chiến lợi phẩm thu gom từ dã ngoại với giá chiết khấu chuẩn (`vendor_sell_penalty = 0.30`), sử dụng danh mục mua lại đồ đã bán (Buyback Window), hoặc thực hiện các dịch vụ đặc thù phân vùng.
@@ -18,7 +18,7 @@ Người chơi tương tác với hệ thống qua hai kênh:
 
 Hệ thống mạng lưới Thương nhân được phân bổ tương ứng với 3 Bậc Vùng Đất của thế giới mở:
 - **Thương nhân Tiền Trạm (Outpost Provisioner - Tier 1)**: Thường trú tại vùng an toàn Sanctuary (Verdant Frontier), cung ứng nhu yếu phẩm cơ bản vô hạn (bình máu, bình mana, đuốc, cuốc chim), thu mua phế liệu dã ngoại, và **tuyệt đối từ chối giao dịch** với những kẻ mang danh hiệu Truy Nã (Wanted / Red Name, Karma < -50) nhằm thượng tôn luật pháp liên minh.
-- **Thương nhân Lang Thang (Wandering Smuggler - Tier 2)**: Xuất hiện bên cạnh các Lửa Trại hoang dã (Ashen Wilderness), mang đến các bản đồ mật cảnh, nguyên liệu chế tác độc quyền như Đá Bảo Hộ Ép Đồ (`item_blacksmith_ward`), với số lượng hàng tồn có hạn (Limited Stock) được làm mới theo chu kỳ thời gian thực (Restock Timer).
+- **Thương nhân Lang Thang (Wandering Smuggler - Tier 2)**: Xuất hiện **ngẫu nhiên ở bất kỳ đâu** trong thế giới (không neo cố định tại một vùng hay điểm dừng cụ thể), mang đến các bản đồ mật cảnh, nguyên liệu chế tác độc quyền như Đá Bảo Hộ Ép Đồ (`item_blacksmith_ward`), với số lượng hàng tồn có hạn (Limited Stock) được làm mới theo chu kỳ thời gian thực (Restock Timer).
 - **Chợ Đen Cấm Địa (Sanctum Black Market Broker - Tier 3)**: Ẩn sâu trong vùng vô luật pháp (Forbidden Sanctum), nơi duy nhất không màng đến công lý—sẵn sàng giao thương với mọi sát thủ Red Name, cung cấp cổ vật cấm địa, độc dược biến dị và độc quyền cung cấp dịch vụ Nộp Phạt Chuộc Tội (Karma Bailout) với mức giá cắt cổ để gột rửa danh phận tội đồ.
 
 Theo quyết định kiến trúc mạng [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md), toàn bộ các giao dịch kinh tế được quản lý độc quyền theo mô hình **Server-Authoritative 100%**. Mọi thao tác mua sắm, bán vật phẩm, mua lại (Buyback), sửa chữa trang bị hay nộp phạt Karma đều được thực thi dưới dạng giao dịch nguyên tử (Atomic Server Transactions) thông qua Server RPC. Dedicated Server chịu trách nhiệm kiểm tra nghiêm ngặt khoảng cách tương tác (Interaction Distance ≤ 300 cm), trạng thái thoát giao tranh (In-Combat Check = False), kiểm tra số dư và thể tích ô túi đồ trước khi đồng thời khấu trừ tiền tệ và chuyển giao vật phẩm. Kiến trúc này triệt tiêu hoàn toàn nguy cơ gian lận duping, hack số dư tiền tệ từ phía Client, hay khai thác lỗ hổng trễ mạng trong môi trường MMO thế giới mở.
@@ -29,9 +29,9 @@ Hệ thống Kinh Tế & Thương Nhân phục vụ đồng thời Trụ cột 1
 
 > *"Sau ba lần chết lại, túi vàng vơi đi gần nửa, bạn cuối cùng cũng hạ được con Golem Đá canh giữ hành lang tầng sâu. Nó rơi ra 340 Gold và 2 Tàn Trang run rẩy ánh bạc. Bạn nắm chặt chiến lợi phẩm, bước nhanh qua xác quái chưa kịp tan biến.*
 >
-> *Bên đống lửa trại leo lét, gã Thương Nhân Lang Thang quen thuộc đang ngồi xếp bằng, mỉm cười bí ẩn khi thấy bạn lê lết tới. Hắn mở chiếc hòm gỗ cũ kỹ ra: một viên Đá Bảo Hộ Ép Đồ — thứ nguyên liệu duy nhất bảo vệ vũ khí không bị phá hủy khi nâng cấp thất bại tại Thợ Rèn Dã Ngoại. Giá: 800 Gold. Còn lại đúng 1 viên trong hàng tồn.*
+> *Nép mình bên mỏm đá khuất gió dọc lối mòn hoang dã, gã Thương Nhân Lang Thang tình cờ xuất hiện đang ngồi xếp bằng, mỉm cười bí ẩn khi thấy bạn lê lết tới. Hắn mở chiếc hòm gỗ cũ kỹ ra: một viên Đá Bảo Hộ Ép Đồ — thứ nguyên liệu duy nhất bảo vệ vũ khí không bị phá hủy khi nâng cấp thất bại tại Thợ Rèn. Giá: 800 Gold. Còn lại đúng 1 viên trong hàng tồn.*
 >
-> *Bạn nhìn xuống túi tiền: 1,240 Gold — tích cóp cả buổi sáng mạo hiểm. Mua viên đá này nghĩa là mất gần 2/3 gia tài. Không mua — lần nâng cấp tiếp theo tại Thợ Rèn sẽ là canh bạc sống còn với thanh kiếm +4 quý giá của bạn. Tim đập nhanh hơn. Bạn liếc nhìn thời gian restock: 'Hàng mới trong 47 phút.' Quyết định nhanh — có kẻ khác đang tiến lại gần lửa trại...*
+> *Bạn nhìn xuống túi tiền: 1,240 Gold — tích cóp cả buổi sáng mạo hiểm. Mua viên đá này nghĩa là mất gần 2/3 gia tài. Không mua — lần nâng cấp tiếp theo tại Thợ Rèn sẽ là canh bạc sống còn với thanh kiếm +4 quý giá của bạn. Tim đập nhanh hơn. Bạn liếc nhìn thời gian restock: 'Hàng mới trong 47 phút.' Quyết định nhanh — có kẻ khác đang tiến lại gần...*
 >
 > *Bạn bấm 'Mua'. 800 Gold bốc hơi. Viên đá nằm gọn trong ô ba lô cuối cùng còn trống. Hàng tồn gã thương nhân hiện chữ đỏ: 'Hết hàng.' Gã khẽ gật đầu, thổi một làn khói dài lên trời đêm. Người chơi đến sau chỉ còn biết nhìn ô hàng trống rỗng mà nghiến răng.*
 >
@@ -92,7 +92,7 @@ Kinh tế Mortal Ascension vận hành trên hai kênh tiền tệ tách biệt 
 - **Dịch vụ thu mua**: Mua lại mọi vật phẩm bán được với hệ số `vendor_sell_penalty = 0.30` (người chơi nhận 30% giá gốc).
 
 ##### Tier 2: Thương Nhân Lang Thang (Wandering Smuggler)
-- **Vị trí**: Xuất hiện tại Lửa Trại trong vùng Hoang Dã Tàn Tích (Ashen Wilderness).
+- **Vị trí**: Xuất hiện **ngẫu nhiên ở bất kỳ đâu** trong thế giới (không neo tại điểm cố định).
 - **Danh mục hàng cố định** (luôn có, restock vô hạn):
 
 | Tên Vật Phẩm | Giá Mua | Loại Tiền | Loại | Ghi Chú |
@@ -215,7 +215,7 @@ stateDiagram-v2
 |---|---|---|
 | [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | ↔ Song phương | Kiểm tra ô trống khi mua, khấu trừ vật phẩm khi bán, `vendor_sell_penalty = 0.30` |
 | [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | → Downstream | Thương nhân bán `item_blacksmith_ward`, nguyên liệu chế tác. Chi phí sửa chữa theo `repair_cost_formula` |
-| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ← Upstream | Quyết định NPC nào xuất hiện ở Tier nào. Thương nhân gắn với Lửa Trại trong zone tương ứng |
+| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ← Upstream | Quyết định vị trí NPC theo vùng: Thương nhân Tier 1 trong Tòa Thành, Thương nhân Lang Thang (Tier 2) xuất hiện ngẫu nhiên ở bất kỳ đâu, Chợ Đen (Tier 3) ngoài hoang dã Forbidden Sanctum |
 | [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | ← Upstream | Tiêu thụ phẩm mua tại shop hồi HP/MP/Stamina. Consumable buff ảnh hưởng stats |
 | [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md) | → Downstream | Chợ Đen Tier 3 bán `item_skill_book` ngẫu nhiên. Skill Shards (Tàn Trang) cho nâng cấp kỹ năng |
 | [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | ← Upstream (gián tiếp) | Gold/Skill Shards faucet từ Boss kill, Boss posture break → loot → tiền tệ |
@@ -300,7 +300,7 @@ Bằng đúng số Gold người chơi đã nhận khi bán. Không áp dụng c
 |---|---|---|---|
 | [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | ✅ Approved | ↔ Song phương | `vendor_sell_penalty`, `base_inventory_slots`, `max_inventory_slots`, kiểm tra ô trống, vật phẩm 5 độ hiếm *(Cập nhật 2026-10-10 (X13): "5-Tier" → "5 độ hiếm", DECISIONS.md §1.)* |
 | [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | ✅ Approved | → Downstream | `repair_cost_formula`, `item_blacksmith_ward`, `gem_unsocket_fee`, nguyên liệu chế tác |
-| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ✅ Approved | ← Upstream | Phân bố NPC theo 3 Bậc Vùng Đất, Lửa Trại, Sanctuary radius, Karma/Wanted rules |
+| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ✅ Approved | ← Upstream | Phân bố NPC theo 3 Bậc Vùng Đất (Tòa Thành, xuất hiện ngẫu nhiên ngoài thế giới, hoang dã Forbidden Sanctum), Safe Zone radius, Karma/Wanted rules |
 | [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | ✅ Approved | ← Upstream | Consumable hồi HP/MP/Stamina, buff stats tạm thời |
 | [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md) | ✅ Approved | → Downstream | `item_skill_book` bán tại Chợ Đen, Skill Shards (Tàn Trang) cho nâng cấp skill |
 | [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | ✅ Approved | ← Upstream (gián tiếp) | Boss loot → Gold/Skill Shards faucet |
@@ -332,8 +332,8 @@ Bằng đúng số Gold người chơi đã nhận khi bán. Không áp dụng c
 
 ### Visual
 - **NPC Thương Nhân Tier 1**: Trang phục thương nhân sạch sẽ, áo choàng nâu, xe hàng gỗ nhỏ bên cạnh. Biểu tượng túi tiền vàng trên đầu (Interaction Marker).
-- **NPC Thương Nhân Tier 2**: Áo choàng tối màu rách rưới, mặt nạ vải che nửa mặt, hòm gỗ cũ kỹ có khóa. Ngồi bên lửa trại, tẩu thuốc lá tỏa khói. Biểu tượng túi tiền với dấu hỏi (?).
-- **NPC Chợ Đen Tier 3**: Trang phục đen toàn thân, mặt nạ sọ thú, bàn trải vải đỏ thẫm với cổ vật lấp lánh. Chiếu sáng bằng đèn lồng đỏ thay vì lửa trại. Biểu tượng hộp sọ vàng.
+- **NPC Thương Nhân Tier 2**: Áo choàng tối màu rách rưới, mặt nạ vải che nửa mặt, hòm gỗ cũ kỹ có khóa. Xuất hiện ngẫu nhiên ngoài thế giới, tẩu thuốc lá tỏa khói. Biểu tượng túi tiền với dấu hỏi (?).
+- **NPC Chợ Đen Tier 3**: Trang phục đen toàn thân, mặt nạ sọ thú, bàn trải vải đỏ thẫm với cổ vật lấp lánh. Chiếu sáng bằng đèn lồng đỏ. Biểu tượng hộp sọ vàng.
 - **UI Shop**: Giao diện chia 2 phần — bên trái: danh mục hàng NPC (cố định + xoay vòng), bên phải: ba lô người chơi. Tab Buyback riêng biệt.
 - **Hàng Limited Stock hết**: Ô item greyed-out với chữ đỏ "Hết hàng" và đồng hồ đếm ngược restock.
 - **Giao dịch thành công**: Flash vàng trên icon item + số Gold/Skill Shards bay lên rồi mờ dần.
