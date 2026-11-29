@@ -1,0 +1,77 @@
+[
+  {
+    "name": "MA_ENV_ASH_DEADTREE_A_L",
+    "small_clusters_round_1": 537,
+    "detached_groups_round_1": 0,
+    "size": [
+      199,
+      228
+    ],
+    "bbox": [
+      14,
+      16,
+      185,
+      212
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_A_M",
+    "small_clusters_round_1": 63,
+    "detached_groups_round_1": 0,
+    "size": [
+      120,
+      85
+    ],
+    "bbox": [
+      12,
+      8,
+      108,
+      76
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADGRASS_A_S",
+    "small_clusters_round_1": 46,
+    "detached_groups_round_1": 0,
+    "size": [
+      63,
+      53
+    ],
+    "bbox": [
+      7,
+      6,
+      54,
+      46
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_STUMP_A_M",
+    "small_clusters_round_1": 229,
+    "detached_groups_round_1": 0,
+    "size": [
+      105,
+      112
+    ],
+    "bbox": [
+      10,
+      11,
+      94,
+      101
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_RUINPILLAR_A_L",
+    "small_clusters_round_1": 384,
+    "detached_groups_round_1": 0,
+    "size": [
+      99,
+      216
+    ],
+    "bbox": [
+      7,
+      16,
+      91,
+      200
+    ]
+  }
+]
