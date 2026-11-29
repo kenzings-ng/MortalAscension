@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS & Enhanced Input)
 
@@ -128,7 +128,7 @@ Tất cả 4 Class cơ bản được mở khóa miễn phí ngay từ màn hìn
   - *Active 3 (Slot R) — Chân Ngôn Ánh Sáng (Holy Benediction):* Tụng chân ngôn hồi sinh tức thì 25% Máu và sạc đầy 40 Thể Lực cho toàn bộ đồng đội trong phạm vi 800cm (Tiêu hao: 45 Mana, CD: 25.0s).
   - *Active 4 (Slot F) — Trấn Ma Khí Công (Ki Palm Strike):* Lao tới chưởng mạnh một luồng chân khí nén áp sát, gây **60 điểm Posture Damage** lên Boss và ngắt quãng đòn vận chiêu nguy hiểm (Tiêu hao: 35 Mana, CD: 12.0s).
   - *Passive 2 — Phản Chiếu Thánh Quang (Radiant Backlash):* Khi lớp khiên *Kim Cương Thuẫn* bị đối phương đánh vỡ, nó phát nổ gây sát thương bằng 100% lượng khiên ban đầu lên kẻ tấn công.
-  - *Passive 3 — Bất Diệt Ý Chí (Unyielding Faith):* Khi nhận phải đòn đánh chí tử dẫn đến cái chết, nhân vật không gục ngã mà miễn nhiễm sát thương trong 1.5s và hồi phục 25% Max HP (Chỉ kích hoạt 1 lần duy nhất giữa 2 lần nghỉ Lửa Trại).
+  - *Passive 3 — Bất Diệt Ý Chí (Unyielding Faith):* Khi nhận phải đòn đánh chí tử dẫn đến cái chết, nhân vật không gục ngã mà miễn nhiễm sát thương trong 1.5s và hồi phục 25% Max HP (Thời gian hồi cố định: TBD — chốt khi cân bằng game).
 
 ---
 
@@ -159,9 +159,9 @@ stateDiagram-v2
     ClassInitialized --> GrimoireProgression: Học thêm Sách Kỹ Năng / Bí Kíp Chung
     GrimoireProgression --> MasteryMutation: Đột phá Lv 4-5 (Dùng Sách Trùng Loại hoặc Sách Vũ Khí Chung)
     
+    ClassInitialized --> ActionDeckCustomization: Hoán đổi Action Deck & respec kỹ năng ở bất kỳ đâu (4 Active + 3 Passive)
     ClassInitialized --> CitadelSafeZone: Trở về Tòa Thành (Vùng an toàn / Safe Zone)
-    CitadelSafeZone --> ActionDeckCustomization: Hoán đổi kỹ năng trong Loadout (4 Active + 3 Passive)
-    CitadelSafeZone --> ClassSwap: Tự do đổi sang Class Cơ Bản khác (Giữ nguyên tiến trình Grimoire)
+    CitadelSafeZone --> ClassSwap: Tự do đổi sang Class Cơ Bản khác tại Tòa Thành (Giữ nguyên tiến trình Grimoire)
     CitadelSafeZone --> InCombat: Rời Tòa Thành tiếp tục thám hiểm
 ```
 
@@ -292,7 +292,7 @@ The `acolyte_aegis_barrier` formula is defined as:
    - Sóng chân khí và việc hồi 30 Stamina KHÔNG kích hoạt.
    - Tập Sự rơi vào trạng thái Kiệt Sức (`State.Debuff.Exhausted`), tốc độ di chuyển giảm 30% và buộc phải dùng *Lăn Sinh Tồn (Desperation Roll)* với chi phí gấp đôi cho đến khi hồi trên 30 Stamina. *(Desperation Roll chưa triển khai trong code (theo quyết định 2026-10-09: giá trị code là chuẩn): `UPAGameplayAbility_Dash` chặn cú lướt khi Stamina < 25.)*
 
-5. **If người chơi thực hiện Chuyển Đổi Class Cơ Bản (Class Swap) tại Lửa Trại**:
+5. **If người chơi thực hiện Chuyển Đổi Class Cơ Bản (Class Swap) tại Tòa Thành**:
    - Toàn bộ cấp độ kỹ năng và số lượng Tàn Trang đã đầu tư trong Grimoire của Class cũ được bảo lưu vĩnh viễn 100%.
    - Nếu Class mới không tương thích với vũ khí đang cầm trên Paperdoll, hệ thống tự động gỡ vũ khí cũ vào túi đồ và gắn vũ khí mặc định của Class mới. Nếu túi đồ đầy ($30/30$), vũ khí cũ vẫn tạm giữ ở Slot nhưng bị khóa kích hoạt chiêu thức cho đến khi người chơi dọn dẹp túi đồ.
 
@@ -442,9 +442,9 @@ Tích hợp trực tiếp vào thanh trạng thái CommonUI của người chơi
   - **WHEN** người chơi tiến hành nâng cấp tại NPC hoặc giao diện Grimoire,
   - **THEN** chi phí Vàng và Tàn Trang Kỹ Năng từ Cấp 1 lên Cấp 3 được giảm chính xác $40\%$ so với giá quy chuẩn của Class Bậc T2; và tại Cấp 4 $\rightarrow$ Cấp 5 (Mastery), nếu thiếu Sách Kỹ Năng Độc Quyền, người chơi có thể sử dụng hợp lệ 1 cuốn Sách Võ Học Chung cùng loại vũ khí để đột phá thành công.
 
-- [ ] **AC-7 (Citadel Safe Zone Respec & Class Swap Safety):**
-  - **GIVEN** người chơi đang ở trong Tòa Thành (Vùng an toàn / Safe Zone),
-  - **WHEN** thực hiện hoán đổi giữa các Class Cơ Bản hoặc thay đổi bộ kỹ năng trong Action Deck (tối đa 4 Active + 3 Passive),
+- [ ] **AC-7 (Class Swap at Citadel & Action Deck/Respec Anywhere Safety):**
+  - **GIVEN** người chơi đang ở trong Tòa Thành (để đổi Class) hoặc ở bất kỳ đâu (để đổi Action Deck / respec kỹ năng),
+  - **WHEN** thực hiện hoán đổi giữa các Class Cơ Bản tại Tòa Thành, hoặc thay đổi/respec bộ kỹ năng trong Action Deck (tối đa 4 Active + 3 Passive) ở bất kỳ đâu,
   - **THEN** toàn bộ cấp độ kỹ năng và số lượng Tàn Trang đã đầu tư trong Grimoire của mọi class được giữ nguyên vẹn $100\%$, không xảy ra mất mát dữ liệu hoặc hoàn trả sai lệch.
 
 ---

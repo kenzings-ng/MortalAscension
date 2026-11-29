@@ -34,7 +34,7 @@ flowchart TD
     end
 
     subgraph Macro["3. Vòng Lặp Tiến Trình (Macro Loop: Giờ / Ngày)"]
-        Forge["Rèn dã ngoại & Khảm Boss Soul"] --> ClassEvolve["Thăng tiến Cây 16 Chức nghiệp"]
+        Forge["Rèn phân vùng & Khảm Boss Soul"] --> ClassEvolve["Thăng tiến Cây 16 Chức nghiệp"]
         ClassEvolve --> OutpostEconomy["Giao thương, chợ đen Smuggler & Karma"]
         OutpostEconomy --> HighRiskZone["Tiến vào vùng hiểm địa cấp cao"]
     end
@@ -88,8 +88,8 @@ Mỗi phiên chơi kéo dài từ 15 đến 45 phút, đưa người chơi qua c
 
 Vòng tuần hoàn giữ chân người chơi qua nhiều tuần và tháng:
 
-1. **Hệ thống Rèn dã ngoại phân vùng (Zone-Tiered Blacksmithing):**
-   - Nguyên liệu rơi từ quái và boss được mang về Lò rèn dã ngoại.
+1. **Hệ thống Thợ Rèn phân vùng (Zone-Tiered Blacksmithing):**
+   - Nguyên liệu rơi từ quái và boss được mang tới Lò rèn theo bậc (Tier 1 tại Verdant Bastion, Tier 2 tại **Torchward**, Tier 3 ngoài hoang dã **Forbidden Sanctum**).
    - Cường hóa trang bị từ $+1$ đến $+10$.
    - **Khảm linh hồn Boss (Boss Soul Socketing):** Biến đổi đặc tính vũ khí (ví dụ: khảm *Core of the Stone Golem* giúp đòn đánh thường có xác suất gây chấn động diện rộng).
 2. **Cây Chức nghiệp 16 Class (16-Class Progression Tree):**
@@ -98,7 +98,7 @@ Vòng tuần hoàn giữ chân người chơi qua nhiều tuần và tháng:
 3. **Hệ thống Kinh tế & Điểm Danh Dự (Karma & Smuggler Economy):**
    - Vàng là tiền tệ lưu thông chính, dùng sửa chữa, mua công thức và giao dịch.
    - Điểm **Karma**: Đo lường hành vi đạo đức giữa người chơi với người chơi (giúp đỡ người mới vs tấn công người khác ngoài vùng an toàn).
-   - Thợ buôn chợ đen dã ngoại (*Wandering Smuggler*) chỉ xuất hiện ngẫu nhiên và chỉ giao dịch với người chơi đạt yêu cầu Karma nhất định.
+   - Thương Nhân Lang Thang (*Wandering Smuggler*) xuất hiện ngẫu nhiên ở bất kỳ đâu trong thế giới (không neo tại điểm cố định; áp phụ phí với người chơi bị truy nã); riêng Chợ Đen nằm ngoài hoang dã **Forbidden Sanctum**.
 
 ---
 

@@ -115,7 +115,7 @@ Chuyển Sinh Linh Hồn (`systems-index.md:40`, `:78`) là việc một Ascenda
 
 | # | Mâu thuẫn | Xử lý |
 |---|---|---|
-| 1 | Hồi sinh: `zone-system.md:15` nói không dùng Lửa Trại, nhưng `:91`, `:96`, `:109`, `:247`, `:386`, `merchant-economy.md:21`, `:95`, `art-bible.md:26`, `:92` vẫn dùng. | **Đã chốt ở N4 (2026-11-29, X3)**: bỏ hẳn Lửa Trại và điểm lửa; chết → hồi sinh ở Tòa Thành người đó ghé sau cùng (Last Visited Citadel, khớp `zone-system.md:15`, `:53`, `:124`; `PACitadelComponent.h:16`); đăng xuất → vào lại đúng tọa độ đăng xuất. GDD/code còn nhắc Lửa Trại đang ở mức `Under Review` (xem `geography.md`). |
+| 1 | Hồi sinh: `zone-system.md:15` nói không dùng Lửa Trại, nhưng `:91`, `:96`, `:109`, `:247`, `:386`, `merchant-economy.md:21`, `:95`, `art-bible.md:26`, `:92` vẫn dùng. | **Đã chốt ở N4 (2026-11-29, X3)**: bỏ hẳn Lửa Trại và điểm lửa; chết → hồi sinh ở Tòa Thành người đó ghé sau cùng (Last Visited Citadel, khớp `zone-system.md:15`, `:53`, `:124`; `PACitadelComponent.h:16`); đăng xuất → vào lại đúng tọa độ đăng xuất. GDD đã bỏ Lửa Trại trong đợt đồng bộ N4 GDD (2026-11-29); code, story và `docs/` còn nhắc Lửa Trại đang ở mức `Under Review` (xem `geography.md`). |
 | 2 | "World Boss Thần Linh" không có trong danh sách boss nào; điều kiện mở God Slayer lệch giữa DECISIONS:45, `game-concept.md:141`, `:174`, `advanced-classes.md:19`, `:27`. | Lore định nghĩa loại thực thể (mục 4). Boss cụ thể: **N6**. Sửa điều kiện mở chạm DECISIONS §2: 🛑 hỏi chủ dự án. |
 | 3 | "Lãnh Chúa" vừa là boss thường (`game-concept.md:173`) vừa là World Boss bậc 4 (`character-visual-system.md:100`, `:112`). | Lore: Lãnh Chúa = sinh vật đã nuốt mảnh thần, ở mọi bậc; bậc do lượng mảnh. Phân tầng boss: **N6**. |
 | 4 | Nguồn sức mạnh Vệ Binh. | Đã giải quyết: luật 18. |

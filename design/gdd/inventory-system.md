@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-09-15  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Rương Tạm / Overflow Stash); 2026-09-15  
 > **Implements Pillar**: Meaningful Progression & Deep Customization  
 > **Target Engine**: Unreal Engine 5 (PrimaryDataAsset & UInventoryComponent)
 
@@ -151,7 +151,7 @@ flowchart TD
     subgraph DropWorld["1. RƠI RA THẾ GIỚI (WORLD LOOT)"]
         DropGround["Vật Phẩm Rơi Trên Đất<br/>(Hiển thị Cột Sáng theo Màu Độ Hiếm)"]
         PickupAction{"Người chơi nhặt [E]<br/>Túi đồ còn ô trống?"}
-        OverflowStash["Chuyển vào Rương Tạm (Mailbox)<br/>(Tối đa 20 ô - Lưu 3 lượt đi)"]
+        BagFull["Không thể nhặt (Không có Rương Tạm)<br/>Về Tòa Thành bán cho NPC hoặc nâng cấp ba lô"]
     end
 
     subgraph InventoryGrid["2. KHO ĐỒ CHÍNH (BACKPACK)"]
@@ -162,13 +162,13 @@ flowchart TD
         Equip["Trang Bị vào Paperdoll<br/>(Kích hoạt GameplayEffect GAS)"]
         Quickbar["Gán vào Khay Phím Tắt 1-4<br/>(Chỉ áp dụng Tiêu Hao)"]
         LearnSkill["Học Sách Kỹ Năng<br/>(Nạp vào Grimoire - Mất Sách)"]
-        Blacksmith["Đem tới Thợ Rèn Dã Ngoại<br/>(Rèn đúc / Nâng cấp trang bị)"]
+        Blacksmith["Đem tới Thợ Rèn Phân Vùng<br/>(Rèn đúc / Nâng cấp trang bị)"]
         Salvage["Phân Rã Tại NPC<br/>(Sách -> Tàn Trang; Đồ -> Quặng)"]
         Vendor["Bán Cho Thương Nhân<br/>(Thu về Tiền Vàng)"]
     end
 
     DropGround --> PickupAction
-    PickupAction -- "Túi đầy" --> OverflowStash
+    PickupAction -- "Túi đầy" --> BagFull
     PickupAction -- "Còn chỗ" --> InBackpack
 
     InBackpack --> Equip
@@ -207,7 +207,7 @@ $$\text{SellValue} = \text{BasePrice} \times \text{VendorSellPenalty} \times \te
 ## 8. Edge Cases & Xử Lý Ngoại Lệ
 
 1. **Túi Đầy Khi Diệt Boss Rơi Nhiều Đồ:**  
-   Nếu túi đồ không còn ô trống khi đồ Boss rơi ra đất, đồ sẽ tồn tại trên sàn đấu vô thời hạn cho đến khi người chơi rời khỏi map. Khi chuyển vùng hoặc chết, toàn bộ vật phẩm từ độ hiếm Rare trở lên chưa nhặt sẽ tự động được gửi về **Rương Tạm Thất Lạc (Overflow Stash / Mailbox)** tại Lửa trại (sức chứa tối đa 20 ô, lưu trữ trong vòng 3 lần thám hiểm kế tiếp).
+   Nếu túi đồ không còn ô trống khi đồ Boss rơi ra đất, đồ sẽ tồn tại trên sàn đấu vô thời hạn cho đến khi người chơi rời khỏi map. Trò chơi **không có Rương Tạm (Overflow Stash / Mailbox)** *(bỏ theo N4, DECISIONS §13)*: đồ chưa nhặt không được gửi đi đâu; muốn có chỗ trống, người chơi quay về Tòa Thành để bán đồ (trong bản MVP chỉ bán cho NPC; bán cho người chơi khác chỉ mở sau MVP theo `DECISIONS.md` §6), bỏ bớt đồ, hoặc nâng cấp ba lô để tăng sức chứa.
 2. **Tháo Trang Bị Khi Túi Đồ Đã Đầy:**  
    Nếu người chơi cố tình tháo một món đồ trên Paperdoll xuống túi khi túi đang $30/30$ ô, hệ thống chặn thao tác, phát âm thanh cảnh báo lỗi và hiển thị thông báo *"Túi đồ đã đầy, không thể tháo trang bị!"*.
 3. **Hoán Đổi Vũ Khí Trong Khi Đang Giao Chiến (Combat Weapon Swap):**  
@@ -239,7 +239,6 @@ $$\text{SellValue} = \text{BasePrice} \times \text{VendorSellPenalty} \times \te
 | `max_quickbar_slots` | 4 | 3 – 5 | Ô (Slots) | Số lượng ô phím nóng vật phẩm tiêu hao. |
 | `max_consumable_stack` | 20 | 10 – 50 | Cái/Ô | Giới hạn xếp chồng dược liệu tiêu hao. |
 | `max_material_stack` | 999 | 99 – 9999 | Cái/Ô | Giới hạn xếp chồng nguyên liệu rèn đúc. |
-| `overflow_stash_limit` | 20 | 10 – 30 | Ô (Slots) | Sức chứa tối đa của Rương Tạm Thất Lạc. |
 | `potion_use_duration` | 0.8 | 0.5 – 1.2 | Giây | Thời gian uống bình thuốc (chạy chậm 30%). |
 | `vendor_sell_penalty` | 0.30 | 0.20 – 0.50 | Tỷ lệ | Tỷ lệ vàng thu hồi khi bán đồ cho NPC (30%). |
 
@@ -272,4 +271,4 @@ $$\text{SellValue} = \text{BasePrice} \times \text{VendorSellPenalty} \times \te
 - [ ] **AC-3 (Quickbar Functional):** Nhấn các phím `[1]`, `[2]`, `[3]`, `[4]` kích hoạt đúng bình dược phẩm gán trong ô tương ứng, áp dụng hiệu ứng uống thuốc 0.8s và giảm 1 số lượng trong ngăn xếp.
 - [ ] **AC-4 (QoL Safety Checks):** Vật phẩm được gắn cờ `bIsLocked = true` không thể bị kéo thả vào ô bán của Thương nhân hoặc nút phân rã của Thợ rèn; bấm nút Bán Rác chỉ thanh lý các vật phẩm có cờ `bIsJunk = true`.
 - [ ] **AC-5 (Skill Book Class-Lock Integration):** Nhấp chuột phải vào Sách Kỹ Năng trong túi đồ kiểm tra đúng điều kiện `RequiredClassTag` và `!State.InCombat`, sau đó tiêu hao 1 sách và nạp chiêu thức vào Thư viện Grimoire.
-- [ ] **AC-6 (Overflow Stash Safety Net):** Khi diệt Boss với túi đồ đầy $30/30$, các vật phẩm độ hiếm Rare trở lên bị bỏ lại trên sàn sẽ xuất hiện đầy đủ trong Rương Tạm tại Lửa trại khi chuyển cảnh. *(Cập nhật 2026-10-10 (X7): "bậc Rare" → "độ hiếm Rare".)*
+- [ ] **AC-6 (Full Backpack — No Overflow Stash):** Khi diệt Boss với túi đồ đầy $30/30$, thao tác nhặt bị từ chối, vật phẩm vẫn nằm trên sàn đấu, và khi người chơi rời map hoặc chết, không vật phẩm nào được chuyển vào Rương Tạm hay Mailbox (hệ thống này không tồn tại).

@@ -3,7 +3,7 @@
 > **Status**: Approved (Sections 1–4: Visual Identity Foundation)  
 > **Target Aesthetic**: 2.5D Isometric HD-2D (PaperZD Pixel Art Sprites + 3D Volumetric Lighting)  
 > **Engine**: Unreal Engine 5.7 (Lumen, Niagara VFX, Paper2D/PaperZD)  
-> **Last Updated**: 2026-09-16  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, ánh sáng an toàn gắn với Tòa Thành); 2026-09-16  
 > **Core References**: *Octopath Traveler*, *Triangle Strategy*, *Hades*, *Dark Souls*  
 
 ---
@@ -23,7 +23,7 @@ Mọi quyết định về tạo hình, dựng shader và ánh sáng trong game 
    - *Trụ cột phục vụ*: *True Skill Expression* (Nhận biết nhanh để né đòn).
 
 2. **Nguyên Tắc 2: Ánh Sáng Khắc Họa Sự Hoang Tàn (Lighting Carries the Danger)**
-   - *Nguyên tắc*: Thế giới dã ngoại mang tông màu trầm tối, hoang phế. Mọi điểm sáng rực rỡ xuất hiện đều mang ý nghĩa sống còn: đốm lửa trại an toàn tại Sanctuary, hào quang kỹ năng thi triển, hoặc vùng đỏ rực báo động đòn quét của Boss (Telegraph Decals).
+   - *Nguyên tắc*: Thế giới dã ngoại mang tông màu trầm tối, hoang phế. Mọi điểm sáng rực rỡ xuất hiện đều mang ý nghĩa sống còn: cột hào quang và ánh lửa ấm tại Tòa Thành (Citadel Sanctuary), hào quang kỹ năng thi triển, hoặc vùng đỏ rực báo động đòn quét của Boss (Telegraph Decals).
    - *Design Test*: Khi băn khoăn về độ sáng của một khu vực, nguyên tắc này yêu cầu **để bóng tối bao trùm cảnh quan và chỉ dùng ánh sáng động để dẫn dắt sự chú ý của người chơi vào tâm điểm chiến đấu**.
    - *Trụ cột phục vụ*: *High Stakes Wilderness & Living World*.
 
@@ -40,7 +40,7 @@ Mọi quyết định về tạo hình, dựng shader và ánh sáng trong game 
 |---|---|---|---|:---:|
 | **1. Khám Phá Dã Ngoại (Wilderness Exploration)** | Căng thẳng, cô độc, cảnh giác cao độ (*Suspense, Desolation*) | Ánh sáng trăng mờ lạnh (~6500K), sương mù thể tích (Volumetric Fog), tương phản trung bình. | Rêu lân tinh phát sáng le lói trên phế tích cổ; đom đóm trôi dạt trong đêm tối. | *Measured, Tense* |
 | **2. Giao Tranh Boss Thế Giới (Boss Encounter)** | Kịch tính, ngột ngạt, dồn dập (*High Stakes, Adrenaline*) | Tương phản cực cao (High Contrast). Đấu trường chìm trong bóng tối, chỉ được thắp sáng bởi ánh mắt rực lửa của Boss (~2500K). | Decal cảnh báo quét đòn đỏ rực (Telegraphs) tương phản mạnh với mặt đất đá đen; mảnh vụn đá nổ tung. | *Frenetic, Explosive* |
-| **3. Trạm Nghỉ An Toàn (Sanctuary / Camp)** | Nhẹ nhõm, ấm cúng, an tâm (*Relief, Haven*) | Ánh lửa vàng hổ phách ấm áp (~2200K) từ lò than Thợ rèn xua tan bóng tối trong bán kính 1000cm. | Tàn than hồng bay lơ lửng, khói bếp bốc lên nhẹ nhàng; mặt nước hồ phản chiếu ánh lửa. | *Contemplative, Peaceful* |
+| **3. Tòa Thành An Toàn (Citadel Sanctuary)** | Nhẹ nhõm, ấm cúng, an tâm (*Relief, Haven*) | Ánh lửa vàng hổ phách ấm áp (~2200K) từ lò than Thợ rèn xua tan bóng tối trong bán kính 1000cm. | Tàn than hồng bay lơ lửng, khói bếp bốc lên nhẹ nhàng; mặt nước hồ phản chiếu ánh lửa. | *Contemplative, Peaceful* |
 | **4. Chạm Trán Đồ Tể (Wanted PK Confrontation)** | Đe dọa, rình rập, nguy hiểm chết chóc (*Dread, Predatory*) | Tông màu toàn cảnh bị khử bão hòa nhẹ (Desaturate 15%), nổi bật luồng hào quang đỏ thẫm (Crimson Outline) quanh kẻ PK. | Vệt bóng mờ đen kéo dài sau mỗi bước chạy của kẻ Đồ Tể; ánh mắt rực đỏ như thú săn mồi. | *Sudden, Threatening* |
 
 ---
@@ -79,7 +79,7 @@ Mỗi Class nhân vật trong *Mortal Ascension* được định hình bởi m�
 [#121316] Obsidian Black    ── Nền tảng thế giới, đá phế tích, bóng tối sâu thẳm
 [#2C3038] Charcoal Slate    ── Giáp sắt hoen rỉ, thân gỗ cháy, đất đá trung tính
 [#9E1A1A] Crimson Blood     ── Vùng báo động đỏ, sát khí Đồ Tể, vệt máu tử trận
-[#E6A122] Amber Gold        ── Ngọn lửa Sanctuary, tiền tệ Vàng, trang bị Thần Thoại
+[#E6A122] Amber Gold        ── Hào quang Tòa Thành (Citadel Sanctuary), tiền tệ Vàng, trang bị Thần Thoại
 [#1ED5C6] Spectral Cyan     ── Hào quang Lướt né I-frame, ma pháp Arcanist, mana
 [#E8ECEB] Sacred Bone White ── Ánh sáng Thánh tẩy Acolyte, chữ viết UI sắc nét
 ```
@@ -89,7 +89,7 @@ Mỗi Class nhân vật trong *Mortal Ascension* được định hình bởi m�
 | Màu Sắc | Mã Màu | Ý Nghĩa Trong Trò Chơi | Ứng Dụng Thực Tế |
 |---|:---:|---|---|
 | 🔴 **Đỏ Máu (Crimson)** | `#9E1A1A` | **Cực Kỳ Nguy Hiểm & Tử Trận** | Decal cảnh báo đòn Boss (Telegraph), Thanh Máu kẻ thù, Hào quang kẻ PK Red-Name. |
-| 🟡 **Vàng Hổ Phách (Amber)** | `#E6A122` | **An Toàn, Cơ Hội & Giá Trị Cao** | Lửa trại Sanctuary, Thanh Thể khí Boss bị vỡ (Stagger), Đồ rơi Legendary. |
+| 🟡 **Vàng Hổ Phách (Amber)** | `#E6A122` | **An Toàn, Cơ Hội & Giá Trị Cao** | Hào quang Tòa Thành (Citadel Sanctuary), Thanh Thể khí Boss bị vỡ (Stagger), Đồ rơi Legendary. |
 | 🔵 **Xanh Lam/Ngọc (Cyan)** | `#1ED5C6` | **Ma Thuật & Bất Khả Xâm Phạm** | Thanh Thể lực & Mana, Vệt bóng mờ Pixel Dash (I-Frame), Kỹ năng dịch chuyển. |
 | ⚪ **Trắng Xương (Bone White)** | `#E8ECEB` | **Thông Tin Trung Tính & Thánh Thiện** | Chữ số sát thương cơ bản, Font chữ HUD, Hào quang hồi phục của Acolyte. |
 | 🟣 **Tím Hư Không (Void Purple)** | `#6A1B9A` | **Tha Hóa & Nguyền Rủa** | Vùng đất Contested độc hại, Hiệu ứng trừ giáp. |

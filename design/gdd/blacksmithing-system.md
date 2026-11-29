@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-10-10 (Y1: ví dụ giá sửa đồ Rare 125 → 300 (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15  
+> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: lò rèn T2 trong Torchward, T3 ngoài hoang dã Forbidden Sanctum); 2026-10-10 (Y1: ví dụ giá sửa đồ Rare 125 → 300 (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15  
 > **Implements Pillar**: Meaningful Progression & High-Risk High-Reward Exploration  
 > **Target Engine**: Unreal Engine 5 (Crafting DataAssets & DataTable)
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Hệ thống Thợ Rèn Phân Vùng (Zone-tiered Blacksmithing System) là trụ cột kinh tế chế tác và cường hóa trang bị cốt lõi trong Mortal Ascension, kết nối trực tiếp tài nguyên thu thập từ quái vật, mảnh vỡ bộ phận Boss ([`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md)) và trang bị trong kho đồ ([`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md)) với động lực khám phá thế giới mở. Khác với các tựa game nhập vai truyền thống vốn tập trung mọi dịch vụ thợ rèn tại khu an toàn trung tâm, hệ thống phân bổ các lò rèn thành **3 cấp độ dã ngoại phân vùng**—từ *Thợ Rèn Tiền Trạm* tại khu an toàn (chuyên sửa chữa và rèn đồ Common/Uncommon/Rare, giới hạn +3), *Thợ Rèn Dã Ngoại* nơi rừng sâu nguy hiểm (mở khóa trang bị Epic, giới hạn +6 và đục 2 lỗ khảm ngọc), cho đến *Lò Rèn Cấm Địa* ẩn sâu trong lãnh địa Lãnh Chúa (nơi duy nhất đúc được Thần Binh Legendary từ Linh Hồn Boss, giới hạn +10 và mở khóa ô khảm Prismatic thứ 3).
+Hệ thống Thợ Rèn Phân Vùng (Zone-tiered Blacksmithing System) là trụ cột kinh tế chế tác và cường hóa trang bị cốt lõi trong Mortal Ascension, kết nối trực tiếp tài nguyên thu thập từ quái vật, mảnh vỡ bộ phận Boss ([`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md)) và trang bị trong kho đồ ([`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md)) với động lực khám phá thế giới mở. Khác với các tựa game nhập vai truyền thống vốn tập trung mọi dịch vụ thợ rèn tại một thành trung tâm duy nhất, hệ thống phân bổ các lò rèn thành **3 bậc phân vùng**—từ *Thợ Rèn Tiền Trạm* tại thành **Verdant Bastion** (chuyên sửa chữa và rèn đồ Common/Uncommon/Rare, giới hạn +3), *Thợ Rèn Dã Ngoại* (Tier 2) đặt trong thành **Torchward** (mở khóa trang bị Epic, giới hạn +6 và đục 2 lỗ khảm ngọc), cho đến *Lò Rèn Cấm Địa* (Tier 3) đặt ngoài hoang dã **Forbidden Sanctum** (nơi duy nhất đúc được Thần Binh Legendary từ Linh Hồn Boss, giới hạn +10 và mở khóa ô khảm Prismatic thứ 3).
 
 Được xây dựng trên triết lý **"Rủi ro cao - Phần thưởng xứng đáng" (High-Risk High-Reward)** và thế giới mở không rào chắn cấp độ nhân vật (Non-gated Open World), hệ thống trao quyền cho những người chơi có kỹ năng phản xạ và né tránh thượng thừa khả năng mạo hiểm tiến sâu vào các vùng cấm địa nguy hiểm từ sớm để rèn đúc những món trang bị tối thượng vượt bậc. Hệ thống cung cấp các tính năng: Đúc Trang Bị Mới (Crafting), Cường Hóa Chỉ Số (Enhancement +1 đến +10), Khảm Ngọc (Gem Sockets), Đúc Thần Binh từ Linh Hồn Boss (Boss Soul Forging), Phân Rã Sách Kỹ Năng thừa thành Tàn Trang (`item_skill_shard`), và Nâng cấp mở rộng sức chứa túi đồ (30 đến 60 ô).
 
@@ -34,14 +34,14 @@ Hệ thống Thợ Rèn Phân Vùng mang đến trải nghiệm cảm xúc trự
 
 ### Core Rules
 
-#### 1. Ma Trận Phân Cấp 3 Bậc Thợ Rèn Dã Ngoại (3-Tier Blacksmithing Matrix)
-Khác biệt hoàn toàn với các tựa game MMORPG gom mọi dịch vụ vào thành chính, thế giới của Mortal Ascension phân bổ các lò rèn rải rác ngoài thế giới theo 3 cấp độ hiểm nguy:
+#### 1. Ma Trận Phân Cấp 3 Bậc Thợ Rèn Phân Vùng (3-Tier Blacksmithing Matrix)
+Thế giới của Mortal Ascension phân bổ các lò rèn theo 3 bậc phân vùng — Tier 1 và Tier 2 đặt an toàn trong Tòa Thành của vùng tương ứng, còn Tier 3 đặt ngoài hoang dã Cấm Địa:
 
 | Bậc Lò Rèn | Tên Cơ Sở Rèn | Vị Trí Địa Lý & Mức Nguy Hiểm | Độ Hiếm Trang Bị Cho Phép Rèn | Giới Hạn Cường Hóa | Dịch Vụ Đặc Thù |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| **Tier 1** | **Thợ Rèn Tiền Trạm** *(Outpost Forge)* | Khu an toàn thành trấn, Tiền trạm ban đầu (Vùng an toàn). | **Common, Uncommon & Rare** | Tối đa **+3** | • Sửa chữa độ bền trang bị.<br>• Phân rã Sách thừa ra Tàn Trang Kỹ Năng.<br>• Nâng cấp túi đồ Bậc 1 (30 $\rightarrow$ 40 ô). |
-| **Tier 2** | **Thợ Rèn Dã Ngoại** *(Field Forge)* | Rừng sâu, hẻm núi hiểm trở (Vùng quái Cấp 20+). | Mở khóa **Epic** | Tối đa **+6** | • Đục tối đa 2 Lỗ Khảm Ngọc (Gem Sockets).<br>• Rèn trang bị từ mảnh vỡ Boss sơ cấp.<br>• Nâng cấp túi đồ Bậc 2 (40 $\rightarrow$ 50 ô). |
-| **Tier 3** | **Lò Rèn Cấm Địa** *(Forbidden Forge)* | Ẩn sâu trong lòng hang nham thạch của Lãnh Chúa (Cấp 35+). | Độc quyền **Legendary (Thần Binh Boss)** | Đỉnh phong **+10** | • Đúc Thần Binh từ Linh Hồn Lãnh Chúa (Boss Soul).<br>• Đục Lỗ Khảm thứ 3 (Prismatic Socket).<br>• Nâng cấp túi đồ Bậc 3 (50 $\rightarrow$ 60 ô tối đa). |
+| **Tier 1** | **Thợ Rèn Tiền Trạm** *(Outpost Forge)* | Trong thành **Verdant Bastion** (vùng Verdant Frontier — Vùng an toàn). | **Common, Uncommon & Rare** | Tối đa **+3** | • Sửa chữa độ bền trang bị.<br>• Phân rã Sách thừa ra Tàn Trang Kỹ Năng.<br>• Nâng cấp túi đồ Bậc 1 (30 $\rightarrow$ 40 ô). |
+| **Tier 2** | **Thợ Rèn Dã Ngoại** *(Field Forge)* | Trong thành **Torchward** (vùng Ashen Wilderness — Vùng an toàn). | Mở khóa **Epic** | Tối đa **+6** | • Đục tối đa 2 Lỗ Khảm Ngọc (Gem Sockets).<br>• Rèn trang bị từ mảnh vỡ Boss sơ cấp.<br>• Nâng cấp túi đồ Bậc 2 (40 $\rightarrow$ 50 ô). |
+| **Tier 3** | **Lò Rèn Cấm Địa** *(Forbidden Forge)* | Ngoài hoang dã **Forbidden Sanctum**, tách khỏi Sanctum Fortress (Vùng quái Cấp 35+). | Độc quyền **Legendary (Thần Binh Boss)** | Đỉnh phong **+10** | • Đúc Thần Binh từ Linh Hồn Lãnh Chúa (Boss Soul).<br>• Đục Lỗ Khảm thứ 3 (Prismatic Socket).<br>• Nâng cấp túi đồ Bậc 3 (50 $\rightarrow$ 60 ô tối đa). |
 
 *(Cập nhật 2026-10-10 (X7): độ hiếm trang bị gọi bằng tên — Common/Uncommon/Rare/Epic/Legendary — không dùng "Tier/Bậc" (DECISIONS.md §1); "Tier" trong tài liệu này chỉ dùng cho bậc lò rèn.)*
 
@@ -112,9 +112,9 @@ flowchart TD
     end
 
     subgraph BlacksmithTiers["2. CẤP ĐỘ THỢ RÈN"]
-        T1["Tier 1: Thợ Rèn Tiền Trạm<br/>(Thành Trấn / An Toàn)"]
-        T2["Tier 2: Thợ Rèn Dã Ngoại<br/>(Vùng Hoang Dã Cấp 20+)"]
-        T3["Tier 3: Lò Rèn Cấm Địa<br/>(Hang Boss Cấp 35+)"]
+        T1["Tier 1: Thợ Rèn Tiền Trạm<br/>(Trong Thành Verdant Bastion)"]
+        T2["Tier 2: Thợ Rèn Dã Ngoại<br/>(Trong Thành Torchward)"]
+        T3["Tier 3: Lò Rèn Cấm Địa<br/>(Ngoài Hoang Dã Forbidden Sanctum)"]
     end
 
     subgraph ServiceSelection["3. DỊCH VỤ KHẢ DỤNG"]
@@ -135,9 +135,9 @@ flowchart TD
     end
 
     PlayerInWorld --> FindForge
-    FindForge -- "Khu an toàn" --> T1
-    FindForge -- "Rừng sâu hoang dã" --> T2
-    FindForge -- "Hang Lãnh Chúa" --> T3
+    FindForge -- "Thành Verdant Bastion" --> T1
+    FindForge -- "Thành Torchward" --> T2
+    FindForge -- "Hoang dã Forbidden Sanctum" --> T3
 
     T1 --> Repair
     T1 --> Salvage
@@ -167,7 +167,7 @@ flowchart TD
 | :--- | :--- | :--- | :--- |
 | **Inventory System** | Danh sách Item, Quặng rèn, Đá quý, Mảnh vỡ Boss trong túi đồ | Trừ nguyên liệu; cập nhật cấp độ $+N$, dòng khảm ngọc và chỉ số trang bị | Inventory quản lý lưu trữ; Blacksmith sở hữu logic công thức và tỷ lệ rèn. |
 | **Stagger System (Part Breaking)** | Mảnh vỡ Sừng, Đuôi, Giáp, Cánh Boss thu được sau khi phá bộ phận | Chuyển hóa các mảnh vỡ thành nguyên liệu bắt buộc để đúc đồ Epic và Thần Binh Legendary | Stagger quản lý tỷ lệ rơi mảnh vỡ; Blacksmith sở hữu công thức phối trộn. |
-| **Zone System (World Openness)** | Tọa độ và trạng thái khám phá lò rèn dã ngoại của người chơi | Mở khóa dịch vụ tương ứng với cấp độ lò rèn người chơi đã tiếp cận | Zone quản lý vị trí địa lý; Blacksmith quản lý quyền mở menu dịch vụ. |
+| **Zone System (World Openness)** | Tọa độ và trạng thái khám phá các lò rèn phân vùng của người chơi | Mở khóa dịch vụ tương ứng với cấp độ lò rèn người chơi đã tiếp cận | Zone quản lý vị trí địa lý; Blacksmith quản lý quyền mở menu dịch vụ. |
 | **Attributes Engine (GAS)** | Chỉ số cơ bản của trang bị | Cấp thêm các `GameplayEffect` cộng chỉ số theo cấp $+N$ và ngọc khảm | Attributes tính toán chỉ số cuối; Blacksmith cấp thông số Modifier. |
 
 ---
@@ -272,7 +272,7 @@ The `salvage_yield_formula` is defined as:
    - Giao diện hiển thị thông báo từ chối: *"Ngọn lửa tiền trạm quá yếu, không thể tôi luyện thần binh này. Hãy tìm đến Thợ Rèn Dã Ngoại hoặc Lò Rèn Cấm Địa!"*.
    - *Quy tắc cứu hộ:* Thợ rèn Tier 1 vẫn được phép sửa chữa độ bền trang bị với chi phí vàng quy chuẩn, đảm bảo người chơi không bao giờ bị kẹt với món đồ hỏng khi quay về thành.
 
-2. **If người chơi bị quái vật tấn công trong lúc đang mở giao diện rèn đúc tại Thợ Rèn Dã Ngoại (Tier 2 / Tier 3)**:
+2. **If người chơi bị quái vật tấn công trong lúc đang mở giao diện rèn đúc tại Lò Rèn Cấm Địa (chỉ áp dụng cho Tier 3 ngoài hoang dã; Tier 1 tại Verdant Bastion và Tier 2 tại Torchward nằm trong vùng an toàn Tòa Thành)**:
    - Giao diện thợ rèn lập tức tự động đóng lại (`ForceCloseUI`), nhân vật chuyển ngay sang trạng thái giao chiến (`State.InCombat`).
    - Toàn bộ trang bị và nguyên liệu đang đặt trên ô chế tác được hoàn trả nguyên vẹn về túi đồ ngay lập tức; không xảy ra hiện tượng mất mát vật phẩm.
 
@@ -312,7 +312,7 @@ The `salvage_yield_formula` is defined as:
 
 | Hệ Thống Hạ Nguồn | Bản Tả Thiết Kế (GDD) | Bản Chất Phụ Thuộc | Kỳ Vọng Hệ Thống Cung Cấp |
 | :--- | :--- | :---: | :--- |
-| **Zone System & Checkpoints** | `design/gdd/zone-system.md` | **Tương Thích (Soft)** | Xác định vị trí địa lý của 3 bậc lò rèn ngoài thế giới mở; kích hoạt menu dịch vụ rèn khi người chơi tiếp cận đe rèn trong vùng đất tương ứng. |
+| **Zone System & Citadel Sanctuaries** | `design/gdd/zone-system.md` | **Tương Thích (Soft)** | Xác định vị trí địa lý của 3 bậc lò rèn (Tier 1 trong Verdant Bastion, Tier 2 trong Torchward, Tier 3 ngoài hoang dã Forbidden Sanctum); kích hoạt menu dịch vụ rèn khi người chơi tiếp cận đe rèn tương ứng. |
 | **Merchant Economy Loop** | `design/gdd/merchant-economy.md` | **Kinh Tế (Soft)** | Thợ rèn đóng vai trò là "Bồn Rửa Vàng" (Primary Gold Sink) lớn nhất game, cân bằng lượng tiền người chơi kiếm được từ thương nhân và diệt quái. |
 
 ---
@@ -327,7 +327,7 @@ Bảng tổng hợp các biến số cân bằng kinh tế và rèn đúc dành 
 | `WeaponEnhanceMasteryBonus` | **0.10** | 0.05 – 0.20 | Tỷ lệ | **Cao (>0.20):** Mốc $+10$ quá áp đảo, gây mất cân bằng nghiêm trọng.<br>**Thấp (<0.05):** Mất đi cảm giác đột phá đỉnh phong của Thần Binh. |
 | `ArmorEnhanceDefensePerLevel`| **0.06** | 0.04 – 0.10 | Tỷ lệ | **Cao (>0.10):** Người chơi trở nên bất tử (Tanker quá lố trước Boss).<br>**Thấp (<0.04):** Mặc đồ cường hóa vẫn cảm thấy mỏng manh như thường. |
 | `EnhanceRate_Safe` *(+1 $\rightarrow$ +3)* | **1.00** | 1.00 | Tỷ lệ | **Cố định:** Luôn là 100% để tạo bước đệm tâm lý an toàn đầu game. |
-| `EnhanceRate_Mid_Base` *(+4)* | **0.70** | 0.50 – 0.80 | Tỷ lệ | **Cao (>0.80):** Quá dễ đạt mốc $+6$ tại vùng hoang dã.<br>**Thấp (<0.50):** Gây nản lòng khi mới chuyển sang giai đoạn giữa game. |
+| `EnhanceRate_Mid_Base` *(+4)* | **0.70** | 0.50 – 0.80 | Tỷ lệ | **Cao (>0.80):** Quá dễ đạt mốc $+6$ tại Tier 2 (Torchward).<br>**Thấp (<0.50):** Gây nản lòng khi mới chuyển sang giai đoạn giữa game. |
 | `EnhanceRate_High_Base` *(+7)*| **0.40** | 0.25 – 0.50 | Tỷ lệ | **Cao (>0.50):** Giảm giá trị của Lò Rèn Cấm Địa.<br>**Thấp (<0.25):** Tỷ lệ xịt quá cao gây ức chế tâm lý. |
 | `EnhanceRate_Mastery` *(+10)* | **0.15** | 0.10 – 0.25 | Tỷ lệ | **Cao (>0.25):** Thần Binh $+10$ trở nên đại trà.<br>**Thấp (<0.10):** Rào cản quá cực đoan, tạo cảm giác bất khả thi. |
 | `GemUnsocketFee` | **100** | 50 – 250 | Vàng | **Cao (>250):** Người chơi ngần ngại thử nghiệm phối ngọc tự do.<br>**Thấp (<50):** Chi phí quá nhỏ không đủ tạo giá trị kinh tế. |
@@ -422,4 +422,4 @@ Bảng tổng hợp các biến số cân bằng kinh tế và rèn đúc dành 
 
 ## Open Questions
 
-*Không còn câu hỏi thiết kế tồn đọng. Toàn bộ cơ chế phân cấp thợ rèn dã ngoại, tỷ lệ cường hóa an toàn và chi phí mở rộng túi đồ đã đồng bộ hoàn hảo với Inventory & 5-Rarity Item Database và Stagger System.*
+*Không còn câu hỏi thiết kế tồn đọng. Toàn bộ cơ chế phân cấp thợ rèn phân vùng, tỷ lệ cường hóa an toàn và chi phí mở rộng túi đồ đã đồng bộ hoàn hảo với Inventory & 5-Rarity Item Database và Stagger System.*

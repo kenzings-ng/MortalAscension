@@ -35,7 +35,7 @@
 
 > Cập nhật 2026-11-11 (ROADMAP Giai đoạn N, mục N3). Nguồn duy nhất: [`design/narrative/world/world-bible.md`](../narrative/world/world-bible.md); tông: [`tone-guide.md`](../narrative/world/tone-guide.md). Mục này chỉ tóm tắt.
 
-Một vị thần đã rơi xuống và chết; nơi thần rơi là một lòng chảo, xác thần nằm ở tâm (Forbidden Sanctum). **Hệ Thống** (cấp độ, class, kỹ năng) là luật còn sót của xác thần, mọi cư dân nhìn thấy. Phàm nhân thăng lên bằng thần tính vay mượn từ chữ thần và mảnh thần mà Lãnh Chúa đã nuốt. Người chơi là **Ascendant**: người mang tia lửa của chính vị thần, nên chết rồi được lửa của mảnh thần nắn lại (vị trí hồi sinh: N4). Mối đe dọa trung tâm là cơn đói Hư Không (Void Sovereign) và phe người muốn dựng lại thần. Tông: u tối có phẩm giá.
+Một vị thần đã rơi xuống và chết; nơi thần rơi là một lòng chảo, xác thần nằm ở tâm (Forbidden Sanctum). **Hệ Thống** (cấp độ, class, kỹ năng) là luật còn sót của xác thần, mọi cư dân nhìn thấy. Phàm nhân thăng lên bằng thần tính vay mượn từ chữ thần và mảnh thần mà Lãnh Chúa đã nuốt. Người chơi là **Ascendant**: người mang tia lửa của chính vị thần, nên chết rồi được lửa của mảnh thần nắn lại (hồi sinh tại Tòa Thành ghé sau cùng — Last Visited Citadel; đăng xuất vào lại đúng tọa độ). Mối đe dọa trung tâm là cơn đói Hư Không (Void Sovereign) và phe người muốn dựng lại thần. Tông: u tối có phẩm giá.
 
 ## 3. Core Fantasy & 4 Unique Hooks
 
@@ -66,7 +66,7 @@ Một thế giới nơi cấp độ không thể che giấu sự non nớt, và 
    - **Gột Rửa Tội Ác (Atonement)**: Chuộc tội bằng cách sinh tồn ngoài hoang dã (+2 Karma/10 phút), làm nhiệm vụ chuộc tội tiêu diệt quái cấm địa, hoặc nộp phạt bồi thường tại Chợ Đen.
 
 4. **Kinh Tế Dã Ngoại & Thợ Rèn Phân Tầng Theo Vùng (Zone-tiered Smithing):**
-   - Lò rèn dã ngoại phân bố khắp 3 bậc hiểm nguy. Người chơi có thể lập tổ đội hộ tống hoặc lén lút độc hành qua bãi quái cạnh tranh khốc liệt để tiếp cận Lò Rèn Cấm Địa đúc Thần Binh từ Linh Hồn Boss.
+   - Lò rèn phân tầng theo 3 vùng (Tier 1 tại Verdant Bastion, Tier 2 tại **Torchward**, Tier 3 ngoài hoang dã **Forbidden Sanctum**). Người chơi có thể lập tổ đội hộ tống hoặc lén lút độc hành qua bãi quái cạnh tranh khốc liệt để tiếp cận Lò Rèn Cấm Địa đúc Thần Binh từ Linh Hồn Boss.
 
 ---
 
