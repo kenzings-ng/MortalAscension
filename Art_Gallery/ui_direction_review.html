@@ -1,0 +1,3261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mortal Ascension — Chọn Hướng UI/HUD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Alegreya:wght@400;600;700&family=Barlow+Condensed:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,700&family=Grenze:wght@600;700&family=Handjet:wght@600;700&family=Noto+Sans:wght@400;600;700&family=Tiny5&family=VT323&display=swap">
+  <style>
+    :root {
+      --bg-page: #0C0D10;
+      --bg-surface: #14161B;
+      --bg-surface-2: #1A1D24;
+      --border-subtle: #2A2E38;
+      --border-strong: #464C5C;
+      --text-main: #E8ECEB;
+      --text-muted: #B0B4BC;
+      --accent-gold: #E6A122;
+      --accent-bronze: #C89B3C;
+      --accent-cyan: #1ED5C6;
+      --danger-stop: #F59E0B;
+      /* Locked 5-rarity colors from design/gdd/inventory-system.md:36-40 */
+      --r-common: #D1D5DB;
+      --r-uncommon: #10B981;
+      --r-rare: #3B82F6;
+      --r-epic: #8B5CF6;
+      --r-legendary: #F59E0B;
+      /* Quarantined Boss/PK red: design/gdd/itemization.md:595 */
+      --pk-boss-red: #9E1A1A;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: "Be Vietnam Pro", "Noto Sans", system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #F2C15A;
+      text-decoration: none;
+    }
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+      outline: 2px solid var(--accent-gold);
+      outline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: #1F232C;
+      color: #E0E6ED;
+      padding: 1px 5px;
+      border-radius: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 20px 16px 72px;
+      display: grid;
+      gap: 36px;
+    }
+
+    /* Sticky quick nav */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(12, 13, 16, 0.94);
+      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(6px);
+    }
+    .top-nav-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+    }
+    .nav-brand {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-right: auto;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      padding: 5px 10px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+    }
+    .nav-links a:hover {
+      border-color: var(--accent-gold);
+      text-decoration: none;
+    }
+
+    /* Sections */
+    .section {
+      display: grid;
+      gap: 18px;
+      scroll-margin-top: 64px;
+      min-width: 0;
+    }
+    .section-head {
+      display: grid;
+      gap: 6px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 12px;
+    }
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+    h1, h2, h3, h4 {
+      margin: 0;
+      line-height: 1.25;
+    }
+    .hero-title {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(30px, 5vw, 48px);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text-main);
+    }
+    h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(24px, 3.2vw, 32px);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    h3 {
+      font-size: 18px;
+      font-weight: 700;
+    }
+    p {
+      margin: 0;
+    }
+    ul, ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li + li {
+      margin-top: 6px;
+    }
+
+    /* Callout cards */
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 18px;
+      display: grid;
+      gap: 12px;
+      min-width: 0;
+    }
+    .card-highlight {
+      border-color: var(--accent-bronze);
+      background: #171512;
+    }
+    .card-warn {
+      border-color: #9A6B1A;
+      background: #19150E;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface-2);
+      color: var(--text-main);
+      letter-spacing: 0.02em;
+      white-space: normal;
+      max-width: 100%;
+    }
+    .badge-ok {
+      border-color: #10B981;
+      color: #6EE7B7;
+      background: #0D221B;
+    }
+    .badge-mild {
+      border-color: #E6A122;
+      color: #FCD34D;
+      background: #241B0B;
+    }
+    .badge-stop {
+      border-color: #F59E0B;
+      color: #FDE68A;
+      background: #2C180A;
+    }
+    .badge-rec {
+      border-color: #1ED5C6;
+      color: #99F6E4;
+      background: #0B2524;
+    }
+    .badge-new {
+      border-color: #8B5CF6;
+      color: #DDD6FE;
+      background: #1E1333;
+    }
+    .badge-q {
+      border-color: #F59E0B;
+      color: #FDE68A;
+      background: #271C0B;
+    }
+    .badge-z1 {
+      border-color: #7A889B;
+      color: #CBD5E1;
+      background: #1B2028;
+    }
+    .badge-locked {
+      border-color: #6B7280;
+      color: #E5E7EB;
+      background: #1F242B;
+    }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+      gap: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+      gap: 18px;
+    }
+
+    /* Findings list */
+    .findings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 12px;
+    }
+    .finding-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-bronze);
+      padding: 12px 14px;
+      display: grid;
+      gap: 6px;
+      font-size: 14px;
+      min-width: 0;
+    }
+    .glossary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 10px;
+    }
+    .glossary-item {
+      background: #101217;
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      font-size: 13.5px;
+      display: grid;
+      gap: 4px;
+      align-content: start;
+      min-width: 0;
+    }
+    .glossary-item strong {
+      color: var(--accent-gold);
+      font-size: 13px;
+    }
+    .finding-num {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    /* Hard constraints */
+    .rules-list {
+      display: grid;
+      gap: 10px;
+    }
+    .rule-item {
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 12px 14px;
+      font-size: 14px;
+      min-width: 0;
+    }
+    .rule-item > div {
+      min-width: 0;
+    }
+    .rule-idx {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 13px;
+      background: #221D14;
+      border: 1px solid var(--accent-bronze);
+      color: var(--accent-gold);
+    }
+    .rarity-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .rarity-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 10px;
+      background: #100F0E;
+      border: 2px solid;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Conflicts cards */
+    .conflict-list {
+      display: grid;
+      gap: 14px;
+    }
+    .conflict-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 16px;
+      display: grid;
+      gap: 10px;
+      min-width: 0;
+    }
+    .conflict-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+      min-width: 0;
+    }
+    .conflict-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 10px;
+    }
+    .conflict-box {
+      background: #101217;
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      font-size: 13.5px;
+      display: grid;
+      gap: 4px;
+      min-width: 0;
+    }
+    .conflict-box strong {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+    .conflict-rec {
+      background: #0E1F20;
+      border: 1px solid #1E5D59;
+      padding: 10px 12px;
+      font-size: 13.5px;
+    }
+    .conflict-noedit {
+      background: #23180B;
+      border: 1px solid #8A5A12;
+      padding: 10px 12px;
+      font-size: 13.5px;
+    }
+    .conflict-done {
+      background: #122119;
+      border: 1px solid #246646;
+      padding: 10px 12px;
+      font-size: 13.5px;
+    }
+
+    /* Option Cards */
+    .option-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      display: grid;
+      gap: 16px;
+      padding: 18px;
+      min-width: 0;
+    }
+    .option-card.is-recommended {
+      border-color: #1ED5C6;
+      box-shadow: 0 0 0 1px rgba(30, 213, 198, 0.25);
+    }
+    .option-card.is-selected {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 0 2px rgba(230, 161, 34, 0.35);
+    }
+    .option-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .option-title-wrap {
+      display: grid;
+      gap: 6px;
+    }
+    .pick-btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 14px;
+      background: #1B1F28;
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+      cursor: pointer;
+      min-height: 36px;
+    }
+    .pick-btn:hover {
+      border-color: var(--accent-gold);
+      background: #242119;
+    }
+    .option-card.is-selected .pick-btn {
+      background: var(--accent-gold);
+      color: #121316;
+      border-color: var(--accent-gold);
+    }
+
+    .mockup-stage {
+      background: #0B0C0F;
+      border: 1px solid #252932;
+      padding: 16px;
+      display: grid;
+      gap: 16px;
+      min-width: 0;
+    }
+    .stage-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .analysis-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: 10px;
+      font-size: 13.5px;
+    }
+    .analysis-box {
+      background: #101217;
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      display: grid;
+      gap: 5px;
+      align-content: start;
+      min-width: 0;
+    }
+    .analysis-box h4 {
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    /* Crisp Pixel SVG helper */
+    .px-icon {
+      image-rendering: pixelated;
+      shape-rendering: crispEdges;
+      display: inline-block;
+      flex: none;
+    }
+
+    /* ======================================================
+       GROUP 1: FRAME STYLES MOCKUPS
+       ====================================================== */
+    .btn-states-grid {
+      display: grid;
+      gap: 10px;
+    }
+    .btn-state-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-row-label {
+      width: 92px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+      flex: none;
+    }
+    .slots-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    /* --- Frame A: Wrought Iron Chamfered 45deg --- */
+    .fa-panel-wrap {
+      background: #C89B3C;
+      padding: 2px;
+      clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+    }
+    .fa-panel {
+      background: linear-gradient(180deg, #1A1715 0%, #141312 100%);
+      padding: 14px 16px;
+      clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0 calc(100% - 11px), 0 11px);
+      display: grid;
+      gap: 10px;
+    }
+    .fa-title {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #F0EDE6;
+      text-transform: uppercase;
+      border-bottom: 1px solid rgba(200, 155, 60, 0.35);
+      padding-bottom: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      align-items: baseline;
+    }
+    .fa-sub {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #1ED5C6;
+      letter-spacing: 0.04em;
+      text-transform: none;
+    }
+    .fa-btn {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      min-height: 40px;
+      padding: 6px 13px;
+      border: 2px solid;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px);
+      transition: transform 0.12s ease, filter 0.12s ease;
+      cursor: pointer;
+    }
+    .fa-btn.primary { background: #1A1715; border-color: rgba(200, 155, 60, 0.72); color: #F0EDE6; }
+    .fa-btn.secondary { background: #141312; border-color: rgba(120, 118, 114, 0.72); color: #D0CFCB; }
+    .fa-btn.destructive { background: #1F0E0E; border-color: rgba(168, 36, 36, 0.75); color: #FF6B6B; }
+    .fa-btn.st-hover, .fa-btn.st-normal:hover { transform: scale(1.03); border-color: currentColor; filter: brightness(1.16); }
+    .fa-btn.primary.st-hover, .fa-btn.primary.st-normal:hover { border-color: #E6A122; box-shadow: inset 0 0 10px rgba(230, 161, 34, 0.25); }
+    .fa-btn.secondary.st-hover, .fa-btn.secondary.st-normal:hover { border-color: #B0B4BC; }
+    .fa-btn.destructive.st-hover, .fa-btn.destructive.st-normal:hover { border-color: #FF6B6B; }
+    .fa-btn.st-pressed, .fa-btn.st-normal:active { transform: scale(0.98); filter: brightness(0.85); }
+    .fa-btn.st-focus {
+      outline: 2px solid #E6A122;
+      outline-offset: 2px;
+      clip-path: none;
+      border-color: #E6A122;
+    }
+    .fa-btn.st-disabled {
+      opacity: 0.4;
+      filter: grayscale(1);
+      cursor: not-allowed;
+    }
+    .fa-slot {
+      width: 64px;
+      height: 64px;
+      background: #100F0E;
+      border: 2px solid var(--slot-color);
+      position: relative;
+      display: grid;
+      place-items: center;
+      box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.85);
+    }
+
+    /* --- Frame B: Crisp Pixel 9-Slice (2px integer pixel grid matching 32px icons, ZERO blur) --- */
+    .fb-panel {
+      background: #121316;
+      padding: 14px 16px;
+      position: relative;
+      image-rendering: pixelated;
+      /* Stepped 2px pixel chamfered border using zero-blur box-shadows (canon tokens only) */
+      border: 2px solid #C89B3C;
+      box-shadow:
+        inset 2px 2px 0 0 #2C3038,
+        inset -2px -2px 0 0 #0B0B0C,
+        0 0 0 2px #0B0B0C;
+      clip-path: polygon(
+        4px 0, calc(100% - 4px) 0,
+        calc(100% - 4px) 2px, calc(100% - 2px) 2px,
+        calc(100% - 2px) 4px, 100% 4px,
+        100% calc(100% - 4px), calc(100% - 2px) calc(100% - 4px),
+        calc(100% - 2px) calc(100% - 2px), calc(100% - 4px) calc(100% - 2px),
+        calc(100% - 4px) 100%, 4px 100%,
+        4px calc(100% - 2px), 2px calc(100% - 2px),
+        2px calc(100% - 4px), 0 calc(100% - 4px),
+        0 4px, 2px 4px,
+        2px 2px, 4px 2px
+      );
+      display: grid;
+      gap: 10px;
+    }
+    .fb-rivets {
+      position: absolute;
+      inset: 6px;
+      pointer-events: none;
+    }
+    .fb-rivets span {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: #E6A122;
+      box-shadow: 2px 2px 0 0 #0B0B0C;
+    }
+    .fb-rivets span:nth-child(1) { top: 0; left: 0; }
+    .fb-rivets span:nth-child(2) { top: 0; right: 0; }
+    .fb-rivets span:nth-child(3) { bottom: 0; left: 0; }
+    .fb-rivets span:nth-child(4) { bottom: 0; right: 0; }
+
+    .fb-title {
+      font-family: "Alegreya SC", Georgia, serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: #E8ECEB;
+      border-bottom: 2px solid #2C3038;
+      padding-bottom: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      align-items: baseline;
+    }
+    .fb-btn {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      min-height: 40px;
+      padding: 6px 12px;
+      border: 2px solid;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      image-rendering: pixelated;
+      cursor: pointer;
+    }
+    .fb-btn.primary {
+      background: #1A1715;
+      border-color: #C89B3C;
+      color: #F0EDE6;
+      box-shadow: inset 2px 2px 0 0 rgba(200, 155, 60, 0.32), inset -2px -2px 0 0 #0B0B0C;
+    }
+    .fb-btn.secondary {
+      background: #141312;
+      border-color: #787672;
+      color: #D0CFCB;
+      box-shadow: inset 2px 2px 0 0 #2C3038, inset -2px -2px 0 0 #0B0B0C;
+    }
+    .fb-btn.destructive {
+      background: #1F0E0E;
+      border-color: #A82424;
+      color: #FF6B6B;
+      box-shadow: inset 2px 2px 0 0 rgba(168, 36, 36, 0.45), inset -2px -2px 0 0 #0B0B0C;
+    }
+    .fb-btn.st-hover, .fb-btn.st-normal:hover {
+      transform: translateY(-2px);
+    }
+    .fb-btn.primary.st-hover, .fb-btn.primary.st-normal:hover {
+      border-color: #E6A122;
+      background: #1A1715;
+      box-shadow: inset 2px 2px 0 0 rgba(230, 161, 34, 0.45), inset -2px -2px 0 0 #0B0B0C;
+      filter: brightness(1.12);
+    }
+    .fb-btn.secondary.st-hover, .fb-btn.secondary.st-normal:hover {
+      border-color: #B0B4BC;
+      background: #2C3038;
+    }
+    .fb-btn.destructive.st-hover, .fb-btn.destructive.st-normal:hover {
+      border-color: #FF6B6B;
+      background: #1F0E0E;
+      box-shadow: inset 2px 2px 0 0 rgba(255, 107, 107, 0.28), inset -2px -2px 0 0 #0B0B0C;
+    }
+    .fb-btn.st-pressed, .fb-btn.st-normal:active {
+      transform: scale(0.98) translateY(1px);
+      filter: brightness(0.85);
+    }
+    .fb-btn.st-focus {
+      box-shadow: 0 0 0 2px #0B0B0C, 0 0 0 4px #E6A122;
+    }
+    .fb-btn.st-disabled {
+      opacity: 0.4;
+      filter: grayscale(1);
+      cursor: not-allowed;
+    }
+    .fb-slot {
+      width: 64px;
+      height: 64px;
+      background: #100F0E;
+      border: 2px solid var(--slot-color);
+      box-shadow: inset 2px 2px 0 0 #0B0B0C, inset -2px -2px 0 0 #2C3038;
+      position: relative;
+      display: grid;
+      place-items: center;
+      image-rendering: pixelated;
+    }
+
+    /* --- Frame C: Minimal HD-2D Translucent --- */
+    .fc-panel {
+      background: rgba(18, 19, 22, 0.88);
+      border: 1px solid #373F4D;
+      border-top: 2px solid #C89B3C;
+      padding: 14px 16px;
+      display: grid;
+      gap: 10px;
+      position: relative;
+    }
+    .fc-title {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #E8ECEB;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      align-items: baseline;
+    }
+    .fc-btn {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      min-height: 40px;
+      padding: 6px 14px;
+      border: 1px solid;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease, transform 0.12s ease;
+    }
+    .fc-btn.primary { background: rgba(200, 155, 60, 0.14); border-color: #C89B3C; color: #F0EDE6; }
+    .fc-btn.secondary { background: rgba(44, 48, 56, 0.45); border-color: #787672; color: #D0CFCB; }
+    .fc-btn.destructive { background: rgba(168, 36, 36, 0.18); border-color: #A82424; color: #FF6B6B; }
+    .fc-btn.st-hover, .fc-btn.st-normal:hover { background: rgba(230, 161, 34, 0.24); border-color: #E6A122; }
+    .fc-btn.secondary.st-hover, .fc-btn.secondary.st-normal:hover { background: rgba(122, 136, 155, 0.25); border-color: #B0B4BC; }
+    .fc-btn.destructive.st-hover, .fc-btn.destructive.st-normal:hover { background: rgba(168, 36, 36, 0.34); border-color: #FF6B6B; }
+    .fc-btn.st-pressed, .fc-btn.st-normal:active { transform: scale(0.98); filter: brightness(0.85); }
+    .fc-btn.st-focus {
+      box-shadow: inset 0 0 0 1px #E6A122, 0 0 0 2px #E6A122;
+    }
+    .fc-btn.st-disabled {
+      opacity: 0.4;
+      filter: grayscale(1);
+      cursor: not-allowed;
+    }
+    .fc-slot {
+      width: 64px;
+      height: 64px;
+      background: rgba(16, 15, 14, 0.85);
+      border: 1px solid var(--slot-color);
+      border-bottom: 3px solid var(--slot-color);
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+
+    /* Slot shared overlays */
+    .slot-badge {
+      position: absolute;
+      top: 2px;
+      left: 3px;
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--slot-color);
+      line-height: 1;
+    }
+    .slot-qty {
+      position: absolute;
+      right: 3px;
+      bottom: 2px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #FFFFFF;
+      text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+    }
+    .slot-name {
+      font-size: 10.5px;
+      text-align: center;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+    .slot-col {
+      display: grid;
+      justify-items: center;
+      width: 68px;
+    }
+
+    .mini-deck-preview {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .mini-skill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      background: #100F0E;
+      border: 1px solid #373F4D;
+      color: #E8ECEB;
+      font-size: 12px;
+    }
+    .kbd-mini {
+      display: inline-block;
+      min-width: 18px;
+      text-align: center;
+      padding: 0 4px;
+      background: #2C3038;
+      color: #E6A122;
+      font-weight: 700;
+      font-size: 11px;
+    }
+
+    /* ======================================================
+       GROUP 2: TYPOGRAPHY MOCKUPS
+       ====================================================== */
+    .font-sample-box {
+      background: #121316;
+      border: 1px solid #2C3038;
+      padding: 16px;
+      display: grid;
+      gap: 12px;
+    }
+    .font-role-tag {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1ED5C6;
+      margin-bottom: 2px;
+    }
+    .font-numbers-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 20px;
+      align-items: baseline;
+      padding: 10px 12px;
+      background: #0B0B0C;
+      border: 1px solid #252932;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Font A */
+    .f-a-title { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; font-size: clamp(24px, 3vw, 30px); letter-spacing: 0.03em; color: #F0EDE6; }
+    .f-a-body { font-family: "Be Vietnam Pro", sans-serif; font-weight: 400; font-size: 15px; color: #E8ECEB; }
+    .f-a-num { font-family: "Barlow Condensed", sans-serif; font-weight: 700; }
+
+    /* Font B */
+    .f-b-title { font-family: "Alegreya SC", Georgia, serif; font-weight: 700; font-size: clamp(22px, 2.8vw, 28px); letter-spacing: 0.04em; color: #F0EDE6; }
+    .f-b-body { font-family: "Noto Sans", sans-serif; font-weight: 400; font-size: 15px; color: #E8ECEB; }
+    .f-b-num { font-family: "Handjet", monospace; font-weight: 700; letter-spacing: 0.04em; }
+    .f-b-alt { font-family: "VT323", monospace; font-weight: 400; letter-spacing: 0.03em; }
+
+    /* Font C */
+    .f-c-title { font-family: "Grenze", Georgia, serif; font-weight: 700; font-size: clamp(25px, 3.2vw, 32px); letter-spacing: 0.02em; color: #F0EDE6; }
+    .f-c-body { font-family: "Alegreya", Georgia, serif; font-weight: 400; font-size: 16px; color: #E8ECEB; }
+    .f-c-num { font-family: "Tiny5", monospace; font-weight: 400; letter-spacing: 0.03em; }
+
+    /* ======================================================
+       GROUP 3: COLOR PALETTE MOCKUPS + CONTRAST AUDIT
+       ====================================================== */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 145px), 1fr));
+      gap: 8px;
+    }
+    .swatch-item {
+      background: #101217;
+      border: 1px solid #252932;
+      padding: 8px;
+      display: grid;
+      gap: 5px;
+      font-size: 12px;
+      min-width: 0;
+    }
+    .swatch-chip {
+      height: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .swatch-hex {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 700;
+      font-size: 12px;
+      color: #E8ECEB;
+    }
+    .swatch-src {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    .palette-live-mock {
+      padding: 14px;
+      border: 2px solid;
+      display: grid;
+      gap: 10px;
+    }
+    .pal-bar-row {
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1fr) 56px;
+      gap: 8px;
+      align-items: center;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .pal-track {
+      height: 12px;
+      background: #0B0B0C;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      position: relative;
+      overflow: hidden;
+    }
+    .pal-ghost {
+      position: absolute;
+      inset: 0 auto 0 0;
+      opacity: 0.45;
+    }
+    .pal-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+    }
+
+    .contrast-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    .contrast-table th, .contrast-table td {
+      border: 1px solid #252932;
+      padding: 6px 8px;
+      text-align: left;
+    }
+    .contrast-table th {
+      background: #101217;
+      color: var(--text-muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .contrast-sample {
+      display: inline-block;
+      padding: 2px 7px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .ratio-pass { color: #6EE7B7; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .ratio-warn { color: #FCD34D; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+    /* ======================================================
+       GROUP 4: HUD 1920x1080 SCALED MOCKUPS
+       ====================================================== */
+    .hud-viewport-wrap {
+      width: 100%;
+      container-type: inline-size;
+    }
+    .hud-canvas {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background:
+        radial-gradient(circle at 64% 42%, rgba(230, 161, 34, 0.12) 0%, rgba(55, 63, 77, 0.18) 26%, transparent 52%),
+        radial-gradient(circle at 36% 62%, rgba(30, 213, 198, 0.10) 0%, transparent 38%),
+        linear-gradient(180deg, #121316 0%, #191D24 55%, #0B0B0C 100%);
+      border: 2px solid #2C3038;
+      overflow: hidden;
+      user-select: none;
+    }
+    /* Isometric stone floor CSS grid */
+    .hud-iso-floor {
+      position: absolute;
+      inset: 20% -25% -25% -25%;
+      background-image:
+        repeating-linear-gradient(30deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 36px),
+        repeating-linear-gradient(-30deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 36px);
+      mask-image: radial-gradient(ellipse at 50% 48%, rgba(0, 0, 0, 0.9) 20%, transparent 78%);
+      pointer-events: none;
+    }
+    /* Safe zone 16:9 guide */
+    .hud-safe-guide {
+      position: absolute;
+      inset: 3.5% 3%;
+      border: 1px dashed rgba(230, 161, 34, 0.25);
+      pointer-events: none;
+    }
+    .hud-safe-tag {
+      position: absolute;
+      top: 2px;
+      right: 6px;
+      font-size: clamp(7px, 1.1cqi, 10px);
+      color: rgba(230, 161, 34, 0.65);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    /* Boss telegraph decal on isometric floor (valid use of #9E1A1A) */
+    .hud-boss-decal {
+      position: absolute;
+      left: 44%;
+      top: 47%;
+      width: 24%;
+      height: 18%;
+      border-radius: 50%;
+      border: 2px solid #9E1A1A;
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(158, 26, 26, 0.28) 0 4px,
+        rgba(158, 26, 26, 0.08) 4px 10px
+      );
+      pointer-events: none;
+    }
+    /* Silhouettes */
+    .hud-actor-boss {
+      position: absolute;
+      left: 56%;
+      top: 33%;
+      width: 14%;
+      height: 30%;
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+    }
+    .hud-actor-hero {
+      position: absolute;
+      left: 34%;
+      top: 52%;
+      width: 8%;
+      height: 19%;
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+    }
+    /* Execution reticle on Boss chest (Amber Gold to respect red quarantine) */
+    .hud-reticle {
+      position: absolute;
+      left: 60.5%;
+      top: 42%;
+      width: clamp(22px, 4.4cqi, 44px);
+      height: clamp(22px, 4.4cqi, 44px);
+      border: 2px solid #E6A122;
+      border-radius: 50%;
+      box-shadow: 0 0 0 2px rgba(240, 237, 230, 0.4);
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+    }
+    .hud-reticle::after {
+      content: "";
+      width: 45%;
+      height: 45%;
+      border: 1.5px solid #F0EDE6;
+      transform: rotate(45deg);
+    }
+
+    /* FCT numbers & PERFECT! */
+    .hud-fct {
+      position: absolute;
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 700;
+      line-height: 1;
+      text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+      pointer-events: none;
+      font-variant-numeric: tabular-nums;
+    }
+    .hud-fct-norm {
+      left: 52%;
+      top: 39%;
+      font-size: clamp(10px, 1.9cqi, 18px);
+      color: #FFFFFF;
+    }
+    .hud-fct-crit {
+      left: 54%;
+      top: 29%;
+      font-size: clamp(14px, 2.8cqi, 27px);
+      color: #FFD700;
+    }
+    .hud-fct-posture {
+      left: 66%;
+      top: 34%;
+      font-size: clamp(9px, 1.5cqi, 15px);
+      color: #E6A122;
+    }
+    .hud-perfect {
+      position: absolute;
+      left: 31%;
+      top: 45%;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.08em;
+      font-size: clamp(11px, 2.1cqi, 20px);
+      color: #FEF3C7;
+      text-shadow: 0 0 8px rgba(230, 161, 34, 0.65), 1px 1px 0 #000;
+      pointer-events: none;
+    }
+
+    /* Boss cluster (top-center 900x45 ratio -> ~56% width in preview) */
+    .hud-boss-cluster {
+      position: absolute;
+      top: 4.5%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 58%;
+      display: grid;
+      gap: clamp(2px, 0.45cqi, 4px);
+    }
+    .hud-boss-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 2px 6px;
+    }
+    .hud-boss-name {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(9px, 1.75cqi, 16.5px);
+      color: #F0EDE6;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      text-shadow: 1px 1px 0 #000;
+    }
+    .hud-boss-parts {
+      display: flex;
+      gap: clamp(2px, 0.35cqi, 4px);
+      flex-wrap: nowrap;
+    }
+    .hud-part-tag {
+      font-size: clamp(6px, 0.92cqi, 9px);
+      padding: 1px clamp(2px, 0.45cqi, 5px);
+      background: rgba(18, 19, 22, 0.88);
+      border: 1px solid #787672;
+      color: #E8ECEB;
+      white-space: nowrap;
+    }
+    .hud-part-tag.broken {
+      border-color: #787672;
+      color: #B0B4BC;
+      text-decoration: line-through;
+      text-decoration-color: #E8ECEB;
+      text-decoration-thickness: 2px;
+      opacity: 0.72;
+    }
+    .hud-boss-hp {
+      height: clamp(8px, 1.45cqi, 14px);
+      background: #0B0B0C;
+      border: 1px solid #C89B3C;
+      position: relative;
+    }
+    .hud-boss-hp-ghost {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 62%;
+      background: #D49B2A;
+      opacity: 0.65;
+    }
+    .hud-boss-hp-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 54%;
+      background: #9E1A1A; /* Valid Boss HP red */
+    }
+    .hud-notch {
+      position: absolute;
+      top: -1px;
+      bottom: -1px;
+      width: 2px;
+      background: #F0EDE6;
+      z-index: 2;
+    }
+    .hud-boss-posture {
+      height: clamp(4px, 0.7cqi, 7px);
+      background: #0B0B0C;
+      border: 1px solid #787672;
+      position: relative;
+    }
+    .hud-boss-posture-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 82%;
+      background: #E6A122;
+    }
+
+    /* Player Vitals shared */
+    .hud-vitals-bars {
+      display: grid;
+      gap: clamp(2px, 0.45cqi, 4px);
+      background: rgba(18, 19, 22, 0.86);
+      border: 1px solid #C89B3C;
+      padding: clamp(4px, 0.8cqi, 8px);
+    }
+    .hud-vrow {
+      display: grid;
+      grid-template-columns: clamp(26px, 4.4cqi, 42px) minmax(0, 1fr) clamp(24px, 4.2cqi, 38px);
+      gap: clamp(3px, 0.5cqi, 5px);
+      align-items: center;
+      font-size: clamp(6.5px, 1.05cqi, 10px);
+      font-weight: 700;
+      color: #E8ECEB;
+      font-variant-numeric: tabular-nums;
+    }
+    .hud-vtrack {
+      height: clamp(5px, 0.95cqi, 9px);
+      background: #0B0B0C;
+      border: 1px solid #373F4D;
+      position: relative;
+    }
+    .hud-vtrack.thin {
+      height: clamp(3px, 0.55cqi, 5px);
+    }
+    .hud-vghost {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: #D49B2A;
+      opacity: 0.7;
+    }
+    .hud-vfill {
+      position: absolute;
+      inset: 0 auto 0 0;
+    }
+
+    /* Action Deck & Quickbar slots inside HUD */
+    .hud-deck-row {
+      display: flex;
+      gap: clamp(3px, 0.55cqi, 5px);
+      align-items: center;
+    }
+    .hud-skill-slot {
+      width: clamp(20px, 3.6cqi, 34px);
+      height: clamp(20px, 3.6cqi, 34px);
+      background: #121316;
+      border: 1.5px solid #C89B3C;
+      position: relative;
+      display: grid;
+      place-items: center;
+      font-size: clamp(7px, 1.1cqi, 10px);
+      font-weight: 700;
+      color: #F0EDE6;
+    }
+    .hud-skill-slot.cd::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: conic-gradient(rgba(0, 0, 0, 0.72) 0 215deg, transparent 215deg);
+    }
+    .hud-skill-slot.nomana {
+      border-color: #5B8AB5;
+      background: repeating-linear-gradient(45deg, #101826 0 3px, #1E2F47 3px 6px);
+    }
+    .hud-skill-key {
+      position: absolute;
+      bottom: -3px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #121316;
+      border: 1px solid #787672;
+      color: #E6A122;
+      font-size: clamp(5.5px, 0.85cqi, 8px);
+      padding: 0 2px;
+      line-height: 1.1;
+    }
+    .hud-qb-slot {
+      width: clamp(16px, 2.7cqi, 25px);
+      height: clamp(16px, 2.7cqi, 25px);
+      background: rgba(16, 15, 14, 0.85);
+      border: 1px solid #787672;
+      position: relative;
+      display: grid;
+      place-items: center;
+      font-size: clamp(6px, 0.9cqi, 8.5px);
+      color: #D0CFCB;
+    }
+
+    /* Layout A: Bottom-left stacked (GDD strict) */
+    .hud-layout-a-player {
+      position: absolute;
+      left: 4.5%;
+      bottom: 5.5%;
+      width: 28%;
+      display: grid;
+      gap: clamp(4px, 0.7cqi, 7px);
+    }
+    .hud-layout-a-qb {
+      position: absolute;
+      right: 4.5%;
+      bottom: 5.5%;
+      display: flex;
+      gap: clamp(2px, 0.4cqi, 4px);
+      opacity: 0.78;
+    }
+
+    /* Layout B: Bottom-left side-by-side (GDD anchor, compact height) */
+    .hud-layout-b-player {
+      position: absolute;
+      left: 4.5%;
+      bottom: 5.5%;
+      display: flex;
+      align-items: flex-end;
+      gap: clamp(5px, 0.9cqi, 9px);
+      max-width: 68%;
+    }
+    .hud-layout-b-bars {
+      width: clamp(110px, 23cqi, 225px);
+      flex: none;
+    }
+    .hud-layout-b-decks {
+      display: grid;
+      gap: clamp(4px, 0.65cqi, 6px);
+      align-content: end;
+    }
+
+    /* Layout C: Bottom-center deck (STOP: changes GDD) */
+    .hud-layout-c-vitals {
+      position: absolute;
+      left: 4.5%;
+      bottom: 5.5%;
+      width: 24%;
+    }
+    .hud-layout-c-center {
+      position: absolute;
+      left: 50%;
+      bottom: 5.5%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: flex-end;
+      gap: clamp(6px, 1cqi, 10px);
+      background: rgba(18, 19, 22, 0.84);
+      border: 1px solid #C89B3C;
+      padding: clamp(4px, 0.65cqi, 7px) clamp(6px, 1cqi, 10px);
+    }
+
+    /* Summary & Reply Generator */
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .summary-table th, .summary-table td {
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .summary-table th {
+      background: var(--bg-surface-2);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-gold);
+    }
+    .reply-box {
+      background: #0F1218;
+      border: 2px solid var(--accent-bronze);
+      padding: 16px;
+      display: grid;
+      gap: 10px;
+      min-width: 0;
+    }
+    .reply-output {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+      background: #08090C;
+      border: 1px solid var(--border-subtle);
+      color: #FDE68A;
+      padding: 12px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    .copy-btn {
+      justify-self: start;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 16px;
+      background: var(--accent-gold);
+      color: #121316;
+      border: 0;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      filter: brightness(1.08);
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .muted {
+      color: var(--text-muted);
+    }
+    .small {
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 14px 12px 56px; gap: 28px; }
+      .option-card, .card { padding: 14px; }
+      .badge { white-space: normal; }
+      .hud-boss-header { flex-wrap: wrap; row-gap: 2px; }
+      .hud-boss-parts { flex-wrap: wrap; }
+      .btn-row-label { width: 100%; }
+      .rule-item { grid-template-columns: 1fr; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Mục lục nhanh">
+    <div class="top-nav-inner">
+      <span class="nav-brand">Mortal Ascension · UI/HUD Review</span>
+      <div class="nav-links">
+        <a href="#sec-a">A. Tổng quan</a>
+        <a href="#sec-b">B. Cố định</a>
+        <a href="#sec-c">C. Mâu thuẫn</a>
+        <a href="#sec-d1">D1. Khung</a>
+        <a href="#sec-d2">D2. Font</a>
+        <a href="#sec-d3">D3. Màu</a>
+        <a href="#sec-d4">D4. HUD</a>
+        <a href="#sec-e">E. Chốt chọn</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- ======================================================
+         SECTION A: HEADER, HOW TO CHOOSE, INVENTORY FINDINGS
+         ====================================================== -->
+    <section class="section" id="sec-a">
+      <div class="section-head">
+        <span class="section-kicker">Trang Xem Trước Định Hướng · Chưa Ghi Vào DECISIONS/GDD</span>
+        <h1 class="hero-title">Chọn Hướng Thiết Kế UI / HUD — Mortal Ascension</h1>
+        <p class="muted">
+          Dự án Unreal Engine 5.8.2 (2.5D Isometric HD-2D Dark Fantasy) · Nhánh kiểm kê <code>docs/ui-redesign-audit</code>.
+          Trang này giúp chủ dự án nhìn trực tiếp các phương án <strong>Khung</strong>, <strong>Font</strong>, <strong>Bảng màu</strong> và <strong>Bố cục HUD</strong> trước khi sản xuất art UI và chuyển code sang CommonUI.
+        </p>
+      </div>
+
+      <div class="card card-highlight">
+        <h3>Cách xem và trả lời trong chat</h3>
+        <p>
+          Bốn nhóm ở <strong>Mục D</strong> độc lập với nhau — bạn có thể chọn tự do từng nhóm (hoặc bấm nút <em>Chọn …</em> ở mỗi khung để trang tự ghép sẵn câu trả lời ở cuối trang; khi mới mở, <strong>trang không chọn sẵn phương án nào</strong>). Trang này chỉ để xem trước, <strong>không tự lưu vào repo</strong>.
+        </p>
+        <p>
+          Ví dụ mẫu câu trả lời trong chat: <code>Khung B, Font C, Màu B, Bố cục A</code> — hoặc điền theo mẫu chỗ trống <code>[Khung ?], [Font ?], [Màu ?], [Bố cục ?]</code> ở cuối trang kèm lựa chọn cho từng câu hỏi <code>Q1–Q8</code> ở Mục C.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Giải thích thuật ngữ (cho người mới)</h3>
+        <p class="small muted">Các thuật ngữ kỹ thuật xuất hiện trong trang này được giải thích ngắn gọn bên dưới để bạn dễ đọc và quyết định.</p>
+        <div class="glossary-grid">
+          <div class="glossary-item"><strong>9-slice</strong><div>Kỹ thuật cắt 1 ảnh khung thành 9 ô (4 góc giữ nguyên, 4 cạnh &amp; tâm co giãn) giúp khung phóng to nhỏ theo nội dung mà góc vát/viền không bị méo.</div></div>
+          <div class="glossary-item"><strong>SDF (Signed Distance Field)</strong><div>Cách vẽ chữ hoặc hình bằng công thức toán học thay vì ảnh điểm cố định, giúp phóng to ở mọi độ phân giải 720p–4K vẫn sắc cạnh không răng cưa.</div></div>
+          <div class="glossary-item"><strong>Safe Zone 16:9</strong><div>Vùng an toàn theo khung 16:9 đặt giữa màn hình; khi chơi trên màn siêu rộng (21:9, 32:9), HUD vẫn neo trong vùng này để mắt không phải liếc quá xa.</div></div>
+          <div class="glossary-item"><strong>FCT (Floating Combat Text)</strong><div>Các con số sát thương, số phá thế và chữ <code>PERFECT!</code> bật nổi trên đầu mục tiêu/nhân vật khi giao tranh.</div></div>
+          <div class="glossary-item"><strong>Ghost Bar</strong><div>Lớp thanh bóng mờ trượt chậm phía sau thanh Máu khi trúng đòn (giữ 0.4s rồi mới co dần về máu thật) để mắt kịp thấy lượng máu vừa mất.</div></div>
+          <div class="glossary-item"><strong>WCAG / AA / AAA</strong><div>Chuẩn đo độ tương phản chữ trên nền cho dễ đọc: mức <strong>AA</strong> tối thiểu <code>4.5:1</code> (chữ thường), mức <strong>AAA</strong> tối thiểu <code>7.0:1</code> (mục tiêu cho tiêu đề).</div></div>
+          <div class="glossary-item"><strong>Nearest (Nearest Neighbor)</strong><div>Thuật toán phóng to ảnh pixel bằng cách nhân nguyên từng ô vuông điểm ảnh, giữ cạnh vuông sắc nét tuyệt đối, không làm mờ (blur).</div></div>
+          <div class="glossary-item"><strong>Primary / Secondary / Destructive</strong><div>Ba cấp nút chuẩn: <em>Primary</em> = hành động chính (Xác nhận), <em>Secondary</em> = phụ/hủy bỏ, <em>Destructive</em> = hành động nguy hiểm khó hoàn tác (Phân rã/Xóa).</div></div>
+          <div class="glossary-item"><strong>Focus (tay cầm)</strong><div>Trạng thái nút đang được chọn bằng phím mũi tên / cần gạt tay cầm (thay cho trỏ chuột), luôn cần viền sáng nổi bật để biết con trỏ đang đứng đâu.</div></div>
+          <div class="glossary-item"><strong>tabular-nums</strong><div>Chế độ hiển thị chữ số có chiều rộng bằng nhau (số <code>1</code> rộng bằng số <code>8</code>) để bộ đếm HP, Vàng, Cooldown không bị rung lắc ngang khi số nhảy.</div></div>
+          <div class="glossary-item"><strong>CommonUI</strong><div>Plugin giao diện chính thức của Unreal Engine giúp tự đổi biểu tượng phím Bàn phím ↔ Tay cầm trong 1 frame, quản lý Focus và ngăn xếp nút quay lại <code>Esc/B</code>.</div></div>
+          <div class="glossary-item"><strong>mixel</strong><div>Lỗi trộn lẫn hạt pixel to nhỏ không đều nhau trên cùng màn hình (ví dụ khung phóng ×3 đặt cạnh icon phóng ×2); <code>art-bible.md:146</code> cấm lỗi này.</div></div>
+        </div>
+      </div>
+
+      <div style="display:grid; gap:10px;">
+        <h3>Tóm tắt 8 phát hiện chính từ bản kiểm kê UI hiện tại</h3>
+        <p class="small muted">Nguồn sự thật về mã nguồn &amp; asset hiện có: <code>design/ux/ui-inventory-2026-11-29.md</code>.</p>
+        <div class="findings-grid">
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 1 · Tầng hiển thị trống</span>
+            <div>Trong 7 <code>UUserWidget</code> của <code>Source/</code>, chỉ 2 màn đầu game (<code>UPALoginWidget</code>, <code>UPACharacterSelectWidget</code>) dựng Slate trong <code>RebuildWidget()</code>. Riêng <code>UPAGameplayHUDWidget</code> (chứa chữ <code>[F]</code> và 4 widget con) <strong>chưa kiểm chứng runtime; có thể cả <code>RootCanvas</code> không hiện</strong> vì được gán trong <code>NativeConstruct()</code> sau <code>RebuildWidget()</code>. Toàn bộ 4 widget in-game (Vitals, Boss, Shop, Forge) và <code>UPAFloatingCombatTextComponent</code> là vỏ logic headless không có hình ảnh hay <code>WBP_*</code> (<code>design/ux/ui-inventory-2026-11-29.md:14-24,154,176</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 2 · CommonUI chưa nối</span>
+            <div>Plugin <code>CommonUI</code> đã bật trong <code>ProjectAscendant.uproject</code> và <code>Build.cs</code>, nhưng <strong>0/7 widget</strong> kế thừa <code>UCommon*</code> và <code>Config/*.ini</code> chưa có cấu hình <code>CommonGameViewportClient</code> hay <code>UIScaleCurve</code> (<code>design/ux/ui-inventory-2026-11-29.md:22,378-401</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 3 · Sai góc HUD &amp; thiếu thành phần</span>
+            <div><code>UPAGameplayHUDWidget</code> đặt nhầm cụm Vitals ở <strong>góc trên trái</strong> <code>(24, 24)</code> thay vì dưới trái <code>400×160px</code>; chưa có Action Deck 4 ô, Quickbar 4 ô, FCT renderer, Vignette hay neo Safe Zone 16:9 (<code>design/ux/ui-inventory-2026-11-29.md:155,177-183</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 4 · Frontend cũ &amp; vỡ khung test</span>
+            <div>Màn Login &amp; Chọn nhân vật dùng Slate placeholder, font Roboto <code>10–14pt</code> (nhỏ hơn chuẩn 24px @1080p), khung cứng <code>960×640</code> bị cắt đáy ở cửa sổ test 2 client <code>960×540</code>; còn ghi tên cũ <code>"PROJECT ASCENDANT"</code>, <code>"THỊ TRẤN TIỀN TRẠM"</code>, thiếu class thứ 4 <code>Acolyte</code> và thiếu chọn giới tính Nam/Nữ (<code>design/ux/ui-inventory-2026-11-29.md:44,64,81,125,129,132,143,500</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 5 · Shop &amp; Forge thiếu logic</span>
+            <div><code>UPABlacksmithForgeWidget</code> mới nối <strong>1/12 RPC</strong> (<code>Enhance</code>) và hard-code <code>GoldCost = 100</code>; <code>UPAMerchantShopWidget</code> không nạp <code>InventoryItems</code> (tab Bán trống runtime), thiếu <code>SellAllJunk</code> và 2 tab GDD (<code>design/ux/ui-inventory-2026-11-29.md:332-334,360-361</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 6 · 6 lỗ hổng Replication</span>
+            <div>(1) Boss HUD gọi phía Server nên remote client trên Dedicated Server không thấy (và chỉ hiện cho 1 người top threat); (2) <code>Karma</code> &amp; <code>bIsOutlaw</code> không replicate; (3) <code>Catalog</code> Shop không replicate &amp; Smuggler để <code>ItemData = nullptr</code>; (4) FCT chưa có cầu nối Server→Client; (5) Execution Reticle tìm <code>USkeletalMeshComponent</code> sai công nghệ Paper2D/Spine; (6) Saved-Item Inventory cho 3 RPC <code>*ByUID</code> (<code>BindSavedItemInventory</code>) chưa có caller production (<code>design/ux/ui-inventory-2026-11-29.md:244-246,517-523</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 7 · Chưa có asset UI dựng sẵn trong Content/</span>
+            <div>Toàn bộ <code>Content/</code> chưa có <code>.uasset</code> UI, <code>WBP_*</code> hay font asset nào; hiện chỉ có 5 PNG vector <code>100×100</code> (Kenney CC0) chưa import, chưa nạp vào code và lệch chuẩn <code>32×32 Nearest</code>, cùng <strong>18 icon DCSS <code>32×32</code> CC0 đã duyệt</strong> (<code>Content/Art/ThirdParty/CC0_Harvested/{Weapons,Armor}/</code>) nhưng chưa nối vào UI (<code>design/ux/ui-inventory-2026-11-29.md:413,416-424</code>).</div>
+          </div>
+          <div class="finding-item">
+            <span class="finding-num">Phát hiện 8 · Đề xuất Z1 cũ chưa được duyệt</span>
+            <div>Nhánh chưa merge <code>origin/design/z1-ux-frontend-hud</code> (2026-10-10) có spec + mockup HTML 6 màn nhưng không có bằng chứng được duyệt; phần bố cục thông tin còn dùng được, song nhiều chỗ vi phạm luật cách ly đỏ <code>#9E1A1A</code> và lỗi thời theo N1/N4/N5 (<code>design/ux/ui-inventory-2026-11-29.md:534-573</code>).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION B: HARD CONSTRAINTS (UNCHANGED ACROSS ALL OPTIONS)
+         ====================================================== -->
+    <section class="section" id="sec-b">
+      <div class="section-head">
+        <span class="section-kicker">Mục B · Ràng Buộc Cứng</span>
+        <h2>Không đổi dù chọn phương án nào</h2>
+        <p class="muted">Mọi phương án ở Mục D đều tuân thủ 7 quy tắc đã khóa dưới đây, hoặc được gắn 🛑 ở chỗ lệch.</p>
+      </div>
+
+      <div class="rules-list">
+        <div class="rule-item">
+          <div class="rule-idx">1</div>
+          <div>
+            <strong>Bảng màu 5 độ hiếm trang bị cố định</strong> theo <code>design/gdd/inventory-system.md:36-40</code> (khóa tại <code>production/DECISIONS.md:245</code> — không tự chọn màu mới), luôn đi kèm hình học mã hóa kép cho người mù màu (<code>design/accessibility-requirements.md:57</code> vs <code>itemization.md:660-664</code> — xem Q6):
+            <div class="rarity-strip">
+              <span class="rarity-chip" style="border-color:#D1D5DB; color:#D1D5DB;">Common · #D1D5DB</span>
+              <span class="rarity-chip" style="border-color:#10B981; color:#10B981;">Uncommon · #10B981</span>
+              <span class="rarity-chip" style="border-color:#3B82F6; color:#3B82F6;">Rare · #3B82F6</span>
+              <span class="rarity-chip" style="border-color:#8B5CF6; color:#8B5CF6;">Epic · #8B5CF6</span>
+              <span class="rarity-chip" style="border-color:#F59E0B; color:#F59E0B;">Legendary · #F59E0B</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rule-item">
+          <div class="rule-idx">2</div>
+          <div>
+            <strong>🛑 Luật cách ly màu Đỏ PK (<code>#9E1A1A</code> / <code>#EF4444</code>)</strong> theo <code>design/gdd/itemization.md:595</code> và <code>production/DECISIONS.md:329</code>: hai mã đỏ này chỉ dành độc quyền cho sát khí PK Wanted, thanh máu quái/Boss và decal cảnh báo đòn Boss. Không phương án nào dùng <code>#9E1A1A</code> hay <code>#EF4444</code> cho thanh máu người chơi, bình máu hay nút bấm; các sắc đỏ khác từ <code>design/ux/interaction-patterns.md:54,92</code> (<code>#C42021</code>, <code>#A82424</code>, <code>#FF6B6B</code>) đều được gắn nhãn <strong>CÂU HỎI Q3</strong> chờ chủ dự án xác nhận.
+          </div>
+        </div>
+
+        <div class="rule-item">
+          <div class="rule-idx">3</div>
+          <div>
+            <strong>Vị trí neo HUD chuẩn theo <code>design/gdd/combat-hud.md:39-55,115-116</code></strong>: Cụm Boss ở đỉnh giữa (<code>900×45px</code>), Cụm người chơi ở góc dưới trái (<code>400×160px</code>), toàn bộ neo trong Safe Zone 16:9 cho màn siêu rộng. Phương án nào dời vị trí hoặc vượt kích thước <code>400×160px</code> của GDD đều gắn nhãn <strong>🛑</strong>.
+          </div>
+        </div>
+
+        <div class="rule-item">
+          <div class="rule-idx">4</div>
+          <div>
+            <strong>Không tạo tên mới</strong>: Không bịa tên hệ thống, tiền tệ, độ hiếm, địa danh hay NPC mới. Mọi chữ mẫu trên trang chỉ dùng tên canon đã chốt (<code>Stone Golem</code>, <code>Vanguard</code>, <code>Torchward</code>, <code>Verdant Frontier</code>, <code>Verdant Bastion</code>, <code>Vàng</code>, <code>Tàn Trang</code>) hoặc nhãn trung tính (<code>Vật phẩm mẫu</code>).
+          </div>
+        </div>
+
+        <div class="rule-item">
+          <div class="rule-idx">5</div>
+          <div>
+            <strong>Tuân thủ N4 — Không có Lửa Trại ở bất cứ đâu</strong> (<code>production/DECISIONS.md:299-303</code>): Chết hồi sinh tại Tòa Thành ghé sau cùng; đổi Action Deck và respec kỹ năng <strong>mở được ở bất kỳ đâu</strong>; đổi class chỉ ở bất kỳ Tòa Thành nào (<code>DECISIONS.md:301</code>, <code>zone-system.md:148</code>); Lò rèn Tier 2 đặt trong thành <strong>Torchward</strong> (<code>DECISIONS.md:298</code>).
+          </div>
+        </div>
+
+        <div class="rule-item">
+          <div class="rule-idx">6</div>
+          <div>
+            <strong>Font phải đủ dấu tiếng Việt &amp; ghi rõ bản quyền OFL</strong>: Trang này chỉ dùng các font Google Fonts đã kiểm có subset <code>vietnamese</code> (không dùng Cinzel, Press Start 2P, Pixelify Sans, Silkscreen). <strong>Lưu ý pháp lý</strong>: các font Google Fonts dùng giấy phép <strong>OFL (SIL Open Font License)</strong>, không phải CC0 — trang này chỉ tải từ CDN để xem trước; khi đưa file font vào thư mục game cần chủ dự án duyệt bản quyền theo <code>CLAUDE.md</code>.
+          </div>
+        </div>
+
+        <div class="rule-item">
+          <div class="rule-idx">7</div>
+          <div>
+            <strong>Độ sắc nét Pixel Art HD-2D</strong> (<code>design/art/art-bible.md:123,135,146</code>): Mọi khung và icon dạng pixel hiển thị sắc nét (<code>image-rendering: pixelated</code>, viền vẽ theo bước pixel nguyên không blur), giữ tỷ lệ 70% bề mặt phẳng nghỉ mắt, cấm hoa văn rác (<code>art-bible.md:145</code>).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION C: CONFLICTS IN EXISTING DOCS
+         ====================================================== -->
+    <section class="section" id="sec-c">
+      <div class="section-head">
+        <span class="section-kicker">Mục C · Mâu Thuẫn Tài Liệu Hiện Có</span>
+        <h2>Tài liệu đang nói khác nhau — cần chủ dự án chọn</h2>
+        <p class="muted">Các điểm vênh giữa GDD, Art Bible, Interaction Patterns và Code hiện tại cần chốt thống nhất trước khi sản xuất art và code CommonUI.</p>
+      </div>
+
+      <div class="conflict-list">
+        <!-- Q1 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-q">Q1 · Cần chọn · 🛑 gợi ý Ghost Bar Amber đổi "đỏ sẫm" của combat-hud.md:48</span>
+            <h3>Màu thanh Thể lực (Stamina), Mana, Thế đứng (Posture) &amp; Ghost Bar</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>Nguồn 1 · combat-hud.md:43,48-49,53</strong>
+              <div>Ghost Bar HP: <strong>đỏ sẫm</strong> (<code>:48</code>). Thể lực: ngọc bích (<em>Cyan-Green</em>, lóe vàng khi Perfect Dodge). Mana: lam ngọc (<em>Deep Blue</em>). Posture Boss: vàng kim (<em>Gold</em>).</div>
+            </div>
+            <div class="conflict-box">
+              <strong>Nguồn 2 · art-bible.md:83,92-93</strong>
+              <div>Cyan <code>#1ED5C6</code> dùng chung cho <em>cả Thể lực lẫn Mana</em>. Vàng hổ phách <code>#E6A122</code> cho thanh Thế đứng Boss vỡ thế. <em>(Không quy định màu Ghost Bar.)</em></div>
+            </div>
+            <div class="conflict-box">
+              <strong>Nguồn 3 · interaction-patterns.md:91-92</strong>
+              <div>Ghost Bar: <strong>cam nhạt / Amber</strong> (<code>:91</code>). HP <code>#C42021</code>, Mana Cobalt <code>#205FC4</code>, Thể lực Amber <code>#D49B2A</code>, Posture Stone Silver <code>#B0B4BC</code> (<code>ui-inventory-2026-11-29.md:289-293</code>).</div>
+            </div>
+          </div>
+          <div class="conflict-rec">
+            <strong>Gợi ý của agent:</strong> Tách riêng màu từng thanh để không nhầm trong giao tranh nhanh — <strong>Thể lực Cyan <code>#1ED5C6</code></strong> (khớp <code>combat-hud.md:49</code> và làm tia chớp vàng Golden Flash 0.2s nổi bật rõ rệt), <strong>Mana Cobalt <code>#205FC4</code></strong> (<code>interaction-patterns.md:92</code>), <strong>Posture Boss Vàng <code>#E6A122</code></strong> (<code>art-bible.md:92</code>), <strong>Posture người chơi Bạc đá <code>#B0B4BC</code></strong> (<code>interaction-patterns.md:92</code>), và <strong>🛑 Ghost Bar Cam/Amber <code>#D49B2A</code> (đổi "đỏ sẫm" đã duyệt ở <code>combat-hud.md:48</code>)</strong> (<code>interaction-patterns.md:91</code> — tách hẳn họ đỏ để tránh chạm luật cách ly đỏ; nếu muốn giữ "đỏ sẫm" của <code>combat-hud.md:48</code> thì cần chốt cùng Q3).
+          </div>
+        </article>
+
+        <!-- Q2 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-q">Q2 · Cần chọn · 🛑 Posture FCT #C0D0E0 đổi "vàng kim" của combat-hud.md:61</span>
+            <h3>Số sát thương nổi (FCT): Đòn thường, Chí mạng (Crit) &amp; Phá thế (Posture)</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>Nguồn 1 · combat-hud.md:59-61,105</strong>
+              <div>Đòn thường: trắng viền đen (không mã hex). Crit: vàng cam rực lửa, phóng <code>1.5×</code>, tồn tại <code>0.60s</code> (khớp thông số hình học &amp; thời lượng trong code <code>PACombatTextTypes.h</code> và test <code>PAFloatingCombatTextTests.cpp</code> — <code>ui-inventory-2026-11-29.md:263,271,294-296</code>). Posture: vàng kim, bay vào thanh Posture.</div>
+            </div>
+            <div class="conflict-box">
+              <strong>Nguồn 2 · art-bible.md:94</strong>
+              <div>Đòn thường: Trắng Xương <code>#E8ECEB</code> (<em>Sacred Bone White</em>). <em>(Không quy định riêng màu Crit và Posture FCT.)</em></div>
+            </div>
+            <div class="conflict-box">
+              <strong>Nguồn 3 · interaction-patterns.md:110-111,114,116</strong>
+              <div>Đòn thường: Trắng tinh <code>#FFFFFF</code>. Crit: <code>#FFD700</code>, phóng <code>130%</code>, tồn tại <code>0.8s</code>. Posture Damage: Light Slate <code>#C0D0E0</code>, quỹ đạo parabol chung.</div>
+            </div>
+          </div>
+          <div class="conflict-rec">
+            <strong>Gợi ý của agent:</strong> Tách riêng 2 phần rõ ràng: (a) <strong>Tỉ lệ &amp; thời lượng</strong> chốt theo <code>combat-hud.md:60,105</code> (Crit <code>1.5×</code>, tồn tại <code>0.60s</code>) → khớp <code>PACombatTextTypes.h</code> nên <strong>không cần sửa test C++ hiện có</strong> (chọn <code>130%</code> / <code>0.8s</code> của <code>interaction-patterns.md</code> sẽ phải sửa code &amp; test); (b) <strong>Màu sắc</strong> (code hiện chưa có trường màu, <code>ui-inventory-2026-11-29.md:268</code>): chọn đòn thường <code>#E8ECEB</code> hay <code>#FFFFFF</code>, Crit dùng <strong><code>#FFD700</code></strong> (từ <code>interaction-patterns.md:111</code> — tránh dùng <code>#F59E0B</code> vì trùng màu độ hiếm Legendary ở <code>inventory-system.md:40</code>), và Posture dùng vàng kim <code>#E6A122</code> (đồng bộ thanh Posture Boss) hay <code>#C0D0E0</code>.
+          </div>
+        </article>
+
+        <!-- Q3 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-q">Q3 · Cần chọn · 🛑 tâm ngắm/gạch chéo vàng đổi "đỏ" của combat-hud.md:44,57</span>
+            <h3>Thanh máu người chơi (<code>#C42021</code>), Nút Destructive (<code>#A82424</code>/<code>#FF6B6B</code>) &amp; Tâm ngắm tử huyệt với Luật Cách Ly Đỏ</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>Luật cách ly · itemization.md:595 &amp; DECISIONS.md:329</strong>
+              <div>Màu đỏ thẫm <code>#9E1A1A</code> / <code>#EF4444</code> bị phong tỏa độc quyền cho PK Wanted, thanh máu quái/Boss và decal cảnh báo đòn Boss. (Mockup Z1 cũ ở <code>origin/design/z1-ux-frontend-hud:design/ux/mockups/ascendant-ui-mockups.html:176,510</code> vi phạm khi dùng thẳng <code>#9E1A1A</code> cho thanh HP người chơi <code>:176</code> và bình máu <code>:510</code>.)</div>
+            </div>
+            <div class="conflict-box">
+              <strong>Pattern &amp; GDD HUD · interaction-patterns.md:54,92 &amp; combat-hud.md:48,57</strong>
+              <div>Thanh máu người chơi dùng đỏ <code>#C42021</code> (đỏ thẫm viền bạc); nút Destructive (Phân rã/Xóa) dùng viền <code>#A82424</code>, chữ <code>#FF6B6B</code>; Tâm ngắm tử huyệt (<code>WBP_ExecutionReticle</code>) ghi <em>"vòng tròn ma thuật đỏ"</em> (<code>combat-hud.md:57</code>), gạch chéo bộ phận gãy ghi <em>"gạch chéo đỏ"</em> (<code>combat-hud.md:44</code>).</div>
+            </div>
+          </div>
+          <div class="conflict-rec">
+            <strong>Gợi ý của agent:</strong> <strong>Cần chủ dự án chốt rõ ranh giới</strong>: (1) Cho phép thanh HP người chơi dùng <code>#C42021</code>, nút Destructive trong menu dùng <code>#A82424</code>/<code>#FF6B6B</code> (Bảng màu A/B) vì tách mã khỏi <code>#9E1A1A</code>/<code>#EF4444</code> — đồng thời chọn Tâm ngắm tử huyệt / gạch chéo bộ phận gãy dùng vàng hổ phách <code>#E6A122</code> (tách khỏi đỏ Boss telegraph; 🛑 đổi "vòng tròn ma thuật đỏ" <code>combat-hud.md:57</code> và "gạch chéo đỏ" <code>combat-hud.md:44</code>) hay sắc đỏ riêng; HOẶC (2) Cách ly tuyệt đối mọi sắc đỏ khỏi UI người chơi — chuyển HP người chơi sang xanh sinh lực và Destructive sang vàng cảnh báo (xem trực tiếp ở <strong>Bảng màu C</strong>).
+          </div>
+        </article>
+
+        <!-- Q4 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-stop">🛑 Q4 · Chạm DECISIONS §5</span>
+            <h3>Thang độ hiếm kỹ năng <code>Mythic</code> ("Đỏ ánh kim") vs Luật Cách Ly Màu Đỏ</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>Nguồn 1 · DECISIONS.md:88-93 (§5)</strong>
+              <div>Thang độ hiếm Kỹ năng &amp; Quyển trục 4 bậc: <code>Normal</code> (Trắng), <code>Rare</code> (Xanh dương), <code>Epic</code> (Tím), <code>Mythic</code> (<strong>Đỏ ánh kim</strong> — Quyển Trục T4).</div>
+            </div>
+            <div class="conflict-box">
+              <strong>Nguồn 2 · itemization.md:595 &amp; DECISIONS.md:329</strong>
+              <div>Luật cách ly màu đỏ <code>#9E1A1A</code> / <code>#EF4444</code> chỉ dành cho PK Wanted, thanh máu quái/Boss và decal cảnh báo Boss — tránh nhầm cột sáng đồ rơi đỏ ngoài sàn đấu với sát khí PK.</div>
+            </div>
+          </div>
+          <div class="conflict-noedit">
+            <strong>Câu hỏi để chủ dự án quyết (chạm <code>DECISIONS.md</code> §5 nên agent chỉ hỏi, không đề xuất sửa):</strong> Khi làm UI cho Quyển trục <code>Mythic</code> (T4), bạn muốn (a) <strong>🛑 đổi sắc độ</strong> trong phạm vi "Đỏ ánh kim" (dùng mã màu riêng pha ánh vàng trong túi đồ/Grimoire, tách khỏi <code>#9E1A1A</code>/<code>#EF4444</code> và không dùng cột sáng đỏ ngoài sàn đấu — <em>lưu ý: dù giữ tên vẫn là đổi sắc độ nên chạm <code>DECISIONS.md</code> §5</em>), hay (b) mở phiên riêng xem xét đổi hẳn màu <code>Mythic</code> ở <code>DECISIONS.md</code> §5?
+          </div>
+        </article>
+
+        <!-- Resolved -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-ok">Đã có quyết định · Không hỏi lại</span>
+            <h3>Mã màu độ hiếm <code>itemization.md</code> §10.2 vs <code>inventory-system.md</code> §1</h3>
+          </div>
+          <div class="conflict-done">
+            <code>design/gdd/itemization.md:605,608</code> ghi Common <code>#E8ECEB</code>/<code>#9CA3AF</code> và Epic <code>#A855F7</code> khác <code>design/gdd/inventory-system.md:36,39</code> (<code>#D1D5DB</code>, <code>#8B5CF6</code>). <strong>Đã chốt tại <code>production/DECISIONS.md:245</code></strong>: khung độ hiếm UI bắt buộc dùng bảng màu <code>inventory-system.md</code> §1. (Comment lệch trong <code>PAPaperdollTypes.h:140,143</code> ghi ở <code>ui-inventory-2026-11-29.md:431</code> sẽ sửa ở đầu việc code riêng.)
+          </div>
+        </article>
+
+        <!-- Q5 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-q">Q5 · Câu hỏi mở (Không gợi ý đổi phím đã chốt)</span>
+            <h3>Xung đột phím <code>E</code> / <code>F</code> / Chuột phải &amp; Bán kính tương tác 250 cm vs 300 cm</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>1. Xung đột phím E / Chuột phải / F</strong>
+              <div>Action Deck đã chốt <code>Q/E/R/F</code> (<code>foundational-classes.md:72-77</code>, <code>skill-progression-system.md:163</code>) và Quickbar đã chốt <code>1–4</code> (<code>inventory-system.md:96</code>). Trong khi đó: code gán <code>E</code> + <strong>chuột phải (<code>RMB</code>)</strong> cho Finisher (<code>PABasePlayerController.cpp:263-265</code>) và <code>[F]</code> cho tương tác (<code>:268</code>); còn <code>foundational-classes.md:66</code> gán <code>RMB</code> cho Block/Parry của Vanguard, <code>interaction-patterns.md:100</code> &amp; <code>merchant-economy.md:180</code> ghi tương tác là <code>[E]</code>, và <code>art-bible.md:100</code> ghi kết liễu là <code>[F]</code> (<code>ui-inventory-2026-11-29.md:181,310,341,456</code>).</div>
+            </div>
+            <div class="conflict-box">
+              <strong>2. Bán kính tương tác 250 cm vs 300 cm</strong>
+              <div><code>interaction-patterns.md:102</code> ghi bán kính hiện prompt tương tác là <strong><code>250 cm</code></strong>, trong khi <code>merchant-economy.md:179</code>, <code>production/DECISIONS.md:217</code> và code (<code>PABasePlayerController.cpp:228</code>) đều dùng <strong><code>300 cm</code></strong> (<code>ui-inventory-2026-11-29.md:181,341</code>).</div>
+            </div>
+          </div>
+          <div class="conflict-noedit">
+            <strong>Câu hỏi để chủ dự án quyết:</strong> (1) Giữ nguyên bộ phím đã chốt Action Deck <code>Q/E/R/F</code> và Quickbar <code>1–4</code> (đổi <code>Q/E/R/F</code> sẽ chạm 🛑 GDD đã duyệt), bạn muốn gán phím nào (hoặc cơ chế ngữ cảnh như <em>tự đổi theo mục tiêu gần / nhấn giữ</em>) cho <strong>Tương tác NPC</strong> và <strong>Kết liễu Boss (Finisher)</strong> để không đụng kỹ năng <code>E</code>/<code>F</code> và không đụng Block/Parry <code>RMB</code> của Vanguard? (2) Đồng bộ <code>interaction-patterns.md:102</code> về <code>300 cm</code> theo <code>DECISIONS.md:217</code>?
+          </div>
+        </article>
+
+        <!-- Q6 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-q">Q6 · Cần chọn</span>
+            <h3>Ký hiệu hình học độ hiếm (mã hóa kép cho người mù màu)</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>Nguồn 1 · design/gdd/itemization.md:660-664</strong>
+              <div>Đủ 5 độ hiếm: Common <code>●</code> (Hình tròn), Uncommon <code>◆</code> (Quả trám / Diamond), <strong>Rare <code>▲</code> (Tam giác hướng lên)</strong>, <strong>Epic <code>⬟</code> (Ngũ giác / Pentagon)</strong>, Legendary <code>★</code> (Ngôi sao / Vương miện).</div>
+            </div>
+            <div class="conflict-box">
+              <strong>Nguồn 2 · design/accessibility-requirements.md:57</strong>
+              <div>Common (Xám / Circle), <strong>Rare (Xanh lam / Diamond)</strong>, <strong>Epic (Tím / Hexagon — Lục giác)</strong>, Legendary (Vàng / Sunburst crown). <em>(Chưa liệt kê Uncommon.)</em></div>
+            </div>
+          </div>
+          <div class="conflict-rec">
+            <strong>Gợi ý của agent:</strong> Chọn bộ đủ 5 hình của <code>itemization.md:660-664</code> (<code>● ◆ ▲ ⬟ ★</code> — các mockup ô đồ ở Mục D1 đang tạm dùng bộ này) và đồng bộ lại <code>accessibility-requirements.md:57</code> để không bị thiếu Uncommon và lệch Rare/Epic giữa hai tài liệu.
+          </div>
+        </article>
+
+        <!-- Q7 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-stop">🛑 Q7 · Danh sách bộ phận Boss (N6) &amp; Thông số HUD/FCT</span>
+            <h3>3 danh sách bộ phận Boss khác nhau, Thanh Posture người chơi &amp; Pool FCT 50 vs 64</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>1. 🛑 Danh sách bộ phận Boss (3 nguồn khác nhau)</strong>
+              <div>
+                • <code>stagger-system.md:59-62</code>: 4 bộ phận <code>Boss.Part.Horn</code> (Sừng), <code>Tail</code> (Đuôi), <code>Armor</code> (Giáp Ngực), <code>Wings</code> (Đôi Cánh) — riêng <code>combat-hud.md:44</code> chỉ nhắc Sừng &amp; Đuôi.<br>
+                • Code <code>PAStoneGolemBoss.cpp:561</code>: <code>Core</code>, <code>Horn</code>, <code>Arm_Left</code>, <code>Arm_Right</code>.<br>
+                • <code>DECISIONS.md:223</code>: 4 bộ phận chung cho Rèn Boss Soul (Sừng, Vảy đuôi, Giáp ngực, Cánh).<br>
+                Theo <code>ROADMAP.md:175</code>, <strong>🛑 danh sách bộ phận boss để chốt ở N6</strong> (chạm DECISIONS §10, §13; <code>ui-inventory-2026-11-29.md:247</code>).
+              </div>
+            </div>
+            <div class="conflict-box">
+              <strong>2. Thanh Posture người chơi</strong>
+              <div><code>combat-hud.md:46-54</code> chưa liệt kê thanh Posture cho người chơi, nhưng <code>UAscendantAttributeSet</code> đã có sẵn thuộc tính <code>Posture</code>/<code>MaxPosture</code> và <code>interaction-patterns.md:92</code> định nghĩa màu <code>#B0B4BC</code> (<code>ui-inventory-2026-11-29.md:213</code>).</div>
+            </div>
+            <div class="conflict-box">
+              <strong>3. Pool FCT 50 vs 64</strong>
+              <div>Code <code>PACombatTextTypes.h:74</code> đặt <code>MaxPoolSize = 50</code> và test <code>PAFloatingCombatTextTests.cpp:19-22</code> (AC-4) kiểm tra giới hạn 50; trong khi <code>interaction-patterns.md:117</code> ghi <code>64</code> (<code>ui-inventory-2026-11-29.md:271,279</code>).</div>
+            </div>
+          </div>
+          <div class="conflict-rec">
+            <strong>Gợi ý của agent:</strong> (1) Thiết kế HUD Boss đọc <strong>động</strong> danh sách bộ phận theo dữ liệu từng Boss (hỗ trợ tối đa 4 ô, tạm gọi <em>Bộ phận 1–4</em> trên mockup) — không chốt cứng bộ phận Stone Golem trước N6; (2) Bổ sung thanh Posture mảnh cho người chơi (tự mờ khi <code>= 0</code> như <code>origin/design/z1-ux-frontend-hud:design/ux/hud.md:96</code>); (3) Giữ <code>MaxPoolSize = 50</code> (không phải sửa code và test C++), hoặc nếu muốn tăng lên <code>64</code> theo <code>interaction-patterns.md:117</code> thì cần ghi rõ đầu việc <strong>sửa <code>MaxPoolSize</code> và cập nhật test <code>PAFloatingCombatTextTests.cpp</code></strong>.
+          </div>
+        </article>
+
+        <!-- Q8 -->
+        <article class="conflict-card">
+          <div class="conflict-head">
+            <span class="badge badge-q">Q8 · Câu hỏi mở (Chưa có nguồn GDD)</span>
+            <h3>Phạm vi Menu Tạm Dừng (Pause Menu)</h3>
+          </div>
+          <div class="conflict-cols">
+            <div class="conflict-box">
+              <strong>Hiện trạng tài liệu · ui-inventory-2026-11-29.md:471</strong>
+              <div><code>production/plans/playable-slice-and-approvals-2026-10-10.md:40</code> nêu rõ Menu Tạm Dừng <strong>chưa có nguồn GDD</strong> (và Z1 cũ đã loại ở <code>origin/design/z1-ux-frontend-hud:design/ux/hud.md:222</code> Q8). Tài liệu hiện mới nhắc tạm dừng trong Safe Zone khi chơi một mình (<code>accessibility-requirements.md:123</code>) và Back-Stack <code>[ESC]</code>/<code>[B]</code> đóng modal (<code>interaction-patterns.md:24,134-135</code>).</div>
+            </div>
+          </div>
+          <div class="conflict-noedit">
+            <strong>Câu hỏi để chủ dự án quyết:</strong> Khi bấm <code>[ESC]</code> ngoài giao tranh mà không có modal nào mở, bạn muốn mở <strong>Menu Hệ Thống</strong> gồm những mục nào (Tiếp tục / Cài đặt &amp; Trợ năng / Đổi nhân vật / Đăng xuất — không dừng thời gian server online, hoặc cho phép tạm dừng thế giới khi solo trong Safe Zone)?
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION D1: FRAME STYLE (3 OPTIONS)
+         ====================================================== -->
+    <section class="section" id="sec-d1">
+      <div class="section-head">
+        <span class="section-kicker">Mục D · Nhóm 1 / 4</span>
+        <h2>Phong cách khung (Frame Style)</h2>
+        <p class="muted">
+          Mỗi phương án minh họa đủ: 1 panel menu (Action Deck — <em>mở được ở bất kỳ đâu</em> theo N4), 3 nút Primary/Secondary/Destructive ở cả <strong>5 trạng thái</strong> (Normal có hover/active thật, Hover, Pressed theo <code>interaction-patterns.md:59</code>, Focus tay cầm, Disabled), và 5 ô đồ <code>64×64</code> mang 5 màu độ hiếm khóa chuẩn <code>inventory-system.md:36-40</code> (icon lưới 16×16 vẽ đúng bội nguyên <code>32×32</code>, tạm dùng bộ hình học <code>itemization.md:660-664</code> — xem Q6).
+        </p>
+      </div>
+
+      <div style="display:grid; gap:20px;">
+        <!-- FRAME A (AGENT RECOMMENDED) -->
+        <article class="option-card is-recommended" data-group="frame" data-option="Khung A">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-rec">Gợi ý của agent</span>
+                <span class="badge badge-ok">Khớp tài liệu</span>
+                <span class="badge badge-z1">Gần với mockup Z1 cũ</span>
+              </div>
+              <h3>Khung A — Sắt rèn vát góc 45° (Wrought Iron Chamfered)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="frame" data-pick-val="Khung A">Chọn Khung A</button>
+          </div>
+
+          <p class="small muted">
+            Dựng sát <code>design/art/art-bible.md:70</code> (vát góc 45° đồng điệu camera Isometric, thuộc phần Approved <code>art-bible.md:3</code>) và <code>design/ux/interaction-patterns.md:52-60</code> (nền sắt rèn <code>#1A1715</code>, viền đồng cổ <code>#C89B3C</code>).
+            <strong>Lưu ý về Z1 cũ</strong> (<code>origin/design/z1-ux-frontend-hud:design/ux/mockups/ascendant-ui-mockups.html:44-45,176,510</code>): hướng này gần với khung vát 45° của Z1, nhưng nếu chọn thì <strong>bắt buộc sửa các điểm Z1 đã lỗi thời theo N1/N4/N5</strong>: gỡ <code>#9E1A1A</code> khỏi thanh HP người chơi/bình máu, xóa câu nhắc Lửa Trại (<code>origin/design/z1-ux-frontend-hud:design/ux/merchant-shop.md:6</code>), chuyển vị trí Lò rèn Tier 2 vào trong thành <strong>Torchward</strong> (<code>origin/design/z1-ux-frontend-hud:design/ux/blacksmith-forge.md:20</code>), đổi tên game từ <code>PROJECT ASCENDANT</code> sang <strong>Mortal Ascension</strong>, thêm chọn giới tính Nam/Nữ (N5), hiển thị động danh sách bộ phận Boss (N6) và phí 5.000 Gold cho Boss Soul.
+          </p>
+
+          <div class="mockup-stage">
+            <span class="stage-label">Mockup thật · Panel menu (Action Deck — N4)</span>
+            <div class="fa-panel-wrap">
+              <div class="fa-panel">
+                <div class="fa-title">
+                  <span>Action Deck · Vanguard</span>
+                  <span class="fa-sub">Mở được ở bất kỳ đâu · Đổi class chỉ tại Tòa Thành</span>
+                </div>
+                <div class="mini-deck-preview">
+                  <span class="mini-skill-chip"><span class="kbd-mini">Q</span> Khiên Kích</span>
+                  <span class="mini-skill-chip"><span class="kbd-mini">E</span> Trảm Vòng Cung</span>
+                  <span class="mini-skill-chip"><span class="kbd-mini">R</span> Khiên Phản Chấn</span>
+                  <span class="mini-skill-chip"><span class="kbd-mini">F</span> Đại Địa Trảm</span>
+                </div>
+              </div>
+            </div>
+
+            <span class="stage-label">3 loại nút × 5 trạng thái (Rê/bấm giữ nút Normal để thử Hover/Pressed; Destructive xem Q3)</span>
+            <div class="btn-states-grid">
+              <div class="btn-state-row">
+                <span class="btn-row-label">Primary</span>
+                <button type="button" class="fa-btn primary st-normal">Normal · Xác nhận</button>
+                <span class="fa-btn primary st-hover">Hover</span>
+                <span class="fa-btn primary st-pressed">Pressed</span>
+                <span class="fa-btn primary st-focus">Focus [A]</span>
+                <span class="fa-btn primary st-disabled">Disabled</span>
+              </div>
+              <div class="btn-state-row">
+                <span class="btn-row-label">Secondary</span>
+                <button type="button" class="fa-btn secondary st-normal">Normal · Hủy bỏ</button>
+                <span class="fa-btn secondary st-hover">Hover</span>
+                <span class="fa-btn secondary st-pressed">Pressed</span>
+                <span class="fa-btn secondary st-focus">Focus [A]</span>
+                <span class="fa-btn secondary st-disabled">Disabled</span>
+              </div>
+              <div class="btn-state-row">
+                <span class="btn-row-label">Destructive (Q3)</span>
+                <button type="button" class="fa-btn destructive st-normal">Normal · Phân rã</button>
+                <span class="fa-btn destructive st-hover">Hover</span>
+                <span class="fa-btn destructive st-pressed">Pressed</span>
+                <span class="fa-btn destructive st-focus">Focus [A]</span>
+                <span class="fa-btn destructive st-disabled">Disabled</span>
+              </div>
+            </div>
+
+            <span class="stage-label">5 ô đồ 64×64 với 5 màu độ hiếm chuẩn inventory-system.md §1 + icon 16×16 phóng nguyên ×2 (32×32)</span>
+            <div class="slots-row">
+              <div class="slot-col">
+                <div class="fa-slot" style="--slot-color:#D1D5DB;">
+                  <span class="slot-badge">I ●</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="2" width="2" height="8" fill="#D1D5DB"/><rect x="5" y="10" width="6" height="2" fill="#787672"/><rect x="7" y="12" width="2" height="3" fill="#C89B3C"/></svg>
+                  <span class="slot-qty">1</span>
+                </div>
+                <span class="slot-name" style="color:#D1D5DB;">Common</span>
+              </div>
+              <div class="slot-col">
+                <div class="fa-slot" style="--slot-color:#10B981;">
+                  <span class="slot-badge">II ◆</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="3" width="10" height="10" fill="#373F4D"/><rect x="4" y="4" width="8" height="8" fill="#1E2F47"/><rect x="7" y="4" width="2" height="8" fill="#10B981"/><rect x="4" y="7" width="8" height="2" fill="#10B981"/></svg>
+                  <span class="slot-qty">1</span>
+                </div>
+                <span class="slot-name" style="color:#10B981;">Uncommon</span>
+              </div>
+              <div class="slot-col">
+                <div class="fa-slot" style="--slot-color:#3B82F6;">
+                  <span class="slot-badge">III ▲</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="2" width="4" height="2" fill="#E8ECEB"/><rect x="5" y="4" width="6" height="2" fill="#7A889B"/><rect x="4" y="6" width="8" height="7" fill="#3B82F6"/><rect x="6" y="8" width="2" height="3" fill="#5B8AB5"/></svg>
+                  <span class="slot-qty">5</span>
+                </div>
+                <span class="slot-name" style="color:#3B82F6;">Rare</span>
+              </div>
+              <div class="slot-col">
+                <div class="fa-slot" style="--slot-color:#8B5CF6;">
+                  <span class="slot-badge">IV ⬟</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="8" height="10" fill="#8B5CF6"/><rect x="5" y="4" width="6" height="8" fill="#6A1B9A"/><rect x="6" y="6" width="4" height="1" fill="#E8ECEB"/><rect x="6" y="8" width="4" height="1" fill="#E8ECEB"/></svg>
+                  <span class="slot-qty">2</span>
+                </div>
+                <span class="slot-name" style="color:#8B5CF6;">Epic</span>
+              </div>
+              <div class="slot-col">
+                <div class="fa-slot" style="--slot-color:#F59E0B;">
+                  <span class="slot-badge">V ★</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="10" y="2" width="3" height="3" fill="#FEF3C7"/><rect x="8" y="4" width="3" height="3" fill="#F59E0B"/><rect x="6" y="6" width="3" height="3" fill="#F59E0B"/><rect x="4" y="8" width="3" height="3" fill="#C89B3C"/><rect x="3" y="11" width="2" height="2" fill="#E8ECEB"/></svg>
+                  <span class="slot-qty">+6</span>
+                </div>
+                <span class="slot-name" style="color:#F59E0B;">Legendary</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Khớp sát <code>art-bible.md:70</code> và <code>interaction-patterns.md:52-60</code>; sắc cạnh, trang trọng, dựng bằng Material SDF/9-slice sạch nét ở mọi độ phân giải <code>960×540</code>–<code>4K</code> và UI Scale liên tục <code>80–150%</code>; bản thân khung <strong>không gây mixel</strong>, nhưng icon pixel 32×32 bên trong vẫn cần khóa hệ số phóng nguyên lần.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>Đường chéo vector mượt 45° tách lớp nhẹ so với icon pixel art <code>32×32</code> (kiểu Octopath Traveler: UI sạch bọc icon pixel) — cần căn độ dày viền đồng bộ để hai lớp ăn ý.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Trung bình: 8–10 texture 9-slice khung/nút + 5 khung độ hiếm + 24–32 icon pixel <code>32×32</code> + 2–3 font asset.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Lý do agent gợi ý</h4>
+              <div>Đáp ứng trọn vẹn vát góc 45° đã duyệt (<code>art-bible.md:3,70</code>) và trợ năng UI Scale <code>80–150%</code> (<code>accessibility-requirements.md:116</code>) mà khung không gây mixel (<code>art-bible.md:146</code>) như khung pixel khi co giãn lẻ (icon pixel bên trong vẫn cần khóa hệ số); chỉ cần kiểm soát để không dính lại các lỗi N4/đỏ PK từ mockup Z1 cũ.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FRAME B -->
+        <article class="option-card" data-group="frame" data-option="Khung B">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-ok">Khớp vát góc 45°</span>
+                <span class="badge badge-mild">Cần chốt 1 hệ số pixel UI (tránh mixel)</span>
+              </div>
+              <h3>Khung B — Khung Pixel 9-Slice vát bậc 45° (Crisp Pixel 9-Slice Nearest)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="frame" data-pick-val="Khung B">Chọn Khung B</button>
+          </div>
+
+          <p class="small muted">
+            Giữ đúng góc vát 45° của <code>design/art/art-bible.md:70</code> nhưng vẽ theo <strong>bậc pixel nguyên (Nearest, không blur)</strong> để ăn khớp chất liệu với icon <code>32×32</code> (mockup dưới dùng bước <code>2px</code> khớp hệ số <code>×2</code> của icon <code>16×16 → 32×32</code>). <strong>Lưu ý quan trọng:</strong> nếu chọn Khung B, phải chốt <strong>một hệ số phóng pixel UI thống nhất</strong> giữa khung 9-slice và icon để không vi phạm lệnh cấm <strong>mixel</strong> tại <code>art-bible.md:146</code>.
+          </p>
+
+          <div class="mockup-stage">
+            <span class="stage-label">Mockup thật · Panel pixel 9-slice (bậc 2px nguyên Nearest, đinh tán 4 góc, không blur)</span>
+            <div class="fb-panel">
+              <div class="fb-rivets" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="fb-title">
+                <span>Action Deck · Vanguard</span>
+                <span class="fa-sub">Mở được ở bất kỳ đâu · Đổi class chỉ tại Tòa Thành</span>
+              </div>
+              <div class="mini-deck-preview">
+                <span class="mini-skill-chip" style="border:2px solid #787672;"><span class="kbd-mini">Q</span> Khiên Kích</span>
+                <span class="mini-skill-chip" style="border:2px solid #787672;"><span class="kbd-mini">E</span> Trảm Vòng Cung</span>
+                <span class="mini-skill-chip" style="border:2px solid #787672;"><span class="kbd-mini">R</span> Khiên Phản Chấn</span>
+                <span class="mini-skill-chip" style="border:2px solid #787672;"><span class="kbd-mini">F</span> Đại Địa Trảm</span>
+              </div>
+            </div>
+
+            <span class="stage-label">3 loại nút pixel × 5 trạng thái (viền bậc 2px Nearest; Destructive xem Câu hỏi Q3)</span>
+            <div class="btn-states-grid">
+              <div class="btn-state-row">
+                <span class="btn-row-label">Primary</span>
+                <button type="button" class="fb-btn primary st-normal">Normal · Xác nhận</button>
+                <span class="fb-btn primary st-hover">Hover</span>
+                <span class="fb-btn primary st-pressed">Pressed</span>
+                <span class="fb-btn primary st-focus">Focus [A]</span>
+                <span class="fb-btn primary st-disabled">Disabled</span>
+              </div>
+              <div class="btn-state-row">
+                <span class="btn-row-label">Secondary</span>
+                <button type="button" class="fb-btn secondary st-normal">Normal · Hủy bỏ</button>
+                <span class="fb-btn secondary st-hover">Hover</span>
+                <span class="fb-btn secondary st-pressed">Pressed</span>
+                <span class="fb-btn secondary st-focus">Focus [A]</span>
+                <span class="fb-btn secondary st-disabled">Disabled</span>
+              </div>
+              <div class="btn-state-row">
+                <span class="btn-row-label">Destructive (Q3)</span>
+                <button type="button" class="fb-btn destructive st-normal">Normal · Phân rã</button>
+                <span class="fb-btn destructive st-hover">Hover</span>
+                <span class="fb-btn destructive st-pressed">Pressed</span>
+                <span class="fb-btn destructive st-focus">Focus [A]</span>
+                <span class="fb-btn destructive st-disabled">Disabled</span>
+              </div>
+            </div>
+
+            <span class="stage-label">5 ô đồ pixel 64×64 (bước 2px khớp icon 16×16 phóng nguyên ×2 = 32×32, 0 mixel)</span>
+            <div class="slots-row">
+              <div class="slot-col">
+                <div class="fb-slot" style="--slot-color:#D1D5DB;">
+                  <span class="slot-badge">I ●</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="2" width="2" height="8" fill="#D1D5DB"/><rect x="5" y="10" width="6" height="2" fill="#787672"/><rect x="7" y="12" width="2" height="3" fill="#C89B3C"/></svg>
+                  <span class="slot-qty">1</span>
+                </div>
+                <span class="slot-name" style="color:#D1D5DB;">Common</span>
+              </div>
+              <div class="slot-col">
+                <div class="fb-slot" style="--slot-color:#10B981;">
+                  <span class="slot-badge">II ◆</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="3" width="10" height="10" fill="#373F4D"/><rect x="4" y="4" width="8" height="8" fill="#1E2F47"/><rect x="7" y="4" width="2" height="8" fill="#10B981"/><rect x="4" y="7" width="8" height="2" fill="#10B981"/></svg>
+                  <span class="slot-qty">1</span>
+                </div>
+                <span class="slot-name" style="color:#10B981;">Uncommon</span>
+              </div>
+              <div class="slot-col">
+                <div class="fb-slot" style="--slot-color:#3B82F6;">
+                  <span class="slot-badge">III ▲</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="2" width="4" height="2" fill="#E8ECEB"/><rect x="5" y="4" width="6" height="2" fill="#7A889B"/><rect x="4" y="6" width="8" height="7" fill="#3B82F6"/><rect x="6" y="8" width="2" height="3" fill="#5B8AB5"/></svg>
+                  <span class="slot-qty">5</span>
+                </div>
+                <span class="slot-name" style="color:#3B82F6;">Rare</span>
+              </div>
+              <div class="slot-col">
+                <div class="fb-slot" style="--slot-color:#8B5CF6;">
+                  <span class="slot-badge">IV ⬟</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="8" height="10" fill="#8B5CF6"/><rect x="5" y="4" width="6" height="8" fill="#6A1B9A"/><rect x="6" y="6" width="4" height="1" fill="#E8ECEB"/><rect x="6" y="8" width="4" height="1" fill="#E8ECEB"/></svg>
+                  <span class="slot-qty">2</span>
+                </div>
+                <span class="slot-name" style="color:#8B5CF6;">Epic</span>
+              </div>
+              <div class="slot-col">
+                <div class="fb-slot" style="--slot-color:#F59E0B;">
+                  <span class="slot-badge">V ★</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="10" y="2" width="3" height="3" fill="#FEF3C7"/><rect x="8" y="4" width="3" height="3" fill="#F59E0B"/><rect x="6" y="6" width="3" height="3" fill="#F59E0B"/><rect x="4" y="8" width="3" height="3" fill="#C89B3C"/><rect x="3" y="11" width="2" height="2" fill="#E8ECEB"/></svg>
+                  <span class="slot-qty">+6</span>
+                </div>
+                <span class="slot-name" style="color:#F59E0B;">Legendary</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Chất liệu đồng nhất nhất với nhân vật &amp; icon pixel art <code>32×32 Nearest</code>; giữ tinh thần "Pixel Precision Meets Volumetric Darkness" (<code>art-bible.md:14</code>) và rất có bản sắc riêng.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm &amp; Rủi ro Mixel</h4>
+              <div><strong>Nguy cơ mixel (cấm ở <code>art-bible.md:146</code>):</strong> <code>art-bible.md:123</code> xuất icon ở <code>×8</code> (256px) hoặc <code>×2</code> (64px) — nếu khung 9-slice phóng khác hệ số (ví dụ ×3) hoặc bị <code>UIScaleCurve</code> và UI Scale liên tục <code>80–150%</code> co giãn lẻ, hạt pixel khung và icon sẽ to nhỏ lệch nhau.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Trung bình: 10–14 sprite 9-slice nhỏ (<code>32×32</code> hoặc <code>48×48</code>) vẽ trong Aseprite + 5 khung ô đồ pixel + 24–32 icon <code>32×32</code>, cộng thêm công khóa lưới pixel trên <code>UIScaleCurve</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Điều kiện bắt buộc nếu chọn</h4>
+              <div><strong>Phải chốt 1 hệ số pixel UI thống nhất</strong> (ví dụ toàn bộ khung 9-slice và icon <code>32×32 → 64×64</code> cùng dùng hệ số <code>×2</code> ở 1080p, và giới hạn bước UI Scale theo bội nguyên hoặc tách riêng hệ scale cho khung).</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FRAME C -->
+        <article class="option-card" data-group="frame" data-option="Khung C">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-stop">🛑 Đổi điều đã duyệt</span>
+              </div>
+              <h3>Khung C — 🛑 Tối giản HD-2D (Minimal Translucent 1px — Bỏ vát góc 45°)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="frame" data-pick-val="Khung C">Chọn Khung C</button>
+          </div>
+
+          <p class="small muted">
+            Panel tối bán trong suốt, viền mảnh <code>1px</code>, nhấn duy nhất bằng đường đồng mảnh trên đỉnh. Giảm tối đa trang trí để ưu tiên không gian quan sát sàn đấu và tốc độ làm asset nhanh nhất. <strong>🛑 Lưu ý:</strong> phương án này bỏ đường viền vát góc 45° đã quy định ở <code>design/art/art-bible.md:70</code> (§3.4 thuộc phần đã duyệt — <code>art-bible.md:3</code>).
+          </p>
+
+          <div class="mockup-stage">
+            <span class="stage-label">Mockup thật · Panel tối giản 1px</span>
+            <div class="fc-panel">
+              <div class="fc-title">
+                <span>Action Deck · Vanguard</span>
+                <span class="fa-sub">Mở được ở bất kỳ đâu · Đổi class chỉ tại Tòa Thành</span>
+              </div>
+              <div class="mini-deck-preview">
+                <span class="mini-skill-chip" style="border-color:#373F4D;"><span class="kbd-mini">Q</span> Khiên Kích</span>
+                <span class="mini-skill-chip" style="border-color:#373F4D;"><span class="kbd-mini">E</span> Trảm Vòng Cung</span>
+                <span class="mini-skill-chip" style="border-color:#373F4D;"><span class="kbd-mini">R</span> Khiên Phản Chấn</span>
+                <span class="mini-skill-chip" style="border-color:#373F4D;"><span class="kbd-mini">F</span> Đại Địa Trảm</span>
+              </div>
+            </div>
+
+            <span class="stage-label">3 loại nút mảnh × 5 trạng thái (Destructive xem Câu hỏi Q3)</span>
+            <div class="btn-states-grid">
+              <div class="btn-state-row">
+                <span class="btn-row-label">Primary</span>
+                <button type="button" class="fc-btn primary st-normal">Normal · Xác nhận</button>
+                <span class="fc-btn primary st-hover">Hover</span>
+                <span class="fc-btn primary st-pressed">Pressed</span>
+                <span class="fc-btn primary st-focus">Focus [A]</span>
+                <span class="fc-btn primary st-disabled">Disabled</span>
+              </div>
+              <div class="btn-state-row">
+                <span class="btn-row-label">Secondary</span>
+                <button type="button" class="fc-btn secondary st-normal">Normal · Hủy bỏ</button>
+                <span class="fc-btn secondary st-hover">Hover</span>
+                <span class="fc-btn secondary st-pressed">Pressed</span>
+                <span class="fc-btn secondary st-focus">Focus [A]</span>
+                <span class="fc-btn secondary st-disabled">Disabled</span>
+              </div>
+              <div class="btn-state-row">
+                <span class="btn-row-label">Destructive (Q3)</span>
+                <button type="button" class="fc-btn destructive st-normal">Normal · Phân rã</button>
+                <span class="fc-btn destructive st-hover">Hover</span>
+                <span class="fc-btn destructive st-pressed">Pressed</span>
+                <span class="fc-btn destructive st-focus">Focus [A]</span>
+                <span class="fc-btn destructive st-disabled">Disabled</span>
+              </div>
+            </div>
+
+            <span class="stage-label">5 ô đồ 64×64 viền mảnh + chân độ hiếm 3px (icon 16×16 phóng nguyên ×2 = 32×32)</span>
+            <div class="slots-row">
+              <div class="slot-col">
+                <div class="fc-slot" style="--slot-color:#D1D5DB;">
+                  <span class="slot-badge">I ●</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="2" width="2" height="8" fill="#D1D5DB"/><rect x="5" y="10" width="6" height="2" fill="#787672"/><rect x="7" y="12" width="2" height="3" fill="#C89B3C"/></svg>
+                  <span class="slot-qty">1</span>
+                </div>
+                <span class="slot-name" style="color:#D1D5DB;">Common</span>
+              </div>
+              <div class="slot-col">
+                <div class="fc-slot" style="--slot-color:#10B981;">
+                  <span class="slot-badge">II ◆</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="3" width="10" height="10" fill="#373F4D"/><rect x="4" y="4" width="8" height="8" fill="#1E2F47"/><rect x="7" y="4" width="2" height="8" fill="#10B981"/><rect x="4" y="7" width="8" height="2" fill="#10B981"/></svg>
+                  <span class="slot-qty">1</span>
+                </div>
+                <span class="slot-name" style="color:#10B981;">Uncommon</span>
+              </div>
+              <div class="slot-col">
+                <div class="fc-slot" style="--slot-color:#3B82F6;">
+                  <span class="slot-badge">III ▲</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="2" width="4" height="2" fill="#E8ECEB"/><rect x="5" y="4" width="6" height="2" fill="#7A889B"/><rect x="4" y="6" width="8" height="7" fill="#3B82F6"/><rect x="6" y="8" width="2" height="3" fill="#5B8AB5"/></svg>
+                  <span class="slot-qty">5</span>
+                </div>
+                <span class="slot-name" style="color:#3B82F6;">Rare</span>
+              </div>
+              <div class="slot-col">
+                <div class="fc-slot" style="--slot-color:#8B5CF6;">
+                  <span class="slot-badge">IV ⬟</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="8" height="10" fill="#8B5CF6"/><rect x="5" y="4" width="6" height="8" fill="#6A1B9A"/><rect x="6" y="6" width="4" height="1" fill="#E8ECEB"/><rect x="6" y="8" width="4" height="1" fill="#E8ECEB"/></svg>
+                  <span class="slot-qty">2</span>
+                </div>
+                <span class="slot-name" style="color:#8B5CF6;">Epic</span>
+              </div>
+              <div class="slot-col">
+                <div class="fc-slot" style="--slot-color:#F59E0B;">
+                  <span class="slot-badge">V ★</span>
+                  <svg class="px-icon" width="32" height="32" viewBox="0 0 16 16" aria-hidden="true"><rect x="10" y="2" width="3" height="3" fill="#FEF3C7"/><rect x="8" y="4" width="3" height="3" fill="#F59E0B"/><rect x="6" y="6" width="3" height="3" fill="#F59E0B"/><rect x="4" y="8" width="3" height="3" fill="#C89B3C"/><rect x="3" y="11" width="2" height="2" fill="#E8ECEB"/></svg>
+                  <span class="slot-qty">+6</span>
+                </div>
+                <span class="slot-name" style="color:#F59E0B;">Legendary</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Sản xuất nhanh nhất, gọn nhẹ nhất, cực dễ đọc ở màn nhỏ và rất hợp để sớm có bản chơi thử hoàn chỉnh.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div><strong>🛑 Đổi điều đã duyệt:</strong> bỏ hoàn toàn đường viền vát góc 45° của <code>art-bible.md:70</code> (§3.4 thuộc phần Approved, <code>art-bible.md:3</code>), ít chất sắt rèn trung cổ Dark Fantasy hơn Khung A và B.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Thấp nhất: 4–6 asset viền mảnh (phần lớn dựng thẳng bằng UMG Border/Material) + 24–32 icon pixel <code>32×32</code> + cần cập nhật lại <code>art-bible.md:70</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>Nền bán trong suốt có thể giảm độ tương phản chữ khi đứng trên cảnh hẻm núi dung nham sáng ở <strong>Ashen Wilderness</strong> (<code>zone-system.md:41</code>) nếu opacity thấp hơn 85%.</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION D2: TYPOGRAPHY (3 PAIRS)
+         ====================================================== -->
+    <section class="section" id="sec-d2">
+      <div class="section-head">
+        <span class="section-kicker">Mục D · Nhóm 2 / 4</span>
+        <h2>Cặp Font Chữ (Tiêu đề + Chữ thân + Số HUD/FCT)</h2>
+        <p class="muted">
+          Tất cả font dưới đây đều nằm trong danh sách Google Fonts có đủ dấu tiếng Việt (<code>vietnamese</code>). <strong>Lưu ý giấy phép</strong>: các font này dùng giấy phép <strong>OFL</strong> (không phải CC0) — đưa vào repo game cần chủ dự án duyệt theo <code>CLAUDE.md</code>; trang này chỉ tải qua CDN để xem trước.
+        </p>
+      </div>
+
+      <div style="display:grid; gap:20px;">
+        <!-- FONT A (RECOMMENDED) -->
+        <article class="option-card is-recommended" data-group="font" data-option="Font A">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-rec">Gợi ý của agent</span>
+                <span class="badge badge-ok">Khớp tài liệu</span>
+              </div>
+              <h3>Font A — Cổ điển sắc nét &amp; Hiện đại dễ đọc (Cormorant Garamond + Be Vietnam Pro + Barlow Condensed)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="font" data-pick-val="Font A">Chọn Font A</button>
+          </div>
+
+          <div class="font-sample-box">
+            <div>
+              <div class="font-role-tag">Tiêu đề &amp; Tên Boss · Cormorant Garamond (700)</div>
+              <div class="f-a-title">Thợ rèn Torchward — Cường hóa thành công +6</div>
+              <div class="f-a-title" style="font-size:21px; color:#E6A122; margin-top:2px;">STONE GOLEM · CẤP 10 — VERDANT FRONTIER</div>
+            </div>
+            <div>
+              <div class="font-role-tag">Chữ thân, Menu &amp; Tooltip · Be Vietnam Pro (400 / 600)</div>
+              <div class="f-a-body">
+                Mỗi cú lướt tiêu hao <strong>25 Thể lực</strong>; Né hoàn hảo hoàn lại <strong>+15 Thể lực</strong>, còn cạn sạch sẽ rơi vào trạng thái <strong>Kiệt sức</strong> (1.5–2.2s) (<code>combat-hud.md:50-52</code>, <code>dash-evasion.md:72,98</code>).
+                Đổi bộ kỹ năng trong Action Deck mở được ở bất kỳ đâu; đổi chức nghiệp thực hiện tại bất kỳ Tòa Thành nào (<strong>Verdant Bastion</strong>, <strong>Torchward</strong>, <strong>Sanctum Fortress</strong>).
+              </div>
+            </div>
+            <div>
+              <div class="font-role-tag">Số HUD &amp; Sát thương nổi · Barlow Condensed (700, tabular-nums)</div>
+              <div class="font-numbers-strip">
+                <span class="f-a-num" style="font-size:24px; color:#E8ECEB;">12 480 <span class="small muted" style="font-family:'Be Vietnam Pro',sans-serif;font-weight:400;">Vàng</span></span>
+                <span class="f-a-num" style="font-size:24px; color:#1ED5C6;">96 / 120 <span class="small muted" style="font-family:'Be Vietnam Pro',sans-serif;font-weight:400;">Thể lực</span></span>
+                <span class="f-a-num" style="font-size:22px; color:#FFFFFF;">86</span>
+                <span class="f-a-num" style="font-size:34px; color:#FFD700;">1 240</span>
+                <span class="f-a-num" style="font-size:19px; color:#E6A122;">35</span>
+                <span class="f-a-title" style="font-size:22px; font-style:italic; color:#FEF3C7;">PERFECT!</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div><code>Be Vietnam Pro</code> thiết kế riêng cho tiếng Việt nên dấu hỏi/ngã/nặng ở cỡ chữ nhỏ cực kỳ rõ ràng; <code>Cormorant Garamond</code> đúng yêu cầu chữ La Mã cổ điển của <code>combat-hud.md:41</code>; <code>Barlow Condensed</code> gọn, không nhảy độ rộng khi số HP/cooldown thay đổi.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>Số <code>Barlow Condensed</code> mang cảm giác sạch hiện đại, ít chất pixel retro hơn cặp Font B.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Thấp: 3 file font OFL → tạo 3 UE Font Asset SDF, chạy mượt ở mọi độ phân giải 720p–4K và mọi mức UI Scale <code>80–150%</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Lý do agent gợi ý</h4>
+              <div>An toàn nhất về trải nghiệm đọc lâu dài cho game RPG nhiều chữ (tooltip so sánh, cửa hàng, lò rèn) mà vẫn giữ trọn thần thái Dark Fantasy ở tiêu đề và tên Boss.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FONT B (WITH PIXEL NUMBERS) -->
+        <article class="option-card" data-group="font" data-option="Font B">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-ok">Khớp tài liệu</span>
+                <span class="badge badge-new">Có font pixel cho số HUD/FCT</span>
+              </div>
+              <h3>Font B — Trung cổ khắc đá &amp; Số Pixel HD-2D (Alegreya SC + Noto Sans + Handjet / VT323)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="font" data-pick-val="Font B">Chọn Font B</button>
+          </div>
+
+          <div class="font-sample-box">
+            <div>
+              <div class="font-role-tag">Tiêu đề &amp; Tên Boss · Alegreya SC (700)</div>
+              <div class="f-b-title">Thợ rèn Torchward — Cường hóa thành công +6</div>
+              <div class="f-b-title" style="font-size:20px; color:#E6A122; margin-top:2px;">Stone Golem · Cấp 10 — Verdant Frontier</div>
+            </div>
+            <div>
+              <div class="font-role-tag">Chữ thân, Menu &amp; Tooltip · Noto Sans (400 / 700)</div>
+              <div class="f-b-body">
+                Mỗi cú lướt tiêu hao <strong>25 Thể lực</strong>; Né hoàn hảo hoàn lại <strong>+15 Thể lực</strong>, còn cạn sạch sẽ rơi vào trạng thái <strong>Kiệt sức</strong> (1.5–2.2s) (<code>combat-hud.md:50-52</code>, <code>dash-evasion.md:72,98</code>).
+                Phân rã Quyển trục dư thừa tại Lò rèn nhận lại <strong>Tàn Trang</strong> (giới hạn mang theo 99 999).
+              </div>
+            </div>
+            <div>
+              <div class="font-role-tag">Số HUD &amp; Sát thương nổi · Handjet (700 — pixel có tiếng Việt) + mẫu phụ VT323</div>
+              <div class="font-numbers-strip">
+                <span class="f-b-num" style="font-size:28px; color:#E8ECEB;">12 480</span>
+                <span class="f-b-num" style="font-size:28px; color:#1ED5C6;">96/120</span>
+                <span class="f-b-num" style="font-size:26px; color:#FFFFFF;">86</span>
+                <span class="f-b-num" style="font-size:40px; color:#FFD700;">1 240</span>
+                <span class="f-b-num" style="font-size:22px; color:#E6A122;">35</span>
+                <span class="f-b-num" style="font-size:28px; color:#FEF3C7;">PERFECT!</span>
+                <span class="f-b-alt" style="font-size:32px; color:#FFD700; border-left:1px solid #2C3038; padding-left:12px;">VT323: 1 240</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Rất hợp nếu chọn cùng <strong>Khung B (Pixel 9-Slice)</strong>: tiêu đề <code>Alegreya SC</code> đậm nét trên nền tối, chữ thân <code>Noto Sans</code> chuẩn mực, còn số sát thương <code>Handjet</code>/<code>VT323</code> mang chất pixel art rõ rệt.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>Font pixel có độ mảnh chữ khác font thường; cần giữ cỡ chữ lớn (≥ 24px HUD, ≥ 30px FCT) để không khó nhìn ở 720p.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Thấp: 3 file font OFL; cần chỉnh độ nét SDF hoặc font bitmap cỡ cố định trong UE5 để hạt pixel của <code>Handjet</code>/<code>VT323</code> không bị mờ cạnh.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>Nếu hiển thị số nhỏ (như số lượng stack <code>14</code> trong góc ô đồ 64px), font pixel dễ dính nét — nên dùng <code>Noto Sans Bold</code> cho số lượng ô đồ, chỉ dùng <code>Handjet</code> cho số HUD lớn &amp; FCT.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FONT C -->
+        <article class="option-card" data-group="font" data-option="Font C">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-stop">🛑 Lệch font La Mã cổ điển đã duyệt (combat-hud.md:41)</span>
+                <span class="badge badge-new">Có font pixel Tiny5</span>
+              </div>
+              <h3>Font C — Gothic trung cổ đậm &amp; Sách cổ (Grenze + Alegreya + Tiny5)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="font" data-pick-val="Font C">Chọn Font C</button>
+          </div>
+
+          <div class="font-sample-box">
+            <div>
+              <div class="font-role-tag">Tiêu đề &amp; Tên Boss · Grenze (700 — Gothic, lệch "La Mã cổ điển" của combat-hud.md:41)</div>
+              <div class="f-c-title">Thợ rèn Torchward — Cường hóa thành công +6</div>
+              <div class="f-c-title" style="font-size:22px; color:#E6A122; margin-top:2px;">Stone Golem · Cấp 10 — Verdant Frontier</div>
+            </div>
+            <div>
+              <div class="font-role-tag">Chữ thân, Menu &amp; Tooltip · Alegreya (400 / 700)</div>
+              <div class="f-c-body">
+                Mỗi cú lướt tiêu hao <strong>25 Thể lực</strong>; Né hoàn hảo hoàn lại <strong>+15 Thể lực</strong>, còn cạn sạch sẽ rơi vào trạng thái <strong>Kiệt sức</strong> (1.5–2.2s) (<code>combat-hud.md:50-52</code>, <code>dash-evasion.md:72,98</code>).
+                Lò rèn Tier 2 nằm trong thành <strong>Torchward</strong> (cường hóa tối đa +6), an toàn khỏi quái vật dã ngoại.
+              </div>
+            </div>
+            <div>
+              <div class="font-role-tag">Số HUD &amp; Sát thương nổi · Tiny5 (400 — pixel 5×5 retro)</div>
+              <div class="font-numbers-strip">
+                <span class="f-c-num" style="font-size:22px; color:#E8ECEB;">12 480</span>
+                <span class="f-c-num" style="font-size:22px; color:#1ED5C6;">96/120</span>
+                <span class="f-c-num" style="font-size:20px; color:#FFFFFF;">86</span>
+                <span class="f-c-num" style="font-size:32px; color:#FFD700;">1 240</span>
+                <span class="f-c-num" style="font-size:18px; color:#E6A122;">35</span>
+                <span class="f-c-num" style="font-size:22px; color:#FEF3C7;">PERFECT!</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Khí chất dark fantasy mạnh nhất: <code>Grenze</code> có các góc vát ăn khớp hình học 45°, <code>Alegreya</code> mang cảm giác cuốn sách Grimoire cổ, <code>Tiny5</code> đậm chất retro.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div><code>Grenze</code> thuộc họ Gothic, <strong>lệch yêu cầu "phông chữ La Mã cổ điển" cho tên Boss</strong> ở <code>design/gdd/combat-hud.md:41</code>; chữ thân có chân (<code>Alegreya</code>) ở bảng nhiều số liệu đọc chậm hơn sans-serif; <code>Tiny5</code> phải render đúng bội số cỡ pixel mới đẹp.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Thấp–Trung bình: 3 file font OFL + mất thêm công tinh chỉnh line-height và cỡ chữ <code>Tiny5</code> trên nhiều độ phân giải.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>Dễ gây mỏi mắt khi đọc tooltip dài ở màn hình 720p hoặc cửa sổ test <code>960×540</code>; có thể cân nhắc chỉ mượn <code>Grenze</code> cho tiêu đề nếu thích khí chất này.</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION D3: UI COLOR PALETTES (3 OPTIONS + JS CONTRAST)
+         ====================================================== -->
+    <section class="section" id="sec-d3">
+      <div class="section-head">
+        <span class="section-kicker">Mục D · Nhóm 3 / 4</span>
+        <h2>Bảng Màu UI (Tự động tính tương phản WCAG 2.1)</h2>
+        <p class="muted">
+          Mọi bảng màu dựng từ <code>design/art/art-bible.md:79-84</code>, <code>design/ux/interaction-patterns.md:52-54,90,92</code> và mood board đã duyệt <code>design/art/vanguard-mood-board.md:84-92</code>. Mọi mã hex chưa có trong tài liệu đều gắn nhãn <strong>MÃ MỚI — cần duyệt</strong>. Mục tiêu tương phản chữ/nền: <strong>≥ 4.5:1</strong> cho chữ thường (<code>interaction-patterns.md:61</code>) và <strong>≥ 7.0:1</strong> cho tiêu đề (<code>accessibility-requirements.md:52</code>).
+        </p>
+      </div>
+
+      <div style="display:grid; gap:20px;">
+        <!-- PALETTE A (RECOMMENDED) -->
+        <article class="option-card is-recommended" data-group="palette" data-option="Màu A">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-rec">Gợi ý của agent</span>
+                <span class="badge badge-ok">Khớp tài liệu · 0 mã mới</span>
+                <span class="badge badge-q">HP/Destructive xem Q3</span>
+              </div>
+              <h3>Màu A — Đá Hắc Diện &amp; Đồng Cổ (100% mã có sẵn từ Art Bible + Pattern Library)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="palette" data-pick-val="Màu A">Chọn Màu A</button>
+          </div>
+
+          <div class="mockup-stage">
+            <span class="stage-label">Mẫu bảng màu thực tế (0 mã mới · tuyệt đối không dùng #9E1A1A / #EF4444 trên UI người chơi)</span>
+            <div class="swatch-grid">
+              <div class="swatch-item"><div class="swatch-chip" style="background:#121316;"></div><div class="swatch-hex">#121316</div><div>Nền chính</div><div class="swatch-src"><code>art-bible.md:79</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#1A1715;"></div><div class="swatch-hex">#1A1715</div><div>Nền Panel / Primary</div><div class="swatch-src"><code>interaction-patterns.md:52</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#C89B3C;"></div><div class="swatch-hex">#C89B3C</div><div>Viền đồng cổ</div><div class="swatch-src"><code>interaction-patterns.md:52</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#E6A122;"></div><div class="swatch-hex">#E6A122</div><div>Nhấn / Posture Boss</div><div class="swatch-src"><code>art-bible.md:82,92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#E8ECEB;"></div><div class="swatch-hex">#E8ECEB</div><div>Chữ chính</div><div class="swatch-src"><code>art-bible.md:84</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#B0B4BC;"></div><div class="swatch-hex">#B0B4BC</div><div>Chữ phụ / Posture PC</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#C42021;"></div><div class="swatch-hex">#C42021</div><div>HP người chơi (Q3)</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#1ED5C6;"></div><div class="swatch-hex">#1ED5C6</div><div>Thể lực (Stamina)</div><div class="swatch-src"><code>art-bible.md:83</code> · <code>combat-hud.md:49</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#205FC4;"></div><div class="swatch-hex">#205FC4</div><div>Mana (Cobalt)</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#A82424;"></div><div class="swatch-hex">#A82424 / #FF6B6B</div><div>Destructive (Q3)</div><div class="swatch-src"><code>interaction-patterns.md:54</code></div></div>
+            </div>
+
+            <div class="palette-live-mock" style="background:#121316; border-color:#C89B3C; color:#E8ECEB;">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px;">
+                <strong style="color:#F0EDE6;">Thợ rèn Torchward · Xem trước thanh chỉ số</strong>
+                <span style="color:#B0B4BC; font-size:12px;">Boss/PK giữ riêng #9E1A1A</span>
+              </div>
+              <div class="pal-bar-row"><span>Máu (Q3)</span><div class="pal-track"><div class="pal-ghost" style="width:78%;background:#D49B2A;"></div><div class="pal-fill" style="width:65%;background:#C42021;"></div></div><span>78 / 120</span></div>
+              <div class="pal-bar-row"><span>Thể lực</span><div class="pal-track"><div class="pal-fill" style="width:82%;background:#1ED5C6;"></div></div><span>90 / 110</span></div>
+              <div class="pal-bar-row"><span>Mana</span><div class="pal-track"><div class="pal-fill" style="width:55%;background:#205FC4;"></div></div><span>44 / 80</span></div>
+              <div class="pal-bar-row"><span>Posture</span><div class="pal-track"><div class="pal-fill" style="width:30%;background:#B0B4BC;"></div></div><span>36 / 120</span></div>
+            </div>
+
+            <div class="table-scroll">
+              <table class="contrast-table" aria-label="Bảng đo tương phản Màu A">
+                <thead>
+                  <tr><th>Cặp chữ / nền</th><th>Mẫu hiển thị</th><th>Tỉ lệ (JS tính)</th><th>Chuẩn WCAG</th></tr>
+                </thead>
+                <tbody>
+                  <tr data-fg="#E8ECEB" data-bg="#121316" data-role="header"><td>Chữ chính <code>#E8ECEB</code> / Nền <code>#121316</code></td><td><span class="contrast-sample" style="color:#E8ECEB;background:#121316;">Thợ rèn Torchward</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#F0EDE6" data-bg="#1A1715" data-role="header"><td>Chữ nút Primary <code>#F0EDE6</code> / Nền <code>#1A1715</code></td><td><span class="contrast-sample" style="color:#F0EDE6;background:#1A1715;">Cường hóa +6</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#B0B4BC" data-bg="#121316" data-role="body"><td>Chữ phụ <code>#B0B4BC</code> / Nền <code>#121316</code></td><td><span class="contrast-sample" style="color:#B0B4BC;background:#121316;">Thể lực · Kiệt sức</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#E6A122" data-bg="#121316" data-role="body"><td>Nhấn Vàng <code>#E6A122</code> / Nền <code>#121316</code></td><td><span class="contrast-sample" style="color:#E6A122;background:#121316;">12 480 Vàng</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#FF6B6B" data-bg="#1F0E0E" data-role="body"><td>Destructive (Q3) <code>#FF6B6B</code> / Nền <code>#1F0E0E</code></td><td><span class="contrast-sample" style="color:#FF6B6B;background:#1F0E0E;">Phân rã trang bị</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div><strong>Không thêm mã màu mới nào</strong>; tổng hợp gọn <code>art-bible.md</code> + <code>combat-hud.md</code> + <code>interaction-patterns.md</code>; 4 thanh HP/Stamina/Mana/Posture khác màu hoàn toàn nên cực dễ đọc khi chiến đấu.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>HP người chơi <code>#C42021</code> và nút Destructive <code>#A82424</code>/<code>#FF6B6B</code> vẫn thuộc nhóm đỏ — cần bạn xác nhận ở <strong>Q3</strong> là được phép (vì tách mã khỏi <code>#9E1A1A</code>/<code>#EF4444</code>).</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Thấp nhất: dùng thẳng token sẵn có, không cần xin duyệt bổ sung bảng màu mới vào Art Bible.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Lý do agent gợi ý</h4>
+              <div>Ít thay đổi tài liệu nhất, tương phản rất cao (tất cả cặp chữ chính đạt chuẩn AAA &gt; 7:1), và màu Stamina Cyan tách bạch hoàn toàn với tia chớp vàng Golden Flash 0.2s.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PALETTE B -->
+        <article class="option-card" data-group="palette" data-option="Màu B">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-stop">🛑 Đổi điều đã duyệt</span>
+                <span class="badge badge-new">1 MÃ MỚI — cần duyệt</span>
+                <span class="badge badge-q">HP/Destructive xem Q3</span>
+              </div>
+              <h3>Màu B — 🛑 Thép Đen &amp; Chàm Tiên Phong (Mood Board Vanguard + Đổi màu Stamina/Mana)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="palette" data-pick-val="Màu B">Chọn Màu B</button>
+          </div>
+
+          <p class="small muted">
+            Mượn nền thép lạnh (<code>#191D24</code>, <code>#373F4D</code>, <code>#E0E6ED</code>) từ mood board đã duyệt <code>design/art/vanguard-mood-board.md:84-87</code> và áp dụng màu <strong>Thể lực Amber <code>#D49B2A</code></strong> của <code>design/ux/interaction-patterns.md:92</code>, <strong>Mana Cyan <code>#1ED5C6</code></strong> của <code>art-bible.md:83</code>. <strong>🛑 Lưu ý:</strong> đổi màu Thể lực khỏi <em>Cyan-Green</em> (<code>combat-hud.md:49</code>) và đổi màu Mana khỏi <em>Deep Blue</em> (<code>combat-hud.md:53</code>) trong GDD đã duyệt.
+          </p>
+
+          <div class="mockup-stage">
+            <span class="stage-label">Mẫu bảng màu (có 1 MÃ MỚI gắn nhãn rõ)</span>
+            <div class="swatch-grid">
+              <div class="swatch-item"><div class="swatch-chip" style="background:#191D24;"></div><div class="swatch-hex">#191D24</div><div>Nền chính (Thép đen)</div><div class="swatch-src"><code>vanguard-mood-board.md:87</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#2C3038;"></div><div class="swatch-hex">#2C3038</div><div>Nền Panel</div><div class="swatch-src"><code>art-bible.md:80</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#7A889B;"></div><div class="swatch-hex">#7A889B</div><div>Viền thép nguội</div><div class="swatch-src"><code>vanguard-mood-board.md:85</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#E6A122;"></div><div class="swatch-hex">#E6A122</div><div>Nhấn / Focus / Boss Po.</div><div class="swatch-src"><code>art-bible.md:82,92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#E0E6ED;"></div><div class="swatch-hex">#E0E6ED</div><div>Chữ chính</div><div class="swatch-src"><code>vanguard-mood-board.md:84</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#9AA8BA;"></div><div class="swatch-hex">#9AA8BA</div><div>Chữ phụ <span class="badge badge-new" style="font-size:10px;padding:1px 5px;">MÃ MỚI — cần duyệt</span></div><div class="swatch-src">Nâng sáng từ <code>#7A889B</code> để đạt ≥ 4.5:1 trên <code>#2C3038</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#C42021;"></div><div class="swatch-hex">#C42021</div><div>HP người chơi (Q3)</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#D49B2A;"></div><div class="swatch-hex">#D49B2A</div><div>Thể lực (Amber)</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#1ED5C6;"></div><div class="swatch-hex">#1ED5C6</div><div>Mana (Spectral Cyan)</div><div class="swatch-src"><code>art-bible.md:83</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#B0B4BC;"></div><div class="swatch-hex">#B0B4BC</div><div>Posture người chơi</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+            </div>
+
+            <div class="palette-live-mock" style="background:#191D24; border-color:#7A889B; color:#E0E6ED;">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px;">
+                <strong style="color:#E0E6ED;">Vanguard · Xem trước tông Thép Đen lạnh</strong>
+                <span style="color:#9AA8BA; font-size:12px;">Thể lực Amber · Mana Cyan</span>
+              </div>
+              <div class="pal-bar-row"><span>Máu (Q3)</span><div class="pal-track"><div class="pal-ghost" style="width:78%;background:#D49B2A;"></div><div class="pal-fill" style="width:65%;background:#C42021;"></div></div><span>78 / 120</span></div>
+              <div class="pal-bar-row"><span>Thể lực</span><div class="pal-track"><div class="pal-fill" style="width:82%;background:#D49B2A;"></div></div><span>90 / 110</span></div>
+              <div class="pal-bar-row"><span>Mana</span><div class="pal-track"><div class="pal-fill" style="width:55%;background:#1ED5C6;"></div></div><span>44 / 80</span></div>
+              <div class="pal-bar-row"><span>Posture</span><div class="pal-track"><div class="pal-fill" style="width:30%;background:#B0B4BC;"></div></div><span>36 / 120</span></div>
+            </div>
+
+            <div class="table-scroll">
+              <table class="contrast-table" aria-label="Bảng đo tương phản Màu B">
+                <thead>
+                  <tr><th>Cặp chữ / nền</th><th>Mẫu hiển thị</th><th>Tỉ lệ (JS tính)</th><th>Chuẩn WCAG</th></tr>
+                </thead>
+                <tbody>
+                  <tr data-fg="#E0E6ED" data-bg="#191D24" data-role="header"><td>Chữ chính <code>#E0E6ED</code> / Nền <code>#191D24</code></td><td><span class="contrast-sample" style="color:#E0E6ED;background:#191D24;">Vanguard · Tiên Phong</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#E0E6ED" data-bg="#2C3038" data-role="header"><td>Chữ chính <code>#E0E6ED</code> / Panel <code>#2C3038</code></td><td><span class="contrast-sample" style="color:#E0E6ED;background:#2C3038;">Khiên Sắt Vuông</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#9AA8BA" data-bg="#2C3038" data-role="body"><td>Chữ phụ (MỚI) <code>#9AA8BA</code> / Panel <code>#2C3038</code></td><td><span class="contrast-sample" style="color:#9AA8BA;background:#2C3038;">Thể lực · Kiệt sức</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#E6A122" data-bg="#191D24" data-role="body"><td>Nhấn Vàng <code>#E6A122</code> / Nền <code>#191D24</code></td><td><span class="contrast-sample" style="color:#E6A122;background:#191D24;">12 480 Vàng</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Tông nền thép lạnh đồng bộ trực tiếp với giáp Vanguard trong mood board đã duyệt; viền vàng chỉ xuất hiện ở mục đang focus nên điểm nhìn rất tập trung.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>Thanh Thể lực màu Amber (<code>#D49B2A</code>) gần tông vàng với Golden Flash khi Perfect Dodge nên hiệu ứng lóe vàng cần chuyển sang trắng-vàng sáng mạnh mới nhận ra.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Thấp: cần duyệt thêm 1 mã chữ phụ mới (<code>#9AA8BA</code>) và cập nhật lại màu Thể lực &amp; Mana trong <code>combat-hud.md:49,53</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>🛑 Đổi màu Thể lực &amp; Mana trong GDD đã duyệt (<code>combat-hud.md:49,53</code>); cần chốt Q3 tương tự Màu A; nền Panel <code>#2C3038</code> sáng hơn Obsidian nên các chữ phụ quá tối sẽ dễ rớt chuẩn 4.5:1 nếu không giữ đúng <code>#9AA8BA</code>.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PALETTE C (ZERO RED PLAYER HUD) -->
+        <article class="option-card" data-group="palette" data-option="Màu C">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-stop">🛑 Đổi điều GDD đã duyệt</span>
+                <span class="badge badge-new">4 MÃ MỚI — cần duyệt</span>
+              </div>
+              <h3>Màu C — Cách Ly Đỏ Tuyệt Đối Trên HUD Người Chơi (Vitality Jade + Amber Warning)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="palette" data-pick-val="Màu C">Chọn Màu C</button>
+          </div>
+
+          <p class="small muted">
+            Phương án dành riêng nếu chủ dự án muốn <strong>loại sạch 100% sắc đỏ khỏi cụm HUD người chơi và nút bấm</strong> (nhường hoàn toàn họ màu đỏ cho Boss HP, quái vật, PK Wanted và Boss Decal). Lưu ý: đổi màu thanh HP người chơi và thanh Thể lực so với <code>design/gdd/combat-hud.md:48,49</code> và màu nút Destructive ở <code>design/ux/interaction-patterns.md:54</code>.
+          </p>
+
+          <div class="mockup-stage">
+            <span class="stage-label">Mẫu bảng màu không có sắc đỏ nào trên UI người chơi (4 MÃ MỚI gắn nhãn rõ)</span>
+            <div class="swatch-grid">
+              <div class="swatch-item"><div class="swatch-chip" style="background:#121316;"></div><div class="swatch-hex">#121316</div><div>Nền chính</div><div class="swatch-src"><code>art-bible.md:79</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#1E2025;"></div><div class="swatch-hex">#1E2025</div><div>Nền Panel <span class="badge badge-new" style="font-size:10px;padding:1px 5px;">MÃ MỚI — cần duyệt</span></div><div class="swatch-src">Trung gian Obsidian &amp; Charcoal Slate</div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#C89B3C;"></div><div class="swatch-hex">#C89B3C</div><div>Viền nhấn đồng</div><div class="swatch-src"><code>interaction-patterns.md:52</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#E8ECEB;"></div><div class="swatch-hex">#E8ECEB</div><div>Chữ chính</div><div class="swatch-src"><code>art-bible.md:84</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#B0B4BC;"></div><div class="swatch-hex">#B0B4BC</div><div>Chữ phụ / Posture PC</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#2E8B57;"></div><div class="swatch-hex">#2E8B57</div><div>HP người chơi <span class="badge badge-new" style="font-size:10px;padding:1px 5px;">MÃ MỚI — cần duyệt</span></div><div class="swatch-src">Xanh sinh lực sẫm (tách khỏi Uncommon <code>#10B981</code>)</div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#D49B2A;"></div><div class="swatch-hex">#D49B2A</div><div>Thể lực (Amber)</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#205FC4;"></div><div class="swatch-hex">#205FC4</div><div>Mana (Cobalt)</div><div class="swatch-src"><code>interaction-patterns.md:92</code></div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#231A10;"></div><div class="swatch-hex">#231A10</div><div>Nền Destructive <span class="badge badge-new" style="font-size:10px;padding:1px 5px;">MÃ MỚI — cần duyệt</span></div><div class="swatch-src">Thay <code>#1F0E0E</code> để tránh họ đỏ</div></div>
+              <div class="swatch-item"><div class="swatch-chip" style="background:#FFD166;"></div><div class="swatch-hex">#FFD166</div><div>Chữ Destructive <span class="badge badge-new" style="font-size:10px;padding:1px 5px;">MÃ MỚI — cần duyệt</span></div><div class="swatch-src">Vàng cảnh báo sáng + sọc chéo trên viền <code>#E6A122</code></div></div>
+            </div>
+
+            <div class="palette-live-mock" style="background:#121316; border-color:#C89B3C; color:#E8ECEB;">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px;">
+                <strong style="color:#E8ECEB;">HUD Người chơi · Zero-Red (Màu đỏ chỉ còn trên Boss/PK)</strong>
+                <span style="padding:2px 8px; background:#231A10; border:1px solid #E6A122; color:#FFD166; font-size:11px; font-weight:700;">[!] Phân rã trang bị</span>
+              </div>
+              <div class="pal-bar-row"><span>Máu</span><div class="pal-track"><div class="pal-ghost" style="width:78%;background:#E6A122;"></div><div class="pal-fill" style="width:65%;background:#2E8B57;"></div></div><span>78 / 120</span></div>
+              <div class="pal-bar-row"><span>Thể lực</span><div class="pal-track"><div class="pal-fill" style="width:82%;background:#D49B2A;"></div></div><span>90 / 110</span></div>
+              <div class="pal-bar-row"><span>Mana</span><div class="pal-track"><div class="pal-fill" style="width:55%;background:#205FC4;"></div></div><span>44 / 80</span></div>
+              <div class="pal-bar-row"><span>Posture</span><div class="pal-track"><div class="pal-fill" style="width:30%;background:#B0B4BC;"></div></div><span>36 / 120</span></div>
+            </div>
+
+            <div class="table-scroll">
+              <table class="contrast-table" aria-label="Bảng đo tương phản Màu C">
+                <thead>
+                  <tr><th>Cặp chữ / nền</th><th>Mẫu hiển thị</th><th>Tỉ lệ (JS tính)</th><th>Chuẩn WCAG</th></tr>
+                </thead>
+                <tbody>
+                  <tr data-fg="#E8ECEB" data-bg="#1E2025" data-role="header"><td>Chữ chính <code>#E8ECEB</code> / Panel (MỚI) <code>#1E2025</code></td><td><span class="contrast-sample" style="color:#E8ECEB;background:#1E2025;">Thợ rèn Torchward</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#B0B4BC" data-bg="#1E2025" data-role="body"><td>Chữ phụ <code>#B0B4BC</code> / Panel (MỚI) <code>#1E2025</code></td><td><span class="contrast-sample" style="color:#B0B4BC;background:#1E2025;">Thể lực · Kiệt sức</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                  <tr data-fg="#FFD166" data-bg="#231A10" data-role="header"><td>Destructive (MỚI) <code>#FFD166</code> / Nền (MỚI) <code>#231A10</code></td><td><span class="contrast-sample" style="color:#FFD166;background:#231A10;">[!] Phân rã trang bị</span></td><td class="js-ratio">…</td><td class="js-grade">…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Triệt để 100% tinh thần cách ly đỏ PK: cứ thấy màu đỏ trên màn hình là chắc chắn kẻ địch, Boss hoặc PK Wanted — không có ngoại lệ nào để phải suy nghĩ.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>Người chơi ARPG quen nhìn thanh máu đỏ có thể mất vài phút làm quen với HP xanh lục; nút Destructive vàng cảnh báo cần thêm nhãn/sọc chéo để phân biệt rõ với nút Primary viền đồng.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Trung bình: cần duyệt 4 mã màu mới và cập nhật <code>combat-hud.md:48,49</code> (màu HP &amp; màu Thể lực Amber) + <code>interaction-patterns.md:54,92</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>🛑 Đổi điều GDD đã duyệt (<code>combat-hud.md:48,49</code>); thanh HP xanh <code>#2E8B57</code> cần giữ sắc sẫm hơn nhiều so với độ hiếm Uncommon <code>#10B981</code> và màu hồi máu FCT <code>#2ECC71</code>.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- NEW HEX COLOR AUDIT TABLE (L7) -->
+        <div class="card">
+          <h3>Bảng tổng hợp Mã màu mới (chưa có trong tài liệu — cần duyệt nếu chọn)</h3>
+          <p class="small muted">
+            Toàn bộ các mã màu khác dùng bên trong mockup ở Mục D1–D4 đều trích trực tiếp từ <code>art-bible.md:79-95</code>, <code>interaction-patterns.md:52-54,66,90,92,110-114</code>, <code>inventory-system.md:36-40</code>, <code>itemization.md:620</code> và <code>vanguard-mood-board.md:84-92</code>. Chỉ có <strong>5 mã mới</strong> dưới đây cần chủ dự án duyệt riêng nếu chọn Màu B hoặc Màu C:
+          </p>
+          <div class="table-scroll">
+            <table class="contrast-table" aria-label="Bảng tổng hợp mã màu mới cần duyệt">
+              <thead>
+                <tr><th>Mã Hex</th><th>Mẫu</th><th>Thuộc phương án</th><th>Vai trò đề xuất</th><th>Trạng thái</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>#9AA8BA</code></td><td><span class="contrast-sample" style="background:#9AA8BA;color:#121316;">Aa</span></td><td>Màu B</td><td>Chữ phụ trên nền Panel <code>#2C3038</code> (nâng sáng từ <code>#7A889B</code> để đạt AA ≥ 4.5:1)</td><td><span class="badge badge-new">MÃ MỚI — cần duyệt</span></td></tr>
+                <tr><td><code>#1E2025</code></td><td><span class="contrast-sample" style="background:#1E2025;color:#E8ECEB;">Aa</span></td><td>Màu C</td><td>Nền Panel trung gian giữa <code>#121316</code> và <code>#2C3038</code></td><td><span class="badge badge-new">MÃ MỚI — cần duyệt</span></td></tr>
+                <tr><td><code>#2E8B57</code></td><td><span class="contrast-sample" style="background:#2E8B57;color:#FFFFFF;">HP</span></td><td>Màu C</td><td>Thanh HP người chơi Zero-Red (xanh sinh lực sẫm, tách khỏi Uncommon <code>#10B981</code>)</td><td><span class="badge badge-new">MÃ MỚI — cần duyệt</span></td></tr>
+                <tr><td><code>#231A10</code></td><td><span class="contrast-sample" style="background:#231A10;color:#FFD166;">[!]</span></td><td>Màu C</td><td>Nền nút Destructive Zero-Red (thay <code>#1F0E0E</code>)</td><td><span class="badge badge-new">MÃ MỚI — cần duyệt</span></td></tr>
+                <tr><td><code>#FFD166</code></td><td><span class="contrast-sample" style="background:#FFD166;color:#231A10;">[!]</span></td><td>Màu C</td><td>Chữ nút Destructive Zero-Red (vàng cảnh báo sáng thay <code>#FF6B6B</code>)</td><td><span class="badge badge-new">MÃ MỚI — cần duyệt</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION D4: HUD 1920x1080 LAYOUTS (3 OPTIONS)
+         ====================================================== -->
+    <section class="section" id="sec-d4">
+      <div class="section-head">
+        <span class="section-kicker">Mục D · Nhóm 4 / 4</span>
+        <h2>Bố Cục HUD 1920×1080 (Trên nền cảnh Isometric giả lập bằng CSS)</h2>
+        <p class="muted">
+          Mỗi mockup co giãn theo tỷ lệ 16:9 (không cuộn ngang trên điện thoại), hiển thị cụm Boss đỉnh giữa (vạch chuyển pha <code>75%</code> / <code>25%</code>, thanh Posture, 4 ô bộ phận <code>Bộ phận 1–4 🛑</code> có 1 bộ phận đã gãy), Ghost Bar, số sát thương nổi mẫu (thường <code>86</code>, chí mạng <code>1 240</code>, posture <code>35</code>), chữ <code>PERFECT!</code>, tâm ngắm tử huyệt và decal cảnh báo Boss.
+        </p>
+        <div class="card card-warn" style="padding:12px 14px; gap:6px; font-size:13.5px;">
+          <div><strong>Khuyến nghị thiết bị:</strong> Các mockup HUD 16:9 dưới đây <strong>nên xem trên máy tính</strong> (trên màn hình điện thoại một số nhãn nhỏ trong khung 16:9 sẽ co xuống khoảng <code>5.5–6.5px</code>).</div>
+          <div>
+            <strong>Các độ lệch chung so với <code>combat-hud.md</code> đang hiển thị trên cả 3 mockup (đều trỏ câu hỏi Mục C):</strong>
+            (1) <em>Ghost Bar</em> minh họa bằng Amber <code>#D49B2A</code> (<code>interaction-patterns.md:91</code>) thay cho "đỏ sẫm" của <code>combat-hud.md:48</code> → <strong>xem Q1 &amp; Q3</strong>;
+            (2) <em>Tâm ngắm tử huyệt</em> dùng vàng <code>#E6A122</code> thay cho "vòng tròn ma thuật đỏ" (<code>combat-hud.md:57</code>) và <em>gạch chéo bộ phận gãy</em> dùng màu trung tính thay cho đỏ (<code>combat-hud.md:44</code>) → <strong>xem Q3</strong>;
+            (3) <em>Thanh HP người chơi</em> tạm minh họa bằng <code>#C42021</code> (Màu A; chọn Màu C sẽ đổi sang <code>#2E8B57</code>) → <strong>xem Q3</strong> (mã đỏ cách ly <code>#9E1A1A</code> chỉ dùng cho thanh máu Boss và decal cảnh báo Boss);
+            (4) <em>Thanh Posture người chơi (<code>POS</code>)</em> được hiển thị thêm dù <code>combat-hud.md:46-54</code> chưa liệt kê → <strong>xem Q7</strong>;
+            (5) <em>Bộ phận Boss</em> đặt nhãn trung tính <code>Bộ phận 1–4 🛑</code> vì danh sách bộ phận Stone Golem chưa chốt ở N6 (<code>ROADMAP.md:175</code>) → <strong>xem Q7</strong>.
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid; gap:20px;">
+        <!-- HUD A -->
+        <article class="option-card" data-group="hud" data-option="Bố cục A">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-stop">🛑 Vượt khung 400×160 GDD (cao hơn 160px)</span>
+                <span class="badge badge-q">Ghost Bar / Tâm ngắm / POS / Bộ phận → Q1, Q3, Q7</span>
+              </div>
+              <h3>Bố cục A — Góc Neo GDD Xếp Dọc (Action Deck xếp dưới các thanh ở góc dưới trái)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="hud" data-pick-val="Bố cục A">Chọn Bố cục A</button>
+          </div>
+
+          <div class="hud-viewport-wrap">
+            <div class="hud-canvas" role="img" aria-label="Mockup HUD Bố cục A tỷ lệ 16:9">
+              <div class="hud-iso-floor"></div>
+              <div class="hud-safe-guide"><span class="hud-safe-tag">Safe Zone 16:9</span></div>
+              <div class="hud-boss-decal"></div>
+
+              <!-- Stone Golem & Vanguard silhouettes -->
+              <div class="hud-actor-boss">
+                <svg class="px-icon" width="100%" height="100%" viewBox="0 0 32 32" aria-hidden="true">
+                  <rect x="8" y="4" width="16" height="12" fill="#373F4D"/>
+                  <rect x="13" y="8" width="6" height="4" fill="#E6A122"/>
+                  <rect x="4" y="10" width="5" height="14" fill="#2C3038"/>
+                  <rect x="23" y="10" width="5" height="14" fill="#2C3038"/>
+                  <rect x="10" y="16" width="12" height="10" fill="#2C3038"/>
+                  <rect x="10" y="26" width="4" height="4" fill="#191D24"/>
+                  <rect x="18" y="26" width="4" height="4" fill="#191D24"/>
+                </svg>
+              </div>
+              <div class="hud-reticle" title="Tâm ngắm tử huyệt (màu chờ Q3)"></div>
+              <div class="hud-actor-hero">
+                <svg class="px-icon" width="100%" height="100%" viewBox="0 0 20 28" aria-hidden="true">
+                  <rect x="7" y="2" width="6" height="5" fill="#7A889B"/>
+                  <rect x="5" y="7" width="10" height="11" fill="#32527B"/>
+                  <rect x="2" y="9" width="4" height="9" fill="#373F4D"/>
+                  <rect x="15" y="6" width="2" height="10" fill="#E0E6ED"/>
+                  <rect x="6" y="18" width="3" height="7" fill="#191D24"/>
+                  <rect x="11" y="18" width="3" height="7" fill="#191D24"/>
+                </svg>
+              </div>
+
+              <!-- FCT & PERFECT! -->
+              <span class="hud-fct hud-fct-norm">86</span>
+              <span class="hud-fct hud-fct-crit">1 240</span>
+              <span class="hud-fct hud-fct-posture">35</span>
+              <span class="hud-perfect">PERFECT!</span>
+
+              <!-- Boss Cluster Top-Center -->
+              <div class="hud-boss-cluster">
+                <div class="hud-boss-header">
+                  <span class="hud-boss-name">Stone Golem · Cấp 10</span>
+                  <div class="hud-boss-parts" title="Danh sách bộ phận Boss chờ chốt ở N6 (ROADMAP.md:175)">
+                    <span class="hud-part-tag">Bộ phận 1 🛑</span>
+                    <span class="hud-part-tag broken">Bộ phận 2 🛑</span>
+                    <span class="hud-part-tag">Bộ phận 3 🛑</span>
+                    <span class="hud-part-tag">Bộ phận 4 🛑</span>
+                  </div>
+                </div>
+                <div class="hud-boss-hp">
+                  <div class="hud-boss-hp-ghost"></div>
+                  <div class="hud-boss-hp-fill"></div>
+                  <span class="hud-notch" style="left:25%;" title="Mốc 25%"></span>
+                  <span class="hud-notch" style="left:75%;" title="Mốc 75%"></span>
+                </div>
+                <div class="hud-boss-posture">
+                  <div class="hud-boss-posture-fill"></div>
+                </div>
+              </div>
+
+              <!-- Player Cluster Bottom-Left (Vitals + Action Deck stacked) -->
+              <div class="hud-layout-a-player">
+                <div class="hud-vitals-bars">
+                  <div class="hud-vrow"><span>HP</span><div class="hud-vtrack"><div class="hud-vghost" style="width:74%;"></div><div class="hud-vfill" style="width:62%;background:#C42021;"></div></div><span>74/120</span></div>
+                  <div class="hud-vrow"><span>STA</span><div class="hud-vtrack"><div class="hud-vfill" style="width:82%;background:#1ED5C6;"></div></div><span>90/110</span></div>
+                  <div class="hud-vrow"><span>MP</span><div class="hud-vtrack"><div class="hud-vfill" style="width:55%;background:#205FC4;"></div></div><span>44/80</span></div>
+                  <div class="hud-vrow"><span>POS</span><div class="hud-vtrack thin"><div class="hud-vfill" style="width:24%;background:#B0B4BC;"></div></div><span>29</span></div>
+                </div>
+                <div class="hud-deck-row">
+                  <div class="hud-skill-slot">KK<span class="hud-skill-key">Q</span></div>
+                  <div class="hud-skill-slot cd">3s<span class="hud-skill-key">E</span></div>
+                  <div class="hud-skill-slot nomana">PC<span class="hud-skill-key">R</span></div>
+                  <div class="hud-skill-slot">ĐT<span class="hud-skill-key">F</span></div>
+                </div>
+              </div>
+
+              <!-- Quickbar Contextual Bottom-Right -->
+              <div class="hud-layout-a-qb">
+                <div class="hud-qb-slot">1</div>
+                <div class="hud-qb-slot">2</div>
+                <div class="hud-qb-slot">3</div>
+                <div class="hud-qb-slot">4</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Giữ đúng vị trí neo góc dưới trái theo <code>design/gdd/combat-hud.md:39-55</code>; mắt người chơi chỉ cần liếc một góc duy nhất để nắm cả Máu/Thể lực lẫn hồi chiêu 4 kỹ năng; góc dưới phải thoáng (chỉ đặt Quickbar mờ).</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm &amp; Độ lệch GDD</h4>
+              <div><strong>🛑 Vượt kích thước <code>400×160px</code> (<code>combat-hud.md:47</code>):</strong> xếp chồng 4 thanh (khi bật POS ở Q7) + 4 ô kỹ năng làm chiều cao cụm dưới trái lớn hơn <code>160px</code>, dễ che một phần sàn đấu phía dưới-trái trên cửa sổ test <code>960×540</code>. Màu Ghost Bar / Tâm ngắm xem Q1, Q3.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Trung bình: 4 widget HUD (<code>WBP_BossHealthBar</code>, <code>WBP_PlayerVitals</code>, <code>WBP_ActionDeck</code> <em>(tên tạm)</em>, <code>WBP_CombatTextLayer</code> <em>(tên tạm)</em>) + <code>WBP_ExecutionReticle</code> + material quét hồi chiêu <code>MIC_CooldownSweep</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>Nếu sau này gắn thêm chỉ báo tài nguyên riêng theo class (<code>foundational-classes.md:396-400</code>) và 3 Passive Gem, cột dọc dưới trái sẽ càng cao hơn mốc <code>160px</code>.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- HUD B (AGENT RECOMMENDED) -->
+        <article class="option-card is-recommended" data-group="hud" data-option="Bố cục B">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-rec">Gợi ý của agent</span>
+                <span class="badge badge-stop">🛑 Vượt khung 400×160 GDD (rộng 560–600px)</span>
+                <span class="badge badge-q">Ghost Bar / Tâm ngắm / POS / Bộ phận → Q1, Q3, Q7</span>
+              </div>
+              <h3>Bố cục B — Cùng Góc Neo Dưới Trái, Sắp Ngang Gọn (Action Deck đặt cạnh phải các thanh)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="hud" data-pick-val="Bố cục B">Chọn Bố cục B</button>
+          </div>
+
+          <p class="small muted">
+            Giữ hai vùng neo Boss đỉnh giữa và cụm người chơi góc dưới trái (<code>combat-hud.md:39-55</code>), nhưng xếp ngang Action Deck 4 ô + Quickbar 4 ô ngay cạnh phải các thanh Vitals để ép chiều cao HUD sát cạnh đáy màn hình. <strong>🛑 Lưu ý:</strong> chiều rộng cụm tăng lên khoảng <code>560–600px</code> @1080p, vượt giới hạn <code>400×160px</code> ở <code>combat-hud.md:47</code> (cần chủ dự án xác nhận cập nhật kích thước GDD nếu chọn).
+            <em>(So với Z1 cũ: <code>origin/design/z1-ux-frontend-hud:design/ux/hud.md:72-83</code> tách hẳn Action Deck sang góc dưới phải; xếp liền cụm dưới trái như Bố cục B giữ mắt chỉ quét 1 vùng.)</em>
+          </p>
+
+          <div class="hud-viewport-wrap">
+            <div class="hud-canvas" role="img" aria-label="Mockup HUD Bố cục B tỷ lệ 16:9">
+              <div class="hud-iso-floor"></div>
+              <div class="hud-safe-guide"><span class="hud-safe-tag">Safe Zone 16:9</span></div>
+              <div class="hud-boss-decal"></div>
+
+              <div class="hud-actor-boss">
+                <svg class="px-icon" width="100%" height="100%" viewBox="0 0 32 32" aria-hidden="true">
+                  <rect x="8" y="4" width="16" height="12" fill="#373F4D"/>
+                  <rect x="13" y="8" width="6" height="4" fill="#E6A122"/>
+                  <rect x="4" y="10" width="5" height="14" fill="#2C3038"/>
+                  <rect x="23" y="10" width="5" height="14" fill="#2C3038"/>
+                  <rect x="10" y="16" width="12" height="10" fill="#2C3038"/>
+                  <rect x="10" y="26" width="4" height="4" fill="#191D24"/>
+                  <rect x="18" y="26" width="4" height="4" fill="#191D24"/>
+                </svg>
+              </div>
+              <div class="hud-reticle" title="Tâm ngắm tử huyệt (màu chờ Q3)"></div>
+              <div class="hud-actor-hero">
+                <svg class="px-icon" width="100%" height="100%" viewBox="0 0 20 28" aria-hidden="true">
+                  <rect x="7" y="2" width="6" height="5" fill="#7A889B"/>
+                  <rect x="5" y="7" width="10" height="11" fill="#32527B"/>
+                  <rect x="2" y="9" width="4" height="9" fill="#373F4D"/>
+                  <rect x="15" y="6" width="2" height="10" fill="#E0E6ED"/>
+                  <rect x="6" y="18" width="3" height="7" fill="#191D24"/>
+                  <rect x="11" y="18" width="3" height="7" fill="#191D24"/>
+                </svg>
+              </div>
+
+              <span class="hud-fct hud-fct-norm">86</span>
+              <span class="hud-fct hud-fct-crit">1 240</span>
+              <span class="hud-fct hud-fct-posture">35</span>
+              <span class="hud-perfect">PERFECT!</span>
+
+              <div class="hud-boss-cluster">
+                <div class="hud-boss-header">
+                  <span class="hud-boss-name">Stone Golem · Cấp 10</span>
+                  <div class="hud-boss-parts" title="Danh sách bộ phận Boss chờ chốt ở N6 (ROADMAP.md:175)">
+                    <span class="hud-part-tag">Bộ phận 1 🛑</span>
+                    <span class="hud-part-tag broken">Bộ phận 2 🛑</span>
+                    <span class="hud-part-tag">Bộ phận 3 🛑</span>
+                    <span class="hud-part-tag">Bộ phận 4 🛑</span>
+                  </div>
+                </div>
+                <div class="hud-boss-hp">
+                  <div class="hud-boss-hp-ghost"></div>
+                  <div class="hud-boss-hp-fill"></div>
+                  <span class="hud-notch" style="left:25%;"></span>
+                  <span class="hud-notch" style="left:75%;"></span>
+                </div>
+                <div class="hud-boss-posture">
+                  <div class="hud-boss-posture-fill"></div>
+                </div>
+              </div>
+
+              <!-- Player Cluster Bottom-Left Side-by-Side -->
+              <div class="hud-layout-b-player">
+                <div class="hud-vitals-bars hud-layout-b-bars">
+                  <div class="hud-vrow"><span>HP</span><div class="hud-vtrack"><div class="hud-vghost" style="width:74%;"></div><div class="hud-vfill" style="width:62%;background:#C42021;"></div></div><span>74/120</span></div>
+                  <div class="hud-vrow"><span>STA</span><div class="hud-vtrack"><div class="hud-vfill" style="width:82%;background:#1ED5C6;"></div></div><span>90/110</span></div>
+                  <div class="hud-vrow"><span>MP</span><div class="hud-vtrack"><div class="hud-vfill" style="width:55%;background:#205FC4;"></div></div><span>44/80</span></div>
+                  <div class="hud-vrow"><span>POS</span><div class="hud-vtrack thin"><div class="hud-vfill" style="width:24%;background:#B0B4BC;"></div></div><span>29</span></div>
+                </div>
+                <div class="hud-layout-b-decks">
+                  <div class="hud-deck-row" style="opacity:0.82;">
+                    <div class="hud-qb-slot">1</div>
+                    <div class="hud-qb-slot">2</div>
+                    <div class="hud-qb-slot">3</div>
+                    <div class="hud-qb-slot">4</div>
+                  </div>
+                  <div class="hud-deck-row">
+                    <div class="hud-skill-slot">KK<span class="hud-skill-key">Q</span></div>
+                    <div class="hud-skill-slot cd">3s<span class="hud-skill-key">E</span></div>
+                    <div class="hud-skill-slot nomana">PC<span class="hud-skill-key">R</span></div>
+                    <div class="hud-skill-slot">ĐT<span class="hud-skill-key">F</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Chiều cao HUD cực thấp (giữ thoáng trên 85% sàn đấu 2.5D Isometric); vẫn gom cả Vitals &amp; Deck ở góc dưới trái nên mắt chỉ quét 1 vùng duy nhất; góc dưới phải hoàn toàn trống; chạy gọn trên cả cửa sổ test <code>960×540</code>.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm &amp; Độ lệch GDD</h4>
+              <div><strong>🛑 Vượt chiều rộng <code>400px</code> (<code>combat-hud.md:47</code>):</strong> chiều ngang cụm dưới trái khoảng <code>560–600px</code> @1080p (vẫn gọn trong ~30% bề rộng màn hình 16:9). Màu Ghost Bar / Tâm ngắm / POS / Bộ phận xem Q1, Q3, Q7.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Trung bình: giống hệt Bố cục A, không phát sinh thêm asset nào (chỉ cần cập nhật con số kích thước cụm <code>400×160px</code> ở <code>combat-hud.md:47</code>).</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Lý do agent gợi ý</h4>
+              <div>Cân bằng tốt nhất giữa giữ vùng neo góc dưới trái, giải phóng tầm nhìn đường né phía dưới-trái, và dễ mở rộng sau này cho 3 Passive Gem + tài nguyên riêng của 4 class mà không bị đội chiều cao HUD.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- HUD C (STOP: CHANGES GDD) -->
+        <article class="option-card" data-group="hud" data-option="Bố cục C">
+          <div class="option-head">
+            <div class="option-title-wrap">
+              <div class="meta-row">
+                <span class="badge badge-stop">🛑 Đổi điều GDD đã duyệt</span>
+                <span class="badge badge-q">Ghost Bar / Tâm ngắm / POS / Bộ phận → Q1, Q3, Q7</span>
+              </div>
+              <h3>Bố cục C — 🛑 Action Deck &amp; Quickbar Ra Giữa Đáy (Bottom-Center Bar)</h3>
+            </div>
+            <button type="button" class="pick-btn" data-pick-group="hud" data-pick-val="Bố cục C">Chọn Bố cục C</button>
+          </div>
+
+          <p class="small muted">
+            Giữ Boss trên giữa và cụm thanh Vitals ở góc dưới trái, nhưng tách <strong>Action Deck 4 ô + Quickbar 4 ô ra chính giữa đáy màn hình</strong>. Chọn hướng này đòi hỏi cập nhật lại <code>design/gdd/combat-hud.md:46,54</code> (và các độ lệch màu/POS/bộ phận ở Q1, Q3, Q7).
+          </p>
+
+          <div class="hud-viewport-wrap">
+            <div class="hud-canvas" role="img" aria-label="Mockup HUD Bố cục C tỷ lệ 16:9">
+              <div class="hud-iso-floor"></div>
+              <div class="hud-safe-guide"><span class="hud-safe-tag">Safe Zone 16:9</span></div>
+              <div class="hud-boss-decal"></div>
+
+              <div class="hud-actor-boss">
+                <svg class="px-icon" width="100%" height="100%" viewBox="0 0 32 32" aria-hidden="true">
+                  <rect x="8" y="4" width="16" height="12" fill="#373F4D"/>
+                  <rect x="13" y="8" width="6" height="4" fill="#E6A122"/>
+                  <rect x="4" y="10" width="5" height="14" fill="#2C3038"/>
+                  <rect x="23" y="10" width="5" height="14" fill="#2C3038"/>
+                  <rect x="10" y="16" width="12" height="10" fill="#2C3038"/>
+                  <rect x="10" y="26" width="4" height="4" fill="#191D24"/>
+                  <rect x="18" y="26" width="4" height="4" fill="#191D24"/>
+                </svg>
+              </div>
+              <div class="hud-reticle" title="Tâm ngắm tử huyệt (màu chờ Q3)"></div>
+              <div class="hud-actor-hero">
+                <svg class="px-icon" width="100%" height="100%" viewBox="0 0 20 28" aria-hidden="true">
+                  <rect x="7" y="2" width="6" height="5" fill="#7A889B"/>
+                  <rect x="5" y="7" width="10" height="11" fill="#32527B"/>
+                  <rect x="2" y="9" width="4" height="9" fill="#373F4D"/>
+                  <rect x="15" y="6" width="2" height="10" fill="#E0E6ED"/>
+                  <rect x="6" y="18" width="3" height="7" fill="#191D24"/>
+                  <rect x="11" y="18" width="3" height="7" fill="#191D24"/>
+                </svg>
+              </div>
+
+              <span class="hud-fct hud-fct-norm">86</span>
+              <span class="hud-fct hud-fct-crit">1 240</span>
+              <span class="hud-fct hud-fct-posture">35</span>
+              <span class="hud-perfect">PERFECT!</span>
+
+              <div class="hud-boss-cluster">
+                <div class="hud-boss-header">
+                  <span class="hud-boss-name">Stone Golem · Cấp 10</span>
+                  <div class="hud-boss-parts" title="Danh sách bộ phận Boss chờ chốt ở N6 (ROADMAP.md:175)">
+                    <span class="hud-part-tag">Bộ phận 1 🛑</span>
+                    <span class="hud-part-tag broken">Bộ phận 2 🛑</span>
+                    <span class="hud-part-tag">Bộ phận 3 🛑</span>
+                    <span class="hud-part-tag">Bộ phận 4 🛑</span>
+                  </div>
+                </div>
+                <div class="hud-boss-hp">
+                  <div class="hud-boss-hp-ghost"></div>
+                  <div class="hud-boss-hp-fill"></div>
+                  <span class="hud-notch" style="left:25%;"></span>
+                  <span class="hud-notch" style="left:75%;"></span>
+                </div>
+                <div class="hud-boss-posture">
+                  <div class="hud-boss-posture-fill"></div>
+                </div>
+              </div>
+
+              <div class="hud-layout-c-vitals">
+                <div class="hud-vitals-bars">
+                  <div class="hud-vrow"><span>HP</span><div class="hud-vtrack"><div class="hud-vghost" style="width:74%;"></div><div class="hud-vfill" style="width:62%;background:#C42021;"></div></div><span>74/120</span></div>
+                  <div class="hud-vrow"><span>STA</span><div class="hud-vtrack"><div class="hud-vfill" style="width:82%;background:#1ED5C6;"></div></div><span>90/110</span></div>
+                  <div class="hud-vrow"><span>MP</span><div class="hud-vtrack"><div class="hud-vfill" style="width:55%;background:#205FC4;"></div></div><span>44/80</span></div>
+                  <div class="hud-vrow"><span>POS</span><div class="hud-vtrack thin"><div class="hud-vfill" style="width:24%;background:#B0B4BC;"></div></div><span>29</span></div>
+                </div>
+              </div>
+
+              <div class="hud-layout-c-center">
+                <div class="hud-deck-row">
+                  <div class="hud-skill-slot">KK<span class="hud-skill-key">Q</span></div>
+                  <div class="hud-skill-slot cd">3s<span class="hud-skill-key">E</span></div>
+                  <div class="hud-skill-slot nomana">PC<span class="hud-skill-key">R</span></div>
+                  <div class="hud-skill-slot">ĐT<span class="hud-skill-key">F</span></div>
+                </div>
+                <div class="hud-deck-row" style="border-left:1px solid #373F4D; padding-left:6px;">
+                  <div class="hud-qb-slot">1</div>
+                  <div class="hud-qb-slot">2</div>
+                  <div class="hud-qb-slot">3</div>
+                  <div class="hud-qb-slot">4</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-grid">
+            <div class="analysis-box">
+              <h4>Ưu điểm</h4>
+              <div>Cân đối thị giác ở tâm đáy, rất quen tay với người chơi ARPG/MMO cổ điển; nhìn hồi chiêu gần trục nhân vật ở giữa màn hình.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Nhược điểm</h4>
+              <div>Che trực tiếp mép dưới giữa sàn đấu (vùng dễ có đòn quét/địch tiến lên từ hướng Nam); tách tầm nhìn giữa thanh máu (góc trái) và kỹ năng (giữa đáy).</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Chi phí sản xuất ước lượng</h4>
+              <div>Trung bình: thêm công thiết kế lại vị trí Prompt tương tác và phụ đề (<code>accessibility-requirements.md:49</code>) để không đè lên thanh kỹ năng giữa đáy.</div>
+            </div>
+            <div class="analysis-box">
+              <h4>Rủi ro</h4>
+              <div>🛑 Lệch trực tiếp vị trí đã duyệt trong <code>design/gdd/combat-hud.md:46,54</code>; nếu bật phụ đề 32–42px thì phần giữa đáy dễ bị chật.</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SECTION E: SUMMARY, REPLY TEMPLATE & NEXT STEPS
+         ====================================================== -->
+    <section class="section" id="sec-e">
+      <div class="section-head">
+        <span class="section-kicker">Mục E · Tổng Hợp &amp; Bước Tiếp Theo</span>
+        <h2>Bảng tổng hợp lựa chọn &amp; Mẫu câu trả lời</h2>
+      </div>
+
+      <div class="table-scroll">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Nhóm</th>
+              <th>Các phương án</th>
+              <th>Gợi ý của agent</th>
+              <th>Mức độ ảnh hưởng GDD/DECISIONS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Phong cách khung</strong></td>
+              <td>Khung A (Sắt rèn 45°, gần Z1) · Khung B (Pixel 9-Slice 45°) · Khung C (🛑 Tối giản 1px)</td>
+              <td><strong>Khung A</strong></td>
+              <td>Khung A khớp tài liệu, khung không gây mixel (icon vẫn cần khóa hệ số); Khung B cần chốt 1 hệ số pixel UI thống nhất (tránh mixel <code>art-bible.md:146</code>); Khung C gắn 🛑 bỏ vát góc 45° đã duyệt (<code>art-bible.md:3,70</code>).</td>
+            </tr>
+            <tr>
+              <td><strong>2. Font chữ</strong></td>
+              <td>Font A (Cormorant + Be Vietnam Pro + Barlow) · Font B (Alegreya SC + Noto Sans + Handjet) · Font C (Grenze + Alegreya + Tiny5)</td>
+              <td><strong>Font A</strong></td>
+              <td>Cần chủ dự án duyệt bản quyền OFL trước khi import vào game; 🛑 Font C dùng <code>Grenze</code> (gothic) lệch "La Mã cổ điển" của <code>combat-hud.md:41</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Bảng màu UI</strong></td>
+              <td>Màu A (Obsidian &amp; Đồng, 0 mã mới) · Màu B (🛑 Thép Đen Mood Board, 1 mã mới) · Màu C (🛑 Zero-Red Player HUD, 4 mã mới)</td>
+              <td><strong>Màu A</strong></td>
+              <td>Màu A cần chốt Q3; Màu B gắn 🛑 đổi màu Thể lực &amp; Mana (<code>combat-hud.md:49,53</code>); Màu C gắn 🛑 đổi màu HP/Thể lực/Destructive (<code>combat-hud.md:48,49</code>, <code>interaction-patterns.md:54,92</code>).</td>
+            </tr>
+            <tr>
+              <td><strong>4. Bố cục HUD</strong></td>
+              <td>Bố cục A (🛑 Góc GDD xếp dọc, cao &gt;160px) · Bố cục B (🛑 Góc GDD xếp ngang, rộng 560–600px) · Bố cục C (🛑 Deck ra giữa đáy)</td>
+              <td><strong>Bố cục B</strong></td>
+              <td>A &amp; B giữ góc neo dưới trái nhưng gắn 🛑 vượt kích thước <code>400×160px</code> (<code>combat-hud.md:47</code>); C gắn 🛑 dời Action Deck (<code>combat-hud.md:46,54</code>); cả 3 cần chốt Q1/Q3/Q7.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="reply-box">
+        <h3>Mẫu câu trả lời nhanh (gửi trong chat)</h3>
+        <p class="small muted">Trang không chọn sẵn phương án nào. Bấm nút <em>Chọn …</em> ở từng phương án phía trên để tự điền vào chỗ trống bên dưới, rồi tự điền câu trả lời cho các câu hỏi <code>Q1–Q8</code> ở Mục C (hoặc gõ thẳng theo ý bạn trong chat).</p>
+        <div class="reply-output" id="reply-preview">[Khung ?], [Font ?], [Màu ?], [Bố cục ?]
+Mục C: [Q1 ?], [Q2 ?], [Q3 ?], [Q4 ?], [Q5 ?], [Q6 ?], [Q7 ?], [Q8 ?]</div>
+        <button type="button" class="copy-btn" id="copy-reply-btn">Sao chép mẫu câu trả lời</button>
+        <span class="small muted" id="copy-status" aria-live="polite"></span>
+      </div>
+
+      <div class="card">
+        <h3>Việc sau khi chủ dự án chọn</h3>
+        <ol>
+          <li><strong>Chốt &amp; ghi vào <code>production/DECISIONS.md</code> §13</strong>: Claude sẽ ghi chính thức bộ lựa chọn (Khung, Font, Màu, Bố cục HUD, Q1–Q8) vào <code>DECISIONS.md</code> §13 và đồng bộ các mâu thuẫn đã chốt vào <code>combat-hud.md</code> / <code>interaction-patterns.md</code>. Nếu chọn phương án có 🛑, Claude sẽ hỏi xác nhận lại riêng trước khi ghi.</li>
+          <li><strong>Duyệt giấy phép Font (OFL)</strong>: Xác nhận cho phép đóng gói bộ font OFL đã chọn vào <code>Content/</code> và ghi nhận vào <code>THIRD_PARTY_ASSETS.md</code> theo quy trình <code>CLAUDE.md</code>.</li>
+          <li><strong>Sản xuất Art UI theo lô có duyệt</strong>: Làm khung 9-slice, thanh HP/Stamina/Mana/Posture, 5 khung độ hiếm + icon pixel <code>32×32</code>, Execution Reticle và Vignette. Mỗi lô đều đưa lên trang xem trước ở <code>Art_Gallery/</code> để chủ dự án duyệt trước khi đưa vào game (<code>production/DECISIONS.md:246</code>).</li>
+          <li><strong>Đầu việc code riêng (không gộp vào bước chốt thẩm mỹ)</strong>: Chuyển 7 widget từ Slate/<code>UUserWidget</code> sang <strong>CommonUI</strong> (<code>UCommonActivatableWidget</code>, <code>UCommonUserWidget</code>, <code>UCommonButtonBase</code>), cấu hình <code>Config/DefaultEngine.ini</code> (<code>CommonGameViewportClient</code>, <code>UIScaleCurve</code>), vá đủ <strong>6 lỗ hổng Replication</strong> (Boss HUD trên Dedicated Server, Karma &amp; Outlaw, Shop Catalog &amp; Smuggler <code>ItemData</code>, FCT Server→Client, Paper2D/Spine Reticle, Saved-Item Inventory cho 3 RPC <code>*ByUID</code> qua <code>BindSavedItemInventory</code>) và bổ sung các màn/tab GDD còn thiếu (<code>design/ux/ui-inventory-2026-11-29.md:449-468,503-523</code>).</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // 1. WCAG 2.1 contrast ratio calculator for Section D3
+      function hexToRgb(hex) {
+        var clean = hex.replace('#', '').trim();
+        if (clean.length === 3) {
+          clean = clean[0] + clean[0] + clean[1] + clean[1] + clean[2] + clean[2];
+        }
+        var num = parseInt(clean, 16);
+        return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
+      }
+
+      function relativeLuminance(hex) {
+        var rgb = hexToRgb(hex).map(function (c) {
+          var s = c / 255;
+          return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+        });
+        return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
+      }
+
+      function contrastRatio(fg, bg) {
+        var l1 = relativeLuminance(fg);
+        var l2 = relativeLuminance(bg);
+        var lighter = Math.max(l1, l2);
+        var darker = Math.min(l1, l2);
+        return (lighter + 0.05) / (darker + 0.05);
+      }
+
+      var rows = document.querySelectorAll('tr[data-fg][data-bg]');
+      rows.forEach(function (row) {
+        var fg = row.getAttribute('data-fg');
+        var bg = row.getAttribute('data-bg');
+        var role = row.getAttribute('data-role') || 'body';
+        var ratio = contrastRatio(fg, bg);
+        var ratioCell = row.querySelector('.js-ratio');
+        var gradeCell = row.querySelector('.js-grade');
+        if (ratioCell) {
+          ratioCell.textContent = ratio.toFixed(2) + ':1';
+          ratioCell.className = 'js-ratio ' + (ratio >= 4.5 ? 'ratio-pass' : 'ratio-warn');
+        }
+        if (gradeCell) {
+          if (ratio >= 7.0) {
+            gradeCell.textContent = 'Đạt AAA (>= 7:1)';
+            gradeCell.className = 'js-grade ratio-pass';
+          } else if (ratio >= 4.5) {
+            gradeCell.textContent = role === 'header' ? 'Đạt AA (>= 4.5:1; tiêu đề mục tiêu 7:1)' : 'Đạt AA (>= 4.5:1)';
+            gradeCell.className = 'js-grade ' + (role === 'header' ? 'ratio-warn' : 'ratio-pass');
+          } else {
+            gradeCell.textContent = 'Thấp hơn 4.5:1 — cần tăng sáng';
+            gradeCell.className = 'js-grade ratio-warn';
+          }
+        }
+      });
+
+      // 2. Interactive selection helper (client-side preview only; empty on load, does not pre-select)
+      var state = {
+        frame: '',
+        font: '',
+        palette: '',
+        hud: ''
+      };
+
+      var previewEl = document.getElementById('reply-preview');
+      var copyBtn = document.getElementById('copy-reply-btn');
+      var copyStatus = document.getElementById('copy-status');
+
+      function updateSelectionUI() {
+        document.querySelectorAll('.option-card[data-group]').forEach(function (card) {
+          var g = card.getAttribute('data-group');
+          var o = card.getAttribute('data-option');
+          var isSel = state[g] !== '' && state[g] === o;
+          card.classList.toggle('is-selected', isSel);
+          var btn = card.querySelector('.pick-btn');
+          if (btn) {
+            btn.textContent = isSel ? 'Đang chọn: ' + o : 'Chọn ' + o;
+          }
+        });
+
+        var fVal = state.frame || '[Khung ?]';
+        var fnVal = state.font || '[Font ?]';
+        var pVal = state.palette || '[Màu ?]';
+        var hVal = state.hud || '[Bố cục ?]';
+        if (previewEl) {
+          previewEl.textContent =
+            fVal + ', ' + fnVal + ', ' + pVal + ', ' + hVal + '\n' +
+            'Mục C: [Q1 ?], [Q2 ?], [Q3 ?], [Q4 ?], [Q5 ?], [Q6 ?], [Q7 ?], [Q8 ?]';
+        }
+      }
+
+      document.querySelectorAll('.pick-btn[data-pick-group]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var g = btn.getAttribute('data-pick-group');
+          var v = btn.getAttribute('data-pick-val');
+          state[g] = (state[g] === v) ? '' : v;
+          updateSelectionUI();
+        });
+      });
+
+      if (copyBtn && previewEl) {
+        copyBtn.addEventListener('click', function () {
+          var text = previewEl.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              if (copyStatus) copyStatus.textContent = 'Đã sao chép vào clipboard — dán vào chat để gửi.';
+            }).catch(function () {
+              if (copyStatus) copyStatus.textContent = 'Không thể tự sao chép; hãy bôi đen khung chữ ở trên để copy.';
+            });
+          } else if (copyStatus) {
+            copyStatus.textContent = 'Hãy bôi đen khung chữ ở trên để sao chép và dán vào chat.';
+          }
+        });
+      }
+
+      updateSelectionUI();
+    })();
+  </script>
+</body>
+</html>
