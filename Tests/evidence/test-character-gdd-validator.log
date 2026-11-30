@@ -1,0 +1,146 @@
+# Machine identifiers (user, computer name, MachineId/LoginId, profile path) redacted before commit.
+﻿============================================================
+Project Ascendant: Dynamic GDD & Story Consistency Validator
+Scope: design/gdd/*.md, production/epics/**/*.md, production/sprints/*.md, production/sprint-status.yaml, docs/architecture/*.md, docs/architecture/*.yaml, design/registry/*.yaml, design/*.md, design/art/*.md, design/ux/*.md, docs/registry/*.yaml, design/narrative/**/*.md
+============================================================
+[INFO] Loaded 16 classes across 5 lines from DECISIONS.md (asserted 16/5).
+[INFO] Standard view directions: 5.
+[INFO] Allowlist entries: 1 (D:\Projects\MA-char\Tools\QA\gdd_validator_allowlist.yaml).
+[SKIP] design/gdd/gdd-cross-review-2026-09-16.md (historical/dated record)
+[SKIP] docs/architecture/architecture-review-2026-09-16.md (historical/dated record)
+============================================================
+[PASS] design/gdd/advanced-classes.md
+[PASS] design/gdd/attributes-system.md
+[PASS] design/gdd/authentication-account-system.md
+[PASS] design/gdd/blacksmithing-system.md
+[PASS] design/gdd/boss-ai.md
+[PASS] design/gdd/character-visual-system.md
+[PASS] design/gdd/combat-hud.md
+[PASS] design/gdd/combat-system.md
+[PASS] design/gdd/core-game-loop.md
+[PASS] design/gdd/dash-evasion.md
+[PASS] design/gdd/foundational-classes.md
+[PASS] design/gdd/game-concept.md
+[PASS] design/gdd/inventory-system.md
+[PASS] design/gdd/isometric-controller.md
+[PASS] design/gdd/itemization.md
+  [ALLOW] design/gdd/itemization.md:238: [class_vn_name] Chú thích tiếng Việt 'Du Mục' của class 'Ranger' đã bị loại. Theo DECISIONS.md Mục 2 chỉ dùng 'Xạ Thủ'. -- allowlisted: N1 2026-11-11: 'Khăn Quàng Du Mục' là tên vật phẩm tabard của Ranger, không phải chú thích class. Câu hỏi cho chủ dự án ở N5: có đổi tên tabard này khi Ranger không còn được gọi là 'Du Mục' không?
+[PASS] design/gdd/merchant-economy.md
+[PASS] design/gdd/multiplayer-coop.md
+[PASS] design/gdd/skill-progression-system.md
+[PASS] design/gdd/stagger-system.md
+[PASS] design/gdd/systems-index.md
+[PASS] design/gdd/zone-system.md
+[PASS] production/epics/core-character/EPIC.md
+[PASS] production/epics/core-character/story-001-paper2d-flipbooks.md
+[PASS] production/epics/core-character/story-002-paperzd-animbp.md
+[PASS] production/epics/core-character/story-003-boss-paperzd-animbp.md
+[PASS] production/epics/core-combat/EPIC.md
+[PASS] production/epics/core-combat/story-001-gas-dash-ability.md
+[PASS] production/epics/core-combat/story-002-gas-combo-finisher.md
+[PASS] production/epics/core-items/EPIC.md
+[PASS] production/epics/core-items/story-001-item-data-assets.md
+[PASS] production/epics/core-world/EPIC.md
+[PASS] production/epics/core-world/story-001-map-blockout-camera.md
+[PASS] production/epics/core-world/story-002-sanctuary-leash-volumes.md
+[PASS] production/epics/encounter-boss/EPIC.md
+[PASS] production/epics/encounter-boss/story-001-boss-ai-telegraphs.md
+[PASS] production/epics/encounter-boss/story-002-stagger-execution.md
+[PASS] production/epics/encounter-boss/story-003-part-breaking-matrix.md
+[PASS] production/epics/encounter-boss/story-004-dash-iframe-perfect-dodge.md
+[PASS] production/epics/expansion-crafting/EPIC.md
+[PASS] production/epics/expansion-crafting/story-001-tier1-outpost-forge.md
+[PASS] production/epics/expansion-crafting/story-002-enhancement-socketing.md
+[PASS] production/epics/expansion-crafting/story-003-boss-soul-forging.md
+[PASS] production/epics/expansion-economy/EPIC.md
+[PASS] production/epics/expansion-economy/story-001-currency-wallet-engine.md
+[PASS] production/epics/expansion-economy/story-002-merchant-vendor-network.md
+[PASS] production/epics/expansion-economy/story-003-wandering-smuggler.md
+[PASS] production/epics/expansion-progression/EPIC.md
+[PASS] production/epics/expansion-progression/story-001-character-leveling-mastery.md
+[PASS] production/epics/expansion-progression/story-002-talent-tree-binding.md
+[PASS] production/epics/foundation-attributes/EPIC.md
+[PASS] production/epics/foundation-attributes/story-001-attributeset-replication.md
+[PASS] production/epics/foundation-attributes/story-002-damage-posture-calculations.md
+[PASS] production/epics/foundation-attributes/story-003-stamina-exhaustion-pipeline.md
+[PASS] production/epics/foundation-controller/EPIC.md
+[PASS] production/epics/foundation-controller/story-001-screen-relative-locomotion.md
+[PASS] production/epics/foundation-controller/story-002-deprojection-decoupled-aiming.md
+[PASS] production/epics/foundation-controller/story-003-camera-lookahead-occlusion.md
+[PASS] production/epics/foundation-inventory/EPIC.md
+[PASS] production/epics/foundation-inventory/story-001-fastarray-inventory-data.md
+[PASS] production/epics/foundation-inventory/story-002-transaction-rpcs-safeguards.md
+[PASS] production/epics/foundation-inventory/story-003-paperdoll-gas-binding.md
+[PASS] production/epics/foundation-netcode/EPIC.md
+[PASS] production/epics/foundation-netcode/story-001-locomotion-lag-compensation.md
+[PASS] production/epics/foundation-netcode/story-002-iris-spatial-ghost-body.md
+[PASS] production/epics/foundation-netcode/story-003-contested-threat-table.md
+[PASS] production/epics/foundation-netcode/story-004-shared-finisher-instanced-loot.md
+[PASS] production/epics/index.md
+[PASS] production/epics/presentation-character-visual/epic-overview.md
+[PASS] production/epics/presentation-character-visual/story-001-master-rig-decoupled-state-machine.md
+[PASS] production/epics/presentation-character-visual/story-002-helm-crest-tabard-overlay-system.md
+[PASS] production/epics/presentation-character-visual/story-003-civilian-npc-palette-guard-ai.md
+[PASS] production/epics/presentation-character-visual/story-004-art-lower-body-master-rigs.md
+[PASS] production/epics/presentation-character-visual/story-005-art-upper-body-weapon-families.md
+[PASS] production/epics/presentation-character-visual/story-006-art-class-idle-crest-tabard.md
+[PASS] production/epics/presentation-character-visual/story-007-art-civilian-props-upper-body.md
+[PASS] production/epics/presentation-ui/EPIC.md
+[PASS] production/epics/presentation-ui/story-001-player-vitals-hud.md
+[PASS] production/epics/presentation-ui/story-002-boss-stagger-reticle.md
+[PASS] production/epics/presentation-ui/story-003-floating-combat-text.md
+[PASS] production/epics/presentation-ui/story-004-shop-forge-windows.md
+[PASS] production/epics/world-zone-auth/EPIC.md
+[PASS] production/epics/world-zone-auth/story-001-seamless-zones-citadels-autosave.md
+[PASS] production/epics/world-zone-auth/story-002-dynamic-difficulty-instanced-loot.md
+[PASS] production/epics/world-zone-auth/story-003-karma-death-penalties.md
+[PASS] production/epics/world-zone-auth/story-004-account-subsystem-auth-handshake.md
+[PASS] production/sprints/sprint-1.md
+[PASS] production/sprints/sprint-2.md
+[PASS] production/sprints/sprint-3.md
+[PASS] production/sprints/sprint-4.md
+[PASS] production/sprints/sprint-5.md
+[PASS] production/sprints/sprint-6.md
+[PASS] production/sprints/sprint-7.md
+[PASS] production/sprint-status.yaml
+[PASS] docs/architecture/adr-0001-open-world-mmo-combat-networking.md
+[PASS] docs/architecture/adr-0002-gas-integration-paperzd-pixel-sprites.md
+[PASS] docs/architecture/adr-0003-server-authoritative-grid-inventory-fast-array.md
+[PASS] docs/architecture/adr-0006-backend-services-and-data-persistence.md
+[PASS] docs/architecture/architecture.md
+[PASS] docs/architecture/control-manifest.md
+[PASS] docs/architecture/pcg-environment-architecture.md
+[PASS] docs/architecture/requirements-traceability.md
+[PASS] docs/architecture/tr-registry.yaml
+[PASS] design/registry/entities.yaml
+[PASS] design/accessibility-requirements.md
+[PASS] design/CLAUDE.md
+[PASS] design/art/art-bible.md
+[PASS] design/art/pixel-art-asset-standard.md
+[PASS] design/art/pixel-asset-specifications.md
+[PASS] design/art/runtime-visual-acceptance.md
+[PASS] design/art/vanguard-mood-board.md
+[PASS] design/ux/interaction-patterns.md
+[PASS] design/ux/ui-inventory-2026-11-29.md
+[PASS] docs/registry/architecture.yaml
+[PASS] design/narrative/characters/berserker.md
+[PASS] design/narrative/characters/dragon-knight.md
+[PASS] design/narrative/characters/swordmaster.md
+[PASS] design/narrative/characters/templar.md
+[PASS] design/narrative/characters/vanguard.md
+[PASS] design/narrative/characters/void-blade.md
+[PASS] design/narrative/factions/amber-see.md
+[PASS] design/narrative/factions/beacon-league.md
+[PASS] design/narrative/factions/mending-choir.md
+[PASS] design/narrative/factions/mire-knives.md
+[PASS] design/narrative/factions/order-of-the-bare-blade.md
+[PASS] design/narrative/README.md
+[PASS] design/narrative/world/geography.md
+[PASS] design/narrative/world/tone-guide.md
+[PASS] design/narrative/world/world-bible.md
+
+============================================================
+Validation Summary: 128 files checked, 2 historical files skipped.
+Errors: 0 | Warnings: 0 | Allowlisted: 1
+============================================================
+[RESULT] Consistency Check PASSED.

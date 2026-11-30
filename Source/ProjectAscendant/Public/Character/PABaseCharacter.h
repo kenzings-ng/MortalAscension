@@ -79,6 +79,14 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "ProjectAscendant|State")
 	void SetExhaustedState(bool bInExhausted);
 
+	/** Người chơi đi bộ mặc định, giữ Shift để chạy (DECISIONS §13 "Nhân vật test", 2026-11-30).
+	 *  Chỉ có tác dụng với nhân vật điều khiển cục bộ; tốc độ áp trong UPACharacterMovementComponent::GetMaxSpeed. */
+	UFUNCTION(BlueprintCallable, Category = "ProjectAscendant|Locomotion")
+	void SetWalking(bool bInWalking);
+
+	UFUNCTION(BlueprintPure, Category = "ProjectAscendant|Locomotion")
+	bool WantsToWalk() const;
+
 	// -------------------------------------------------------------------------
 	// Decoupled Aiming & PaperZD Orientation (Story 002)
 	// -------------------------------------------------------------------------

@@ -30,9 +30,10 @@
 #include "Inventory/PAInventoryComponent.h"
 #include "Network/PALootDropletActor.h"
 #include "Character/PAPaperdollComponent.h"
+#include "Character/PACharacterMovementComponent.h"
 
 APABaseCharacter::APABaseCharacter(const FObjectInitializer& ObjectInitializer)
-	: Super(ObjectInitializer)
+	: Super(ObjectInitializer.SetDefaultSubobjectClass<UPACharacterMovementComponent>(ACharacter::CharacterMovementComponentName))
 {
 	PrimaryActorTick.bCanEverTick = false;
 	PrimaryActorTick.bStartWithTickEnabled = false;
@@ -316,6 +317,25 @@ void APABaseCharacter::SetBaseMoveSpeed(float NewSpeed)
 {
 	BaseMoveSpeed = FMath::Max(0.0f, NewSpeed);
 	RefreshMovementSpeed();
+}
+
+void APABaseCharacter::SetWalking(bool bInWalking)
+{
+	// Chỉ nhân vật do máy này điều khiển: cờ đi cùng saved move (FLAG_Custom_0) lên server.
+	if (!IsLocallyControlled())
+	{
+		return;
+	}
+	if (UPACharacterMovementComponent* Move = Cast<UPACharacterMovementComponent>(GetCharacterMovement()))
+	{
+		Move->SetWantsToWalk(bInWalking);
+	}
+}
+
+bool APABaseCharacter::WantsToWalk() const
+{
+	const UPACharacterMovementComponent* Move = Cast<UPACharacterMovementComponent>(GetCharacterMovement());
+	return Move && Move->WantsToWalk();
 }
 
 void APABaseCharacter::SetExhaustedState(bool bInExhausted)

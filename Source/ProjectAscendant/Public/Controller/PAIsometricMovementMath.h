@@ -74,6 +74,10 @@ public:
 	/** Hệ số suy giảm vận tốc khi ở trạng thái Kiệt Sức State.Exhausted (25%) */
 	static constexpr float kExhaustedSpeedPenalty = 0.25f;
 
+	/** Đi bộ mặc định = 45% tốc độ chạy của class (dưới ngưỡng hoạt ảnh chạy 280 cm/s với mọi class 520–570 cm/s);
+	 *  giữ Shift để chạy đủ tốc độ class. Chủ dự án yêu cầu 2026-11-30 (DECISIONS §13 "Nhân vật test"). Số tạm, chờ cân bằng. */
+	static constexpr float kWalkSpeedMultiplier = 0.45f;
+
 	/** Vùng chết mặc định cho analog stick ngắm bắn (Gamepad Deadzone = 0.2) */
 	static constexpr float kDefaultGamepadAimDeadzone = 0.20f;
 

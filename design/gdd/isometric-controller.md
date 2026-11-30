@@ -49,7 +49,7 @@ Camera được điều khiển qua `USpringArmComponent` và `UCameraComponent`
     - Bấm **[A]**: Chạy sang bên trái màn hình.
     - Bấm **[D]**: Chạy sang bên phải màn hình.
 - **Chuẩn Hóa Vận Tốc Chạy Chéo (Diagonal Vector Normalization):**
-  - Khi người chơi bấm đồng thời [W] + [D] (chạy chéo), vector đầu vào được chuẩn hóa (Clamp/Normalize về độ dài = 1.0). Tốc độ chạy chéo được khóa cố định ở mức **550 cm/s** (đọc từ Attributes System), loại bỏ 100% hiện tượng chạy chéo nhanh hơn chạy thẳng ($\sqrt{2} \times$).
+  - Khi người chơi bấm đồng thời [W] + [D] (chạy chéo), vector đầu vào được chuẩn hóa (Clamp/Normalize về độ dài = 1.0). Tốc độ chạy chéo được khóa cố định ở mức **550 cm/s** (đọc từ Attributes System), loại bỏ 100% hiện tượng chạy chéo nhanh hơn chạy thẳng ($\sqrt{2} \times$). *(2026-11-30, DECISIONS §13 "Nhân vật test: đi bộ mặc định, giữ Shift để chạy": các số 550 cm/s trong mục này là tốc độ **chạy** (giữ Shift); mặc định người chơi **đi bộ** = 45% tốc độ chạy (`kWalkSpeedMultiplier`, số tạm), cộng dồn với phạt Kiệt Sức; AI không đổi.)*
 
 #### 3. Cơ Chế Xoay Hướng & Nhắm Đòn Độc Lập (Decoupled Aiming)
 
@@ -61,7 +61,7 @@ flowchart LR
     end
 
     subgraph Character["Nhân Vật (Character)"]
-        MoveExec["CharacterMovementComponent<br/>Di chuyển theo hướng InputMove<br/>(Tốc độ 550 cm/s)"]
+        MoveExec["CharacterMovementComponent<br/>Di chuyển theo hướng InputMove<br/>(Tốc độ chạy 550 cm/s; đi bộ 45%)"]
         MeshRotate["Mesh Rotation<br/>Xoay mặt tức thì theo InputAim<br/>(Độc lập hướng chạy)"]
     end
 
@@ -70,7 +70,7 @@ flowchart LR
 ```
 
 - **Chuột / Bàn Phím (KBM):** Nhân vật luôn xoay mặt về vị trí con trỏ chuột trên mặt đất (thông qua hàm `DeprojectScreenToWorld`). Người chơi có thể vừa lùi về phía sau vừa vung kiếm/bắn tên về phía trước mặt.
-- **Tay Cầm (Gamepad Twin-Stick):** Cần Trái điều khiển hướng chạy 360°, Cần Phải điều khiển hướng ngắm với ngưỡng Deadzone = 0.2. Khi buông cần phải, nhân vật giữ nguyên hướng ngắm cũ hoặc tự động xoay theo hướng chạy.
+- **Tay Cầm (Gamepad Twin-Stick):** Cần Trái điều khiển hướng chạy 360°, Cần Phải điều khiển hướng ngắm với ngưỡng Deadzone = 0.2. Khi buông cần phải, nhân vật giữ nguyên hướng ngắm cũ hoặc tự động xoay theo hướng chạy. *(2026-11-30: tay cầm chưa có nút chạy nên luôn đi bộ 45%; chờ chủ dự án chọn nút — DECISIONS §13 "Nhân vật test".)*
 
 ### States and Transitions
 
@@ -79,14 +79,14 @@ Trạng thái vận động của nhân vật được quản lý qua bộ cờ 
 | Trạng Thái (Movement State) | Tốc Độ Di Chuyển | Quy Tắc Xoay Hướng Nhân Vật | Quyền Hạn Input |
 | :--- | :---: | :--- | :--- |
 | **`Idle`** | 0 cm/s | Xoay theo con trỏ chuột / cần phải | Nhận đầy đủ mọi lệnh |
-| **`Moving`** | 550 cm/s | Xoay theo hướng ngắm (độc lập hướng chạy) | Nhận đầy đủ mọi lệnh |
+| **`Moving`** | 550 cm/s khi chạy (giữ Shift); đi bộ 45% = 247.5 cm/s *(2026-11-30)* | Xoay theo hướng ngắm (độc lập hướng chạy) | Nhận đầy đủ mọi lệnh |
 | **`Dashing`** | 450 cm trong 0.35s (đỉnh ≈2571 cm/s, giảm tuyến tính về 0; theo code `UPAGameplayAbility_Dash`) | Khóa cố định theo góc lướt né | Khóa di chuyển thường, cho phép gối lệnh chiêu (Buffer — chưa triển khai trong code (theo quyết định 2026-10-09: giá trị code là chuẩn)) |
 | **`LockedInAnimation`** | 0 – 150 cm/s | Cho phép chỉnh hướng ngắm trước khi vung đòn | Khóa di chuyển cho đến khi hết cửa sổ hoạt ảnh |
-| **`Exhausted`** | 412.5 cm/s (-25%) | Xoay theo hướng ngắm bình thường | Khóa phím Dash (Lướt) trong 1.5s |
+| **`Exhausted`** | 412.5 cm/s (-25%) khi chạy; đi bộ 185.6 cm/s *(2026-11-30)* | Xoay theo hướng ngắm bình thường | Khóa phím Dash (Lướt) trong 1.5s |
 
 ### Interactions with Other Systems
 
-- **Attributes System (`attributes-system.md`):** Đọc trực tiếp thuộc tính `MoveSpeed` (550 cm/s) và thẻ trạng thái `State.Exhausted`.
+- **Attributes System (`attributes-system.md`):** Đọc trực tiếp thuộc tính `MoveSpeed` (550 cm/s, tốc độ chạy; đi bộ nhân 45% — 2026-11-30) và thẻ trạng thái `State.Exhausted`.
 - **Combat System (`combat-system.md`):** Cung cấp Vector ngắm đòn (Aim Vector) để xác định hướng phóng chiêu thức và vùng phát sinh Hitbox.
 - **Dash & Evasion (`dash-evasion.md`):** Nhận hướng Input Move tại thời điểm bấm phím để định vị hướng lướt; nếu người chơi đang đứng yên sẽ lướt theo hướng con trỏ chuột.
 
@@ -110,10 +110,10 @@ $$\vec{CurrentOffset} = \text{FInterpTo}(\vec{CurrentOffset}, \vec{TargetOffset}
 
 ### 3. Công Thức Vận Tốc Chuẩn Hóa (Velocity Normalization)
 
-$$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \times (1 - \text{ExhaustedPenalty})$$
+$$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \times (1 - \text{ExhaustedPenalty}) \times \text{WalkFactor}$$ *(WalkFactor: 1.0 khi giữ Shift chạy, 0.45 khi đi bộ (mặc định), chỉ áp khi đi trên mặt đất — 2026-11-30)*
 
-- Khi Kiệt Sức (`State.Exhausted`): $\text{Penalty} = 0.25 \rightarrow \vec{Velocity} = 412.5\text{ cm/s}$.
-- Khi chạy chéo (W+D): Chiều dài vector input $\sqrt{1^2 + 1^2} = 1.414$ được ép chuẩn hóa về $1.0$, giữ tốc độ chạy chéo bằng đúng $550\text{ cm/s}$.
+- Khi Kiệt Sức (`State.Exhausted`): $\text{Penalty} = 0.25 \rightarrow \vec{Velocity} = 412.5\text{ cm/s}$ (khi chạy; đi bộ 185.6 cm/s — 2026-11-30).
+- Khi chạy chéo (W+D): Chiều dài vector input $\sqrt{1^2 + 1^2} = 1.414$ được ép chuẩn hóa về $1.0$, giữ tốc độ chạy chéo bằng đúng $550\text{ cm/s}$ (khi giữ Shift; đi bộ chéo đúng 45% — 2026-11-30).
 
 ---
 
@@ -172,7 +172,7 @@ $$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \ti
 
 ## Acceptance Criteria
 
-- [ ] **AC-1 (Di chuyển 8 hướng chuẩn màn hình):** Bấm W, S, A, D di chuyển nhân vật chính xác theo 4 hướng vuông góc màn hình; chạy chéo W+D đạt đúng vận tốc 550 cm/s (không bị nhanh hơn $\sqrt{2}$).
+- [ ] **AC-1 (Di chuyển 8 hướng chuẩn màn hình):** Bấm W, S, A, D di chuyển nhân vật chính xác theo 4 hướng vuông góc màn hình; chạy chéo W+D đạt đúng vận tốc 550 cm/s (không bị nhanh hơn $\sqrt{2}$). *(2026-11-30: đo khi giữ Shift; không giữ Shift là đi bộ 45%.)*
 - [ ] **AC-2 (Nhắm đòn độc lập):** Vừa lùi vừa chém hoặc vừa lướt vừa ngắm bắn theo hướng con trỏ chuột mượt mà không bị khựng hoặc lộn hướng.
 - [ ] **AC-3 (Camera Look-ahead):** Camera tự động trôi tối đa 250cm về phía trước khi rê chuột xa và mượt mà quay về tâm khi buông cần/giữ chuột gần.
 - [ ] **AC-4 (Làm mờ vật cản):** Đứng sau cột đá lớn hoặc tường cao, vật cản tự động mờ dần đảm bảo nhân vật và vòng báo chiêu đỏ của Boss luôn nhìn thấy được 100%.
