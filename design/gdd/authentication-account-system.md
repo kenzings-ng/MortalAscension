@@ -42,7 +42,7 @@ Giao diện tuân thủ phong cách đồ họa **HD-2D Dark Fantasy**:
    - Dành riêng cho môi trường Development / Playtest:
    - Các nút tạo sẵn: `[Tester 1]`, `[Tester 2]`, `[Tester 3]`.
    - Ô nhập tự do `Tên Tùy Chọn` + Nút `Vào Game Ngay`.
-   - Bỏ qua mọi bước nhập mật khẩu, tự động gán `AccountID` ngẫu nhiên và đưa người chơi vào game trong $< 0.1\text{s}$.
+   - Bỏ qua mọi bước nhập mật khẩu, tự động gán `AccountID` ngẫu nhiên và đưa người chơi vào game trong $< 0.1\text{s}$. *(2026-11-30, DECISIONS §13 "Chạy thử vào thẳng game…": bản không phải Shipping chạy `-game` tự đăng nhập Fast Playtest với class mặc định, không hiện màn này; thêm `-ShowLogin` để hiện lại; PIE, automation và Shipping giữ màn đăng nhập.)*
 
 ---
 

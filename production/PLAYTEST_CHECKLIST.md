@@ -27,7 +27,7 @@ Dự án đã tối ưu hóa script khởi chạy `run_game.sh` cho môi trườ
 ## 2. Checklist Các Bước Trải Nghiệm (Step-by-Step Walkthrough)
 
 ### Bước 1: Đăng Nhập & Fast Playtest
-- [ ] Chạy `./run_game.sh`.
+- [ ] Chạy `PA_EXTRA_ARGS=-ShowLogin ./run_game.sh` (từ 2026-11-30, bản không phải Shipping chạy `-game` tự vào thẳng map; `-ShowLogin` để hiện lại màn đăng nhập cho các bước dưới).
 - [ ] Màn hình Đăng nhập hiển thị đúng phong cách Dark Fantasy (tông màu Dark/Gold, viền bo góc).
 - [ ] Chuyển sang tab **Fast Play** và bấm nút **`⚡ 1-CLICK VÀO CHỌN NHÂN VẬT ⚡`** (hoặc đăng ký tài khoản mới tại tab Đăng Ký).
 - [ ] Xác nhận giao diện chuyển mượt mà sang màn hình Chọn Nhân Vật.
@@ -76,7 +76,7 @@ Dự án đã tối ưu hóa script khởi chạy `run_game.sh` cho môi trườ
 
 ### Bước 6: Kiểm Tra Đồng Bộ Mạng 2 Client (`./run_game.sh playtest`)
 - [ ] Chạy `./run_game.sh playtest` để mở đồng thời Client 1 (trái) và Client 2 (phải).
-- [ ] Ở cả 2 màn hình, chọn Fast Play và đăng nhập 2 nhân vật (ví dụ Client 1 chọn Vanguard, Client 2 chọn Ranger).
+- [ ] Ở cả 2 màn hình (chạy với `PA_EXTRA_ARGS=-ShowLogin` để có màn đăng nhập), chọn Fast Play và đăng nhập 2 nhân vật (ví dụ Client 1 chọn Vanguard, Client 2 chọn Ranger).
 - [ ] Cả 2 nhân vật cùng xuất hiện trong Outpost:
   - [ ] Di chuyển Client 1: Màn hình Client 2 thấy Client 1 di chuyển mượt mà theo thời gian thực.
   - [ ] Di chuyển Client 2: Màn hình Client 1 thấy Client 2 di chuyển tương ứng.
