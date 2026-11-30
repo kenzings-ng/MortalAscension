@@ -1495,7 +1495,7 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
 - **Nội dung thực hiện**: `production/ROADMAP.md:133-134` → `[~]` kèm ghi chú nguồn (sửa tại chỗ, không đổi số dòng). Việc làm lại môi trường Outpost bằng art B01 chạy ở nhánh riêng `feat/outpost-b01-environment` (Codex).
 - **Log cổng tự động**: chỉ tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 127 file, 0 lỗi, 0 cảnh báo, 1 allowlist, PASSED. `ROADMAP.md` giữ nguyên số dòng.
 - **Kết luận reviewer**: vòng 1 CHƯA (sai ngày/PR lúc đánh `[x]` — thực tế PR #58, 2026-11-11; chưa ghi là trả lời câu hỏi còn chờ ở mục 35; điều kiện đánh lại `[x]` thiếu; lý do mục đường/thành chưa chính xác) — đã sửa; vòng 2 **ĐỒNG Ý**. Ghi chú ngoài phạm vi: `PROGRESS.md:1058` (mục 20) trích PR #57 là `4a72d42`, commit đúng là `4a8af481`.
-- **Trạng thái**: push nhánh `docs/roadmap-m6-env-partial` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: đã merge. **Cập nhật sau merge (ghi ở mục 42)**: PR #88; nhánh push tại `cd879f9f`; CI "Fast Gates (GDD & Backend QA)" pass, "Run UE Automation Tests" skipped (chỉ chạy tay; PR chỉ có tài liệu). Chủ dự án nói "Merge PR #88"; squash merge, commit trên main `e53538d7e1c95d9864360be3ff2ee0dd8651bd1e`; cây của `e53538d7` trùng cây của `cd879f9f` (`b97e8d32`).
 
 ---
 
@@ -1521,6 +1521,22 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - Reviewer: vòng 1 KHÔNG ĐỒNG Ý (1 chặn: Q5 Space ghi khi chưa báo xung đột với `stagger-system.md:45,39`; 4 lớn: trích `interaction-patterns.md:102` sai dòng → `:101`, quy tắc Space tự mâu thuẫn, danh sách đồng bộ thiếu, Q8 bỏ sót `accessibility-requirements.md:123`); vòng 2 KHÔNG ĐỒNG Ý (1 lớn: sót 3 chỗ `[E]` và `interaction-patterns.md:111`); vòng 3 **ĐỒNG Ý**.
 - **Trạng thái**: đã merge.
 - **Cập nhật sau merge (2026-11-30)**: PR #89; nhánh push tại `1d6be747` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass trên `1d6be747`; "Run UE Automation Tests" skipped (chỉ chạy tay; PR chỉ có tài liệu + HTML). Chủ dự án nói "Merge PR #89"; squash merge với `--match-head-commit 1d6be747dcf7a084dcc0b6d6424cfb1c65f952bb`, commit trên main `074558946b166f8f6f3e3f6da823ef1f61646340` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `07455894` trùng cây của `1d6be747`.
+
+---
+
+## 42. Nhật Ký Đầu Việc: Nhánh `docs/class-choice-quest-flow` (chọn nghề qua nhiệm vụ sau phần mở đầu — ghi DECISIONS và đồng bộ GDD)
+
+- **Ngày**: 2026-11-29 → 2026-11-30.
+- **Bối cảnh**: chủ dự án đề xuất bỏ bước chọn class ở màn tạo nhân vật: "tôi mới nghĩ ra 1 cách mới, khi mới bắt đầu người chơi không cần chọn chức nghiệp, sau khi tạo nhân vật vào game trải nghiệm 1 số nhiệm vụ thì mới làm nhiệm vụ chọn nghề". Qua hộp chọn: "Bộ cơ bản chung", "Mỗi nghề một nhiệm vụ", "Ngắn ~15–20 phút", chọn nghề chỉ là bước gameplay; tia lửa của vị thần "Giữ nguyên"; "Ghi và sửa GDD (Recommended)". Ngày 2026-11-30, về 3 class T1 còn lại: "Đổi tự do như cũ (Recommended)".
+- **Phân công**: Claude ghi khối DECISIONS và brief; Antigravity CLI (`agy -p`, `accept-edits`, `gemini-4-hydrogen-high`, không chạy shell) sửa GDD/narrative và ghi báo cáo `.antigravity_classflow_report.md` (không commit); Claude sửa theo reviewer.
+- **Nội dung thực hiện**:
+  - `production/DECISIONS.md` §13: khối mới "Chọn nghề qua nhiệm vụ sau phần mở đầu" (thêm ở cuối, sau khối UI/HUD của PR #89) + dòng Last Updated sửa tại chỗ.
+  - Sửa tại chỗ, không đổi số dòng: `design/gdd/foundational-classes.md` (:5, :42, :52, :150-151 sơ đồ trạng thái, :405-406, :416-418), `advanced-classes.md:16`, `core-game-loop.md:96`, `game-concept.md:104`, `skill-progression-system.md` (:5, :258), `design/narrative/characters/vanguard.md` (:4-5, :16, :39, :120), `design/narrative/factions/amber-see.md:31`.
+  - Nội dung: màn tạo nhân vật chỉ gồm tên, giới tính, ngoại hình; phần mở đầu ~15–20 phút với bộ cơ bản chung; nhiệm vụ thử thách riêng của mỗi class T1 cho class đầu tiên; 3 class T1 còn lại đổi tự do tại Tòa Thành; nội dung nhiệm vụ, vũ khí thô, chỉ số, số cấp và nơi diễn ra ghi "chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt".
+- **Còn lệch (việc riêng, chưa làm)**: code màn chọn nhân vật (`PACharacterSelectTypes`, `PACharacterSelectWidget`, test), `PAAccountSubsystem`, `PABaseCharacter`, `PAClassProgressionComponent`; backend `db.py:101`/`service.py` (`primary_class_tag NOT NULL`, chưa có giới tính/ngoại hình); `design/gdd/authentication-account-system.md:65,90`; `production/PLAYTEST_CHECKLIST.md`; story-004; `docs/architecture/tr-registry.yaml:299`. Cần một GDD hệ thống nhiệm vụ mới, đưa chủ dự án duyệt.
+- **Log cổng tự động**: chỉ tài liệu. `python Tools/QA/validate_gdd_consistency.py`: 127 file, 2 file lịch sử bỏ qua, 0 lỗi, 0 cảnh báo, 1 allowlist, PASSED, exit 0. Số dòng 7 file thiết kế giữ nguyên; sơ đồ Mermaid `foundational-classes.md:148-165` parse được (reviewer kiểm bằng mermaid@11).
+- **Kết luận reviewer**: vòng 1 CHƯA (3 lỗi chặn: tự gán nơi diễn ra phần mở đầu/nhiệm vụ là Verdant Bastion ở `vanguard.md`; "mở khóa miễn phí" ở `game-concept.md:104`; câu chữ ngầm buộc mọi class T1 phải qua nhiệm vụ thử thách — mâu thuẫn đổi tự do tại Tòa Thành; 4 góp ý và vài lỗi câu chữ) — đã sửa, câu hỏi về 3 class còn lại đưa chủ dự án trả lời; vòng 2 **ĐỒNG Ý** (2 lỗi nhỏ câu chữ ở `amber-see.md:31`, `foundational-classes.md:405` — Claude đã sửa).
+- **Trạng thái**: đã merge. **Cập nhật sau merge (2026-11-30, ghi ở nhánh mục 43)**: PR #91; nhánh push tại `fb3270f7` (xác nhận bằng `git ls-remote`); CI "Fast Gates (GDD & Backend QA)" pass, "Run UE Automation Tests" skipped (chỉ chạy tay; PR chỉ có tài liệu). Chủ dự án nói "Merge cả hai" (PR #91 và #92); squash merge với `--match-head-commit fb3270f77cf7c3658a3dc4c6322ef454ee976ff3`, commit trên main `b4523974602366661d21c1bde3fff86009a46dc0` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `b4523974` trùng cây của `fb3270f7` (`1e4e3e69`).
 
 ---
 

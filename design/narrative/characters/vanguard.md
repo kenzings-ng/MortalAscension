@@ -1,8 +1,8 @@
 # Vanguard — Tiên Phong
 
 > **Canon**: `Established` cho danh mục class, vũ khí (§7), hướng art *Iron Bastion* (§10), giới tính Nam & Nữ (G1), chiều cao/socket G2-A, bộ mục G3-A, mào đỏ gỉ trầm (V3-A / C6-A), trọng tâm 60/40 (V4-A), giữ họa tiết chữ thập đồng cổ trên khiên đã duyệt (V5-A phần hình ảnh), từ vựng kỹ năng (C4-A), giữ 4 file nữ cũ làm legacy (C9-B) và định hướng Phase 4 (C5-A); `Provisional` cho phần diễn giải lore đề xuất (V1-A, V2-A, ý nghĩa thế tục của dấu thập gắn đội tiên phong `The Beacon League` trong V5-A, cảm giác chơi chờ playtest); `Under Review` cho các chỗ code/script/story/test còn lệch (mục 6).
-> **Người chơi thấy**: Có (màn hình chọn nhân vật, trang bị/paperdoll, thoại mẫu sau khi qua localization; không thấy bảng kỹ thuật socket/code và Contradictions Check).
-> **Nguồn quyết định**: Chủ dự án chọn trong phiên Claude Code, 2026-11-29; trang đề xuất N5 lô 1 (vòng sửa 2).
+> **Người chơi thấy**: Có (thông tin class khi nhận class đầu tiên qua nhiệm vụ thử thách T1 — cách trình bày chờ GDD hệ thống nhiệm vụ, trang bị/paperdoll, thoại mẫu sau khi qua localization; không thấy bảng kỹ thuật socket/code và Contradictions Check).
+> **Nguồn quyết định**: Chủ dự án chọn trong phiên Claude Code, 2026-11-29; trang đề xuất N5 lô 1 (vòng sửa 2); cách nhận class đầu tiên theo khối `DECISIONS.md` §13 "Chọn nghề qua nhiệm vụ sau phần mở đầu".
 
 | Trường | Giá trị |
 | :--- | :--- |
@@ -13,7 +13,7 @@
 | **Vũ khí (§7)** | Kiếm 1 tay (`Weapon.1H.Blade`) + Khiên Sắt Vuông (`Item.Shield.Square`) |
 | **Master Rig** | Rig 1: Heavy Tank |
 | **Nhóm giáp** | Hạng Nặng (`Heavy Plate`, `itemization.md:235`) |
-| **Địa điểm mở khóa** | Có sẵn từ màn hình tạo nhân vật; khởi đầu tại **Verdant Bastion** (`geography.md:29`) |
+| **Địa điểm mở khóa** | Khởi đầu tại **Verdant Bastion** (`geography.md:29`); nhận làm class đầu tiên khi hoàn thành nhiệm vụ thử thách riêng của `Vanguard` sau phần mở đầu ~15–20 phút (nơi diễn ra phần mở đầu, nhiệm vụ thử thách và chi tiết nhiệm vụ chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt) |
 
 ---
 
@@ -36,7 +36,7 @@
   - `The Amber See`: Tôn trọng nhưng giữ khoảng cách thế tục.
   - `The Mire Knives`: Cảnh giác trên tuyến đường ngoài thành.
   - `The Mending Choir`: Chống đối trực diện.
-- **Mở khóa & quy tắc thế giới**: Có sẵn ngay khi tạo nhân vật (`foundational-classes.md:42`), khởi đầu tại **Verdant Bastion**. Mọi thao tác đổi Class hoặc hoán đổi Chính ↔ Phụ chỉ thực hiện tại Tòa Thành (`world-bible.md:31`, `DECISIONS.md:301`); giới tính giữ nguyên khi đổi class (G1).
+- **Mở khóa & quy tắc thế giới**: Không chọn ở màn tạo nhân vật; nhân vật khởi đầu tại **Verdant Bastion** (`geography.md:29`) và nhận `Vanguard` làm class đầu tiên khi hoàn thành nhiệm vụ thử thách riêng của class này sau phần mở đầu ~15–20 phút (`foundational-classes.md:42`; chỉ là bước gameplay, cốt truyện tia lửa của vị thần giữ nguyên; nơi diễn ra và chi tiết nhiệm vụ chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt). Mọi thao tác đổi Class hoặc hoán đổi Chính ↔ Phụ chỉ thực hiện tại Tòa Thành (`world-bible.md:31`, `DECISIONS.md:301`); giới tính giữ nguyên khi đổi class (G1).
 
 ---
 
@@ -117,7 +117,7 @@
 ## 5. Connections & Player Relevance
 
 - **Tài liệu liên kết**: `production/DECISIONS.md` (§2, §7, §10, §13), `design/art/pixel-asset-specifications.md` (§0), `design/art/vanguard-mood-board.md`, `design/gdd/foundational-classes.md`, `design/gdd/advanced-classes.md`, `design/gdd/character-visual-system.md`, `design/gdd/itemization.md`, `design/narrative/world/geography.md`, `design/narrative/factions/beacon-league.md`.
-- **Người chơi thấy trong game**: Class mặc định khởi đầu tại **Verdant Bastion** (chọn Nam hoặc Nữ); phong thái kỵ sĩ chiến tuyến *Worn Azure* + khiên vuông + bờm đỏ gỉ trầm; nhịp Block/Perfect Parry 0.15s đanh thép trước quái và Lãnh Chúa; cầu nối tự nhiên sang 3 lối rẽ T2 (`Templar`, `Berserker`, `Swordmaster`).
+- **Người chơi thấy trong game**: Class T1 nhận làm class đầu tiên khi hoàn thành nhiệm vụ thử thách riêng của `Vanguard` sau phần mở đầu (giới tính Nam hoặc Nữ đã chọn lúc tạo nhân vật được giữ nguyên; chi tiết nhiệm vụ chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt); phong thái kỵ sĩ chiến tuyến *Worn Azure* + khiên vuông + bờm đỏ gỉ trầm; nhịp Block/Perfect Parry 0.15s đanh thép trước quái và Lãnh Chúa; cầu nối tự nhiên sang 3 lối rẽ T2 (`Templar`, `Berserker`, `Swordmaster`).
 
 ---
 
