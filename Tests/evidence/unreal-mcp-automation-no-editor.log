@@ -1,8 +1,9 @@
 # Unreal MCP PR: UE automation, no editor running (trimmed excerpt of Saved/Logs/AutomationTest_Headless.log)
 # Machine identifiers (user, computer name, MachineId/LoginId, profile path) redacted before commit.
-# git rev-parse HEAD (change under test): bc7acfde77292749196e6cb6128ea935274b1405
-# date: 2026-11-30T12:34:18Z
+# tree under test: origin/main 54defaf9 + uncommitted changes, later committed as bc7acfde (run finished before that commit existed)
+# excerpt written: 2026-11-30T12:34:18Z; run finished 2026-11-30T12:33:38Z
 # command: LC_ALL=en_US.UTF-8 UE_EDITOR_PATH=.../Win64/UnrealEditor-Cmd.exe bash Tools/QA/run_headless_tests.sh --ue-only -> Discovered=94, Passed=94, Failed=0, Errors=0, QueueFinished=1, ExitCode=0, script exit 0
+# Config block +BlockedNames=FabToolset: PRESENT in this run
 # Error/Fatal log lines: 0
 
 LogCsvProfiler: Display: Metadata set : commandline="" D:/Projects/MortalAscension/.claude/worktrees/dazzling-boyd-51411f/ProjectAscendant.uproject -nullrhi -nosound -unattended -nopause -ForceLogFlush -ExecCmds="Automation RunTests ProjectAscendant." -TestExit="Automation Test Queue Empty" -log=AutomationTest_Headless.log""

@@ -21,8 +21,11 @@ never link into Game, Client or Server targets).
 | `EditorToolset` | Actors, assets, Blueprints, materials, data tables, screenshots, `execute_tool_script`. |
 | `AutomationTestToolset` | Discover and run `ProjectAscendant.*` automation tests, read results. |
 | `LiveCodingToolset` | Live Coding compile from the running editor with MSVC diagnostics. |
-| `GASToolsets` | Inspect abilities, effects and attributes (useful in PIE). |
-| `GameplayTagsToolset` | Query `DefaultGameplayTags.ini` tags. |
+| `GASToolsets` | Inspect abilities, effects, attributes and active tags (useful in PIE). **Can also write:** `GameplayCueToolset` has `CreateCueNotifyAsset`, `AddCueTag`, `RemoveCueTag` (tag INI + new assets) and `ExecuteCueOnSelectedActor`. |
+| `GameplayTagsToolset` | List tags, tag info, find referencers. **Can also write:** `AddTag`, `RemoveTag`, `RenameTag` edit `Config/DefaultGameplayTags.ini`, and `RenameTag` also rewrites asset references. |
+
+Tag and cue writes fall under rule 2 below: tag names follow `production/DECISIONS.md` (for example
+`Class.Line.<Nhánh>.<Class>`), and new tags must come from the GDD, not from the agent.
 
 **Not enabled, on purpose:**
 
@@ -47,9 +50,12 @@ by the scripts in `Tools/`.
 
 1. Install the Claude Code plugin (skills + SessionStart hook; the hook needs Git Bash on Windows):
    `/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official`
+   The marketplace install takes no version. This page was checked against v3.1.2 (`0e27bde2`); after an
+   update, re-read the plugin's `skills/unreal-mcp/SKILL.md` and hook before relying on this page.
 2. Register the server once per user, so every worktree session sees it:
    `claude mcp add --transport http --scope user unreal-mcp http://127.0.0.1:8000/mcp`
-   Do not commit a `.mcp.json`: a project file would only cover the main checkout, not `.claude/worktrees/*`.
+   Do not commit a `.mcp.json`. A committed file would turn the server on for every collaborator and every
+   session (art-only and autonomous ones included), which is the team-wide config this adoption avoids.
 3. Start the server by hand in the editor console: `ModelContextProtocol.StartServer`.
    **Do not set `bAutoStartServer=True`** (neither in `Saved/Config/.../EditorPerProjectUserSettings.ini` nor in
    `Config/`). `Tools/QA/run_headless_tests.sh` launches a normal editor process with `-ExecCmds`, so auto-start
@@ -60,10 +66,11 @@ The team-wide `enabledPlugins` entry in `.claude/settings.json` is deliberately 
 
 ## Rules for agents
 
-1. **Read-mostly.** Allowed without asking: listing actors/assets, inspecting GAS state in PIE, reading logs,
-   taking editor screenshots, running `ProjectAscendant.*` automation tests, Live Coding compiles.
-2. **No persistent `Content/` writes through MCP** (creating, editing, moving, deleting `.uasset`/`.umap`) unless
-   the owner approved it for that task. Content stays reproducible through committed scripts in `Tools/`, because
+1. **Read-mostly.** Allowed without asking: listing actors/assets/tags, inspecting GAS state in PIE, reading
+   logs, taking editor screenshots, running `ProjectAscendant.*` automation tests, Live Coding compiles.
+2. **No persistent writes to `Content/` or `Config/` through MCP** (creating, editing, moving, deleting
+   `.uasset`/`.umap`; adding, removing or renaming gameplay tags or cue tags; creating cue notify assets;
+   creating in-editor Agent Skills; console variables that persist) unless the owner approved it for that task. Content stays reproducible through committed scripts in `Tools/`, because
    binary diffs cannot be reviewed. When a write is approved: commit first, save before and after, review the diff.
 3. **Never allow-list `mcp__unreal-mcp__call_tool`.** Every toolset action, including deletes and
    `execute_tool_script`, goes through that one tool. Only `list_toolsets` and `describe_toolset` are safe to allow.
@@ -88,10 +95,13 @@ The team-wide `enabledPlugins` entry in `.claude/settings.json` is deliberately 
 
 - Bind address is the HTTPServer default `localhost` (`HttpServerConfig.h`). `Config/` has no
   `[HTTPServer.Listeners]` override; do not add `DefaultBindAddress=any`.
-- Origin-header validation blocks browser pages, but any local process running as the same user can connect.
+- Origin-header validation rejects browser pages from non-localhost origins only (pages served from
+  `localhost`, `127.0.0.1` or `[::1]` pass), and any local process running as the same user can connect.
 - `execute_tool_script` limits imports to `json`, `math`, `datetime`, `copy`, `re`, `time`, and `open()` to
-  read-only inside the project and `Saved/` directories, but it can call every enabled toolset API.
+  read-only modes under the project directory (which includes `Saved/`, `Config/`, `Source/` and `.git`), and it
+  can call every enabled toolset API.
 - The server registers `FEngineAnalytics` as its analytics provider, so tool usage goes through Epic's engine
-  analytics and follows the editor's usage-data privacy setting.
+  analytics (tool identifiers are hashed) and follows the editor's usage-data privacy setting. The console
+  variable `ModelContextProtocol.EnableAnalytics 0` turns MCP analytics off for the session.
 - The proxy (`Extras/Proxy`) is not in the installed build, so the connection drops when the editor closes;
   reconnect with `/mcp` after restarting the editor.
