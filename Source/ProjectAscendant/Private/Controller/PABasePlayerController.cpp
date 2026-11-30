@@ -195,6 +195,14 @@ void APABasePlayerController::PlayerTick(float DeltaTime)
 
 	if (IsLocalController())
 	{
+		// Đi bộ mặc định, giữ Shift (hoặc nhấn giữ cần trái tay cầm) để chạy (DECISIONS §13 "Nhân vật test", 2026-11-30)
+		if (APABaseCharacter* WalkingChar = Cast<APABaseCharacter>(GetPawn()))
+		{
+			const bool bRunHeld = IsInputKeyDown(EKeys::LeftShift) || IsInputKeyDown(EKeys::RightShift)
+				|| IsInputKeyDown(EKeys::Gamepad_LeftThumbstick);
+			WalkingChar->SetWalking(!bRunHeld);
+		}
+
 		// Hỗ trợ trực tiếp điều khiển WASD trên bàn phím (độc lập với EnhancedInput asset)
 		FVector2D DirectMoveVector = FVector2D::ZeroVector;
 		if (IsInputKeyDown(EKeys::W)) { DirectMoveVector.Y += 1.0f; }

@@ -10,6 +10,13 @@
 #include "UI/PACharacterSelectTypes.h"
 #include "PABaseCharacter.generated.h"
 
+/** Hoạt ảnh thân nhân vật chọn theo trạng thái (thứ tự = chỉ số trong LocomotionFlipbooks). */
+UENUM(BlueprintType)
+enum class EPALocomotionVisual : uint8
+{
+	Idle, Walk, Run, Attack, Dash, Hurt, Death, Count UMETA(Hidden)
+};
+
 class UCharacterMovementComponent;
 class USpringArmComponent;
 class UCameraComponent;
@@ -17,6 +24,7 @@ class UAbilitySystemComponent;
 class UAscendantAttributeSet;
 class UPAStaminaComponent;
 class UPaperFlipbookComponent;
+class UPaperFlipbook;
 class UPaperZDAnimationComponent;
 class UPACurrencyComponent;
 class UPAInventoryComponent;
@@ -78,6 +86,22 @@ public:
 	/** Thiết lập cờ trạng thái Kiệt Sức và cập nhật lại tốc độ CharacterMovementComponent. */
 	UFUNCTION(BlueprintCallable, Category = "ProjectAscendant|State")
 	void SetExhaustedState(bool bInExhausted);
+
+	/** Người chơi đi bộ mặc định, giữ Shift để chạy (DECISIONS §13 "Nhân vật test", 2026-11-30).
+	 *  Gọi trên client sở hữu: áp ngay cục bộ và gửi Server_SetWalking. AI không gọi nên luôn chạy đủ tốc độ. */
+	UFUNCTION(BlueprintCallable, Category = "ProjectAscendant|Locomotion")
+	void SetWalking(bool bInWalking);
+
+	UFUNCTION(BlueprintPure, Category = "ProjectAscendant|Locomotion")
+	bool IsWalking() const { return bIsWalking; }
+
+	/** Chọn hoạt ảnh thân theo trạng thái; ưu tiên Death > Hurt > Dash > Attack > Run/Walk > Idle. */
+	static EPALocomotionVisual SelectLocomotionVisual(float Speed, float RunThreshold, bool bAttacking, bool bDashing, bool bHurt, bool bDead);
+
+	/** Hoạt ảnh thân đang hiển thị (chỉ có nghĩa khi bộ flipbook proxy Vanguard có khung hình). */
+	EPALocomotionVisual GetCurrentLocomotionVisual() const { return CurrentLocomotionVisual; }
+
+	virtual void Tick(float DeltaSeconds) override;
 
 	// -------------------------------------------------------------------------
 	// Decoupled Aiming & PaperZD Orientation (Story 002)
@@ -338,6 +362,30 @@ protected:
 
 	UFUNCTION()
 	virtual void OnRep_IsExhausted();
+
+	/** Cờ đi bộ của người chơi (mặc định false: AI và test chạy đủ tốc độ class). */
+	UPROPERTY(ReplicatedUsing = OnRep_IsWalking, BlueprintReadOnly, Category = "ProjectAscendant|Movement")
+	bool bIsWalking = false;
+
+	UFUNCTION()
+	virtual void OnRep_IsWalking();
+
+	UFUNCTION(Server, Reliable)
+	void Server_SetWalking(bool bInWalking);
+
+	/** Nhân vật người chơi dùng bộ flipbook proxy Vanguard (FB_Vanguard_*). Hiện các flipbook này rỗng: Tick chỉ bật khi
+	 *  Idle có khung hình (khi lô art nhân vật mới được duyệt và nhập vào cùng tên). Lớp con có hình riêng (Boss) trả false. */
+	virtual bool UsesVanguardTestFlipbooks() const { return true; }
+
+	/** Đổi flipbook thân khi trạng thái đổi; flipbook rỗng dùng dự phòng (Dash/Walk→Run, còn lại→Idle). */
+	void UpdateLocomotionFlipbook(EPALocomotionVisual Visual);
+
+	/** Flipbook theo EPALocomotionVisual (Idle, Walk, Run, Attack1, Dash, Hurt, Death). */
+	UPROPERTY(Transient)
+	TArray<TObjectPtr<UPaperFlipbook>> LocomotionFlipbooks;
+
+	EPALocomotionVisual CurrentLocomotionVisual = EPALocomotionVisual::Idle;
+	bool bHasLocomotionVisual = false;
 
 	UFUNCTION()
 	virtual void OnRep_AimDirection();

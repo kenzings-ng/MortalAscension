@@ -34,7 +34,8 @@
 APABaseCharacter::APABaseCharacter(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)
 {
-	PrimaryActorTick.bCanEverTick = false;
+	// Tick chỉ bật khi bộ flipbook proxy Vanguard có khung hình (BeginPlay) để đổi hoạt ảnh thân theo trạng thái.
+	PrimaryActorTick.bCanEverTick = true;
 	PrimaryActorTick.bStartWithTickEnabled = false;
 
 	if (UCharacterMovementComponent* MoveComp = GetCharacterMovement())
@@ -168,17 +169,43 @@ void APABaseCharacter::BeginPlay()
 		}
 	}
 
-	// Fallback nạp flipbook và AnimBP cho nhân vật nếu chưa được gán trong Blueprint
+	// Fallback nạp flipbook và AnimBP cho nhân vật nếu chưa được gán trong Blueprint.
+	// Nhân vật người chơi nạp đủ bộ proxy Vanguard (Idle/Walk/Run/Attack1/Dash/Hurt/Death) và đổi theo trạng thái trong Tick
+	// khi Idle có khung hình (hiện rỗng, chờ lô art nhân vật mới).
 	if (SpriteComponent && !SpriteComponent->GetFlipbook())
 	{
-		UPaperFlipbook* IdleFb = Cast<UPaperFlipbook>(StaticLoadObject(UPaperFlipbook::StaticClass(), nullptr, TEXT("/Game/Art/Characters/Vanguard/flipbooks/FB_Vanguard_Idle.FB_Vanguard_Idle")));
-		if (!IdleFb)
+		const auto LoadVanguardFlipbook = [](const TCHAR* Name) -> UPaperFlipbook*
 		{
-			IdleFb = Cast<UPaperFlipbook>(StaticLoadObject(UPaperFlipbook::StaticClass(), nullptr, TEXT("/Game/art/characters/vanguard/flipbooks/FB_Vanguard_Idle.FB_Vanguard_Idle")));
-		}
+			UPaperFlipbook* Fb = Cast<UPaperFlipbook>(StaticLoadObject(UPaperFlipbook::StaticClass(), nullptr, *FString::Printf(TEXT("/Game/Art/Characters/Vanguard/flipbooks/%s.%s"), Name, Name), nullptr, LOAD_Quiet));
+			if (!Fb)
+			{
+				Fb = Cast<UPaperFlipbook>(StaticLoadObject(UPaperFlipbook::StaticClass(), nullptr, *FString::Printf(TEXT("/Game/art/characters/vanguard/flipbooks/%s.%s"), Name, Name), nullptr, LOAD_Quiet));
+			}
+			return Fb;
+		};
+
+		UPaperFlipbook* IdleFb = LoadVanguardFlipbook(TEXT("FB_Vanguard_Idle"));
 		if (IdleFb)
 		{
 			SpriteComponent->SetFlipbook(IdleFb);
+		}
+
+		if (UsesVanguardTestFlipbooks() && GetNetMode() != NM_DedicatedServer)
+		{
+			static const TCHAR* const FlipbookNames[] = {
+				TEXT("FB_Vanguard_Idle"), TEXT("FB_Vanguard_Walk"), TEXT("FB_Vanguard_Run"), TEXT("FB_Vanguard_Attack1"),
+				TEXT("FB_Vanguard_Dash"), TEXT("FB_Vanguard_Hurt"), TEXT("FB_Vanguard_Death")};
+			static_assert(UE_ARRAY_COUNT(FlipbookNames) == static_cast<int32>(EPALocomotionVisual::Count), "One flipbook per EPALocomotionVisual");
+			LocomotionFlipbooks.Reset();
+			for (const TCHAR* Name : FlipbookNames)
+			{
+				LocomotionFlipbooks.Add(LoadVanguardFlipbook(Name));
+			}
+			if (IdleFb && IdleFb->GetNumKeyFrames() > 0)
+			{
+				UpdateLocomotionFlipbook(EPALocomotionVisual::Idle);
+				SetActorTickEnabled(true);
+			}
 		}
 	}
 
@@ -332,11 +359,115 @@ void APABaseCharacter::OnRep_IsExhausted()
 	RefreshMovementSpeed();
 }
 
+void APABaseCharacter::SetWalking(bool bInWalking)
+{
+	if (bIsWalking == bInWalking)
+	{
+		return;
+	}
+	bIsWalking = bInWalking;
+	RefreshMovementSpeed();
+	if (!HasAuthority())
+	{
+		Server_SetWalking(bInWalking);
+	}
+}
+
+void APABaseCharacter::Server_SetWalking_Implementation(bool bInWalking)
+{
+	SetWalking(bInWalking);
+}
+
+void APABaseCharacter::OnRep_IsWalking()
+{
+	RefreshMovementSpeed();
+}
+
+EPALocomotionVisual APABaseCharacter::SelectLocomotionVisual(float Speed, float RunThreshold, bool bAttacking, bool bDashing, bool bHurt, bool bDead)
+{
+	if (bDead) { return EPALocomotionVisual::Death; }
+	if (bHurt) { return EPALocomotionVisual::Hurt; }
+	if (bDashing) { return EPALocomotionVisual::Dash; }
+	if (bAttacking) { return EPALocomotionVisual::Attack; }
+	if (Speed > 10.0f) { return Speed >= RunThreshold ? EPALocomotionVisual::Run : EPALocomotionVisual::Walk; }
+	return EPALocomotionVisual::Idle;
+}
+
+void APABaseCharacter::UpdateLocomotionFlipbook(EPALocomotionVisual Visual)
+{
+	if (!SpriteComponent || LocomotionFlipbooks.Num() != static_cast<int32>(EPALocomotionVisual::Count))
+	{
+		return;
+	}
+	if (bHasLocomotionVisual && Visual == CurrentLocomotionVisual)
+	{
+		return;
+	}
+
+	const auto Usable = [this](EPALocomotionVisual V) -> UPaperFlipbook*
+	{
+		UPaperFlipbook* Fb = LocomotionFlipbooks[static_cast<int32>(V)];
+		return (Fb && Fb->GetNumKeyFrames() > 0) ? Fb : nullptr;
+	};
+	UPaperFlipbook* Fb = Usable(Visual);
+	if (!Fb && (Visual == EPALocomotionVisual::Dash || Visual == EPALocomotionVisual::Walk))
+	{
+		// Bộ art có thể thiếu Walk/Dash: dùng tạm Run.
+		Fb = Usable(EPALocomotionVisual::Run);
+	}
+	if (!Fb)
+	{
+		Fb = Usable(EPALocomotionVisual::Idle);
+	}
+	if (!Fb)
+	{
+		return;
+	}
+
+	CurrentLocomotionVisual = Visual;
+	bHasLocomotionVisual = true;
+	SpriteComponent->SetLooping(Visual != EPALocomotionVisual::Death);
+	SpriteComponent->SetFlipbook(Fb);
+	SpriteComponent->PlayFromStart();
+}
+
+void APABaseCharacter::Tick(float DeltaSeconds)
+{
+	Super::Tick(DeltaSeconds);
+
+	if (LocomotionFlipbooks.Num() != static_cast<int32>(EPALocomotionVisual::Count))
+	{
+		return;
+	}
+
+	bool bAttacking = false;
+	bool bDashing = false;
+	bool bHurt = false;
+	bool bDead = false;
+	if (AbilitySystemComponent)
+	{
+		static const FGameplayTag TagDashing = FGameplayTag::RequestGameplayTag(TEXT("State.Dashing"), false);
+		static const FGameplayTag TagAttacking = FGameplayTag::RequestGameplayTag(TEXT("State.Attacking"), false);
+		static const FGameplayTag TagHurt = FGameplayTag::RequestGameplayTag(TEXT("State.Hurt"), false);
+		static const FGameplayTag TagStunned = FGameplayTag::RequestGameplayTag(TEXT("State.Stunned"), false);
+		static const FGameplayTag TagBroken = FGameplayTag::RequestGameplayTag(TEXT("State.Broken"), false);
+		static const FGameplayTag TagDead = FGameplayTag::RequestGameplayTag(TEXT("State.Dead"), false);
+		const auto Has = [this](const FGameplayTag& Tag) { return Tag.IsValid() && AbilitySystemComponent->HasMatchingGameplayTag(Tag); };
+		bDashing = Has(TagDashing);
+		bAttacking = Has(TagAttacking);
+		bHurt = Has(TagHurt) || Has(TagStunned) || Has(TagBroken);
+		bDead = Has(TagDead);
+	}
+	// Cùng ngưỡng chạy với UPAPaperZDAnimInstance::RunningSpeedThreshold (280 cm/s).
+	UpdateLocomotionFlipbook(SelectLocomotionVisual(GetVelocity().Size2D(), 280.0f, bAttacking, bDashing, bHurt, bDead));
+}
+
 void APABaseCharacter::RefreshMovementSpeed()
 {
 	if (UCharacterMovementComponent* MoveComp = GetCharacterMovement())
 	{
-		const float EffectiveSpeed = UPAIsometricMovementMath::CalculateEffectiveMoveSpeed(BaseMoveSpeed, bIsExhausted);
+		const float SpeedBeforeExhaustion = bIsWalking ? BaseMoveSpeed * UPAIsometricMovementMath::kWalkSpeedMultiplier : BaseMoveSpeed;
+		const float EffectiveSpeed = UPAIsometricMovementMath::CalculateEffectiveMoveSpeed(SpeedBeforeExhaustion, bIsExhausted);
 		MoveComp->MaxWalkSpeed = EffectiveSpeed;
 	}
 }
@@ -347,6 +478,7 @@ void APABaseCharacter::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& Out
 
 	DOREPLIFETIME(APABaseCharacter, CharacterClass);
 	DOREPLIFETIME_CONDITION(APABaseCharacter, bIsExhausted, COND_None);
+	DOREPLIFETIME_CONDITION(APABaseCharacter, bIsWalking, COND_None);
 	DOREPLIFETIME_CONDITION(APABaseCharacter, CurrentAimDirection, COND_SimulatedOnly);
 }
 

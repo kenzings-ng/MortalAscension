@@ -49,7 +49,7 @@ Camera được điều khiển qua `USpringArmComponent` và `UCameraComponent`
     - Bấm **[A]**: Chạy sang bên trái màn hình.
     - Bấm **[D]**: Chạy sang bên phải màn hình.
 - **Chuẩn Hóa Vận Tốc Chạy Chéo (Diagonal Vector Normalization):**
-  - Khi người chơi bấm đồng thời [W] + [D] (chạy chéo), vector đầu vào được chuẩn hóa (Clamp/Normalize về độ dài = 1.0). Tốc độ chạy chéo được khóa cố định ở mức **550 cm/s** (đọc từ Attributes System), loại bỏ 100% hiện tượng chạy chéo nhanh hơn chạy thẳng ($\sqrt{2} \times$).
+  - Khi người chơi bấm đồng thời [W] + [D] (chạy chéo), vector đầu vào được chuẩn hóa (Clamp/Normalize về độ dài = 1.0). Tốc độ chạy chéo được khóa cố định ở mức **550 cm/s** (đọc từ Attributes System), loại bỏ 100% hiện tượng chạy chéo nhanh hơn chạy thẳng ($\sqrt{2} \times$). *(2026-11-30, DECISIONS §13 "Nhân vật test: đi bộ mặc định, giữ Shift để chạy": người chơi mặc định **đi bộ** = 45% tốc độ class (`kWalkSpeedMultiplier`, số tạm), giữ Shift (tay cầm: nhấn giữ cần trái) để chạy đủ tốc độ class; AI không đổi.)*
 
 #### 3. Cơ Chế Xoay Hướng & Nhắm Đòn Độc Lập (Decoupled Aiming)
 
@@ -79,7 +79,7 @@ Trạng thái vận động của nhân vật được quản lý qua bộ cờ 
 | Trạng Thái (Movement State) | Tốc Độ Di Chuyển | Quy Tắc Xoay Hướng Nhân Vật | Quyền Hạn Input |
 | :--- | :---: | :--- | :--- |
 | **`Idle`** | 0 cm/s | Xoay theo con trỏ chuột / cần phải | Nhận đầy đủ mọi lệnh |
-| **`Moving`** | 550 cm/s | Xoay theo hướng ngắm (độc lập hướng chạy) | Nhận đầy đủ mọi lệnh |
+| **`Moving`** | 550 cm/s (chạy, giữ Shift); đi bộ 45% *(2026-11-30)* | Xoay theo hướng ngắm (độc lập hướng chạy) | Nhận đầy đủ mọi lệnh |
 | **`Dashing`** | 450 cm trong 0.35s (đỉnh ≈2571 cm/s, giảm tuyến tính về 0; theo code `UPAGameplayAbility_Dash`) | Khóa cố định theo góc lướt né | Khóa di chuyển thường, cho phép gối lệnh chiêu (Buffer — chưa triển khai trong code (theo quyết định 2026-10-09: giá trị code là chuẩn)) |
 | **`LockedInAnimation`** | 0 – 150 cm/s | Cho phép chỉnh hướng ngắm trước khi vung đòn | Khóa di chuyển cho đến khi hết cửa sổ hoạt ảnh |
 | **`Exhausted`** | 412.5 cm/s (-25%) | Xoay theo hướng ngắm bình thường | Khóa phím Dash (Lướt) trong 1.5s |
