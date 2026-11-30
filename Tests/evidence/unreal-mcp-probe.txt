@@ -1,0 +1,30 @@
+# Unreal MCP PR: live probe of the editor MCP server (read-only calls only)
+# tree under test: 54defaf9 + uncommitted changes (later committed as bc7acfde); probes run 2026-11-30 ~12:26Z (before Config block) and ~12:32Z (after); written 2026-11-30T12:34:31Z
+# editor: D:/Game/UE_5.8 (Build.version 5.8.4, CL 58902052), UnrealEditor.exe <worktree>/ProjectAscendant.uproject -ModelContextProtocolStartServer
+# client: plain JSON-RPC over HTTP (python urllib), protocolVersion 2025-06-18
+
+netstat: TCP 127.0.0.1:8000 0.0.0.0:0 LISTENING   (loopback only)
+initialize: protocol 2025-06-18; _meta "com.epicgames.unrealengine/instance" = null (not provided by 5.8.4)
+tools/list: ['list_toolsets', 'describe_toolset', 'call_tool']
+
+list_toolsets BEFORE the Config block:
+  ToolsetRegistry.AgentSkillToolset, FabToolset.FabToolset, AutomationTestToolset.AutomationTestToolset,
+  EditorToolset.EditorAppToolset, EditorToolset.LogsToolset, GameplayTagsToolset.GameplayTagsToolset,
+  GASToolsets.GameplayCueToolset, GASToolsets.AttributeSetToolset, GASToolsets.AbilitySystemInspectorToolset,
+  LiveCodingToolset.LiveCodingToolset, editor_toolset.toolsets.{actor.ActorTools, asset.AssetTools,
+  blueprint.BlueprintTools, curve_table.CurveTableTools, data_asset.DataAssetTools, data_table.DataTableTools,
+  material.MaterialTools, material_instance.MaterialInstanceTools, object.ObjectTools, primitive.PrimitiveTools,
+  programmatic.ProgrammaticToolset, scene.SceneTools, skeletal_mesh.SkeletalMeshTools,
+  static_mesh.StaticMeshTools, string_table.StringTableTools, texture.TextureTools}
+
+list_toolsets AFTER +BlockedNames=FabToolset (Config/DefaultEditorPerProjectUserSettings.ini):
+  same list without FabToolset.FabToolset
+  describe_toolset FabToolset.FabToolset -> "Toolset 'FabToolset.FabToolset' not found."
+  call_tool FabToolset.FabToolset/search_fab_listings -> "Toolset not found"
+
+read call: call_tool editor_toolset.toolsets.scene.SceneTools/get_current_level
+  -> {"returnValue":"/Game/Maps/L_VerdantFrontier_Outpost"}
+AutomationTestToolset: DiscoverTests -> {"status": "ready"};
+  ListTests(nameFilter="ProjectAscendant.", limit=500) -> 94 names, identical (diff) to the 94 Path={...}
+  entries in unreal-mcp-automation-with-mcp-editor.log
+No write tool was called. Editor closed with taskkill (no /F) after each probe; port 8000 then had no listener.
