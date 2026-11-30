@@ -9,6 +9,10 @@
     "reserved_heat_accent": ["#CE5D3E"]
   },
   "biome_accents": {
+    "lava_ramp": {
+      "colours": ["#6E2A1E", "#CE5D3E", "#E8823A", "#FFC45C", "#FFE6A0"],
+      "approved": "owner 2026-11-30, answer: Thêm 3 màu (Recommended)"
+    },
     "ember_yellow": {
       "hex": "#FFC45C",
       "use": "lava hot spots and live embers only (from the 'Ashen Wasteland' palette in the source conversation)"

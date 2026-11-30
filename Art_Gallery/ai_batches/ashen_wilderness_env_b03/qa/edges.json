@@ -1,0 +1,10 @@
+{
+  "ordered_edges_per_frame": {
+    "horizontal": 3331,
+    "vertical": 3403
+  },
+  "frames": 4,
+  "v3_joins": 3290,
+  "failures": [],
+  "details": "lava_v3/checks.json"
+}

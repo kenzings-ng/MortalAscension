@@ -1,0 +1,14 @@
+{
+  "tiles": [
+    "MA_TILE_ASH_LAVARUNA_A",
+    "MA_TILE_ASH_LAVARUNA_B",
+    "MA_TILE_ASH_LAVA_L",
+    "MA_TILE_ASH_LAVARUNA_C",
+    "MA_TILE_ASH_LAVARUNA_D",
+    "MA_TILE_ASH_LAVA_J",
+    "MA_TILE_ASH_LAVA_K",
+    "MA_TILE_ASH_LAVA_H",
+    "MA_TILE_ASH_LAVA_B"
+  ],
+  "corner_grid": null
+}

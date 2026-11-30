@@ -1,0 +1,370 @@
+[
+  {
+    "name": "MA_PROP_ASH_ALTARSTONE_A_M",
+    "file": "export/standing/MA_PROP_ASH_ALTARSTONE_A_M.png",
+    "anchor_px": [
+      49,
+      72
+    ],
+    "at": [
+      58,
+      88
+    ],
+    "paste": [
+      9,
+      16
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_BROKENWALL_A_L",
+    "file": "export/standing/MA_PROP_ASH_BROKENWALL_A_L.png",
+    "anchor_px": [
+      80,
+      105
+    ],
+    "at": [
+      303,
+      122
+    ],
+    "paste": [
+      223,
+      17
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEBRIS_B_S",
+    "file": "export/standing/MA_ENV_ASH_DEBRIS_B_S.png",
+    "anchor_px": [
+      29,
+      26
+    ],
+    "at": [
+      331,
+      137
+    ],
+    "paste": [
+      302,
+      111
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_FALLENCOLUMN_A_M",
+    "file": "export/standing/MA_PROP_ASH_FALLENCOLUMN_A_M.png",
+    "anchor_px": [
+      68,
+      64
+    ],
+    "at": [
+      325,
+      193
+    ],
+    "paste": [
+      257,
+      129
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_A_L",
+    "file": "export/standing/MA_ENV_ASH_DEADTREE_A_L.png",
+    "anchor_px": [
+      67,
+      191
+    ],
+    "at": [
+      119,
+      224
+    ],
+    "paste": [
+      52,
+      33
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADGRASS_B_S",
+    "file": "export/standing/MA_ENV_ASH_DEADGRASS_B_S.png",
+    "anchor_px": [
+      16,
+      43
+    ],
+    "at": [
+      289,
+      252
+    ],
+    "paste": [
+      273,
+      209
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_D_S",
+    "file": "export/standing/MA_ENV_ASH_ROCK_D_S.png",
+    "anchor_px": [
+      30,
+      29
+    ],
+    "at": [
+      802,
+      291
+    ],
+    "paste": [
+      772,
+      262
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_F_M",
+    "file": "export/standing/MA_ENV_ASH_ROCK_F_M.png",
+    "anchor_px": [
+      49,
+      67
+    ],
+    "at": [
+      171,
+      293
+    ],
+    "paste": [
+      122,
+      226
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_G_S",
+    "file": "export/standing/MA_ENV_ASH_ROCK_G_S.png",
+    "anchor_px": [
+      32,
+      26
+    ],
+    "at": [
+      516,
+      328
+    ],
+    "paste": [
+      484,
+      302
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_B_M",
+    "file": "export/standing/MA_ENV_ASH_ROCK_B_M.png",
+    "anchor_px": [
+      54,
+      21
+    ],
+    "at": [
+      671,
+      348
+    ],
+    "paste": [
+      617,
+      327
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_C_L",
+    "file": "export/standing/MA_ENV_ASH_DEADTREE_C_L.png",
+    "anchor_px": [
+      82,
+      75
+    ],
+    "at": [
+      359,
+      350
+    ],
+    "paste": [
+      277,
+      275
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_A_M",
+    "file": "export/standing/MA_ENV_ASH_ROCK_A_M.png",
+    "anchor_px": [
+      57,
+      69
+    ],
+    "at": [
+      466,
+      375
+    ],
+    "paste": [
+      409,
+      306
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_BRAZIER_A_M",
+    "file": "export/standing/MA_PROP_ASH_BRAZIER_A_M.png",
+    "anchor_px": [
+      47,
+      86
+    ],
+    "at": [
+      592,
+      385
+    ],
+    "paste": [
+      545,
+      299
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_WAYMARKER_A_M",
+    "file": "export/standing/MA_PROP_ASH_WAYMARKER_A_M.png",
+    "anchor_px": [
+      16,
+      91
+    ],
+    "at": [
+      189,
+      416
+    ],
+    "paste": [
+      173,
+      325
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_B_L",
+    "file": "export/standing/MA_ENV_ASH_DEADTREE_B_L.png",
+    "anchor_px": [
+      57,
+      191
+    ],
+    "at": [
+      88,
+      456
+    ],
+    "paste": [
+      31,
+      265
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_D_L",
+    "file": "export/standing/MA_ENV_ASH_DEADTREE_D_L.png",
+    "anchor_px": [
+      130,
+      153
+    ],
+    "at": [
+      843,
+      486
+    ],
+    "paste": [
+      713,
+      333
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEBRIS_C_S",
+    "file": "export/standing/MA_ENV_ASH_DEBRIS_C_S.png",
+    "anchor_px": [
+      28,
+      36
+    ],
+    "at": [
+      430,
+      497
+    ],
+    "paste": [
+      402,
+      461
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_PALISADE_A_M",
+    "file": "export/standing/MA_PROP_ASH_PALISADE_A_M.png",
+    "anchor_px": [
+      37,
+      100
+    ],
+    "at": [
+      689,
+      532
+    ],
+    "paste": [
+      652,
+      432
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEBRIS_A_S",
+    "file": "export/standing/MA_ENV_ASH_DEBRIS_A_S.png",
+    "anchor_px": [
+      32,
+      26
+    ],
+    "at": [
+      226,
+      563
+    ],
+    "paste": [
+      194,
+      537
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADGRASS_C_S",
+    "file": "export/standing/MA_ENV_ASH_DEADGRASS_C_S.png",
+    "anchor_px": [
+      29,
+      23
+    ],
+    "at": [
+      420,
+      563
+    ],
+    "paste": [
+      391,
+      540
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_E_L",
+    "file": "export/standing/MA_ENV_ASH_DEADTREE_E_L.png",
+    "anchor_px": [
+      75,
+      177
+    ],
+    "at": [
+      132,
+      589
+    ],
+    "paste": [
+      57,
+      412
+    ]
+  },
+  {
+    "name": "MA_PROP_ASH_CARTWRECK_A_L",
+    "file": "export/standing/MA_PROP_ASH_CARTWRECK_A_L.png",
+    "anchor_px": [
+      113,
+      92
+    ],
+    "at": [
+      561,
+      595
+    ],
+    "paste": [
+      448,
+      503
+    ]
+  },
+  {
+    "name": "MA_ENV_ASH_STUMP_B_M",
+    "file": "export/standing/MA_ENV_ASH_STUMP_B_M.png",
+    "anchor_px": [
+      52,
+      63
+    ],
+    "at": [
+      790,
+      607
+    ],
+    "paste": [
+      738,
+      544
+    ]
+  }
+]

@@ -1,0 +1,3785 @@
+[
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_A",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_A.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_B",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_B.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_C",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_C.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_D",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_D.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_E",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_E.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_F",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_F.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_G",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_G.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_H",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_H.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_I",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_I.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_J",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_J.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_K",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_K.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_L",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_L.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_M",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_M.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_N",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_N.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_O",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_O.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_P",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_P.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_Q",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_Q.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUND_R",
+    "file": "export/tiles/Base/MA_TILE_ASH_ASHGROUND_R.png",
+    "material": "ash",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUNDFISSURE_A",
+    "file": "export/tiles/Variation/MA_TILE_ASH_ASHGROUNDFISSURE_A.png",
+    "material": "ash",
+    "group": "Variation",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "detail": "FISSURE"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUNDCINDERS_A",
+    "file": "export/tiles/Variation/MA_TILE_ASH_ASHGROUNDCINDERS_A.png",
+    "material": "ash",
+    "group": "Variation",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "detail": "CINDERS"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHGROUNDDRYPATCH_A",
+    "file": "export/tiles/Variation/MA_TILE_ASH_ASHGROUNDDRYPATCH_A.png",
+    "material": "ash",
+    "group": "Variation",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "detail": "DRYPATCH"
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_A",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_A.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_B",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_B.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_C",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_C.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_D",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_D.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_E",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_E.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_F",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_F.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_G",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_G.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_H",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_H.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_I",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_I.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_J",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_J.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_K",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_K.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_L",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_L.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_M",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_M.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_N",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_N.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_O",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_O.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_P",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_P.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_Q",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_Q.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      1,
+      3,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_R",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_R.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_S",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_S.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      3,
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_T",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_T.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      2,
+      2,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTH_U",
+    "file": "export/tiles/Base/MA_TILE_ASH_SCORCHEDEARTH_U.png",
+    "material": "scorched",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTHFISSURE_A",
+    "file": "export/tiles/Variation/MA_TILE_ASH_SCORCHEDEARTHFISSURE_A.png",
+    "material": "scorched",
+    "group": "Variation",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "detail": "FISSURE"
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTHCINDERS_A",
+    "file": "export/tiles/Variation/MA_TILE_ASH_SCORCHEDEARTHCINDERS_A.png",
+    "material": "scorched",
+    "group": "Variation",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "detail": "CINDERS"
+  },
+  {
+    "name": "MA_TILE_ASH_SCORCHEDEARTHDRYPATCH_A",
+    "file": "export/tiles/Variation/MA_TILE_ASH_SCORCHEDEARTHDRYPATCH_A.png",
+    "material": "scorched",
+    "group": "Variation",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "detail": "DRYPATCH"
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_A",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_A.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_B",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_B.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_C",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_C.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_D",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_D.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_E",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_E.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_F",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_F.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_G",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_G.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_H",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_H.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_I",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_I.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_J",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_J.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_K",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_K.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_L",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_L.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_M",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_M.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      1,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_N",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_N.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_O",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_O.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      1,
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_P",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_P.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_Q",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_Q.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      2,
+      1,
+      3,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_R",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_R.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_S",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_S.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      3,
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_T",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_T.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      2,
+      2,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTROAD_U",
+    "file": "export/tiles/Base/MA_TILE_ASH_BASALTROAD_U.png",
+    "material": "basalt",
+    "group": "Base",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0000",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0000.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0000",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0001",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0001.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0001",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0010",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0010.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0010",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0011",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0011.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0011",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0100",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0100.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0100",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0101",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0101.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0101",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0110",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0110.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0110",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M0111",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M0111.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0111",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1000",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1000.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1000",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1001",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1001.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1001",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1010",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1010.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1010",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1011",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1011.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1011",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1100",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1100.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1100",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1101",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1101.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1101",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1110",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1110.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1110",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_ASHSCORCHED_M1111",
+    "file": "export/tiles/Wang/ash_scorched/MA_TILE_ASH_ASHSCORCHED_M1111.png",
+    "material": "ash_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1111",
+    "material_a": "ash",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0000",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0000.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0000",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0001",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0001.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0001",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0010",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0010.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0010",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0011",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0011.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0011",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0100",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0100.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0100",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0101",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0101.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0101",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0110",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0110.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0110",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M0111",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M0111.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0111",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1000",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1000.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1000",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1001",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1001.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1001",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1010",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1010.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1010",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1011",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1011.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1011",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1100",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1100.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1100",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1101",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1101.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1101",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1110",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1110.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1110",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTASH_M1111",
+    "file": "export/tiles/Wang/basalt_ash/MA_TILE_ASH_BASALTASH_M1111.png",
+    "material": "basalt_ash",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1111",
+    "material_a": "basalt",
+    "material_b": "ash",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0000",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0000.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0000",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0001",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0001.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0001",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0010",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0010.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0010",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0011",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0011.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0011",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0100",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0100.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0100",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0101",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0101.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0101",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0110",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0110.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0110",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M0111",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M0111.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "0111",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1000",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1000.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1000",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1001",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1001.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1001",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1010",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1010.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1010",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1011",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1011.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1011",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1100",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1100.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1100",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1101",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1101.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1101",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1110",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1110.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1110",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_BASALTSCORCHED_M1111",
+    "file": "export/tiles/Wang/basalt_scorched/MA_TILE_ASH_BASALTSCORCHED_M1111.png",
+    "material": "basalt_scorched",
+    "group": "Wang",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "mask": "1111",
+    "material_a": "basalt",
+    "material_b": "scorched",
+    "shore_style": 0
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_E",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_E_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_E_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_E_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_E_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_E_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_F",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_F_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_F_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_F_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_F_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_F_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_G",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_G_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_G_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_G_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_G_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_G_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_H",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_H_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_H_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_H_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_H_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_H_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_I",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_I_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_I_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_I_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_I_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_I_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_J",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_J_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_J_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_J_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_J_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_J_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_K",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_K_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_K_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_K_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_K_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_K_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVA_L",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_L_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_L_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_L_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_L_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVA_L_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVAVENT_A",
+    "file": "lava_v3/tiles/Variation/MA_TILE_ASH_LAVAVENT_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVAVENT_A_F01.png",
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVAVENT_A_F02.png",
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVAVENT_A_F03.png",
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVAVENT_A_F04.png"
+    ],
+    "group": "Variation",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVACORE_A",
+    "file": "lava_v3/tiles/Variation/MA_TILE_ASH_LAVACORE_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVACORE_A_F01.png",
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVACORE_A_F02.png",
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVACORE_A_F03.png",
+      "lava_v3/tiles/Variation/MA_TILE_ASH_LAVACORE_A_F04.png"
+    ],
+    "group": "Variation",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNA_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      10,
+      11,
+      0
+    ],
+    "assembly": "A",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNA_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      13,
+      10
+    ],
+    "assembly": "A",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNA_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      11,
+      14,
+      0,
+      0
+    ],
+    "assembly": "A",
+    "cell": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNA_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNA_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      13,
+      0,
+      0,
+      14
+    ],
+    "assembly": "A",
+    "cell": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNB_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      60,
+      61,
+      0
+    ],
+    "assembly": "B",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNB_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      62,
+      63,
+      60
+    ],
+    "assembly": "B",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNB_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      65,
+      62
+    ],
+    "assembly": "B",
+    "cell": [
+      2,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNB_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      61,
+      66,
+      0,
+      0
+    ],
+    "assembly": "B",
+    "cell": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNB_E",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_E_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_E_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_E_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_E_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_E_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      63,
+      68,
+      0,
+      66
+    ],
+    "assembly": "B",
+    "cell": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNB_F",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_F_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_F_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_F_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_F_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNB_F_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      65,
+      0,
+      0,
+      68
+    ],
+    "assembly": "B",
+    "cell": [
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      110,
+      111,
+      0
+    ],
+    "assembly": "C",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      112,
+      113,
+      110
+    ],
+    "assembly": "C",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      114,
+      115,
+      112
+    ],
+    "assembly": "C",
+    "cell": [
+      2,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      117,
+      114
+    ],
+    "assembly": "C",
+    "cell": [
+      3,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_E",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_E_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_E_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_E_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_E_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_E_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      111,
+      118,
+      119,
+      0
+    ],
+    "assembly": "C",
+    "cell": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_F",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_F_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_F_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_F_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_F_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_F_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      113,
+      120,
+      121,
+      118
+    ],
+    "assembly": "C",
+    "cell": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_G",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_G_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_G_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_G_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_G_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_G_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      115,
+      122,
+      123,
+      120
+    ],
+    "assembly": "C",
+    "cell": [
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_H",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_H_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_H_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_H_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_H_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_H_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      117,
+      0,
+      125,
+      122
+    ],
+    "assembly": "C",
+    "cell": [
+      3,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_I",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_I_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_I_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_I_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_I_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_I_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      119,
+      126,
+      0,
+      0
+    ],
+    "assembly": "C",
+    "cell": [
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_J",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_J_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_J_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_J_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_J_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_J_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      121,
+      128,
+      0,
+      126
+    ],
+    "assembly": "C",
+    "cell": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_K",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_K_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_K_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_K_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_K_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_K_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      123,
+      130,
+      0,
+      128
+    ],
+    "assembly": "C",
+    "cell": [
+      2,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNC_L",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_L_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_L_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_L_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_L_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNC_L_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      125,
+      0,
+      0,
+      130
+    ],
+    "assembly": "C",
+    "cell": [
+      3,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUND_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      160,
+      0,
+      0
+    ],
+    "assembly": "D",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUND_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUND_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      160
+    ],
+    "assembly": "D",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      210,
+      211,
+      0
+    ],
+    "assembly": "E",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      212,
+      213,
+      210
+    ],
+    "assembly": "E",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      215,
+      212
+    ],
+    "assembly": "E",
+    "cell": [
+      2,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      211,
+      216,
+      217,
+      0
+    ],
+    "assembly": "E",
+    "cell": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_E",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_E_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_E_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_E_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_E_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_E_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      213,
+      218,
+      219,
+      216
+    ],
+    "assembly": "E",
+    "cell": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_F",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_F_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_F_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_F_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_F_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_F_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      215,
+      0,
+      221,
+      218
+    ],
+    "assembly": "E",
+    "cell": [
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_G",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_G_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_G_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_G_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_G_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_G_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      217,
+      222,
+      223,
+      0
+    ],
+    "assembly": "E",
+    "cell": [
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_H",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_H_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_H_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_H_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_H_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_H_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      219,
+      224,
+      225,
+      222
+    ],
+    "assembly": "E",
+    "cell": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_I",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_I_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_I_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_I_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_I_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_I_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      221,
+      0,
+      227,
+      224
+    ],
+    "assembly": "E",
+    "cell": [
+      2,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_J",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_J_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_J_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_J_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_J_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_J_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      223,
+      228,
+      0,
+      0
+    ],
+    "assembly": "E",
+    "cell": [
+      0,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_K",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_K_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_K_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_K_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_K_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_K_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      225,
+      230,
+      0,
+      228
+    ],
+    "assembly": "E",
+    "cell": [
+      1,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNE_L",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_L_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_L_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_L_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_L_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNE_L_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      227,
+      0,
+      0,
+      230
+    ],
+    "assembly": "E",
+    "cell": [
+      2,
+      3
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      260,
+      261,
+      0
+    ],
+    "assembly": "F",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      262,
+      263,
+      260
+    ],
+    "assembly": "F",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      265,
+      262
+    ],
+    "assembly": "F",
+    "cell": [
+      2,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      261,
+      266,
+      267,
+      0
+    ],
+    "assembly": "F",
+    "cell": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_E",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_E_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_E_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_E_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_E_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_E_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      263,
+      268,
+      269,
+      266
+    ],
+    "assembly": "F",
+    "cell": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_F",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_F_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_F_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_F_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_F_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_F_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      265,
+      0,
+      271,
+      268
+    ],
+    "assembly": "F",
+    "cell": [
+      2,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_G",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_G_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_G_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_G_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_G_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_G_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      267,
+      272,
+      0,
+      0
+    ],
+    "assembly": "F",
+    "cell": [
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_H",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_H_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_H_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_H_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_H_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_H_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      269,
+      274,
+      0,
+      272
+    ],
+    "assembly": "F",
+    "cell": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNF_I",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_I_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_I_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_I_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_I_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNF_I_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      271,
+      0,
+      0,
+      274
+    ],
+    "assembly": "F",
+    "cell": [
+      2,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNG_A",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_A_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_A_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_A_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_A_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_A_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      310,
+      311,
+      0
+    ],
+    "assembly": "G",
+    "cell": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNG_B",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_B_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_B_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_B_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_B_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_B_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      313,
+      310
+    ],
+    "assembly": "G",
+    "cell": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNG_C",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_C_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_C_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_C_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_C_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_C_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      311,
+      314,
+      315,
+      0
+    ],
+    "assembly": "G",
+    "cell": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNG_D",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_D_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_D_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_D_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_D_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_D_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      313,
+      0,
+      317,
+      314
+    ],
+    "assembly": "G",
+    "cell": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNG_E",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_E_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_E_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_E_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_E_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_E_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      315,
+      318,
+      0,
+      0
+    ],
+    "assembly": "G",
+    "cell": [
+      0,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_LAVARUNG_F",
+    "file": "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_F_F01.png",
+    "frames": [
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_F_F01.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_F_F02.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_F_F03.png",
+      "lava_v3/tiles/Special/MA_TILE_ASH_LAVARUNG_F_F04.png"
+    ],
+    "group": "Special",
+    "material": "lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      317,
+      0,
+      0,
+      318
+    ],
+    "assembly": "G",
+    "cell": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0000",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0000_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0000_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0000_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0000_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0000_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0000",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0001",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0001_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0001_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0001_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0001_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0001_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0001",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0010",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0010_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0010_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0010_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0010_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0010_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0010",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0011",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0011_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0011_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0011_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0011_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0011_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0011",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0100",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0100_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0100_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0100_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0100_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0100_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0100",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0101",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0101_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0101_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0101_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0101_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0101_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0101",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0110",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0110_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0110_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0110_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0110_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0110_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0110",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M0111",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0111_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0111_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0111_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0111_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M0111_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0111",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1000",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1000_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1000_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1000_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1000_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1000_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1000",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1001",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1001_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1001_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1001_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1001_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1001_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1001",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1010",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1010_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1010_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1010_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1010_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1010_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1010",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1011",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1011_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1011_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1011_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1011_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1011_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1011",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1100",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1100_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1100_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1100_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1100_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1100_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1100",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1101",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1101_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1101_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1101_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1101_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1101_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1101",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1110",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1110_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1110_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1110_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1110_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1110_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1110",
+    "material_a": "ash",
+    "material_b": "lava"
+  },
+  {
+    "name": "MA_TILE_ASH_ASHLAVA_M1111",
+    "file": "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1111_F01.png",
+    "frames": [
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1111_F01.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1111_F02.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1111_F03.png",
+      "lava_v3/tiles/Wang/ash_lava/MA_TILE_ASH_ASHLAVA_M1111_F04.png"
+    ],
+    "group": "Wang",
+    "material": "ash_lava",
+    "anchor_px": [
+      32,
+      32
+    ],
+    "edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "1111",
+    "material_a": "ash",
+    "material_b": "lava"
+  }
+]

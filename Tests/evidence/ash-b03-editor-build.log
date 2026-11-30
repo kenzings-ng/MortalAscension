@@ -1,0 +1,175 @@
+# Machine identifiers (user, computer name, MachineId/LoginId, profile path) redacted before commit.
+﻿Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectAscendantEditor Win64 Development -Project=D:\Projects\MA-ashb03\ProjectAscendant.uproject -WaitMutex
+Log file: C:/Users/<user>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (12 physical cores, 16 logical cores)
+  Executing up to 12 processes, one per physical core
+  Requested 1.5 GB memory per action, 2.34 GB available: limiting max parallel actions to 1
+Using 'git status' to determine working set for adaptive non-unity build (D:\Projects\MA-ashb03).
+Creating makefile for ProjectAscendantEditor (no existing makefile)
+UbaServer - Listening on 0.0.0.0:1345
+UHT compiled-in object format Default
+Building ProjectAscendantEditor...
+===== Toolchain Information =====
+Using ISPC compiler (D:\Game\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35228 toolchain (C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectAscendant unity file: PAAshenWildernessB03Tests.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 128 action(s)
+  CPU 12 physical cores, 16 logical cores
+  Memory 15.63 GB physical, 27.33 GB/31.78 GB committed
+  UBA Storage capacity 40 GB
+[1/128] Compile [x64] SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.cpp
+[2/128] Compile [x64] Module.PaperZD.cpp
+[3/128] Link [x64] UnrealEditor-PaperZD.lib
+[4/128] Compile [x64] Animation.cpp
+[5/128] Compile [x64] AnimationState.cpp
+[6/128] Compile [x64] AnimationStateData.cpp
+[7/128] Compile [x64] Atlas.cpp
+D:\Projects\MA-ashb03\Plugins\SpinePlugin\Source\SpinePlugin\Public\spine-cpp\src\spine\Atlas.cpp(254,4): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+			strcpy(path + dirLength + needsSlash, name);
+			^
+[8/128] Compile [x64] AtlasAttachmentLoader.cpp
+[9/128] Compile [x64] Attachment.cpp
+[10/128] Compile [x64] AttachmentLoader.cpp
+[11/128] Compile [x64] AttachmentTimeline.cpp
+[12/128] Compile [x64] Bone.cpp
+[13/128] Compile [x64] BoneData.cpp
+[14/128] Compile [x64] BoneLocal.cpp
+[15/128] Compile [x64] BonePose.cpp
+[16/128] Compile [x64] BoneTimeline.cpp
+[17/128] Compile [x64] BoundingBoxAttachment.cpp
+[18/128] Compile [x64] ClippingAttachment.cpp
+[19/128] Compile [x64] ColorTimeline.cpp
+[20/128] Compile [x64] Constraint.cpp
+[21/128] Compile [x64] ConstraintData.cpp
+[22/128] Compile [x64] ConstraintTimeline.cpp
+[23/128] Compile [x64] ConstraintTimeline1.cpp
+[24/128] Compile [x64] CurveTimeline.cpp
+[25/128] Compile [x64] DeformTimeline.cpp
+[26/128] Compile [x64] DrawOrder.cpp
+[27/128] Compile [x64] DrawOrderFolderTimeline.cpp
+[28/128] Compile [x64] DrawOrderTimeline.cpp
+[29/128] Compile [x64] Event.cpp
+[30/128] Compile [x64] EventData.cpp
+[31/128] Compile [x64] EventTimeline.cpp
+[32/128] Compile [x64] Extension.cpp
+D:\Projects\MA-ashb03\Plugins\SpinePlugin\Source\SpinePlugin\Public\spine-cpp\src\spine\Extension.cpp(106,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+	FILE *file = fopen(path.buffer(), "rb");
+	             ^
+[33/128] Compile [x64] IkConstraint.cpp
+[34/128] Compile [x64] IkConstraintData.cpp
+[35/128] Compile [x64] IkConstraintPose.cpp
+[36/128] Compile [x64] IkConstraintTimeline.cpp
+[37/128] Compile [x64] InheritTimeline.cpp
+[38/128] Compile [x64] Interpolation.cpp
+[39/128] Compile [x64] Json.cpp
+D:\Projects\MA-ashb03\Plugins\SpinePlugin\Source\SpinePlugin\Public\spine-cpp\src\spine\Json.cpp(267,6): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+					sscanf(ptr + 1, "%4x", &uc);
+					^
+D:\Projects\MA-ashb03\Plugins\SpinePlugin\Source\SpinePlugin\Public\spine-cpp\src\spine\Json.cpp(279,7): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+						sscanf(ptr + 3, "%4x", &uc2);
+						^
+[40/128] Compile [x64] LinkedMesh.cpp
+[41/128] Compile [x64] MathUtil.cpp
+[42/128] Compile [x64] MeshAttachment.cpp
+[43/128] Compile [x64] Module.SpinePlugin.gen.cpp
+[44/128] Compile [x64] PathAttachment.cpp
+[45/128] Compile [x64] PathConstraint.cpp
+[46/128] Compile [x64] PathConstraintData.cpp
+[47/128] Compile [x64] PathConstraintMixTimeline.cpp
+[48/128] Compile [x64] PathConstraintPose.cpp
+[49/128] Compile [x64] PathConstraintPositionTimeline.cpp
+[50/128] Compile [x64] PathConstraintSpacingTimeline.cpp
+[51/128] Compile [x64] PerModuleInline.gen.cpp
+[52/128] Compile [x64] PhysicsConstraint.cpp
+[53/128] Compile [x64] PhysicsConstraintData.cpp
+[54/128] Compile [x64] PhysicsConstraintPose.cpp
+[55/128] Compile [x64] PhysicsConstraintTimeline.cpp
+[56/128] Compile [x64] PointAttachment.cpp
+[57/128] Compile [x64] RTTI.cpp
+[58/128] Compile [x64] RegionAttachment.cpp
+[59/128] Compile [x64] RotateTimeline.cpp
+[60/128] Compile [x64] SSpineWidget.cpp
+[61/128] Compile [x64] ScaleTimeline.cpp
+[62/128] Compile [x64] Sequence.cpp
+[63/128] Compile [x64] SequenceTimeline.cpp
+[64/128] Compile [x64] ShearTimeline.cpp
+[65/128] Compile [x64] Skeleton.cpp
+[66/128] Compile [x64] SkeletonBinary.cpp
+D:\Projects\MA-ashb03\Plugins\SpinePlugin\Source\SpinePlugin\Public\spine-cpp\src\spine\SkeletonBinary.cpp(547,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+	strcpy(message, value1);
+	^
+D:\Projects\MA-ashb03\Plugins\SpinePlugin\Source\SpinePlugin\Public\spine-cpp\src\spine\SkeletonBinary.cpp(549,14): warning C4996: 'strncat': This function or variable may be unsafe. Consider using strncat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+	if (value2) strncat(message + length, value2, 255 - length);
+	            ^
+[67/128] Compile [x64] SkeletonBounds.cpp
+[68/128] Compile [x64] SkeletonClipping.cpp
+[69/128] Compile [x64] SkeletonData.cpp
+[70/128] Compile [x64] SkeletonJson.cpp
+[71/128] Compile [x64] SkeletonRenderer.cpp
+[72/128] Compile [x64] Skin.cpp
+[73/128] Compile [x64] Slider.cpp
+[74/128] Compile [x64] SliderData.cpp
+[75/128] Compile [x64] SliderMixTimeline.cpp
+[76/128] Compile [x64] SliderPose.cpp
+[77/128] Compile [x64] SliderTimeline.cpp
+[78/128] Compile [x64] Slot.cpp
+[79/128] Compile [x64] SlotCurveTimeline.cpp
+[80/128] Compile [x64] SlotData.cpp
+[81/128] Compile [x64] SlotPose.cpp
+[82/128] Compile [x64] SlotTimeline.cpp
+[83/128] Compile [x64] SpineAtlasAsset.cpp
+[84/128] Compile [x64] SpineBoneDriverComponent.cpp
+[85/128] Compile [x64] SpineBoneFollowerComponent.cpp
+[86/128] Compile [x64] SpineObject.cpp
+[87/128] Compile [x64] SpinePlugin.cpp
+[88/128] Compile [x64] SpineSkeletonAnimationComponent.cpp
+[89/128] Compile [x64] SpineSkeletonComponent.cpp
+[90/128] Compile [x64] SpineSkeletonDataAsset.cpp
+[91/128] Compile [x64] SpineSkeletonRendererComponent.cpp
+[92/128] Compile [x64] SpineWidget.cpp
+[93/128] Compile [x64] TextureLoader.cpp
+[94/128] Compile [x64] TextureRegion.cpp
+[95/128] Compile [x64] Timeline.cpp
+[96/128] Compile [x64] TransformConstraint.cpp
+[97/128] Compile [x64] TransformConstraintData.cpp
+[98/128] Compile [x64] TransformConstraintPose.cpp
+[99/128] Compile [x64] TransformConstraintTimeline.cpp
+[100/128] Compile [x64] TranslateTimeline.cpp
+[101/128] Compile [x64] Triangulator.cpp
+[102/128] Compile [x64] Update.cpp
+[103/128] Compile [x64] VertexAttachment.cpp
+[104/128] Link [x64] UnrealEditor-SpinePlugin.lib
+[105/128] Compile [x64] Module.ProjectAscendant.1.cpp
+[106/128] Compile [x64] Module.ProjectAscendant.2.cpp
+[107/128] Compile [x64] Module.ProjectAscendant.3.cpp
+[108/128] Compile [x64] Module.ProjectAscendant.4.cpp
+[109/128] Compile [x64] Module.ProjectAscendant.5.cpp
+[110/128] Compile [x64] PAAshenWildernessB03Tests.cpp
+[111/128] Link [x64] UnrealEditor-ProjectAscendant.lib
+[112/128] Compile [x64] Module.PaperZDEditor.1.cpp
+[113/128] Compile [x64] Module.PaperZDEditor.2.cpp
+[114/128] Compile [x64] Module.PaperZDEditor.3.cpp
+[115/128] Link [x64] UnrealEditor-PaperZDEditor.lib
+[116/128] Compile [x64] Module.SpineEditorPlugin.cpp
+[117/128] Link [x64] UnrealEditor-SpineEditorPlugin.lib
+[118/128] Compile Resource [x64] Default.rc2
+[119/128] Link [x64] UnrealEditor-ProjectAscendant.dll
+[120/128] Compile Resource [x64] Default.rc2
+[121/128] Link [x64] UnrealEditor-PaperZDEditor.dll
+[122/128] Compile Resource [x64] Default.rc2
+[123/128] Link [x64] UnrealEditor-PaperZD.dll
+[124/128] Compile Resource [x64] Default.rc2
+[125/128] Link [x64] UnrealEditor-SpineEditorPlugin.dll
+[126/128] Compile Resource [x64] Default.rc2
+[127/128] Link [x64] UnrealEditor-SpinePlugin.dll
+[128/128] WriteMetadata ProjectAscendantEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 558.10 seconds
+Output binary: D:\Game\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 594.27 seconds
+Trace written to file C:/Users/<user>\AppData\Local\UnrealBuildTool\Trace.uba with size 85.8kb

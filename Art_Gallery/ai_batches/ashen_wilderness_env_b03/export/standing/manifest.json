@@ -1,0 +1,1093 @@
+{
+  "ppu": 1,
+  "anchor_origin": "Top-left, zero-based pixels; +y down.",
+  "assets": [
+    {
+      "name": "MA_ENV_ASH_DEADTREE_A_L",
+      "anchor_px": [
+        67,
+        191
+      ],
+      "pivot": "Centre of the root flare",
+      "master": true,
+      "file": "export/standing/MA_ENV_ASH_DEADTREE_A_L.png",
+      "reference": "MA_ENV_ASH_DEADTREE_A_L",
+      "tier": "L",
+      "size": [
+        199,
+        228
+      ],
+      "bbox": [
+        14,
+        16,
+        185,
+        212
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "50a9a10a801eebb676b856af2026d42010b695868d6d6fcefd97756d40389e67"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_A_M",
+      "anchor_px": [
+        57,
+        69
+      ],
+      "pivot": "Middle of the basal contact",
+      "master": true,
+      "file": "export/standing/MA_ENV_ASH_ROCK_A_M.png",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "tier": "M",
+      "size": [
+        120,
+        85
+      ],
+      "bbox": [
+        12,
+        8,
+        108,
+        76
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A"
+      ],
+      "colour_count": 7,
+      "tiny_clusters": 0,
+      "sha256": "707d3fdb07c9c6a5173138cc08c8c738a1179277a260d7f78655af03cac20222"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_A_S",
+      "anchor_px": [
+        15,
+        43
+      ],
+      "pivot": "Common blade crown",
+      "master": true,
+      "file": "export/standing/MA_ENV_ASH_DEADGRASS_A_S.png",
+      "reference": "MA_ENV_ASH_DEADGRASS_A_S",
+      "tier": "S",
+      "size": [
+        63,
+        53
+      ],
+      "bbox": [
+        7,
+        6,
+        54,
+        46
+      ],
+      "colours": [
+        "#33313A",
+        "#393027",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#9C8057"
+      ],
+      "colour_count": 9,
+      "tiny_clusters": 0,
+      "sha256": "b5ec2228830685a8eb4e384f89c4226882a1d48b261ddf7ee809889c636f0290"
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_A_M",
+      "anchor_px": [
+        51,
+        88
+      ],
+      "pivot": "Centre of the trunk at its roots",
+      "master": true,
+      "file": "export/standing/MA_ENV_ASH_STUMP_A_M.png",
+      "reference": "MA_ENV_ASH_STUMP_A_M",
+      "tier": "M",
+      "size": [
+        105,
+        112
+      ],
+      "bbox": [
+        10,
+        11,
+        94,
+        101
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 12,
+      "tiny_clusters": 0,
+      "sha256": "31418559ce9ff0fc1ad2aafb759462761e2f2f278e6c9f4ba50e8675d365de10"
+    },
+    {
+      "name": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "anchor_px": [
+        49,
+        177
+      ],
+      "pivot": "Centre of the lowest plinth footprint",
+      "master": true,
+      "file": "export/standing/MA_PROP_ASH_RUINPILLAR_A_L.png",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "tier": "L",
+      "size": [
+        99,
+        216
+      ],
+      "bbox": [
+        7,
+        16,
+        91,
+        200
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#B0A6A0"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "41fd3b0268732ab3f2c2f229c174182e83f184a21c9335db199d636bf148e390"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_B_L",
+      "anchor_px": [
+        57,
+        191
+      ],
+      "pivot": "root flare",
+      "master": false,
+      "study": 2,
+      "choice": "High fork leaves the long stem visible.",
+      "reference": "MA_ENV_ASH_DEADTREE_A_L",
+      "file": "export/standing/MA_ENV_ASH_DEADTREE_B_L.png",
+      "tier": "L",
+      "size": [
+        169,
+        232
+      ],
+      "bbox": [
+        12,
+        16,
+        157,
+        216
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "8a9706352d8d6c23fdd8fb853b86b26b8d3e7f89bbb0414c70c0c2aeb4394396"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_C_L",
+      "anchor_px": [
+        82,
+        75
+      ],
+      "pivot": "root flare",
+      "master": false,
+      "study": 1,
+      "choice": "Lower crown keeps the surviving lateral branch clear.",
+      "reference": "MA_ENV_ASH_DEADTREE_A_L",
+      "file": "export/standing/MA_ENV_ASH_DEADTREE_C_L.png",
+      "tier": "L",
+      "size": [
+        157,
+        105
+      ],
+      "bbox": [
+        11,
+        7,
+        146,
+        98
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 12,
+      "tiny_clusters": 0,
+      "sha256": "eced522c98c700be6f02d312ba8f15b1ac3c90704bdc2c0043bd0a906b535567"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_D_L",
+      "anchor_px": [
+        130,
+        153
+      ],
+      "pivot": "root flare",
+      "master": false,
+      "study": 1,
+      "choice": "The leaning silhouette opens space beneath the crook.",
+      "reference": "MA_ENV_ASH_DEADTREE_A_L",
+      "file": "export/standing/MA_ENV_ASH_DEADTREE_D_L.png",
+      "tier": "L",
+      "size": [
+        200,
+        196
+      ],
+      "bbox": [
+        14,
+        14,
+        186,
+        182
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "d599d2d94bcb4f650d59a6baa2a437c01dff3541b6fc43940351b63741a09976"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_E_L",
+      "anchor_px": [
+        75,
+        177
+      ],
+      "pivot": "root flare",
+      "master": false,
+      "study": 2,
+      "choice": "The open fork separates the two trunks.",
+      "reference": "MA_ENV_ASH_DEADTREE_A_L",
+      "file": "export/standing/MA_ENV_ASH_DEADTREE_E_L.png",
+      "tier": "L",
+      "size": [
+        211,
+        220
+      ],
+      "bbox": [
+        15,
+        15,
+        196,
+        205
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "1c4479ad87d4d2993df7e929430c6e592357decabbb908b2031361d66fdb4dea"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_B_M",
+      "anchor_px": [
+        54,
+        21
+      ],
+      "pivot": "centre of basal contact",
+      "master": false,
+      "study": 2,
+      "choice": "A long horizontal cap distinguishes the low slab.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_ROCK_B_M.png",
+      "tier": "M",
+      "size": [
+        108,
+        30
+      ],
+      "bbox": [
+        10,
+        3,
+        98,
+        27
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A"
+      ],
+      "colour_count": 7,
+      "tiny_clusters": 0,
+      "sha256": "2b952723f7d60e5256a8d8ad0587da672f1e591623c4ed09a16a8c9028af6241"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_C_M",
+      "anchor_px": [
+        46,
+        70
+      ],
+      "pivot": "centre of basal contact",
+      "master": false,
+      "study": 2,
+      "choice": "The steep tip reads above the heel.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_ROCK_C_M.png",
+      "tier": "M",
+      "size": [
+        100,
+        90
+      ],
+      "bbox": [
+        9,
+        8,
+        91,
+        82
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "1a4de71718663cc9d24ff75c3cdc669c32af0898f2f93a45146b96421bbbd5b0"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_D_S",
+      "anchor_px": [
+        30,
+        29
+      ],
+      "pivot": "centre of basal contact",
+      "master": false,
+      "study": 2,
+      "choice": "The cleft separates both knuckles.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_ROCK_D_S.png",
+      "tier": "S",
+      "size": [
+        61,
+        40
+      ],
+      "bbox": [
+        6,
+        9,
+        54,
+        33
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985"
+      ],
+      "colour_count": 6,
+      "tiny_clusters": 0,
+      "sha256": "0943f59b624b1420cf2789d3d952effe3200476393f8cf676fada845f4170c3d"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_E_M",
+      "anchor_px": [
+        47,
+        34
+      ],
+      "pivot": "centre of basal contact",
+      "master": false,
+      "study": 2,
+      "choice": "A long leading point gives the shale a direction.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_ROCK_E_M.png",
+      "tier": "M",
+      "size": [
+        114,
+        45
+      ],
+      "bbox": [
+        10,
+        4,
+        104,
+        41
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "52365e6f007c7082e20d58ba37dae7cb4aa48e8cc70143230ff8ee7fcbcab364"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_F_M",
+      "anchor_px": [
+        49,
+        67
+      ],
+      "pivot": "centre of basal contact",
+      "master": false,
+      "study": 3,
+      "choice": "The broken shelf interrupts the block profile.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_ROCK_F_M.png",
+      "tier": "M",
+      "size": [
+        104,
+        86
+      ],
+      "bbox": [
+        9,
+        9,
+        94,
+        80
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985"
+      ],
+      "colour_count": 6,
+      "tiny_clusters": 0,
+      "sha256": "87efb66e058f1041ded37e21d145c92e894c2cf102f5bc414a7e89a316f6503b"
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_G_S",
+      "anchor_px": [
+        32,
+        26
+      ],
+      "pivot": "centre of basal contact",
+      "master": false,
+      "study": 3,
+      "choice": "Staggered chips form a low fan.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_ROCK_G_S.png",
+      "tier": "S",
+      "size": [
+        61,
+        43
+      ],
+      "bbox": [
+        7,
+        7,
+        53,
+        38
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470"
+      ],
+      "colour_count": 5,
+      "tiny_clusters": 0,
+      "sha256": "7f7cdef29a78ac95064c41b7207173d1dfbf69a35ca3850304589dcbec3e965d"
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_B_M",
+      "anchor_px": [
+        52,
+        63
+      ],
+      "pivot": "root flare",
+      "master": false,
+      "study": 1,
+      "choice": "An open rim gives the hollow stump its identity.",
+      "reference": "MA_ENV_ASH_STUMP_A_M",
+      "file": "export/standing/MA_ENV_ASH_STUMP_B_M.png",
+      "tier": "M",
+      "size": [
+        110,
+        83
+      ],
+      "bbox": [
+        10,
+        9,
+        100,
+        75
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#96909A"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "199cee59222d23a86afbc6c3b516f5f3ba8105eed044004ff8bfb91a4327e756"
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_C_M",
+      "anchor_px": [
+        42,
+        88
+      ],
+      "pivot": "root flare",
+      "master": false,
+      "study": 2,
+      "choice": "The split spine rises above the roots.",
+      "reference": "MA_ENV_ASH_STUMP_A_M",
+      "file": "export/standing/MA_ENV_ASH_STUMP_C_M.png",
+      "tier": "M",
+      "size": [
+        86,
+        114
+      ],
+      "bbox": [
+        8,
+        10,
+        78,
+        104
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#96909A"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "acfaaaa88c29c688e6a4db5ac59338d617b0ae8d4c61eeac0bb87cd7c29702c7"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_B_S",
+      "anchor_px": [
+        16,
+        43
+      ],
+      "pivot": "blade crown",
+      "master": false,
+      "study": 2,
+      "choice": "The seed head rises above the short blades.",
+      "reference": "MA_ENV_ASH_DEADGRASS_A_S",
+      "file": "export/standing/MA_ENV_ASH_DEADGRASS_B_S.png",
+      "tier": "S",
+      "size": [
+        55,
+        55
+      ],
+      "bbox": [
+        6,
+        6,
+        49,
+        49
+      ],
+      "colours": [
+        "#33313A",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#826343",
+        "#9C8057"
+      ],
+      "colour_count": 7,
+      "tiny_clusters": 0,
+      "sha256": "d5e65313dc5eed80d7ac239a8becdb470a2aabdd3040d375b3b467e3de534011"
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_C_S",
+      "anchor_px": [
+        29,
+        23
+      ],
+      "pivot": "blade crown",
+      "master": false,
+      "study": 2,
+      "choice": "The wide crown reads as a splayed tuft.",
+      "reference": "MA_ENV_ASH_DEADGRASS_A_S",
+      "file": "export/standing/MA_ENV_ASH_DEADGRASS_C_S.png",
+      "tier": "S",
+      "size": [
+        61,
+        33
+      ],
+      "bbox": [
+        7,
+        4,
+        54,
+        29
+      ],
+      "colours": [
+        "#33313A",
+        "#393027",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#826343",
+        "#9C8057"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "41d08f642b093aa7c8d424e313f67ae8f82cd47ebf0d6f505a4087747e2ef159"
+    },
+    {
+      "name": "MA_ENV_ASH_DEBRIS_A_S",
+      "anchor_px": [
+        32,
+        26
+      ],
+      "pivot": "centre of footprint",
+      "master": false,
+      "study": 3,
+      "choice": "The crossed splinters enclose a small gap.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_DEBRIS_A_S.png",
+      "tier": "S",
+      "size": [
+        64,
+        47
+      ],
+      "bbox": [
+        6,
+        9,
+        58,
+        39
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#6C503A"
+      ],
+      "colour_count": 6,
+      "tiny_clusters": 0,
+      "sha256": "255d044e4339dff59cb03048f28bd7c0da1004d0733225143f4465c3d28a69a4"
+    },
+    {
+      "name": "MA_ENV_ASH_DEBRIS_B_S",
+      "anchor_px": [
+        29,
+        26
+      ],
+      "pivot": "centre of footprint",
+      "master": false,
+      "study": 3,
+      "choice": "Overlap keeps the broken masonry in one cluster.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_DEBRIS_B_S.png",
+      "tier": "S",
+      "size": [
+        61,
+        43
+      ],
+      "bbox": [
+        9,
+        10,
+        54,
+        38
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985"
+      ],
+      "colour_count": 6,
+      "tiny_clusters": 0,
+      "sha256": "888c18b15db1331c4d24b9a26bc69561eed50e4ab577ef2565027bc0df0e444e"
+    },
+    {
+      "name": "MA_ENV_ASH_DEBRIS_C_S",
+      "anchor_px": [
+        28,
+        36
+      ],
+      "pivot": "centre of footprint",
+      "master": false,
+      "study": 2,
+      "choice": "The open end of the hoop clears the timber.",
+      "reference": "MA_ENV_ASH_ROCK_A_M",
+      "file": "export/standing/MA_ENV_ASH_DEBRIS_C_S.png",
+      "tier": "S",
+      "size": [
+        63,
+        54
+      ],
+      "bbox": [
+        7,
+        6,
+        56,
+        48
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#6A6470",
+        "#6C503A"
+      ],
+      "colour_count": 7,
+      "tiny_clusters": 0,
+      "sha256": "dab99a804d55758b601232676a9883de95420a6c48e8ac3af141609a52a55ac1"
+    },
+    {
+      "name": "MA_PROP_ASH_BROKENWALL_A_L",
+      "anchor_px": [
+        80,
+        105
+      ],
+      "pivot": "centre of footprint",
+      "master": false,
+      "study": 2,
+      "choice": "Descending courses expose the broken end.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_BROKENWALL_A_L.png",
+      "tier": "L",
+      "size": [
+        168,
+        151
+      ],
+      "bbox": [
+        12,
+        11,
+        156,
+        140
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#B0A6A0"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "ab526e79093d3f2fdb2bdb7fe347e9c8f0523a52cd0c15ca104318a1aff7e6f9"
+    },
+    {
+      "name": "MA_PROP_ASH_FALLENCOLUMN_A_M",
+      "anchor_px": [
+        68,
+        64
+      ],
+      "pivot": "centre of footprint",
+      "master": false,
+      "study": 1,
+      "choice": "The low diagonal separates the fallen drum from standing masonry.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_FALLENCOLUMN_A_M.png",
+      "tier": "M",
+      "size": [
+        132,
+        112
+      ],
+      "bbox": [
+        12,
+        10,
+        120,
+        102
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#B0A6A0"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "924696484028e1892e6fd4faa24979b29a6687392a2bab6e6d2839bb6b83ab45"
+    },
+    {
+      "name": "MA_PROP_ASH_ALTARSTONE_A_M",
+      "anchor_px": [
+        49,
+        72
+      ],
+      "pivot": "centre of footprint",
+      "master": false,
+      "study": 3,
+      "choice": "The offering slab overhangs its support.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_ALTARSTONE_A_M.png",
+      "tier": "M",
+      "size": [
+        99,
+        86
+      ],
+      "bbox": [
+        9,
+        5,
+        88,
+        82
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#B0A6A0"
+      ],
+      "colour_count": 8,
+      "tiny_clusters": 0,
+      "sha256": "bba6bf00509cb459220285f6a69815bfef68886f6c87e94a9ee63263b6249eb7"
+    },
+    {
+      "name": "MA_PROP_ASH_BRAZIER_A_M",
+      "anchor_px": [
+        47,
+        86
+      ],
+      "pivot": "centre between feet",
+      "master": false,
+      "study": 1,
+      "choice": "Open space separates the feet beneath the bowl.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_BRAZIER_A_M.png",
+      "tier": "M",
+      "size": [
+        99,
+        104
+      ],
+      "bbox": [
+        9,
+        9,
+        90,
+        95
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#CE5D3E",
+        "#FFC45C"
+      ],
+      "colour_count": 10,
+      "tiny_clusters": 0,
+      "sha256": "220d5a448eeada9fb23d853720325dfbb3002a2f9639e709e4450b7b9b11f82c"
+    },
+    {
+      "name": "MA_PROP_ASH_PALISADE_A_M",
+      "anchor_px": [
+        37,
+        100
+      ],
+      "pivot": "stake footprint",
+      "master": false,
+      "study": 2,
+      "choice": "Unequal stake heights break the fence line.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_PALISADE_A_M.png",
+      "tier": "M",
+      "size": [
+        79,
+        132
+      ],
+      "bbox": [
+        7,
+        12,
+        72,
+        120
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#9C8057"
+      ],
+      "colour_count": 12,
+      "tiny_clusters": 0,
+      "sha256": "5503b101b859d502f24f6ed946888ec3f4e3993f5c566ac5fd8fb72aef0f07a3"
+    },
+    {
+      "name": "MA_PROP_ASH_CARTWRECK_A_L",
+      "anchor_px": [
+        113,
+        92
+      ],
+      "pivot": "wheel and chassis contact",
+      "master": false,
+      "study": 1,
+      "choice": "The forked shafts extend clear of the wheel.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_CARTWRECK_A_L.png",
+      "tier": "L",
+      "size": [
+        175,
+        120
+      ],
+      "bbox": [
+        12,
+        8,
+        163,
+        112
+      ],
+      "colours": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#9C8057"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "a6586abe9e3a5f8e059afade5f92ac2a4aa798886f86968d7559d241eda86d7a"
+    },
+    {
+      "name": "MA_PROP_ASH_WAYMARKER_A_M",
+      "anchor_px": [
+        16,
+        91
+      ],
+      "pivot": "post foot",
+      "master": false,
+      "study": 2,
+      "choice": "The head projects clear of the post.",
+      "reference": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "file": "export/standing/MA_PROP_ASH_WAYMARKER_A_M.png",
+      "tier": "M",
+      "size": [
+        47,
+        108
+      ],
+      "bbox": [
+        4,
+        10,
+        43,
+        98
+      ],
+      "colours": [
+        "#24232A",
+        "#33313A",
+        "#393027",
+        "#46434D",
+        "#514033",
+        "#5B5761",
+        "#6A6470",
+        "#6C503A",
+        "#807985",
+        "#826343",
+        "#9C8057"
+      ],
+      "colour_count": 11,
+      "tiny_clusters": 0,
+      "sha256": "0d2ed8faf84a59d5362488a8a2010a4ffe20f13994884d23b14e91330ae7b37f"
+    }
+  ]
+}

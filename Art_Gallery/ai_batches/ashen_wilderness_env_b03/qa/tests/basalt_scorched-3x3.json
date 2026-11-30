@@ -1,0 +1,39 @@
+{
+  "tiles": [
+    "MA_TILE_ASH_BASALTSCORCHED_M0111",
+    "MA_TILE_ASH_BASALTSCORCHED_M1010",
+    "MA_TILE_ASH_BASALTSCORCHED_M0101",
+    "MA_TILE_ASH_BASALTSCORCHED_M1110",
+    "MA_TILE_ASH_BASALTSCORCHED_M1000",
+    "MA_TILE_ASH_BASALTSCORCHED_M0100",
+    "MA_TILE_ASH_BASALTSCORCHED_M1010",
+    "MA_TILE_ASH_BASALTSCORCHED_M0001",
+    "MA_TILE_ASH_BASALTSCORCHED_M0011"
+  ],
+  "corner_grid": [
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ]
+  ]
+}

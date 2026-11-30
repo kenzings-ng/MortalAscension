@@ -1521,3 +1521,29 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - Reviewer: vòng 1 KHÔNG ĐỒNG Ý (1 chặn: Q5 Space ghi khi chưa báo xung đột với `stagger-system.md:45,39`; 4 lớn: trích `interaction-patterns.md:102` sai dòng → `:101`, quy tắc Space tự mâu thuẫn, danh sách đồng bộ thiếu, Q8 bỏ sót `accessibility-requirements.md:123`); vòng 2 KHÔNG ĐỒNG Ý (1 lớn: sót 3 chỗ `[E]` và `interaction-patterns.md:111`); vòng 3 **ĐỒNG Ý**.
 - **Trạng thái**: đã merge.
 - **Cập nhật sau merge (2026-11-30)**: PR #89; nhánh push tại `1d6be747` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass trên `1d6be747`; "Run UE Automation Tests" skipped (chỉ chạy tay; PR chỉ có tài liệu + HTML). Chủ dự án nói "Merge PR #89"; squash merge với `--match-head-commit 1d6be747dcf7a084dcc0b6d6424cfb1c65f952bb`, commit trên main `074558946b166f8f6f3e3f6da823ef1f61646340` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `07455894` trùng cây của `1d6be747`.
+
+---
+
+## 43. Nhật Ký Đầu Việc: Nhánh `art/ashen-wilderness-env-b03` (Giai Đoạn 5 — lô môi trường Ashen Wilderness ASH-B03 theo chuẩn pixel art v1.0, dung nham động)
+
+- **Ngày**: 2026-11-29 → 2026-11-30.
+- **Bối cảnh**: sau khi chuẩn pixel art v1.0 và 5 mẫu chuẩn Ashen được duyệt (mục 37), chủ dự án chọn làm lại lô Ashen theo chuẩn mới (B02 v2 giữ trên nhánh `art/ashen-wilderness-env-b02`, không merge). Codex làm lô ASH-B03 ngoài repo; chủ dự án duyệt phần không phải dung nham ngày 2026-11-29 ("những cái khác ổn nhưng còn dung nham nhìn xấu xấu kiểu gì đó"), chọn kiểu C trong 3 ứng viên, rồi ngày 2026-11-30 yêu cầu dung nham nóng chảy sáng, động; trả lời 4 câu (thêm 3 màu, đèn UE, tile động, giữ tile nhìn từ trên) và duyệt bản v3 cùng tên khung `_F01`–`_F04` ("Duyệt cả hai"). Câu trả lời nguyên văn: DECISIONS §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham".
+- **Phân công**: Codex vẽ lô (ngoài repo) và viết phần lớn công cụ trong nhánh (script copy/kiểm, script nạp UE, test, sửa cổng art, bảng màu, thư mục nguồn gốc) rồi hết hạn mức; Claude viết DECISIONS, mục THIRD_PARTY_ASSETS §5.6, chạy build/nạp/test, kiểm trong game, làm sạch log, PROGRESS.
+- **Nội dung thực hiện**:
+  - `Content/Art/Environment/Sprites/AshenWilderness/` (467 PNG: 114 tile tĩnh, 324 khung của 81 tile dung nham, 29 asset đứng) + `Content/Art/Environment/metadata/ashen_wilderness_b03.json` (SHA-256, pivot, nhóm khung, bản đồ Wang theo khung).
+  - `Content/Art/Environment/AshenWilderness/`: 467 `T_*`, 467 `SP_*`, 81 `FB_*` (PaperFlipbook 4 khung, 1000/180 fps).
+  - `Scripts/stage_ashen_wilderness_b03.py`, `Scripts/import_ashen_wilderness_b03.py` (chờ asset registry quét xong trước khi xét sprite đang được tham chiếu; lỗi nạp sprite cũ thì báo lỗi, không tạo đè — sửa điểm yếu reviewer nêu ở importer B01).
+  - `Source/ProjectAscendant/Private/World/PAAshenWildernessB03Tests.cpp` (`ProjectAscendant.World.AshenWildernessB03`).
+  - `Tools/Aseprite/environment_art_gate.py` (tile Ashen 64×64, bảng màu Ashen + dải dung nham, nhóm khung đủ).
+  - `design/art/approved-samples/ashen/palette-ash.json` (`lava_ramp`); `THIRD_PARTY_ASSETS.md` §5.6; `Art_Gallery/ai_batches/ashen_wilderness_env_b03/` (ảnh sinh gốc, script, QA, trang duyệt; ~40 MB; `Rejected/` giữ ngoài repo); `production/DECISIONS.md` §13 khối mới + Last Updated.
+- **Log cổng tự động**:
+  - Build `ProjectAscendantEditor Win64 Development`: Succeeded (`Tests/evidence/ash-b03-editor-build.log`).
+  - Nạp UE (`-run=pythonscript`): `[ASH-B03] PASS`, 467 asset + 81 flipbook kiểm lại, 0 vấn đề (`Tests/evidence/ash-b03-import.log`, `ash-b03-paper2d-import-report.json`).
+  - Automation `ProjectAscendant`: 94 test, 94 Success, 0 Fail, `EXIT CODE: 0` (`Tests/evidence/ash-b03-automation.log`; gồm test mới AshenWildernessB03).
+  - `python Tools/Aseprite/environment_art_gate.py`: 617/617 PASS (`Tests/evidence/ash-b03-environment-art-gate.log`).
+  - `python Tools/QA/validate_gdd_consistency.py`: 0 lỗi, 0 cảnh báo, PASSED.
+  - Log đã xóa định danh máy (user, tên máy, LoginId, đường dẫn hồ sơ).
+- **Kiểm trong game (không commit)**: Claude dựng tạm `/Game/Temp/L_AshB03_LavaTest` (bản sao Outpost, bị `.git/info/exclude`) với hồ dung nham 124 ô và 7 đèn cam, chạy `-game`. Kết quả: (1) dung nham chỉ hiện đúng màu khi dùng vật liệu không chiếu sáng (`MaskedUnlitSpriteMaterial`) và khóa độ phơi sáng; với vật liệu mặc định và phơi sáng tự động nó tối thành nâu; (2) tile tro và viền bờ dùng vật liệu có chiếu sáng (`DefaultLitSpriteMaterial`) thì nhận ánh cam từ đèn; đèn quá mạnh làm tro trắng bệch — cần chỉnh theo từng map; (3) mép hồ lộ bậc thang theo ô 64 px khi vẽ hồ bằng lưới góc thô. Cách dựng map Ashen thật (vật liệu, phơi sáng, đèn) là việc của đầu việc dựng map, chưa làm ở đây.
+- **Chưa kiểm**: lượt Aseprite cho tile dung nham v3; chuyển động flipbook chỉ xem bằng mắt trong cửa sổ game.
+- **Kết luận reviewer**: (chờ).
+- **Trạng thái**: chưa push.

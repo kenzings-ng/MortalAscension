@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-30 (§13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -352,3 +352,15 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - **Menu Hệ Thống (Q8)**: bấm [ESC] ngoài giao tranh khi không có modal mở → Tiếp tục / Cài đặt & Trợ năng / Đổi nhân vật / Đăng xuất; thế giới online không dừng. Safe Zone chỉ hiện viền vàng báo miễn sát thương; bỏ phần tạm dừng game khi chơi một mình ở `accessibility-requirements.md:123`.
 - **Màn tạo/chọn nhân vật: chưa chốt.** Cùng ngày chủ dự án đề xuất luồng chọn nghề mới (không chọn nghề khi tạo nhân vật), sẽ ghi ở một PR tài liệu riêng (nhánh `docs/class-choice-quest-flow`); khối này không chốt thiết kế màn đó.
 - GDD (`combat-hud.md`, `interaction-patterns.md`, `art-bible.md`, `merchant-economy.md:180`, `attributes-system.md:169`, `multiplayer-coop.md:262`, `accessibility-requirements.md`) sửa ở một đầu việc tài liệu riêng; CommonUI + HUD thật, đổi binding, Menu Hệ Thống và art UI theo lô là các đầu việc riêng (danh sách ở file nguồn, mục 5).
+
+**Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham (bổ sung 2026-11-30)**
+
+> **Nguồn**: chủ dự án xem trang duyệt lô ASH-B03 (Codex làm theo `design/art/pixel-art-asset-standard.md`) trong phiên Claude Code. Ngày 2026-11-29: "những cái khác ổn nhưng còn dung nham nhìn xấu xấu kiểu gì đó"; chọn kiểu dung nham "C" trong 3 ứng viên; ngày 2026-11-30 bấm "Cần sửa thêm" và tả bằng tiếng Anh: dung nham phải là chất lỏng nóng chảy sáng, chiếm ưu thế, lõi vàng cam, kênh cam đỏ, chỉ ít vỏ nguội sát bờ, có bọt và gợi chuyển động, ánh cam hắt lên đất đá xung quanh, tránh mảng đá đen/mặt tối/đá bazan nứt. Hộp chọn cùng ngày: "Thêm 3 màu (Recommended)", "Đèn trong UE (Recommended)", "Tile động vài khung", "Giữ tile nhìn từ trên (Recommended)"; sau khi xem bản v3: "Duyệt cả hai" (bộ dung nham v3 và cách đặt tên khung `_F01`–`_F04`).
+
+- **Duyệt lô ASH-B03**: tile mặt đất (tro, đất cháy xém, đường bazan, dung nham, các bộ Wang) và asset đứng của lô; dung nham dùng bản v3 (nóng chảy, 4 khung). Kiểu dung nham v1 và kiểu C (v2) bị loại, lưu ngoài repo (`D:\Projects\art_ashen_b03\Rejected\`).
+- **Bảng màu Ashen thêm dải dung nham**: `#6E2A1E`, `#E8823A`, `#FFE6A0`, cùng `#CE5D3E` và `#FFC45C` thành dải 5 màu nóng; với dung nham, `#FFC45C` không còn giới hạn ở điểm nóng nhỏ. Không dùng đỏ thẫm (`#9E1A1A`, `#EF4444`, `#EB3C3C`, `#B41E1E`) theo luật cách ly `design/gdd/itemization.md:595`. Ghi ở `design/art/approved-samples/ashen/palette-ash.json` (`lava_ramp`); thay câu "chỉ `#FFC45C`" ở khối "Chuẩn pixel art" phía trên cho riêng dung nham.
+- **Ánh sáng quanh dung nham**: không vẽ sẵn quầng sáng vào tile hay prop (giữ luật không bake glow của chuẩn); ánh cam hắt lên đất đá và nhân vật làm bằng đèn trong UE khi đặt dung nham lên map.
+- **Tile động**: mỗi tile dung nham (nền, biến thể, bộ Wang tro↔dung nham) có 4 khung lặp liền, 180 ms/khung, phát bằng PaperFlipbook trong UE; phần tro và gờ vỏ của tile viền giữ nguyên qua các khung.
+- **Góc vẽ**: tile mặt đất vẫn vẽ thẳng từ trên xuống 64×64 (không đổi luật camera ở khối "Chuẩn pixel art").
+- **Đặt tên khung**: tile/sprite động thêm hậu tố `_F01`…`_F04` sau tên (ví dụ `MA_TILE_ASH_LAVA_A_F01`, `MA_TILE_ASH_ASHLAVA_M0110_F03`).
+- Chưa kiểm: lượt kiểm trong Aseprite cho tile dung nham v3 (Aseprite mất kết nối lúc chạy).
