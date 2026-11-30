@@ -21,7 +21,7 @@ never link into Game, Client or Server targets).
 | `EditorToolset` | Actors, assets, Blueprints, materials, data tables, screenshots, `execute_tool_script`. |
 | `AutomationTestToolset` | Discover and run `ProjectAscendant.*` automation tests, read results. |
 | `LiveCodingToolset` | Live Coding compile from the running editor with MSVC diagnostics. |
-| `GASToolsets` | Inspect abilities, effects, attributes and active tags (useful in PIE). **Can also write:** `GameplayCueToolset` has `CreateCueNotifyAsset`, `AddCueTag`, `RemoveCueTag` (tag INI + new assets) and `ExecuteCueOnSelectedActor`. |
+| `GASToolsets` | Inspect abilities, effects, attributes and active tags (useful in PIE); play a cue on the selected actor (`ExecuteCueOnSelectedActor`, saves nothing). **Can also write:** `GameplayCueToolset` has `CreateCueNotifyAsset`, `AddCueTag`, `RemoveCueTag` (tag INI + new assets). |
 | `GameplayTagsToolset` | List tags, tag info, find referencers. **Can also write:** `AddTag`, `RemoveTag`, `RenameTag` edit `Config/DefaultGameplayTags.ini`, and `RenameTag` also rewrites asset references. |
 
 Tag and cue writes fall under rule 2 below: tag names follow `production/DECISIONS.md` (for example
@@ -54,7 +54,7 @@ by the scripts in `Tools/`.
    update, re-read the plugin's `skills/unreal-mcp/SKILL.md` and hook before relying on this page.
 2. Register the server once per user, so every worktree session sees it:
    `claude mcp add --transport http --scope user unreal-mcp http://127.0.0.1:8000/mcp`
-   Do not commit a `.mcp.json`. A committed file would turn the server on for every collaborator and every
+   Do not commit a `.mcp.json`. A committed file would offer the server (behind a one-time approval prompt) to every collaborator and every
    session (art-only and autonomous ones included), which is the team-wide config this adoption avoids.
 3. Start the server by hand in the editor console: `ModelContextProtocol.StartServer`.
    **Do not set `bAutoStartServer=True`** (neither in `Saved/Config/.../EditorPerProjectUserSettings.ini` nor in
