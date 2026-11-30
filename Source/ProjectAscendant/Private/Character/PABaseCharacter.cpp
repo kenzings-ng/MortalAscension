@@ -73,6 +73,7 @@ APABaseCharacter::APABaseCharacter(const FObjectInitializer& ObjectInitializer)
 	FollowCamera = CreateDefaultSubobject<UCameraComponent>(TEXT("FollowCamera"));
 	FollowCamera->SetupAttachment(CameraBoom, USpringArmComponent::SocketName);
 	FollowCamera->bUsePawnControlRotation = false;
+	FollowCamera->SetFieldOfView(UPAIsometricMovementMath::kDefaultCameraFieldOfView);
 
 	// -------------------------------------------------------------------------
 	// Gameplay Ability System & AttributeSet Setup (Story 001)

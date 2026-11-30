@@ -32,7 +32,7 @@
 
 *From GDD `design/gdd/isometric-controller.md`, scoped to this story:*
 
-- [x] **AC-1 (Isometric SpringArm Specifications)**: `USpringArmComponent` is configured with `TargetArmLength = 1400.0f`, fixed rotation `Pitch = -45.0f`, `Yaw = 45.0f`, `Roll = 0.0f`, `bDoCollisionTest = false`, and `CameraLagSpeed = 12.0f`. *(Cập nhật 2026-10-10 (X14): 1200 → 1400 theo quyết định của chủ dự án (B1-9, X12); 1400 nằm trong khoảng 1000–1400 cm của GDD, khớp `PAIsometricMovementMath.h:51` và test `CameraLookAheadAndOcclusion`.)*
+- [x] **AC-1 (Isometric SpringArm Specifications)**: `USpringArmComponent` is configured with `TargetArmLength = 5225.0f` (2026-11-30: FOV 30°, DECISIONS §13 khối "Camera FOV 30°"), fixed rotation `Pitch = -45.0f`, `Yaw = 45.0f`, `Roll = 0.0f`, `bDoCollisionTest = false`, and `CameraLagSpeed = 12.0f`. *(Cập nhật 2026-10-10 (X14): 1200 → 1400 theo quyết định của chủ dự án (B1-9, X12); 1400 nằm trong khoảng 1000–1400 cm của GDD, khớp `PAIsometricMovementMath.h:51` và test `CameraLookAheadAndOcclusion`.)*
 - [x] **AC-2 (Dynamic Look-Ahead Offset)**: As the player aims away from the character, the camera shifts up to $250\text{ cm}$ (`MaxLookAheadDistance = 250.0f`) along the aim direction; when aim returns to center, the camera smoothly re-centers with interpolation speed $8.0$ (`LookAheadReturnSpeed = 8.0f`). *(X14 2026-10-10: chưa đạt / chưa có bằng chứng — xem dòng X14 ở đầu file.)*
 - [x] **AC-3 (Line-of-Sight Occlusion Dither)**: Line-traces between the camera and character detect any blocking 3D meshes (pillars, archways, trees), setting their dynamic material scalar parameter `DitherOpacity` to $0.25f$ within a $200\text{ cm}$ cylinder to ensure the player and boss telegraphs are never occluded.
 
@@ -44,7 +44,7 @@
 
 1. **SpringArm & Camera Setup (`APACameraActor` / `APABaseCharacter`)**:
    - `SpringArm->SetRelativeRotation(FRotator(-45.0f, 45.0f, 0.0f));`
-   - `SpringArm->TargetArmLength = 1400.0f;` *(X14 2026-10-10: trước đây 1200.0f)*
+   - `SpringArm->TargetArmLength = 5225.0f;` *(2026-11-30: trước đây 1400.0f; X14 2026-10-10: trước đây 1200.0f)*
    - `SpringArm->bEnableCameraLag = true;`
    - `SpringArm->CameraLagSpeed = 12.0f;`
    - `SpringArm->bDoCollisionTest = false;`
@@ -79,7 +79,7 @@
 - **AC-1 Test: SpringArm Transform Invariance**:
   - Given: Character rotating through 360 degrees and moving across terrain.
   - When: Camera rotation is evaluated.
-  - Then: Asserts Pitch is strictly $-45.0^\circ$, Yaw is strictly $+45.0^\circ$, and `TargetArmLength` remains $1400.0\text{ cm}$ *(X14 2026-10-10: trước đây 1200.0 cm)*.
+  - Then: Asserts Pitch is strictly $-45.0^\circ$, Yaw is strictly $+45.0^\circ$, and `TargetArmLength` remains $5225.0\text{ cm}$ *(2026-11-30: trước đây 1400.0 cm; X14 2026-10-10: trước đây 1200.0 cm)*.
 
 - **AC-2 Test: Look-Ahead Offset Bounds**:
   - Given: Player aims cursor $1500\text{ cm}$ away along the positive X axis.

@@ -47,8 +47,11 @@ public:
 	/** Góc nghiêng Pitch cố định của camera isometric (-45 độ) */
 	static constexpr float kDefaultCameraPitch = -45.0f;
 
-	/** Cự ly tầm nhìn cố định của camera (1400 cm) */
-	static constexpr float kDefaultTargetArmLength = 1400.0f;
+	/** Cự ly camera (5225 cm): với FOV 30° giữ bề rộng ngang tại vị trí nhân vật bằng FOV 90° + 1400 cm cũ (1400 / tan 15°); DECISIONS §13, 2026-11-30 */
+	static constexpr float kDefaultTargetArmLength = 5225.0f;
+
+	/** Góc nhìn phối cảnh hẹp của camera (30°) để pixel art gần isometric (DECISIONS §13, 2026-11-30) */
+	static constexpr float kDefaultCameraFieldOfView = 30.0f;
 
 	/** Tốc độ trễ camera làm mượt chuyển động (CameraLagSpeed = 12.0) */
 	static constexpr float kDefaultCameraLagSpeed = 12.0f;

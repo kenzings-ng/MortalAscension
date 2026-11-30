@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-30 (§13 khối "Chạy thử vào thẳng game; nhân vật chờ art mới"; §13 khối "Hướng màu art theo từng vùng, bỏ tông u tối chung"; §13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại; §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); trước đó 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-30 (§13 khối "Camera FOV 30°"; §13 khối "Chạy thử vào thẳng game; nhân vật chờ art mới"; §13 khối "Hướng màu art theo từng vùng, bỏ tông u tối chung"; §13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại; §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); trước đó 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -211,7 +211,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - Cửa sổ Dash Cancel / Dash Attack: lấy mốc cũ co theo tỉ lệ 0.35/0.45, ra khoảng 0.27–0.35s. Chốt khi triển khai.
 - Dash của Ranger: **0.30s**.
 - Input buffer: chưa chốt, vẫn giữ nhãn "chưa triển khai". Hai giá trị đang lệch nhau: 0.15s (`combat-system.md`) và 250ms (manifest/tr-registry/accessibility). Sẽ chốt khi làm tính năng này.
-- FOV camera: **90°**.
+- FOV camera: **90°** _(đổi thành 30° ngày 2026-11-30 — khối "Camera FOV 30°" ở cuối §13)_.
 
 **Thông số thiết kế**
 - Bán kính tương tác với merchant/forge: **300cm** (`merchant-economy.md:24`).
@@ -392,3 +392,11 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 
 - **Bản chạy thử (không phải Shipping), chạy game độc lập `-game`**: tự đăng nhập Fast Playtest và vào thẳng map với class mặc định, không hiện màn đăng nhập và chọn nhân vật; thêm `-ShowLogin` để test lại màn đăng nhập. PIE, automation và bản Shipping giữ luồng đăng nhập như `design/gdd/authentication-account-system.md`.
 - **Nhân vật**: chủ dự án chọn "Chờ vẽ nhân vật mới" thay cho hai phương án được đưa ra cùng câu hỏi ("Gắn bộ mẫu Vanguard GĐ3" và "Tạm dùng sprite cũ"); flipbook proxy rỗng `/Game/Art/Characters/Vanguard/flipbooks/FB_Vanguard_Idle` và `/Game/Art/Characters/Boss/flipbooks/FB_Golem_Idle` giữ nguyên. Mục 🛑 chơi thử với art GĐ3 (`production/ROADMAP.md:104`) không đổi.
+
+**Camera FOV 30° (bổ sung 2026-11-30)**
+
+> **Nguồn**: chủ dự án muốn môi trường đẹp gần Albion Online nhưng chọn "Giữ pixel art, nâng cấp (Recommended)". Claude chỉ ra FOV 90° làm pixel art méo (xa nhỏ gần to, hàng rào hở khớp, ô đất lộ rõ). Hộp chọn (gắn 🛑 vì đổi dòng "FOV camera: 90°" ở mục "Cảm giác chơi" phía trên): "FOV hẹp ~30°, cần xa hơn (Recommended)".
+
+- **`FieldOfView` = 30°**, phối cảnh Perspective; **`TargetArmLength` = 5225 cm** (= 1400 / tan 15°, giữ bề rộng ngang của khung nhìn tại vị trí nhân vật; phần mặt đất thấy được phía trên màn hình ngắn lại, phía dưới dài ra). Pitch −45°, Yaw 45° không đổi. Áp cho camera gameplay (`FollowCamera` của nhân vật); camera màn đăng nhập/chọn nhân vật không đổi. Thay dòng "FOV camera: 90°" ở mục "Cảm giác chơi".
+- Code: `PAIsometricMovementMath.h` (`kDefaultCameraFieldOfView`, `kDefaultTargetArmLength`), `PABaseCharacter.cpp` đặt FOV tường minh; test camera cập nhật theo. GDD `isometric-controller.md` sửa tại chỗ.
+- **Cự ly camera giữ 5225 cm (cùng ngày)**: Claude báo mặt đất thấy được phía trên màn hình (16:9) giảm từ ~25 m xuống ~13 m, tầm cung 12–16 m có thể vượt mép trên, và đưa phương án kéo xa 6400 cm (thấy ~16 m, mọi thứ nhỏ ~18%). Chủ dự án chọn "Giữ 5225 cm".
