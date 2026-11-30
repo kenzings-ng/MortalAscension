@@ -70,7 +70,7 @@ flowchart LR
 ```
 
 - **Chuột / Bàn Phím (KBM):** Nhân vật luôn xoay mặt về vị trí con trỏ chuột trên mặt đất (thông qua hàm `DeprojectScreenToWorld`). Người chơi có thể vừa lùi về phía sau vừa vung kiếm/bắn tên về phía trước mặt.
-- **Tay Cầm (Gamepad Twin-Stick):** Cần Trái điều khiển hướng chạy 360°, Cần Phải điều khiển hướng ngắm với ngưỡng Deadzone = 0.2. Khi buông cần phải, nhân vật giữ nguyên hướng ngắm cũ hoặc tự động xoay theo hướng chạy.
+- **Tay Cầm (Gamepad Twin-Stick):** Cần Trái điều khiển hướng chạy 360°, Cần Phải điều khiển hướng ngắm với ngưỡng Deadzone = 0.2. Khi buông cần phải, nhân vật giữ nguyên hướng ngắm cũ hoặc tự động xoay theo hướng chạy. *(2026-11-30: tay cầm chưa có nút chạy nên luôn đi bộ 45%; chờ chủ dự án chọn nút — DECISIONS §13 "Nhân vật test".)*
 
 ### States and Transitions
 
