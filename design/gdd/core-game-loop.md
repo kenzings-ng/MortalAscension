@@ -93,7 +93,7 @@ Vòng tuần hoàn giữ chân người chơi qua nhiều tuần và tháng:
    - Cường hóa trang bị từ $+1$ đến $+10$.
    - **Khảm linh hồn Boss (Boss Soul Socketing):** Biến đổi đặc tính vũ khí (ví dụ: khảm *Core of the Stone Golem* giúp đòn đánh thường có xác suất gây chấn động diện rộng).
 2. **Cây Chức nghiệp 16 Class (16-Class Progression Tree):**
-   - Khởi đầu với 4 Class Sơ cấp (Bậc T1): **Vanguard** (Tiên Phong), **Ranger** (Xạ Thủ), **Arcanist** (Bí Thuật Sư), **Acolyte** (Tập Sự).
+   - Sau phần mở đầu ~15–20 phút (khoảng cấp 3–5, số chốt khi cân bằng) với bộ cơ bản chung (chưa có class; chi tiết phần mở đầu, vũ khí thô, chỉ số và số cấp chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt), người chơi hoàn thành nhiệm vụ thử thách riêng của 1 trong 4 Class Sơ cấp (Bậc T1) để nhận class đầu tiên: **Vanguard** (Tiên Phong), **Ranger** (Xạ Thủ), **Arcanist** (Bí Thuật Sư), **Acolyte** (Tập Sự).
    - Mở khóa các Class Trung cấp (Bậc T2), Cao cấp (Bậc T3) và Apex Class (Bậc T4 - God Slayer) thông qua việc tìm kiếm cổ tịch, hoàn thành kỳ ngộ và thử thách bí ẩn trong thế giới (chi tiết xem tại `advanced-classes.md`).
 3. **Hệ thống Kinh tế & Điểm Danh Dự (Karma & Smuggler Economy):**
    - Vàng là tiền tệ lưu thông chính, dùng sửa chữa, mua công thức và giao dịch.

@@ -28,7 +28,7 @@
 ## Rules
 
 1. **Tuyệt đối không dựng lại thần**: Gom mảnh thần để lắp lại xác thần bị coi là đại tội báng bổ đối với sự hy sinh của vị thần (`world-bible.md:65-66`).
-2. **Không ban class**: Theo luật 4 (`world-bible.md:29`), **class đến từ giác ngộ, không phải được ban** (mở khóa qua tạo nhân vật, Quyển Trục hoặc kỳ ngộ dã ngoại ở `advanced-classes.md:16-18`). `The Amber See` không "cấp" hay "mở khóa" class qua huấn luyện; giáo hội chỉ truyền nghi lễ, giữ kinh điển và dẫn đường cho các cuộc thanh tẩy thánh địa.
+2. **Không ban class**: Theo luật 4 (`world-bible.md:29`), **class đến từ giác ngộ, không phải được ban** (class đầu tiên nhận qua nhiệm vụ thử thách T1 sau phần mở đầu; class bậc cao mở khóa qua Quyển Trục hoặc kỳ ngộ dã ngoại ở `advanced-classes.md:16-18`; chọn nghề chỉ là bước gameplay, không thêm ý nghĩa cốt truyện). `The Amber See` không "cấp" hay "mở khóa" class qua huấn luyện; giáo hội chỉ truyền nghi lễ, giữ kinh điển và dẫn đường cho các cuộc thanh tẩy thánh địa.
 3. **Chỉ chép, không viết thêm chữ thần**: Khi lưu truyền kinh văn từ tàn tích, tu sĩ chỉ chép lại những chữ thần đã có (`world-bible.md:27`).
 4. **Sắc thái hình ảnh**: Giữ **Tràng Hạt** trung cổ (`tone-guide.md:29`); `Seraph` mang cánh là ánh sáng mảnh thần nhưng chân chạm đất (`tone-guide.md:39`; `DECISIONS.md:43`); `Inquisitor` dùng Chùy 1 tay (`Weapon.1H.Mace`, `DECISIONS.md:134`).
 

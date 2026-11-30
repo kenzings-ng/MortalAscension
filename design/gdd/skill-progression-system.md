@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15  
+> **Last Updated**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15  
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS GameplayAbility & Item Data Assets)
 
@@ -255,7 +255,7 @@ flowchart TD
 
 ## Acceptance Criteria
 
-- [ ] **AC-1 (Starter Skills):** Khi tạo nhân vật thuộc bất kỳ class nào trong 16 class, nhân vật lập tức sở hữu sẵn 2 kỹ năng chủ động và 1 nội tại trong thanh phím nóng với cấp độ 1, thi triển được ngay.
+- [ ] **AC-1 (Starter Skills):** Sau phần mở đầu ~15–20 phút (dùng bộ cơ bản chung: đánh thường và lướt né, chưa có kỹ năng class; chi tiết phần mở đầu, bộ cơ bản chung, nhiệm vụ thử thách và số cấp chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt), khi nhận class đầu tiên (1 trong 4 class T1) qua nhiệm vụ thử thách, hoặc khi khởi tạo/mở khóa một class khác trong cây 16 class, nhân vật sở hữu sẵn 2 kỹ năng chủ động và 1 nội tại của class đó trong thanh phím nóng ở cấp độ 1, thi triển được ngay.
 - [ ] **AC-2 (Class-Lock Validation):** Khi dùng Sách Kỹ Năng, hệ thống chặn việc học và hiển thị thông báo *"Chức nghiệp không phù hợp"* nếu nhân vật không đúng `RequiredClassTag`.
 - [ ] **AC-3 (Slot Limits Enforced):** Người chơi không thể kích hoạt nhiều hơn 4 kỹ năng chủ động và 3 nội tại cùng một lúc.
 - [ ] **AC-4 (Salvage Loop):** Phân rã sách khác Class tại NPC trả về chính xác số lượng Tàn Trang Kỹ Năng (Skill Shards) tương ứng với độ hiếm của sách.

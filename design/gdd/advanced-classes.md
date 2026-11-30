@@ -13,7 +13,7 @@
 ## 1. Cấu Trúc Cây Chuyển Chức 4 Nhánh (The 4 Class Lines)
 
 Hệ thống chức nghiệp trong Mortal Ascension được tổ chức theo cấu trúc phân nhánh hình cây gồm 4 Bậc tiến trình rõ rệt:
-- **Bậc 1 (T1 Sơ Cấp - Foundational)**: Có sẵn từ màn hình tạo nhân vật, là gốc rễ của 4 Nhánh chính (`Guard`, `Scout`, `Caster`, `Faith`).
+- **Bậc 1 (T1 Sơ Cấp - Foundational)**: Là gốc rễ của 4 Nhánh chính (`Guard`, `Scout`, `Caster`, `Faith`). Không chọn ở màn tạo nhân vật; sau phần mở đầu ~15–20 phút (khoảng cấp 3–5, số chốt khi cân bằng) bằng bộ cơ bản chung, người chơi nhận class đầu tiên bằng nhiệm vụ thử thách riêng của class T1 đó (chỉ là bước gameplay, cốt truyện tia lửa của vị thần giữ nguyên; chi tiết nhiệm vụ, vũ khí thô, chỉ số và số cấp chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt).
 - **Bậc 2 (T2 Trung Cấp - Specialization)**: Chuyên hóa phong cách chiến đấu, mở khóa qua Quyển Trục Tinh Anh (Rare Promotion Scroll) hoặc kỳ ngộ dã ngoại.
 - **Bậc 3 (T3 Cao Cấp - Mastery)**: Làm chủ sức mạnh tối thượng, mở khóa qua Quyển Trục Lãnh Chúa (Epic Promotion Scroll / Boss Soul Relic).
 - **Bậc 4 (T4 Ẩn - Apex / Mythic)**: Danh hiệu siêu việt, mở khóa qua Thử Thách No-Hit kết hợp điều kiện tiến trình đa nhánh.

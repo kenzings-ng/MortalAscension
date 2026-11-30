@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-30 (§13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại); 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -352,3 +352,14 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - **Menu Hệ Thống (Q8)**: bấm [ESC] ngoài giao tranh khi không có modal mở → Tiếp tục / Cài đặt & Trợ năng / Đổi nhân vật / Đăng xuất; thế giới online không dừng. Safe Zone chỉ hiện viền vàng báo miễn sát thương; bỏ phần tạm dừng game khi chơi một mình ở `accessibility-requirements.md:123`.
 - **Màn tạo/chọn nhân vật: chưa chốt.** Cùng ngày chủ dự án đề xuất luồng chọn nghề mới (không chọn nghề khi tạo nhân vật), sẽ ghi ở một PR tài liệu riêng (nhánh `docs/class-choice-quest-flow`); khối này không chốt thiết kế màn đó.
 - GDD (`combat-hud.md`, `interaction-patterns.md`, `art-bible.md`, `merchant-economy.md:180`, `attributes-system.md:169`, `multiplayer-coop.md:262`, `accessibility-requirements.md`) sửa ở một đầu việc tài liệu riêng; CommonUI + HUD thật, đổi binding, Menu Hệ Thống và art UI theo lô là các đầu việc riêng (danh sách ở file nguồn, mục 5).
+
+**Chọn nghề qua nhiệm vụ sau phần mở đầu (bổ sung 2026-11-29)**
+
+> **Nguồn**: chủ dự án đề xuất trong phiên Claude Code ngày 2026-11-29, nguyên văn: "tôi mới nghĩ ra 1 cách mới, khi mới bắt đầu người chơi không cần chọn chức nghiệp, sau khi tạo nhân vật vào game trải nghiệm 1 số nhiệm vụ thì mới làm nhiệm vụ chọn nghề"; rồi trả lời hộp chọn: "Bộ cơ bản chung", "Mỗi nghề một nhiệm vụ", "Ngắn ~15–20 phút", "chọn nghè chỉ là bước gameplay, không thêm ý nghĩa cốt truyện"; về tia lửa của vị thần (world bible N3): "Giữ nguyên"; ghi vào DECISIONS và sửa GDD: "Ghi và sửa GDD (Recommended)".
+
+- **Tạo nhân vật không chọn nghề**: màn tạo nhân vật chỉ gồm tên, giới tính (nam/nữ — khối N5 lô 1) và ngoại hình. Thay quy định "4 class cơ bản mở khóa miễn phí ngay từ màn hình tạo nhân vật" ở `design/gdd/foundational-classes.md:42` và màn chọn 1 trong 4 class ở `:405-406`.
+- **Phần mở đầu ~15–20 phút** (khoảng cấp 3–5, số chốt khi cân bằng): nhân vật chiến đấu bằng **bộ cơ bản chung** — một vũ khí thô, đánh thường và lướt né, không có kỹ năng class.
+- **Chọn nghề**: mỗi class T1 (Vanguard, Ranger, Arcanist, Acolyte) có **một nhiệm vụ thử thách riêng**; hoàn thành nhiệm vụ nào thì nhận class đó làm class đầu tiên. Đây chỉ là bước gameplay, không thêm ý nghĩa cốt truyện; cốt truyện tia lửa của vị thần (khối N3) giữ nguyên.
+- Các luật class khác không đổi (đổi class chỉ tại Tòa Thành, cây chuyển chức §2, class chính/phụ §3).
+- GDD chưa có hệ thống nhiệm vụ: nội dung nhiệm vụ mở đầu, nhiệm vụ thử thách từng class, bộ cơ bản chung (vũ khí, chỉ số) và số cấp cần một GDD mới, đưa chủ dự án duyệt. Code (màn chọn nhân vật `PACharacterSelectTypes`, pawn khởi đầu, lưu class) sửa ở đầu việc code riêng.
+- **3 class T1 còn lại (bổ sung 2026-11-30)**: nhiệm vụ thử thách chỉ dùng để nhận class đầu tiên; sau đó người chơi đổi tự do sang 3 class T1 còn lại tại Tòa Thành như luật hiện có (`design/gdd/foundational-classes.md:164`, `:295-297`). Chủ dự án trả lời hộp chọn ngày 2026-11-30, nguyên văn: "Đổi tự do như cũ (Recommended)".
