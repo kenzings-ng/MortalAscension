@@ -1578,4 +1578,5 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - GDD dùng `GlobalTimeDilation = 0.1` (`design/gdd/dash-evasion.md:130`), mà trong co-op thì giá trị này ảnh hưởng mọi người chơi và cả server. Đây là câu hỏi cho chủ dự án; ghi chú trong `game-feel` dặn agent không tự đổi.
   - `Tests/README.md:36` vẫn hướng dẫn chạy test bằng `; Quit`, trái với `PROGRESS.md` §1. Log `Tests/evidence/ash-b03-automation.log` chạy với `; Quit` mà vẫn đủ 94/94. Cần một đầu việc riêng để thống nhất cách chạy.
   - CLAUDE.md nhập `.claude/docs/*.md` nhưng thư mục này không có trong repo (có từ trước PR này).
-- **Trạng thái**: push nhánh `chore/claude-skills-gamedev` lên `origin` và mở PR; chưa merge.
+- **Trạng thái**: push nhánh `chore/claude-skills-gamedev` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
+- **Cập nhật sau merge (2026-11-30)**: PR #94; nhánh push tại `d9e4b4e7` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass trên `d9e4b4e7`; "Run UE Automation Tests" skipped (chỉ chạy tay; PR không đổi code). Chủ dự án nói "Merge when green"; squash merge với `--match-head-commit d9e4b4e7f4b0a0d05a91d78cd4d5ff6b323bd5a9`, commit trên main `1faafbb8244be4a017c65f082f338f51357fe47a` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `1faafbb8` trùng cây của `d9e4b4e7` (`ebaec6ce`).
