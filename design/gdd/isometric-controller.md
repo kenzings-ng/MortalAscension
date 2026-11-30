@@ -110,9 +110,9 @@ $$\vec{CurrentOffset} = \text{FInterpTo}(\vec{CurrentOffset}, \vec{TargetOffset}
 
 ### 3. Công Thức Vận Tốc Chuẩn Hóa (Velocity Normalization)
 
-$$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \times (1 - \text{ExhaustedPenalty})$$
+$$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \times (1 - \text{ExhaustedPenalty}) \times \text{WalkFactor}$$ *(WalkFactor: 1.0 khi giữ Shift chạy, 0.45 khi đi bộ (mặc định), chỉ áp khi đi trên mặt đất — 2026-11-30)*
 
-- Khi Kiệt Sức (`State.Exhausted`): $\text{Penalty} = 0.25 \rightarrow \vec{Velocity} = 412.5\text{ cm/s}$.
+- Khi Kiệt Sức (`State.Exhausted`): $\text{Penalty} = 0.25 \rightarrow \vec{Velocity} = 412.5\text{ cm/s}$ (khi chạy; đi bộ 185.6 cm/s — 2026-11-30).
 - Khi chạy chéo (W+D): Chiều dài vector input $\sqrt{1^2 + 1^2} = 1.414$ được ép chuẩn hóa về $1.0$, giữ tốc độ chạy chéo bằng đúng $550\text{ cm/s}$ (khi giữ Shift; đi bộ chéo đúng 45% — 2026-11-30).
 
 ---

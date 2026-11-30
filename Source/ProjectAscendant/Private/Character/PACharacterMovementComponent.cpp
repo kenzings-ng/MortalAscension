@@ -20,6 +20,14 @@ void UPACharacterMovementComponent::UpdateFromCompressedFlags(uint8 Flags)
 	bWantsToWalk = (Flags & FSavedMove_Character::FLAG_Custom_0) != 0;
 }
 
+bool UPACharacterMovementComponent::ClientUpdatePositionAfterServerUpdate()
+{
+	const bool bRealWantsToWalk = bWantsToWalk;
+	const bool bResult = Super::ClientUpdatePositionAfterServerUpdate();
+	bWantsToWalk = bRealWantsToWalk;
+	return bResult;
+}
+
 FNetworkPredictionData_Client* UPACharacterMovementComponent::GetPredictionData_Client() const
 {
 	if (!ClientPredictionData)

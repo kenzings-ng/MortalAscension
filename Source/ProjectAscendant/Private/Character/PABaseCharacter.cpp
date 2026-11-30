@@ -332,7 +332,7 @@ void APABaseCharacter::SetWalking(bool bInWalking)
 	}
 }
 
-bool APABaseCharacter::IsWalking() const
+bool APABaseCharacter::WantsToWalk() const
 {
 	const UPACharacterMovementComponent* Move = Cast<UPACharacterMovementComponent>(GetCharacterMovement());
 	return Move && Move->WantsToWalk();

@@ -195,11 +195,10 @@ void APABasePlayerController::PlayerTick(float DeltaTime)
 
 	if (IsLocalController())
 	{
-		// Đi bộ mặc định, giữ Shift (hoặc nhấn giữ cần trái tay cầm) để chạy (DECISIONS §13 "Nhân vật test", 2026-11-30)
+		// Đi bộ mặc định, giữ Shift để chạy (DECISIONS §13 "Nhân vật test", 2026-11-30). Tay cầm chưa có nút chạy.
 		if (APABaseCharacter* WalkingChar = Cast<APABaseCharacter>(GetPawn()))
 		{
-			const bool bRunHeld = IsInputKeyDown(EKeys::LeftShift) || IsInputKeyDown(EKeys::RightShift)
-				|| IsInputKeyDown(EKeys::Gamepad_LeftThumbstick);
+			const bool bRunHeld = IsInputKeyDown(EKeys::LeftShift) || IsInputKeyDown(EKeys::RightShift);
 			WalkingChar->SetWalking(!bRunHeld);
 		}
 

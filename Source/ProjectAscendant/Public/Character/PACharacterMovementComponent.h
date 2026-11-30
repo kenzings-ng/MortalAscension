@@ -31,6 +31,9 @@ public:
 	/** Public để test round-trip compressed flags. */
 	virtual void UpdateFromCompressedFlags(uint8 Flags) override;
 
+	/** Replay saved moves ghi đè bWantsToWalk; giữ lại input hiện tại sau replay (giống bWantsToCrouch của engine). */
+	virtual bool ClientUpdatePositionAfterServerUpdate() override;
+
 private:
 	bool bWantsToWalk = false;
 };

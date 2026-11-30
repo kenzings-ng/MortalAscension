@@ -85,7 +85,7 @@ public:
 	void SetWalking(bool bInWalking);
 
 	UFUNCTION(BlueprintPure, Category = "ProjectAscendant|Locomotion")
-	bool IsWalking() const;
+	bool WantsToWalk() const;
 
 	// -------------------------------------------------------------------------
 	// Decoupled Aiming & PaperZD Orientation (Story 002)

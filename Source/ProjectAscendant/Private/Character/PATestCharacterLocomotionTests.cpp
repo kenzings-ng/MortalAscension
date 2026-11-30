@@ -14,6 +14,7 @@
  * - AC-1: nhân vật người chơi và Boss dùng UPACharacterMovementComponent.
  * - AC-2: GetMaxSpeed: chạy = MaxWalkSpeed; đi bộ = 45%; cộng dồn với phạt Kiệt Sức; chỉ khi đi trên mặt đất.
  * - AC-3: cờ đi bộ đi cùng saved move qua FLAG_Custom_0 (client -> server) và move khác cờ không gộp.
+ * - AC-5: client tạo saved move kiểu FPASavedMove_Character (cờ thật sự được gửi); SetWalking bỏ qua nhân vật không do máy này điều khiển.
  * - AC-4: với cả 3 class T1, đi bộ nằm giữa 10 và 280 cm/s (hoạt ảnh Walk), chạy >= 280 (hoạt ảnh Run).
  */
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(
@@ -28,7 +29,7 @@ bool FPATestCharacterLocomotionTests::RunTest(const FString& Parameters)
 		Cast<UPACharacterMovementComponent>(GetDefault<APABaseCharacter>()->GetCharacterMovement()) != nullptr);
 	TestTrue(TEXT("AC-1: APAStoneGolemBoss kế thừa UPACharacterMovementComponent"),
 		Cast<UPACharacterMovementComponent>(GetDefault<APAStoneGolemBoss>()->GetCharacterMovement()) != nullptr);
-	TestFalse(TEXT("AC-1: mặc định không đi bộ (AI/Boss đủ tốc độ)"), GetDefault<APABaseCharacter>()->IsWalking());
+	TestFalse(TEXT("AC-1: mặc định không đi bộ (AI/Boss đủ tốc độ)"), GetDefault<APABaseCharacter>()->WantsToWalk());
 
 	// AC-2
 	{
@@ -67,6 +68,30 @@ bool FPATestCharacterLocomotionTests::RunTest(const FString& Parameters)
 		Old.bSavedWantsToWalk = true;
 		const FSavedMovePtr NewMove = MakeShared<FPASavedMove_Character>();
 		TestFalse(TEXT("AC-3: move đi bộ và move chạy không được gộp"), Old.CanCombineWith(NewMove, nullptr, 1.0f));
+	}
+
+	// AC-5
+	{
+		UPACharacterMovementComponent* Move = NewObject<UPACharacterMovementComponent>();
+		FNetworkPredictionData_Client_Character* ClientData = static_cast<FNetworkPredictionData_Client_Character*>(Move->GetPredictionData_Client());
+		if (TestNotNull(TEXT("AC-5: có prediction data client"), ClientData))
+		{
+			const FSavedMovePtr Allocated = ClientData->AllocateNewMove();
+			// Không có RTTI: so bảng hàm ảo với một FPASavedMove_Character mẫu để biết đúng kiểu trước khi ép kiểu.
+			const FPASavedMove_Character Reference;
+			const bool bIsPAMove = Allocated.IsValid()
+				&& *reinterpret_cast<void* const*>(Allocated.Get()) == *reinterpret_cast<void* const*>(&Reference);
+			if (TestTrue(TEXT("AC-5: AllocateNewMove trả FPASavedMove_Character"), bIsPAMove))
+			{
+				static_cast<FPASavedMove_Character*>(Allocated.Get())->bSavedWantsToWalk = true;
+				TestTrue(TEXT("AC-5: move do client cấp phát gửi FLAG_Custom_0 khi đi bộ"),
+					(Allocated->GetCompressedFlags() & FSavedMove_Character::FLAG_Custom_0) != 0);
+			}
+		}
+
+		APABaseCharacter* NotLocal = NewObject<APABaseCharacter>();
+		NotLocal->SetWalking(true);
+		TestFalse(TEXT("AC-5: SetWalking bỏ qua nhân vật không điều khiển cục bộ"), NotLocal->WantsToWalk());
 	}
 
 	// AC-4
