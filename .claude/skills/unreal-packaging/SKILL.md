@@ -28,8 +28,10 @@ description: >
 >   players, Minimal for monsters and bosses). See `production/DECISIONS.md` §11 and
 >   `docs/architecture/adr-0001-*.md`, `adr-0002-*.md`. Plain `ReplicatedUsing`
 >   examples in this skill are generic, not the project pattern.
-> - The project also ships a Dedicated Server target (ADR-0001), which this skill does
->   not cover.
+> - The architecture uses Dedicated Servers (ADR-0001), but there is no Server target
+>   yet (`Source/` has only the Game and Editor targets; replication tests run
+>   `UnrealEditor -server`). Adding one is a separate task. This skill does not cover
+>   server packaging.
 <!-- /project-ascendant-note -->
 
 # Unreal Packaging & Cooking

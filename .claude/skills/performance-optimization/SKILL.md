@@ -21,8 +21,10 @@ description: >
 >   no CI, `Config/*.ini` or build-pipeline changes unless the task asks for them.
 > - Related skills named below that are not in `.claude/skills/` are not installed here.
 >
-> **Performance in this project.** Profiling scripts already exist in `Scripts/`
-> (`perf_profile_paper2d_batches.py`, `run_insights_combat_profile.py`).
+> **Performance in this project.** `Scripts/perf_profile_paper2d_batches.py` is an
+> offline draw-call estimate on a random scene, not a measurement: never report its
+> numbers as measured. `Scripts/run_insights_combat_profile.py` captures Insights/CSV
+> in the editor: label its numbers as editor numbers, not packaged-build results.
 <!-- /project-ascendant-note -->
 
 # Performance optimization

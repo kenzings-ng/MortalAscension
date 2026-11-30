@@ -25,7 +25,8 @@ description: >
 > `design/gdd/combat-system.md` for hit-stop and `design/gdd/dash-evasion.md` for time
 > dilation), not the defaults below. Any change to how the game feels stops for the
 > owner's approval (`CLAUDE.md`). In co-op, global time scale affects every player and
-> the server, so follow the GDD rather than this skill's global hit-stop pattern.
+> the server. The GDD's use of global time dilation in co-op is an open question for
+> the owner: follow the GDD and do not change it on your own.
 <!-- /project-ascendant-note -->
 
 # Game feel (juice)

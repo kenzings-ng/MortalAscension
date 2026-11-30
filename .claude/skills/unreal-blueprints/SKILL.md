@@ -29,7 +29,8 @@ description: >
 >   players, Minimal for monsters and bosses). See `production/DECISIONS.md` §11 and
 >   `docs/architecture/adr-0001-*.md`, `adr-0002-*.md`. Plain `ReplicatedUsing`
 >   examples in this skill are generic, not the project pattern.
-> - Tests live in `Source/ProjectAscendant/Private/Tests/...` and are named
+> - Tests live in `Source/ProjectAscendant/Private/Tests/...` or
+>   `Source/ProjectAscendant/Private/<System>/PA*Tests.cpp` and are named
 >   `ProjectAscendant.[System].[Feature]` (`Tests/README.md`). Tests outside that
 >   prefix (for example `Project.Functional Tests...`) are not picked up by the gate.
 > - Run them with `Tools/QA/run_headless_tests.sh --ue` (it also runs the GDD and
@@ -37,7 +38,8 @@ description: >
 >   `UE_EDITOR_PATH`). The script uses `-TestExit` and checks Passed equals Discovered;
 >   `production/PROGRESS.md` §1 records runs cut short by `-ExecCmds="...;Quit"`.
 > - Gameplay and combat changes also need the headless replication test with 1 server
->   and at least 2 clients: `run_headless_tests.sh --net-replication` (DECISIONS §11).
+>   and at least 2 clients: `run_headless_tests.sh --net-replication` (DECISIONS §11;
+>   it also needs `UE_EDITOR_PATH` on Windows).
 > - The script runs with `-nullrhi`. Tests that need a renderer are not run by it:
 >   report them as "not run", never as PASS.
 <!-- /project-ascendant-note -->
