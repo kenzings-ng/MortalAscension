@@ -333,3 +333,14 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - **Từ vựng (C4-A)**: sửa từ lệch tông của 6 class nhánh Hộ Vệ ngay trong N5; kỹ năng "Judgement Cut" đổi tên **Rift Sever** (VB3-A, tránh trùng IP).
 - **Asset cũ (C9-B)**: 4 file paperdoll nữ `T_Hero_Female_Female_*` giữ ở khu legacy để tham khảo (không xóa, không nạp runtime); bộ mới làm theo N5 + G1. Tabard đỏ `CrimsonSash` và khiên Heater làm lại đúng Worn Azure + khiên vuông ở Giai đoạn 4 (C5-A).
 - Code, script, story và test còn theo thiết kế cũ (socket mào, DisplayName "Khí Công (Monk)" → "Tín Đồ (Faith)", comment vũ khí, trường giới tính, đủ 16 class trong enum/script) sửa ở một đầu việc code riêng; danh sách ở mục Contradictions Check của từng sheet.
+
+**Chọn nghề qua nhiệm vụ sau phần mở đầu (bổ sung 2026-11-29)**
+
+> **Nguồn**: chủ dự án đề xuất trong phiên Claude Code ngày 2026-11-29, nguyên văn: "tôi mới nghĩ ra 1 cách mới, khi mới bắt đầu người chơi không cần chọn chức nghiệp, sau khi tạo nhân vật vào game trải nghiệm 1 số nhiệm vụ thì mới làm nhiệm vụ chọn nghề"; rồi trả lời hộp chọn: "Bộ cơ bản chung", "Mỗi nghề một nhiệm vụ", "Ngắn ~15–20 phút", "chọn nghè chỉ là bước gameplay, không thêm ý nghĩa cốt truyện"; về tia lửa của vị thần (world bible N3): "Giữ nguyên"; ghi vào DECISIONS và sửa GDD: "Ghi và sửa GDD (Recommended)".
+
+- **Tạo nhân vật không chọn nghề**: màn tạo nhân vật chỉ gồm tên, giới tính (nam/nữ — khối N5 lô 1) và ngoại hình. Thay quy định "4 class cơ bản mở khóa miễn phí ngay từ màn hình tạo nhân vật" ở `design/gdd/foundational-classes.md:42` và màn chọn 1 trong 4 class ở `:405-406`.
+- **Phần mở đầu ~15–20 phút** (khoảng cấp 3–5, số chốt khi cân bằng): nhân vật chiến đấu bằng **bộ cơ bản chung** — một vũ khí thô, đánh thường và lướt né, không có kỹ năng class.
+- **Chọn nghề**: mỗi class T1 (Vanguard, Ranger, Arcanist, Acolyte) có **một nhiệm vụ thử thách riêng**; hoàn thành nhiệm vụ nào thì nhận class đó làm class đầu tiên. Đây chỉ là bước gameplay, không thêm ý nghĩa cốt truyện; cốt truyện tia lửa của vị thần (khối N3) giữ nguyên.
+- Các luật class khác không đổi (đổi class chỉ tại Tòa Thành, cây chuyển chức §2, class chính/phụ §3).
+- GDD chưa có hệ thống nhiệm vụ: nội dung nhiệm vụ mở đầu, nhiệm vụ thử thách từng class, bộ cơ bản chung (vũ khí, chỉ số) và số cấp cần một GDD mới, đưa chủ dự án duyệt. Code (màn chọn nhân vật `PACharacterSelectTypes`, pawn khởi đầu, lưu class) sửa ở đầu việc code riêng.
+- **3 class T1 còn lại (bổ sung 2026-11-30)**: nhiệm vụ thử thách chỉ dùng để nhận class đầu tiên; sau đó người chơi đổi tự do sang 3 class T1 còn lại tại Tòa Thành như luật hiện có (`design/gdd/foundational-classes.md:164`, `:295-297`). Chủ dự án trả lời hộp chọn ngày 2026-11-30, nguyên văn: "Đổi tự do như cũ (Recommended)".

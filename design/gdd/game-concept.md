@@ -101,7 +101,7 @@ Một thế giới nơi cấp độ không thể che giấu sự non nớt, và 
 ### Chi tiết 16 Chức Nghiệp:
 
 #### BẬC T1: 4 Class Sơ Cấp (Foundational)
-*Có sẵn ngay khi tạo nhân vật. Ưu thế: Cây kỹ năng đa dụng nhất, chi phí nâng cấp rẻ hơn 40%, dễ phối trang bị và mix skill, không bao giờ bị lỗi thời ở endgame.*
+*Không chọn ở màn tạo nhân vật: sau phần mở đầu ~15–20 phút, người chơi nhận class đầu tiên bằng nhiệm vụ thử thách riêng của class đó (chi tiết phần mở đầu, nhiệm vụ thử thách, bộ cơ bản chung và số cấp chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt). Ưu thế: Cây kỹ năng đa dụng nhất, chi phí nâng cấp rẻ hơn 40%, dễ phối trang bị và mix skill, không bao giờ bị lỗi thời ở endgame.*
 
 | STT | Tên Class | Vũ Khí Đặc Trưng | Phong Cách Chiến Đấu & Kỹ Năng Độc Đáo |
 | :---: | :--- | :--- | :--- |

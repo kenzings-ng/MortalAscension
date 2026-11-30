@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (N5 lô 1, C4-A: sửa từ vựng kỹ năng Vanguard — Trảm Vòng Cung, Ý Chí Thép); 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
+> **Last Updated**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N5 lô 1, C4-A: sửa từ vựng kỹ năng Vanguard — Trảm Vòng Cung, Ý Chí Thép); 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS & Enhanced Input)
 
@@ -39,7 +39,7 @@ Hệ thống 4 Chức Nghiệp Nền Tảng mang đến trải nghiệm nhập v
 ### Core Rules
 
 #### 1. Quy Chuẩn Khởi Tạo & Bảng Chỉ Số Nền Tảng (Baseline Stats & Attributes)
-Tất cả 4 Class cơ bản được mở khóa miễn phí ngay từ màn hình tạo nhân vật, đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Foundational)** của 4 Nhánh chức nghiệp: **Guard**, **Scout**, **Caster**, và **Faith** (theo [`advanced-classes.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/advanced-classes.md)). Khi chọn một class, nhân vật nhận đúng thẻ nhận diện chức nghiệp phẳng (`Class.Line.Guard.Vanguard`, `Class.Line.Scout.Ranger`, `Class.Line.Caster.Arcanist`, `Class.Line.Faith.Acolyte`), khởi tạo bộ trang bị Bậc 1 và nạp bảng chỉ số thuộc tính vào `UAscendantAttributeSet`:
+Tất cả 4 Class cơ bản đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Foundational)** của 4 Nhánh chức nghiệp: **Guard**, **Scout**, **Caster**, và **Faith** (theo [`advanced-classes.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/advanced-classes.md)). Không class nào được chọn ở màn hình tạo nhân vật (màn tạo nhân vật chỉ gồm tên, giới tính nam/nữ và ngoại hình). Sau phần mở đầu ~15–20 phút (khoảng cấp 3–5, số chốt khi cân bằng) chiến đấu bằng bộ cơ bản chung (một vũ khí thô, đánh thường và lướt né, chưa có kỹ năng class), mỗi class T1 có một nhiệm vụ thử thách riêng; hoàn thành nhiệm vụ nào thì nhận class đó làm class đầu tiên (chỉ là bước gameplay, không thêm ý nghĩa cốt truyện; chi tiết phần mở đầu, nhiệm vụ thử thách, vũ khí thô, chỉ số và số cấp chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt). Khi nhận một class, nhân vật nhận đúng thẻ nhận diện chức nghiệp phẳng (`Class.Line.Guard.Vanguard`, `Class.Line.Scout.Ranger`, `Class.Line.Caster.Arcanist`, `Class.Line.Faith.Acolyte`), khởi tạo bộ trang bị Bậc 1 và nạp bảng chỉ số thuộc tính vào `UAscendantAttributeSet`:
 
 | Thuộc Tính (Attribute) | Tiên Phong (Vanguard) | Xạ Thủ (Ranger) | Bí Thuật Sư (Arcanist) | Tập Sự (Acolyte) | Ý Nghĩa Thiết Kế |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -49,7 +49,7 @@ Tất cả 4 Class cơ bản được mở khóa miễn phí ngay từ màn hìn
 | **Mana Tối Đa (Max Mana)** | 80 | 90 | **140** | 110 | Arcanist sở hữu bể mana khổng lồ để dội phép liên tục. |
 | **Thế Đứng (Max Posture)** | **120** | 90 | 80 | 110 | Khả năng chịu đòn đỡ phá vỡ thế đứng trước Boss. |
 | **Tốc Chạy (Move Speed)** | 520 cm/s | **570 cm/s** | 530 cm/s | 530 cm/s | Ranger có độ cơ động và tốc độ lướt né vượt trội. |
-| **Vũ Khí Khởi Đầu** | Kiếm Sắt + Khiên Sắt Vuông | Cung Săn Gỗ | Trượng Gỗ Khắc Ấn | Chùy Sắt + Hạt Khí | Xác định hoạt ảnh đòn đánh và bộ kỹ năng vũ khí chung. |
+| **Vũ Khí Khởi Đầu Của Class** (khác vũ khí thô của phần mở đầu) | Kiếm Sắt + Khiên Sắt Vuông | Cung Săn Gỗ | Trượng Gỗ Khắc Ấn | Chùy Sắt + Hạt Khí | Xác định hoạt ảnh đòn đánh và bộ kỹ năng vũ khí chung. |
 
 > [!NOTE]
 > **Quy Tắc Song Chức Nghiệp & Tiến Trình (Dual-Class & Dual-Track Progression)**:
@@ -147,8 +147,8 @@ Tất cả 4 Class cơ bản được mở khóa miễn phí ngay từ màn hìn
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Unselected: Màn hình chọn nhân vật
-    Unselected --> ClassInitialized: Người chơi chọn 1 trong 4 Class
+    [*] --> UnclassedPrologue: Tạo nhân vật (tên, giới tính, ngoại hình) -> Phần mở đầu ~15–20 phút (bộ cơ bản chung)
+    UnclassedPrologue --> ClassInitialized: Hoàn thành nhiệm vụ thử thách riêng của 1 trong 4 Class T1
     
     state ClassInitialized {
         [*] --> StarterLoadoutReady: Cấp thẻ ClassTag, 2 Active + 1 Passive
@@ -402,10 +402,10 @@ Tích hợp trực tiếp vào thanh trạng thái CommonUI của người chơi
   - 4 ô kỹ năng chủ động tương ứng các phím nóng `[Q]`, `[E]`, `[R]`, `[F]` đặt góc dưới bên phải, hiển thị icon kỹ năng, vòng tròn đếm ngược Cooldown và chỉ số Mana/Stamina tiêu hao góc dưới icon.
   - 3 ô ngọc nội tại hiển thị dạng biểu tượng tròn thu nhỏ dưới chân cột máu.
 
-### 2. Giao Diện Chọn Nhân Vật Khởi Đầu (Character Selection Screen)
-- Bố cục màn hình chọn 1 trong 4 Class:
+### 2. Giao Diện Tạo Nhân Vật & Bảng Thông Tin Class (Luồng Nhiệm Vụ Thử Thách)
+- Màn tạo nhân vật chỉ gồm tên, giới tính (nam/nữ) và ngoại hình (không chọn class; nhân vật vào phần mở đầu ~15–20 phút với bộ cơ bản chung, chi tiết chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt); **bảng thông tin class** (lúc và cách hiển thị trong luồng nhiệm vụ thử thách chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt) trình bày 4 Class T1 gồm:
   - Góc bên trái: Danh sách 4 thẻ chức nghiệp kèm danh hiệu và độ khó thao tác (sao từ 1 đến 5).
-  - Trung tâm: Sprite paperdoll 2D của nhân vật trong trang phục và vũ khí Bậc 1, biểu diễn hoạt ảnh chiến đấu đặc trưng khi được chọn.
+  - Trung tâm: Sprite paperdoll 2D của nhân vật trong trang phục và vũ khí Bậc 1, biểu diễn hoạt ảnh chiến đấu đặc trưng khi xem thử.
   - Góc bên phải: Biểu đồ Radar 5 trục thể hiện rõ rệt thế mạnh: **Sinh Tồn (Survival) — Sát Thương (Damage) — Cơ Động (Mobility) — Khống Chế (Control) — Hỗ Trợ (Support)**.
 
 ---
@@ -413,9 +413,9 @@ Tích hợp trực tiếp vào thanh trạng thái CommonUI của người chơi
 ## Acceptance Criteria
 
 - [ ] **AC-1 (Foundational Archetype Initialization):**
-  - **GIVEN** người chơi ở màn hình tạo nhân vật và lựa chọn bất kỳ class nào trong 4 Class Cơ Bản (Tiên Phong, Xạ Thủ, Bí Thuật Sư, Tập Sự),
-  - **WHEN** nhân vật đăng nhập vào thế giới lần đầu tiên,
-  - **THEN** nhân vật mang đúng thẻ `ClassTag`, sở hữu đúng bảng chỉ số nền tảng quy chuẩn trong `UAscendantAttributeSet`, được trang bị sẵn bộ vũ khí Bậc 1 tương ứng trên Paperdoll, và Action Deck kích hoạt sẵn 2 kỹ năng chủ động Cấp 1 (`Slot Q`, `Slot E`) cùng 1 kỹ năng nội tại Cấp 1.
+  - **GIVEN** người chơi đã tạo nhân vật (tên, giới tính, ngoại hình — chưa chọn class) và trải qua phần mở đầu ~15–20 phút bằng bộ cơ bản chung (đánh thường, lướt né; chi tiết chờ GDD hệ thống nhiệm vụ — chủ dự án duyệt),
+  - **WHEN** nhân vật hoàn thành nhiệm vụ thử thách riêng của bất kỳ class nào trong 4 Class Cơ Bản (Tiên Phong, Xạ Thủ, Bí Thuật Sư, Tập Sự),
+  - **THEN** nhân vật nhận class đó làm class đầu tiên, mang đúng thẻ `ClassTag`, sở hữu đúng bảng chỉ số nền tảng quy chuẩn trong `UAscendantAttributeSet`, được trang bị sẵn bộ vũ khí Bậc 1 tương ứng trên Paperdoll, và Action Deck kích hoạt sẵn 2 kỹ năng chủ động Cấp 1 (`Slot Q`, `Slot E`) cùng 1 kỹ năng nội tại Cấp 1.
 
 - [ ] **AC-2 (Vanguard Perfect Parry Precision):**
   - **GIVEN** Tiên Phong (Vanguard) đang đối mặt với đòn đánh cận chiến hoặc tầm xa của kẻ địch,
