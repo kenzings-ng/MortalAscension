@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-30 (§13 khối "Chạy thử vào thẳng game; nhân vật chờ art mới"; §13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại; §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); trước đó 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-30 (§13 khối "Chạy thử vào thẳng game; nhân vật chờ art mới"; §13 khối "Hướng màu art theo từng vùng, bỏ tông u tối chung"; §13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại; §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); trước đó 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -375,6 +375,16 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - **Góc vẽ**: tile mặt đất vẫn vẽ thẳng từ trên xuống 64×64 (không đổi luật camera ở khối "Chuẩn pixel art").
 - **Đặt tên khung**: tile dung nham động thêm hậu tố `_F01`…`_F04` sau tên (ví dụ `MA_TILE_ASH_LAVA_A_F01`, `MA_TILE_ASH_ASHLAVA_M0110_F03`).
 - Chưa kiểm: không asset nào của lô (tile và asset đứng) có lượt chỉnh tay hay validate trong Aseprite (MCP mở file cần quyền mà phiên Codex tắt; extension mất kết nối khi làm dung nham v3).
+
+**Hướng màu art theo từng vùng, bỏ tông u tối chung (bổ sung 2026-11-30)**
+
+> **Nguồn**: chủ dự án trong phiên Claude Code ngày 2026-11-30, khi bàn game tham khảo, nguyên văn: "cũng không phải dark fantasy mà màu sắc tuỳ theo map môi trường chứ không mang tông màu u tối như các game tận thế chiến tranh như sekiro hay dark souls". Hộp chọn cùng ngày: hướng màu = "Màu theo từng vùng (Recommended)" (câu hỏi gắn 🛑 vì đổi khối "Chuẩn pixel art cho asset môi trường — v1.0" ở trên); cốt truyện = "Giữ cốt truyện (Recommended)"; cách ghi = "Ghi DECISIONS + sửa tài liệu (Recommended)".
+
+- **Hướng hình ảnh**: không còn tông u tối, trầm chung cho mọi asset. Màu sắc theo môi trường của từng vùng: Verdant Frontier tươi sáng (như lô B01 đã duyệt), Ashen Wilderness xám tro và dung nham (lô ASH-B03), Forbidden Sanctum giữ hướng lạnh/tím đang đề xuất; bảng màu từng vùng vẫn chốt khi chủ dự án duyệt mẫu của vùng đó. Thay câu "Tông u tối, trầm…" và nhãn "Dark Fantasy · Ruined World" của chuẩn pixel art đối với phần hình ảnh.
+- **Giữ nguyên**: camera, ánh sáng trên-trái, luật pixel/cluster, cổng 15 mục, kích thước, tên asset, bảng màu Ashen đã chốt và mọi asset đã duyệt.
+- **Cốt truyện không đổi**: world bible N3 (tông "u tối có phẩm giá" ở khối Narrative phía trên), N4, N5 giữ nguyên; thay đổi này chỉ áp cho màu sắc hình ảnh.
+- Các tài liệu còn ghi hướng hình ảnh u tối/dark fantasy (chuẩn pixel art, art bible, spec pixel, GDD có câu thể loại) sửa ở cùng đầu việc này; danh sách ở PROGRESS.
+- **Ba điểm làm rõ (cùng ngày, hộp chọn)**: Dark Souls trong danh sách tham khảo art — "Giữ, chỉ học cảm giác đánh (Recommended)" (chỉ học trọng lượng đòn đánh và giáp thép, không lấy tông màu); đấu trường Boss — "Theo màu vùng (Recommended)" (lấy màu vùng nó nằm, tối hơn một chút để boss nổi bật; vùng Hư Không giữ tông tím tối); màn đăng nhập — "Theo khung UI A (Recommended)" (khung sắt rèn + viền đồng cổ của khối "UI/HUD — hướng thiết kế", nền là cảnh một vùng trong game).
 
 **Chạy thử vào thẳng game; nhân vật chờ art mới (bổ sung 2026-11-30)**
 
