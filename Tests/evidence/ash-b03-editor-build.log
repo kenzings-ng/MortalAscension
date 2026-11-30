@@ -1,0 +1,31 @@
+# Machine identifiers (user, computer name, MachineId/LoginId, profile path) redacted before commit.
+﻿Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectAscendantEditor Win64 Development -Project=D:\Projects\MA-ashb03\ProjectAscendant.uproject -WaitMutex
+Log file: C:/Users/<user>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (12 physical cores, 16 logical cores)
+  Executing up to 12 processes, one per physical core
+  Requested 1.5 GB memory per action, 3.59 GB available: limiting max parallel actions to 2
+Using 'git status' to determine working set for adaptive non-unity build (D:\Projects\MA-ashb03).
+UbaServer - Listening on 0.0.0.0:1345
+Building ProjectAscendantEditor...
+===== Toolchain Information =====
+Using ISPC compiler (D:\Game\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35228 toolchain (C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectAscendant unity file: PAAshenWildernessB03Tests.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 12 physical cores, 16 logical cores
+  Memory 15.63 GB physical, 28.21 GB/31.78 GB committed
+  UBA Storage capacity 40 GB
+[1/4] Compile [x64] PAAshenWildernessB03Tests.cpp
+[2/4] Link [x64] UnrealEditor-ProjectAscendant.dll
+[3/4] Link [x64] UnrealEditor-ProjectAscendant.lib
+[4/4] WriteMetadata ProjectAscendantEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 12.44 seconds
+Output binary: D:\Game\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 13.65 seconds
+Trace written to file C:/Users/<user>\AppData\Local\UnrealBuildTool\Trace.uba with size 6.5kb

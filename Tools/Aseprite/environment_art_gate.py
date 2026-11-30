@@ -10,7 +10,8 @@ import os
 import sys
 import glob
 import json
-from PIL import Image
+from pathlib import Path
+from PIL import Image, ImageColor
 
 sys.path.insert(0, os.path.dirname(__file__))
 from aseprite_export_pipeline import parse_aseprite_file
@@ -46,6 +47,49 @@ def check_palette_budget(img, name="asset"):
         return False, f"{name}: palette color count {len(colors)} is suspiciously empty (< {MIN_PALETTE_COLORS})"
     return True, len(colors)
 
+def load_ashen_palette():
+    path = Path(__file__).resolve().parents[2] / "design/art/approved-samples/ashen/palette-ash.json"
+    palette = json.loads(path.read_text(encoding="utf-8"))
+    accents = palette["biome_accents"]
+    colours = [c for ramp in palette["core_subset"].values() for c in ramp]
+    colours.extend(accents["lava_ramp"]["colours"])
+    colours.append(accents["ember_yellow"]["hex"])
+    return {ImageColor.getrgb(c) for c in colours}
+
+
+def check_ashen_png(image, tile, palette):
+    if image.format != "PNG":
+        raise ValueError("expected a PNG")
+    if tile and image.size != (64, 64):
+        raise ValueError(f"expected a 64x64 tile, got {image.size}")
+    if not tile and image.mode != "RGBA":
+        raise ValueError(f"expected an RGBA standing sprite, got {image.mode}")
+    colours = image.convert("RGBA").getcolors(maxcolors=image.width * image.height)
+    alpha = {rgba[3] for _, rgba in colours}
+    if alpha != ({255} if tile else {0, 255}):
+        raise ValueError(f"unexpected alpha values {sorted(alpha)}")
+    extra = {rgba[:3] for _, rgba in colours if rgba[3]} - palette
+    if extra:
+        raise ValueError(f"outside approved Ashen palette: {sorted(extra)}")
+
+
+def check_ashen_inventory(metadata, pngs):
+    expected = {asset["file"] for asset in metadata["assets"]}
+    issues = [f"AshenWilderness: missing {p}" for p in sorted(expected - pngs)]
+    issues.extend(f"AshenWilderness: unexpected {p}" for p in sorted(pngs - expected))
+    frames = set()
+    for animation in metadata["animated_tiles"]:
+        base = animation["base_name"]
+        ordered = [f"{base}_F{i:02d}" for i in range(1, 5)]
+        if animation["frames"] != ordered or animation["frame_ms"] != 180:
+            issues.append(f"{base}: expected F01 through F04 in order at 180 ms each")
+        frames.update(ordered)
+    lava = {Path(p).stem for p in pngs if p.startswith("Tiles/") and "LAVA" in Path(p).stem}
+    if frames != lava:
+        issues.append(f"AshenWilderness: lava frame inventory differs: {sorted(frames ^ lava)}")
+    return issues
+
+
 def validate_environment_package(env_dir="Content/Art/Environment"):
     issues = []
     warnings = []
@@ -68,13 +112,27 @@ def validate_environment_package(env_dir="Content/Art/Environment"):
         with open(meta_file, "r") as fp:
             metadata = json.load(fp)
 
+    ashen_root = Path(env_dir) / "Sprites/AshenWilderness"
+    ashen_meta = Path(env_dir) / "metadata/ashen_wilderness_b03.json"
+    if ashen_root.exists() or ashen_meta.exists():
+        palette = load_ashen_palette()
+        try:
+            issues.extend(check_ashen_inventory(
+                json.loads(ashen_meta.read_text(encoding="utf-8")),
+                {p.relative_to(ashen_root).as_posix() for p in ashen_root.rglob("*.png")}))
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            issues.append(f"AshenWilderness: invalid batch metadata ({exc})")
+
     for p in png_files:
         inspected_count += 1
         rel_name = os.path.relpath(p, env_dir)
         try:
-            img = Image.open(p).convert("RGBA")
+            with Image.open(p) as source:
+                if ashen_root in Path(p).parents:
+                    check_ashen_png(source, "Tiles" in Path(p).relative_to(ashen_root).parts, palette)
+                img = source.convert("RGBA")
         except Exception as e:
-            issues.append(f"{rel_name}: failed to open image ({e})")
+            issues.append(f"{rel_name}: {e}")
             continue
 
         # Alpha check
@@ -106,7 +164,7 @@ def validate_environment_package(env_dir="Content/Art/Environment"):
         w, h = img.size
         norm = "/" + rel_name.replace("\\", "/")  # relative to env_dir, so env_dir itself never matches
         if "/Tiles/" in norm:
-            expected = (64, 64) if "/VerdantFrontier/" in norm else (32, 32)
+            expected = (64, 64) if "/VerdantFrontier/" in norm or ashen_root in Path(p).parents else (32, 32)
             if (w, h) != expected:
                 issues.append(f"{rel_name}: tile dimensions {w}x{h} != expected {expected[0]}x{expected[1]}")
                 continue

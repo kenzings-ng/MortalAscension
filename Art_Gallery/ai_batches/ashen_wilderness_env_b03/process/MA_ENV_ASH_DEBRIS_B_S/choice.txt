@@ -1,0 +1,1 @@
+Study 3. Overlap keeps the broken masonry in one cluster.

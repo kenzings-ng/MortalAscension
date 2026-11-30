@@ -1,0 +1,159 @@
+{
+  "ppu": 1.0,
+  "anchor_origin": "Top-left; x right, y down. Coordinates are zero-based pixels.",
+  "status": "Offline review exports; live Aseprite and UE5.8 checks pending.",
+  "assets": [
+    {
+      "name": "MA_ENV_ASH_DEADTREE_A_L",
+      "tier": "L",
+      "size": [
+        199,
+        228
+      ],
+      "colours_used": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#393027",
+        "#514033",
+        "#6C503A",
+        "#826343"
+      ],
+      "anchor_px": [
+        67,
+        191
+      ],
+      "pivot": "Centre of the root flare",
+      "opaque_bbox_ltrb": [
+        14,
+        16,
+        185,
+        212
+      ]
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_A_M",
+      "tier": "M",
+      "size": [
+        120,
+        85
+      ],
+      "colours_used": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A"
+      ],
+      "anchor_px": [
+        57,
+        69
+      ],
+      "pivot": "Middle of the basal contact",
+      "opaque_bbox_ltrb": [
+        12,
+        8,
+        108,
+        76
+      ]
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_A_S",
+      "tier": "S",
+      "size": [
+        63,
+        53
+      ],
+      "colours_used": [
+        "#33313A",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#393027",
+        "#514033",
+        "#6C503A",
+        "#826343",
+        "#9C8057"
+      ],
+      "anchor_px": [
+        15,
+        43
+      ],
+      "pivot": "Common blade crown",
+      "opaque_bbox_ltrb": [
+        7,
+        6,
+        54,
+        46
+      ]
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_A_M",
+      "tier": "M",
+      "size": [
+        105,
+        112
+      ],
+      "colours_used": [
+        "#17171C",
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#393027",
+        "#514033",
+        "#6C503A",
+        "#826343"
+      ],
+      "anchor_px": [
+        51,
+        88
+      ],
+      "pivot": "Centre of the trunk at its roots",
+      "opaque_bbox_ltrb": [
+        10,
+        11,
+        94,
+        101
+      ]
+    },
+    {
+      "name": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "tier": "L",
+      "size": [
+        99,
+        216
+      ],
+      "colours_used": [
+        "#24232A",
+        "#33313A",
+        "#46434D",
+        "#5B5761",
+        "#6A6470",
+        "#807985",
+        "#96909A",
+        "#B0A6A0"
+      ],
+      "anchor_px": [
+        49,
+        177
+      ],
+      "pivot": "Centre of the lowest plinth footprint",
+      "opaque_bbox_ltrb": [
+        7,
+        16,
+        91,
+        200
+      ]
+    }
+  ]
+}

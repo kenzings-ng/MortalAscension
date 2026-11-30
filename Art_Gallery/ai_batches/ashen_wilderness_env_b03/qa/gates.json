@@ -1,0 +1,8193 @@
+{
+  "criteria": [
+    "Camera",
+    "Silhouette / tileability",
+    "Shape language",
+    "Pixel density",
+    "Clean clusters",
+    "Locked palette",
+    "Upper-left lighting",
+    "Material read",
+    "Gameplay camera read",
+    "Designed variation",
+    "Ground pivot",
+    "Alpha / opacity",
+    "Hard pixel edges",
+    "Artifact check",
+    "Scene style match"
+  ],
+  "assets": [
+    {
+      "name": "MA_ENV_ASH_DEADTREE_A_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_A_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_A_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "above",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_A_M",
+      "score": 13,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 12,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "Fine bark reads denser than the tree at half size, as recorded for the approved master.",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_RUINPILLAR_A_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_B_L",
+      "score": 13,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "The high fork and narrow stem distinguish B, but its branch outline stays close to the approved tree.",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_C_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 12,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_D_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADTREE_E_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_B_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_C_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_D_S",
+      "score": 13,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "The cleft reads at native size. At half size the two rock faces merge into a single dark mass.",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_E_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_F_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_ROCK_G_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_B_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_STUMP_C_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_B_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEADGRASS_C_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEBRIS_A_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEBRIS_B_S",
+      "score": 13,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "The squared ends identify masonry at native size. The material becomes ambiguous in the half-size cluster.",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_ENV_ASH_DEBRIS_C_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        4,
+        8
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_BROKENWALL_A_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_FALLENCOLUMN_A_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_ALTARSTONE_A_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_BRAZIER_A_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 10,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_PALISADE_A_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 12,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_CARTWRECK_A_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_PROP_ASH_WAYMARKER_A_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 11,
+      "guideline": [
+        5,
+        12
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Black": "pass",
+        "Half-size thumbnail": "pass",
+        "Scene with three neighbours": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_J",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_K",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_N",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_O",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_P",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_Q",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUND_R",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUNDFISSURE_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUNDCINDERS_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHGROUNDDRYPATCH_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_J",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_K",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_N",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_O",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_P",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_Q",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_R",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_T",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTH_U",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTHFISSURE_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTHCINDERS_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_SCORCHEDEARTHDRYPATCH_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_J",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_K",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_M",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_N",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_O",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_P",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_Q",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_R",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_S",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_T",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTROAD_U",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M0111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 7,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHSCORCHED_M1111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M0111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTASH_M1111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M0111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 6,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_BASALTSCORCHED_M1111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_J",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_K",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVA_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVAVENT_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVACORE_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        6,
+        12
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNA_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNA_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNA_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNA_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNB_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNB_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNB_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNB_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNB_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNB_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_J",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_K",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNC_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUND_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUND_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_J",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_K",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNE_L",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_G",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_H",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNF_I",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNG_A",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNG_B",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNG_C",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNG_D",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNG_E",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_LAVARUNG_F",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 5,
+      "guideline": [
+        10,
+        20
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 3,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0011",
+      "score": 13,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "Consecutive uses of this mask repeat a shallow scallop along a straight bank.",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0100",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M0111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1000",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1001",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1010",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1011",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1100",
+      "score": 13,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 8,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "Consecutive uses of this mask repeat a shallow scallop along a straight bank.",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1101",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1110",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 9,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "within",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    },
+    {
+      "name": "MA_TILE_ASH_ASHLAVA_M1111",
+      "score": 14,
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "colour_count": 4,
+      "guideline": [
+        8,
+        16
+      ],
+      "colour_result": "below",
+      "note": "",
+      "tests": {
+        "Horizontal and vertical joins": "pass",
+        "Visible seams": "pass",
+        "Edge brightness": "pass",
+        "Continuity of large marks": "pass",
+        "Visible repetition in assembled field": "pass",
+        "Variant mixing": "pass",
+        "Centred 3×3 fixture": "pass"
+      }
+    }
+  ]
+}

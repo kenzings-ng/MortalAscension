@@ -1,0 +1,1300 @@
+{
+  "MA_TILE_ASH_LAVA_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "01fc755807f2ef388c7548078bb09ed87766bcc908c3039ec34235169eba0d27",
+      "224366b7537edf4859bbcaf183fe81bc8198dfd040cd8dc8a50a10ff98ce5706",
+      "4da391b04d3b83e72380351af7bb20abd7930a1689b36908b87ad0f54e0ad504",
+      "6e029c133001838176f01437593d7d2501094fc6624358c3a5a9993d5ea0ab48"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "8666f9451c5a6c6892901b65085386d2320570b97fe9f7241bdf65d388c403de",
+      "659db0020f001b9c01abe1975437cd397b786857c9f6435a914e5e6b0c7f7e5a",
+      "7305c539261261ed4712e8e3026cc3550092160fd04e9278d2226af6fad2e5e0",
+      "b4bd6cd2ed79501da28bccbbb1d0fffb4feaff8ac6eb909cab42e881e1fe55b2"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "5cf69db48bacdb66ae87184d60f0af9d0e3f3f83ff27bdfe96840e5cfa4f326b",
+      "b538b06aa6e4e42c148c95ff52c665a725347b810e5820a66be59aee3a998888",
+      "f1e82940216ef655667dfb096e840dc938b7c2149fdd77cc7e1cc2e4f0525faa",
+      "f6650725dd7ebab7afa0b5b67429f4972cab3c76bfbf12b029a8fe26e7f1ceca"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "f21ea882398ee811c1217d2c6b80c08dc10d9528f12c6fd4b30eb749eba5b477",
+      "b6419d4d08a22754511fd4ad6a11cc1d7cbb36b4c1666f720cebd5c66ae4e2fe",
+      "baff2ed1fa745aec3f1ea964f50eba687937a11273d4ea550d80c2d0b6d43796",
+      "3346a06b739e1521367bc85148fa0da3574b5dd9a178b60b8fdc1e09e7884b68"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_E": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "8df8013779ee16fd78e271dfe1e8c8234ce6548196a45057508609be78af01ab",
+      "a2b5945e4de89058de2b1ed6d3abcd64b5cf9c107e10a7b56c7547317d98628c",
+      "1e70ff1733dc512b48893351335ca2a9c467ee1d6aa731e1704cf78578058d80",
+      "ba88ca8f6401159f256039967841e165268ccf201a6940cd8afb6532289e6753"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_F": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "668c83f0e7da3e775742f01cf2f1c047b88006e09e3869f1762fbf5a8b5c1c43",
+      "5baa25360c9e80013515eb93e823c0ddc27815679053987937a83f7d8c6c65c0",
+      "ba39d9afb3d79a17653d1e8f1df03439d73319d62ea7bb3d091d3afb865841d2",
+      "f024b4c350dbc529b3af94182475c85b4d8bdb2c06433f0d06db525de82368c6"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_G": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "7b2023c8c36cd406518da461cf0c4cc5045f818d7a03f697dd9facdc3c7d4d29",
+      "ab9a240a6e6aa6e09d07b9e92c4505e27c31c28e5b25809d9272fb208d420e77",
+      "33fd2157c607b0be523b2a0d55fbdfc17309d37e3cac1079b003b33930e1da6c",
+      "a3f4700188cf5b504ab123f230bab80f7fb32eebb8ad6977c4931a74cf64f46f"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_H": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "20155da54360f004fb098291c7056659ea34e2d71ea914cb5563e97b71c832f8",
+      "d3ec0c32ad10c07445fb96d5562df2ba6c2c79d7f35b90ab83917492a80f4e5d",
+      "fadba853ebe1eec311952dd272d303b7ca0bc8159a7b4059b6064a15a3ed6ad1",
+      "486bc25c82ab39582bc7057bfed8b599f57a77e459e277b5e70b85a3630bc5f3"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_I": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "9945c6e5af2062190d454f2d3cb27160fd3a4dd37801ed133a4f85e72fad8a70",
+      "ec8677fec9324b6e6b5fede444a85e4d942078886a64d9cc4130f7598e3d65b1",
+      "bfbd9cf71337a8bffd1b9b323e8162ad72774d67f4a2fb2cd20c57997f239429",
+      "56827cebb95142d9aa1778697bc184ab8eba0f8e0854b959f3ea0798e54b2b62"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_J": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "9af7bbb639cbd619285af259782c638cda6fb9ca974c2631b9dcc8466dba9744",
+      "e96335e2232bb3459df7e8493c58c6b4f938eac0292090846972cb261f8d308c",
+      "059ec36153829426ce9b3d402f842906805d5596799f5b1561b156cb52b730ae",
+      "534f78838037d4ac438dc12704523d0998039e26e6c8ae048071dea95dceac72"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_K": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "27042d198df13a7ba3954cefbd8898278d16ff65b96d7d4f1d69b2e246207456",
+      "691d313a6a6999f9ad714117a215fd3c02efc7b9649cf34962f5b7adb6582ce5",
+      "4c3701492cac55c8ce395727e094b218c99dc9426c3e2e95f8ec5edd631a1811",
+      "2a871431233cb6cbcb8244c009ac4ff49b6083ea5aaf646e89cd1a7819061ea0"
+    ]
+  },
+  "MA_TILE_ASH_LAVA_L": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "3d85aa9085949c70a6d50a98caad4e8e9545083f41739dc2af2d2f42b218ed35",
+      "91ea08030b300dca696be5626b36703c8fc58bd08bb59e25afe8ea47ae285a89",
+      "43ca196bdd568d218d1f64f0117e4072b8f0b1d30d804478ba997838def15424",
+      "50e100af0c2d938b1644e1a2aca7c8f1c7f95578dce887644f79a9e5280e5e79"
+    ]
+  },
+  "MA_TILE_ASH_LAVAVENT_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "eba38709468865b3263b3bf048312bbaca220f6653e7be90870adf594aadb8ee",
+      "e479bc83a47b0f099052ef8ebe94caee01a3047565aaba391a0d38f155e6a705",
+      "9889a6a04259f8676a6a15253386a1e79fe73854534ad70d71953887d9f81f54",
+      "474cd2230b7b05f7fccea8125ddd8ddd1a25e80989577fa34361e45a695e79dc"
+    ]
+  },
+  "MA_TILE_ASH_LAVACORE_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "8bec3a9ad80335c134e1a2df44701d4f749c8b2a9b005a2b4159920b7a9b8083",
+      "b4e01d7fa156793ea37cf6be3f505b2f9e4f20c2c8cf7d5a8f9df453dd3c10ec",
+      "b4d957c2c6460676708955f67ea5389a9283324c79070d1472eccea62548b276",
+      "98d6766b3af4463fe3c1b58c5b20134fcac7dbb934c3d8f3780958bca56ff48c"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNA_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "dc718fdb49e545798b285e2356bbe2fc1e6c92774c441cf86526d95f56a40e2b",
+      "02c41141393cf0c3c2927b7b620ca996e9134b591602f7dde6ac31029aeb8ecc",
+      "cd9342d590838ac8bbd291f52dacaf5c15ad28a0516b26c0b49588a79ad4b71f",
+      "a73773964c1b095bd5920fc1e2fae33e77850564ef00c68425a8eebf99ca1cef"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNA_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "d18219d78b839b9854c6eeba547170fd2fbc6b27977b8bdaee5a188a597da05e",
+      "7e2b44ba270c94c8518615e1eca4d1bc6eb7d9a795756ef3f6d30e2311e4fcc4",
+      "abae2b3536b1b8badb37b13802761e4339286b518855d80eddbf5c4bd1407eb5",
+      "04d0df7c5b6b0e220d0f1f38869059f7317ee179dcea497c764962bf98087083"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNA_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2528506116f45ba35344c994cc30128514c5f41d14da6a716e0006bc5e70a5f4",
+      "076db66a10f915b7f621a36db060fec1070dc4b52e19c3a993faf4241f2f6a51",
+      "e6ee03f054d0fa6a0a16606d1f48bf5714df09fb1942f5d79d3c15b6d75e7754",
+      "7dee1ef7d167771adaa8d09f0a5b4dc1c755576dd777ddd074f432c587360864"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNA_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "4e2e7371659822df5d9be8d16d90323d8d99d14a4f55aa72bd56f25ac3faf6d7",
+      "090d88e02d9e530f04a87a0fcdf57eae771b23163dc812b8366372021f37e561",
+      "29549b7b8a6282533333522ebbafd49eadc15da84870a90170ee02356917610b",
+      "b0bddc6c975d74d431554694e0268b0b6bd31368b3705d793a429f27b6e455ca"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNB_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "0ccda5437f63a7bcdec15d0c6ebbd5d774e3d2fe0f424f973bc9d49554e0faff",
+      "fdf8fe76e0c7424be4aad970173cc76114315714deab34a3170a9081954e846c",
+      "1f5831f3ff36b297de20ffd77da020086078870948439fbd84b64e314db42c22",
+      "4f8d0f4fa858b9705818658ab81f45e2ab723b0cbb012d291f9863b019633af5"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNB_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "db6abca7cbf1b6543c3da7529e2bb7be6d2750926c51f5627fa46de76f5d5561",
+      "8c091adaac7794bb5076ea3534e6b35b3461c4e4d2c6aaf9c27ea101a4e0f249",
+      "4ddb470e67c66b91ba87af1dd3e9d852afc794b7a0e570ca32cb941a5903d818",
+      "847406961224027bffead6be9ade17f536851a3c1c89e27b402a7098258347c5"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNB_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "5feba8f202b8796b349d58259ef9142a4309eba8fb441ea9ceefc08c375e5352",
+      "b69e1b3fe1e193bd74922568d4ed2ce9896b9eed056e6efd00e7e19c43080650",
+      "952bf65028b78744bd7751ea6e7d5a1fa0f6defc589f894ecf06aef71587ff51",
+      "9464ffa1e1aae7fb883fb7853494d727992e2513f4e36e520f48d9d1d77b60da"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNB_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "ce4393f45a881f7fcf8a1fcb1497fa89edd9d0f28551d0289325e25779b4a514",
+      "2f502730355fc4fd0bbaa871afdb9c5b98238742db2b2280c8c9944e065c5dce",
+      "29de05629ed1d94c7a06e4d221674e8ac9a16c6fc61cbaf62a6eecd3bac46467",
+      "11cea49f96d6c73b9367940048169ad1e2ecae978e150cb31e1ec03006810bad"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNB_E": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "e9145354e76b6fca3d7bd18a2ea06e044f836f624f3a22b3fbe81ae663b00910",
+      "b2e25645941bf463e3ead31addd20e736fc1b41ab474a319805178f57874a4ef",
+      "ebb44cab80a592ddd97702671585f62e26fae6f114bc04fa80ffc0ad281bec7e",
+      "3ba27e93db9e448113f0bf24bc6413286b688d6f5c5fd3e48131296521bed979"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNB_F": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "baf944ca1ebd43cd796e55c7080d1829225820eb70b62d047491ef7fbdd0284b",
+      "49f2577d02679865dc9a9b5ace73f6efede89db41903497dc5f14e3943409c35",
+      "37ce17ba9690b45a81668298c007670334472301108c03862fa99fab610a16bd",
+      "28051d0959997d868bda97ac7bd7a4ec028f34a6a877dc8a53cb3296af8efce1"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "e6ac0fd3197c995ec5a903b43d13cdd0f9dc451512fbc9ac28bf97ea1aae399c",
+      "754aa79362b97694cf83e0975bd099e5b4bac14b99cb8367db60e7a386d77325",
+      "06f3f070d716764a9709b8a6c35ba348973c01c5cd9450cb91b5501d1e1e0557",
+      "585d01f0705b54b0c5934b13fb2625fcf13ff483b2fa0963c836744ee345cf59"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "48c23979dab4bb288321ccc672a1a89129d0680abca813e882ab0a2a3546d439",
+      "afd3d8c5a5a748b474acd7be67b8770d9fe0e747887341dd1a6dd63ac5fa9c18",
+      "8af9172b95c7adab720f0cbfb8f8f47606e2350c16c1797da0e00704fe765a3a",
+      "740cc8ac1500ff1497b60f8871a84e7e07d18f00bb8ea8c2d447cb62a4cd7daf"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "a44a30f62959c931cf7402914a65d711aa1ac235f5f11aaf38373d188740bacd",
+      "8bbf83a1187506ed0e87290ecf19fe41b53abe63c8081568d7318c2f14b3934d",
+      "949dd8e702a05c6e68b74468c1a3bfc0b29f16edbed400b8e79b53b02c0c5934",
+      "3e099481abf765120acff529d8580aecaa01f58f67dca012d9670868297aa8ed"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "20f9061f6c3b19807d14265094493df042bbd9013294fa08bc3f79168868a878",
+      "55730db5b9569cfeed6d6bc249e227db0f04ca4d5a88b6fc51321148f98fef90",
+      "93e5dc37cc4e95ea8f67a9cd6ec8c1813cf0a7356082f806ed46489d33351e7c",
+      "6aff4d67baf10e779c5ad9577989c4421bae4af5f21a8142ae6715cb53fea13e"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_E": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "1e6dc2c7b4cb84b77f503983373d6ad42b8a6eca1b380b7c836817bbb499f751",
+      "f75374f83f18c151774370130ac8d8606f207eb35dd4ed46f66991e887a1ab7d",
+      "ca2eac1bfbad1a7ef324705c3df2ae3faefd63cccc87f99082ada9daafe2acb0",
+      "635aff490f5b271474ef5f6523f498fb65b6c499a160a7811ab4b7a5c2f58cf3"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_F": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "350af30f9bff840aa4141be98047efdc335dd6cab9e95e3f52965e78d91c93e2",
+      "1b31c6a36b7c38c171b59dc52567db553212f875bf44a5ad1c9c55a1f2d879ff",
+      "55ba55c78455fd00e183e0bf245aa0707d71ff297046012ea3adf313d6f1f42a",
+      "6f89c7ffe49c7128136accaaaed6f4f05ca77f77f89d2d352e7385fa22e64cdd"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_G": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "06ffbf21714b7710e2d75e0b5ac9c7b3ef797de3e5cd9c5f4d49a82763e187ff",
+      "28e53272ebeb0ea1dc4a1cf9e4a4bbacd5fca9b9b0be2aff727c21433506ec2b",
+      "bc0457a9e8498c3a46ab2e92de8eeea3139a25ad103fbe4cc7af306dcd4009f9",
+      "19e6f5e115f22158fa0d8bf0ab17e4411a19bbb93fb99f59ab3fb21d1dc877e6"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_H": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "f21d5b99d860c5eb724bff26cadf9542416cf52c648da722ff1cfa31f10497db",
+      "2ef6f11eb4ff12716db3589184d341663a9df01dbe797b7c2a2f65e7756aee93",
+      "eabe82bc03f9d895cc024af3a7d89c52481ef974802455a90ea1d4f8c05369be",
+      "74b780dd679ef1db55194f200a09031204fce8ead452dcb563eeb660bb24f8ad"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_I": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "67a2bd5f401c73b99911fdb9a4be81fb06a7c5d7e84a6895c0dbafe715491468",
+      "7b7f1cea4805b6e5d0e5b8e637004dc5e98f4a00a84ad76c41e0481965b47e21",
+      "fd55dc0ae49c5984d2f22ae79cde36b1bb473bdad827a89ebf90f72fbd6e8d60",
+      "af35032b91832e563a08e9a3da8cea03ab23f2eb5bbed684c5bfce789e353e88"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_J": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "4b508635a5eb3f4ceab9d94f1b313de871b249da5c0d95488d863ba2ec6354e0",
+      "7eeabcaa8740157ba5b5cb61c1a11234b91548129956dd98200dc041e2f3501e",
+      "1e8b4e6484af06a54313bd010506143f4361efbe0c927b966e1cacca47c0e638",
+      "99126b591938f054d5d96b9985433e1ac88ba12bc969b1d237cb71a490ef6fc7"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_K": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2cf033fd4ee9e758131d04b5ba639f9a0ec544f02da0558b1271294ca3aa67d8",
+      "ab4e7f9818ac87ec816ee568fadd1ea2db3b7eeaebaaf62e21905cbdfb7fa914",
+      "e2b6122a79bbcc0d7b4cd3bd7a7a52ac9ffd8afa367eaf9b1cb2ed2ed339249b",
+      "94fe8b285847b2ac724d86866bf63cec9289f38a6153825bafbc82bb3e36ee22"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNC_L": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "5e879896033ee0f4acc46e03288f77f7bbabaf032645b27a7bcdaa1ad4bbdd91",
+      "5cea90e25a50ff864423541c2530efe839969261f4a59912e86573e70aa600e4",
+      "4486a754b27a9c1fe50d3b542b02c77abfcbdbf96aa2d100da6760fcd3b65df5",
+      "55339db6bc93dd7660dd15f93d7686c685aaa61ee3dc9cc502da8ee334b607b5"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUND_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "5302fdf02961099c51d716956b9cc408efdc30d2f3e818cecaf0dfae6e980c01",
+      "69f8818fc7da4882946169796b6e949c9bf418a90eff41c19c57f8bb8f67664c",
+      "d12f90688914ebf72a9ba62c67161badc01f8897740f4a077eea483f8136f1e0",
+      "49f86b33171913e1f631bf62ca69cb0c6f8ee1ad2ccfea6562b11e199e2c9c88"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUND_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "01050cdc8075fc0818787f106c201639ef14ca5b8a661318685e9db7e29c0d29",
+      "319c24a936c36f771545bbde296c4d8c4da4badae8b701d87c17bf51bd9fc6e6",
+      "2f6323e3c484b54772396d1d9fa9f72d52cc2f8c06f619c0c1a96bce461ed990",
+      "90ca0bcc56831353ec608ec49d31fef532444223a393fafefbedf5d98320ffff"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "fb5ca54eb89b75a0b3268245ebb762ce78cacc9b8c63b9a1abb33e552c3a09c0",
+      "19634b19dc740cade99ecd81051978a7626d9d2e93f1b318a670a54086b235f2",
+      "35affb706ce349acec5b6fae634a7fae0b86052a6b51e7d07d9b4fbd889aa495",
+      "bff2ea47750d0e7add03d3b6ca0a91723321d28f7bab95e7aa953127ae4f20f9"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "844459d2ca78b60cfc7c7d335ea311f89d3d012d23a86ed0fc936d6de52bb2d9",
+      "bb9c5241bccaab3ba3204ef77e584d1779b1df76b312c53c049a45c042aa9ed8",
+      "0834977e8fd3eabe899d67f82f7facb841b4c9d5bbd82b71d03503a1d73f8676",
+      "c8b82968c015b44fa9ed0677f786c6ee90cea76c83149a446f043c5d949c8e56"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "27c9dd57fc864afc2f04c9db09e5005771d0dc550bdca8fad3685be86ec4f443",
+      "e8a6473d096361a1cc6dfd143d92275b075e8addcd0ba16c28678f102e26eedb",
+      "22ba0d759aef01a3b4141fed46e054dc61857b89437bb3d6d0e785197ca77665",
+      "7d3b751c6702f03b1e8e212812504c08d41c139a488fde618e258bf7b4edfe5a"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "bbda4457701cbb51c17bec768d4a6340827589015c98bc0b3a63f56a6dd109a4",
+      "c71b587f4428265a38a85e14f651010641cf10cbaa6f37cadbbaa534c6fe97d9",
+      "c0d1677a3a218c8ed063f20fee911a82a2075ed5b19fe012c0f64e5e10854295",
+      "5ad478fea1765824ba2cf8cd8972d423c71509ced4cebbabb85c68b67e1d45f4"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_E": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "f977cd748416b8ecb6947bc118cc1069bc13ebc52c4402f11da8ad297f2ccc16",
+      "a58ab84fc6511fcfeed7a2a92861764c101906e6c81dd61374ffef3030b3b8c8",
+      "8cbdd2820c098ba135f00d45a0ad9deab3b52ded241c6716329f7bc139b5d1d2",
+      "32cca0addd183ec489a50835add00082cf656fae9ee30c5491ae88a5844719ff"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_F": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "96c1b9a9716ce24f39a063de71c6933f0b80101043bb51d640e9a7a3f565735b",
+      "f4d5f64d68a3b88ee33c59f9781ecd953cacf517a9725e0259af4c57f409f5b4",
+      "ba3a36675530a3895a4e1c9ebfde565bfe899aa5b96e4d766c5beea77004d35e",
+      "7e61673fcb3d16e218c90a869816164c122c32880d3cf441edc8181be7f5c85c"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_G": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "81160089a2d45f1f3d12a4486043c9034d86fb1bc8f9312f1142fa7638a9c4fe",
+      "4864ee84c77a1eafa3a9e95f140a9f1c753e5089ab89fbea14c58ebcacd9971c",
+      "a90b57a7dd2ab0ff286d33bc876b4dee2603dedd59657ed84db4583fad16a596",
+      "9945ae6793502fc176f87c8ba2c520d052da6a8b21d9855b7552fcbee2137220"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_H": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "c36ec755f9632b4dbc29908b900d8e8e48169af54881e4aced96e0a8e458f469",
+      "5e5455d41cbf71a50e7303704610f1ce8d26e1c5ca0100512b967e63cd4d0740",
+      "435890098a7f3ce6e72114475751be210f10c0d1fca43b7b07e5b98ce8208e59",
+      "9150818a18e9d2522993324f1269706f3186b2207dced44c4b3ddc4b425702ad"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_I": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "08ad57b972157cb0ed347541eb8b7dcfbbb0bc6816f671c04797cc2e826e3c1c",
+      "d451dd6384264a80190b1ec0c02c7662a53748f5e63afb01f8316f9056e8c1a7",
+      "c2dd6b57bc6604336ca8a9bde0dc136de17292db179dae7ca0e6be382bb3d903",
+      "d80049b47928175d7817ce72f434ea8433fc98a96ed36c8efab4c34da8a7289a"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_J": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "1ea86a4e557065dcff84d54e5a3c0c4d76bcbc2cb0f31c1b994b3fe16c8e67f8",
+      "f2f478cb91825f557f0b54c591f84bc5f8fc8e2bd442c713804bf6cad925b787",
+      "d47664c599402a556971f33f1fd25b6936961f45cc1711da4f77ebaf7f0a40ad",
+      "c86f4eef8a5e0647772ac1e4a1b9f204566813d5bd2d001b7f5d876d75c6c812"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_K": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2288240b62252b6551796303c8ca300c69cca721c51692f5e34747f50f78c6e1",
+      "6795ec2660939d6ebe20577378261dc07c9860855e8d17bebaebd9d44b53a2ed",
+      "2074604e83e1ca42ec2548ac2339c3e33394ae4c8504ab61e3e9104940a822e7",
+      "732996db009bfcaa41c09e36e971c42835beb8718e89913122c02330062ba643"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNE_L": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "cd475136bd8f7cd56f33c89d53b685f8dbf25ee34732429de9b2e3b036f356ff",
+      "b21e88c5777bdb8b5d801c618c8b665da3d18c68ea05669d22997ca64c3ffcec",
+      "9aa84488bd204cd6f35d5a2b50e66eb07cd5b942989a5e06bd5bdc03c52163ad",
+      "cd39d6f71f2cce3e53a274d80b9d10ab15601ff916e72c49de3db83b9249b800"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "bd788e05b67715285b827438dbf725c57f468bb73023bc9d1e0c543db7eaa7b0",
+      "864346771154379a8fe170614612edf6fb7aecff45aa11aa5b44453118be1fd7",
+      "a3a412e8586f48da60ce7d6f5f3c7680547bc6b6f4fa85d7826fd36bac9627c3",
+      "f7fcf17beaa04db75f15627f835de5a9dc364ba189b650fc6d53a7fabc74236e"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "8ed79f8a7ca32532220334c9d077121918488123a0e39dacc96a7c1634ec02f6",
+      "089e38f3ecbfc04ef32cb1089665b1e8f9bc193c6b4830de3c8f77efaa96cf9a",
+      "bda5518579fa93df1093fe656f87f5cff91168a458ad0d9c9650042081b761a2",
+      "b86726d50980f3a67a34c545498fb501d6a51f8b50273e32ba218b492e465bcf"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "3987b16c3a6444d9ff24a4600dad502b52a48b9f9ab55b5bdbf0486b829252bc",
+      "2b2dd3e75a529bd8f1787a9496c630b2d4fa2d04eecdf9920e1ee6386161b4af",
+      "bf6b3a010a4e8a49c8df93e0bf46e8e22ed7fdcc4011296d9164812c7a3b0d88",
+      "b200f8f3c70e0f53c278a4c7a57326f5397eb55f34866a0569b4d012a6195974"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "075ea7df2a7e7844890109f35751081a5d7db5940b05fa3d935c83c28b20c7e6",
+      "1835f37ffe7989f070c3001081bb1a3750c3b7ad5c051b3f6d3c2ca2f879c639",
+      "aad5f38c051e66b93a1fdb8a1a7210d8813637749b5ec44fbde72a0fdc04ab6a",
+      "0762f906347075baffa66a66ce0ac2da98857b904fa29470dc5e8599ede51624"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_E": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "9e6e5036219bdbc003bb0592ef0211f564560cd6afa74c830e2fed9fe498b87c",
+      "18707a34e06976bce72cc1e7e626ad24e10f418d1ea15f3e3341678b0de1c053",
+      "ab84330eb24ded6a21dce75d064079a90077a654781cd4c6e603e959bef76ecd",
+      "a761b23604b289516c62c4b2cf9aa1341b37db9f5861403c65a5d2af9d11cf41"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_F": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "ff6d3f2b4480f7e340a73c0ff765282c8f73c36794f212446217bfbeb9f7b88c",
+      "e3dab11ec40f932dfd379fbef7106bdd1161ab786e5cad1007889b7467e9ecc6",
+      "c50747e9af6e22825684d52bf06c4aa669e138ffb8a8036395614ca03cabadfc",
+      "e5bdf3cefdfc9ab22f0786cd0788e7ceb6c6c76ec7471c4a859410f6e433f928"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_G": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "5eba63e20d5a27a0b7fe1aa6a182ce4e15a2f71e2f840acc098ac2af325a8457",
+      "a19b5bba543cdc8894ee710441fd1a3324a5d489245b27d0365f8b16e0dbe636",
+      "fd8d0a89d67cbd7854e9a6b5de1a8ec4e7db282b5ba08aaf1cf04d6f7eeee300",
+      "b5e0aa189a84e57fd6c7e72db73fbd174154f019796442ebbab49f53bc3f2f83"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_H": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2f7c4c2439af5a2af5924449f31dbfe4c6fba7c63f7ce1df75f2e8f0d27ae128",
+      "441c3b98765ec5db0d9cf49ed164d1add5518c14d90a2db5a43fb327cd6c1394",
+      "e7740a193d743fb1a5d7895443fb8ab471d8fef6134d65479f57ec1e97a0217f",
+      "104169fe43b233c8b257eb43dc4e6354786d6f40003fa40ebe2c5e070f48c25a"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNF_I": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "e9d32c2b88aad270d47a59b19694640a01a48151c180c5956a79bc208903ae3e",
+      "8e4dba830151818269a8eefc5d9b458e05156e8a6884742f94a4417a9a1e8d88",
+      "9a0f2da92f689b158619ffc677b743f1e75b77d58c0401bc8f8bf26749565a3c",
+      "6d6b191257ee4583a1eb0bc177f0a1c8d0a6c8d96dbb3b280d35c42ca92ddb4b"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNG_A": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "1fc4401d1cd5c46ad10339381b0da92b625d46edb4d69ee65cecd6282502d569",
+      "ee1b43da24d3adf78f19be8bc48aa30d65d9ef9853167e8455b5642e7d14e09a",
+      "902fa600acc64fcbe64335cece38862a53541fb03b7ec024d2f2206efb7eba8d",
+      "cdf49b8b65e711bb5b3641a9d7397bbcc4666a8616f7b25a615049394516ed3c"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNG_B": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "3d8f9fb71e377b894c207d6ad8b22d512a636ee451b8382821d73ee31b161bc4",
+      "a9e860b89d2dd7794515f7c67b1777df2650664519452ef9237789bcdbf95d46",
+      "cfc65b595fcfd5938f809aff0e4c5b69d2b150691b798da70cfddf418d73cafe",
+      "5b47526bb457e01a9f1fed57f51685fa56c27d738b4eb96ff1f238a713b27c7d"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNG_C": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "60e5220a90ea5a0de0ebe84f8e472166626b69ebd65ba2059d98819e1c496d34",
+      "de5bb43b82d11f7f61c33e3a65863550795a0e0328542aba838c8e96da0e2e72",
+      "8106540ab1d2861186bf5be06f52dd24b94e9ba267332bf5928639c8bea283f7",
+      "1e4d3de886b40901528c9e29c82a0effbb8082c3967eb74d239994358cd7cfec"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNG_D": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "c6ff47160ea9527d775d85bfa478cbe0054af96c0c974ae1e8e219946e49d4d6",
+      "83ac1829e6f9347a954a560633b6736ba428d42e38fcf5332b6c86eb542119c2",
+      "7b4c0cc6fb64de6142353607a3d84a662fcb5df4faf154d293e675d1fed55b87",
+      "c445e82b75231c3a86f47d715907eaf18443d9474c51d67afa7fa1fec7f33bcf"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNG_E": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2c1feb52c63267e0889258a0a02833fa873eb78c03066b205956c0ad2408cd88",
+      "6dece03939ad5e20638eecdd4cdaf37f2836067ade8b8d3c6a3639fffed257c4",
+      "8c547efd3078f2e6c3d7042e6a9486bfc22c84a51f415fe3bb9671fc00428848",
+      "b11311493db3bc9c3f7b2e72b30facf65ba77c10a194613fba0b33ec0e91ea78"
+    ]
+  },
+  "MA_TILE_ASH_LAVARUNG_F": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "30428b59263f5385cf6530e818219c6c892863cf6b9aec10294c38550a13873f",
+      "0bc9d3d55a62d88c448cbe68d6818a94c9dfba8f426de232e8822154efa7c76b",
+      "324bb3ad1d923f36522954888fe6e4ccd67907dd56ff0bcef7af5685f13073df",
+      "192e05b713fbebc83e20eeb4d8593d98249dbda927334923db01641cb421448e"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0000": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "99df700ec6049d98c6b21a885b199623ad1d26bcffc8feb52cc239c3c26c9a8b",
+      "99df700ec6049d98c6b21a885b199623ad1d26bcffc8feb52cc239c3c26c9a8b",
+      "99df700ec6049d98c6b21a885b199623ad1d26bcffc8feb52cc239c3c26c9a8b",
+      "99df700ec6049d98c6b21a885b199623ad1d26bcffc8feb52cc239c3c26c9a8b"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0001": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "539de5cb6b1bc0de3e91d7ad969576141759b48f73c40b040af37994c6748333",
+      "cd92f0f6e1e0f5e748b731c14cb12dfd3c5a3c0508e9780375e500ccbfcdd0b6",
+      "429d43a6250dd1e1929e0bb55f72414545528bdf893ab9dd3bc1f9e7ceec68fa",
+      "08dff63c4484a72ab3c4198e588f3395ba7475e6120acf79af6f8823b80619b4"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0010": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "96894f714e723983383763ffceb3b348a65487deb489c663d8a38b58a4c9a70b",
+      "82cb1d05a52b8cef5b3c3184b4fa46e3e8bda22e525cd6087e0a64d4fc3b4617",
+      "32914e822dd4be71d0527e4c55b8c21f520873cfc0202987e87a95a85a3be362",
+      "f882ff3209085098429fe120801dbf34cd00dcf69a196dc0b3995487e692f22f"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0011": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "fail",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "98dcf50ff1c73bf76193819a19d9128422e426eb168532121d430b04e271333e",
+      "9bdb3430085d1f0306522480677972ae7cce45f1a3cf8d8faf25c667f50fa41f",
+      "28fd917c28ad235464fdbff1aa1f6751348f203bcfc23f28f75730dd946c8526",
+      "e62cb25fe2817b17e1db78e312577d8107e8c69a5f0fa8846b37f51d45ffd563"
+    ],
+    "note": "Consecutive uses of this mask repeat a shallow scallop along a straight bank."
+  },
+  "MA_TILE_ASH_ASHLAVA_M0100": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "d242bbb8de0d69aca8a1fa9e5b77daf91bab12486b61b8686813749ec85ce88d",
+      "7282b86d21b98b1e334f794d5039c1c74447378a417c18dacef784cc156c02fb",
+      "b5b45df0ff53878b206dc8030570818f16f6acc523b7a9b7bbce2b428ce1e139",
+      "bf3cdaa1346d0e388466c620ae0d96d762abe33b64544ae171019ca45afdc9bf"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0101": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "29b7e369d94acabce3bd7cb6fd481435eeb99d63853b89df814e9effc574cffd",
+      "26dbadb260fc8400a50ed1da467e7b5d3488edfe8323ece0f112cc287f2a892c",
+      "269b98e17cbdaa207fa0a6e8d0e6f06827717da173c1fe9f9249a21b08d17270",
+      "3470e53a6fb2c93bcd71cd727b69235b1d3c229163a23be7a75b7db78b8fd01f"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0110": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2c6ecb2a0c86de92391d007bd177b9f0c68248b3ea73162113025513f9254aa3",
+      "bce811b0969e00e0fe605facb53d82ed61f891f931100a19478e6f0273a70391",
+      "3ecf2b97f629e1bf76a81edb95d401d0cf7be0583ddd812860db1eddc41fc032",
+      "935cfe999327d0ee2ef379456f060f870a546cf1a3aca6603f374825c7bbe76c"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M0111": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "2ce51320bc93eb90fea6a8811b308d3f9430c0d5cbf3587371dbf899665a31ac",
+      "39041b7d8fc9e6df66074fd9498c37f7125dbf0e27909d26057e270c1802d4f4",
+      "e268a75ad5856b110393b056603e7b58553c9d4840fca0f50f749384b38e50f6",
+      "b37240f61df184fdad9fa833fc485c150df8a53c04eaf742b61926b1c1068078"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1000": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "ad534cba72eb2e23b92228a3d4cc75abd52d3efeac053c5e530f1fcff3ce19f7",
+      "5b310a0b88d8203352be6fe5cc481e2c9b2943d6d1353b7519bfa10a96ef34b6",
+      "33bf3cbacf09fa6ce3bdc6f9499203cb7d29a618b7f7f147caa92790e2f1f8d2",
+      "6ed8088944ed74a3572de776e445e4ffc78e9cd3eaa4bc3b4753d44f8136bc73"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1001": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "16bbbcefddde98744b6616c61af24ebae3aa316d1cf26769bbd0032481a71f12",
+      "45e5b7a180ec713e252e57bb09db6690cd8de6861c1fdfa57f89a416e2009b09",
+      "8d988c3cfc6fb8b310bb3dfb16c96c7f6c75907690e0cf967d3cb5c7af06d785",
+      "a1414cb3bed3452f20662aac4295ec1411f0b6c4451c26027e033952228df294"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1010": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "8099a3126fe606a0c7ba1ece8feaf7b4a3300d056753a77120d33df9a96dc2b3",
+      "5ee6329d8c03ef1f4703f6fef3f871402f0aa4f239275364007114159b65e52b",
+      "c4536674163f506f3ab3982bc08fdec7607bbd60c87f72e77ae599c47430cb4a",
+      "2049b78c4b31ab21e795900559a30badfd2bde02bf2d3c940cb32990ab810211"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1011": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "ef72654c7d71f13a97359052373d42cd309a723804290bb939e0a8e402da5ae9",
+      "f1398843c1f59370bfd1ae060c73fd9dd87bac5b1f15c5ecfaa0fc5f2d249297",
+      "794bfc60c405b0b26e18d4a7aa7ca52b3ba941a8f5ea4fdc0e1f9d2fa8e7b8c6",
+      "47be4c97b942faf2510891e5efa8d7e8b819135e16d66427ea601efa54c3e655"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1100": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "fail",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "bf64b6682bd99aceb205fe8b2221e225e213ccf07ea27ad3410dfd3c60a099e6",
+      "f3befd5d61a1353b2c022962407b046f4c1622a71406c467cef9bef541b7a965",
+      "7cd4263b317bb2475cc0e7896ed2052eb0b1c795fc748544077cde7cd49f3064",
+      "9d46bed8d27b3716749001f702da9079ed8a6594e8ff1c68125a218ae5568d1e"
+    ],
+    "note": "Consecutive uses of this mask repeat a shallow scallop along a straight bank."
+  },
+  "MA_TILE_ASH_ASHLAVA_M1101": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "efc014ed33fe6524ac40c6b37ef6e2b4e35d83d4ea2ee0ab95c894e586bdd9f9",
+      "d9963d3e3a420461790d19eb9abdf5a03b7eb67245df844bd8399a61701493ce",
+      "e4bd28b3443314c90f6657c54f6034130ede6264fc2ae2a529024a4f74235331",
+      "0cf866d11662ccec70af7fdfba0f1470fa4d4caeec39b96fce274457fb6b6b6f"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1110": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "e240062fed21c4d22967566d6f77545282bf2c04540c6ee9d6aa6a0027756300",
+      "cc45deff50524cf6790c7f85318095373755f3527fe1dcc630b180870d2dc36e",
+      "6320e7673cb0517f3a4ddfcfbb072b818f7e89b6e8ffa45a218943cfe22a85ab",
+      "cb25347fe4c7e735ad3d1b437e9c1bb9d05328658a6ef3c8ce80c66335384267"
+    ]
+  },
+  "MA_TILE_ASH_ASHLAVA_M1111": {
+    "Camera": "pass",
+    "Tileability": "pass",
+    "Shape language": "pass",
+    "Pixel density": "pass",
+    "Upper-left lighting": "pass",
+    "Material read": "pass",
+    "Designed variation": "pass",
+    "Scene style match": "pass",
+    "frames_sha256": [
+      "01fc755807f2ef388c7548078bb09ed87766bcc908c3039ec34235169eba0d27",
+      "224366b7537edf4859bbcaf183fe81bc8198dfd040cd8dc8a50a10ff98ce5706",
+      "4da391b04d3b83e72380351af7bb20abd7930a1689b36908b87ad0f54e0ad504",
+      "6e029c133001838176f01437593d7d2501094fc6624358c3a5a9993d5ea0ab48"
+    ]
+  }
+}

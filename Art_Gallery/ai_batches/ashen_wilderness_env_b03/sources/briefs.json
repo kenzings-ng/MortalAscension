@@ -1,0 +1,170 @@
+[
+  {
+    "name": "MA_ENV_ASH_DEADTREE_B_L",
+    "description": "Tall thin lightning-stripped snag, fork high on an angular upright stem, one short low crook, broad fluted foot.",
+    "extent": 200,
+    "study": 2,
+    "ref": "MA_ENV_ASH_DEADTREE_A_L"
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_C_L",
+    "description": "Broken low crown, heavy splintered central trunk with one surviving horizontal elbow to the left; long claw roots.",
+    "extent": 135,
+    "study": 1,
+    "ref": "MA_ENV_ASH_DEADTREE_A_L"
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_D_L",
+    "description": "Severely left-leaning charcoal tree with an arched knee, hooked branch, offset bracing roots.",
+    "extent": 172,
+    "study": 1,
+    "ref": "MA_ENV_ASH_DEADTREE_A_L"
+  },
+  {
+    "name": "MA_ENV_ASH_DEADTREE_E_L",
+    "description": "Two burnt trunks sharing an open V-shaped crotch, one blunt and one taller with crooked branching.",
+    "extent": 190,
+    "study": 2,
+    "ref": "MA_ENV_ASH_DEADTREE_A_L"
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_B_M",
+    "description": "Broad flat table of fractured basalt with a thin lower ledge, shallow layers along one end.",
+    "extent": 88,
+    "study": 2,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_C_M",
+    "description": "Single narrow tilted basalt tooth, two unequal planes meet a chipped point, wide grounded heel.",
+    "extent": 82,
+    "study": 2,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_D_S",
+    "description": "Pair of squat adjoining basalt knuckles, separated by one deep cleft; smaller low right shoulder.",
+    "extent": 47,
+    "study": 2,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_E_M",
+    "description": "Long low blade of shale protruding horizontally, acute right tip and two coarse bedding planes.",
+    "extent": 94,
+    "study": 2,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_F_M",
+    "description": "Blunt blocky basalt erratic with missing wedge at its top-right corner and a jagged foot.",
+    "extent": 86,
+    "study": 3,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_ROCK_G_S",
+    "description": "Compact angular scree fan, three overlapping chips of unequal size, fan widens towards left.",
+    "extent": 46,
+    "study": 3,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_STUMP_B_M",
+    "description": "Short hollow charcoal stump with a wide open elliptical burnt rim, near side chipped and broad low spreading roots.",
+    "extent": 86,
+    "study": 1,
+    "ref": "MA_ENV_ASH_STUMP_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_STUMP_C_M",
+    "description": "Broken narrow upright trunk remnant split into two unequal splinters, blade-like back wall, two sweeping basal roots.",
+    "extent": 94,
+    "study": 2,
+    "ref": "MA_ENV_ASH_STUMP_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_DEADGRASS_B_S",
+    "description": "Compact upright tuft of dry ochre sedge, bent central seed head, blades spring from one crown; four broad blades.",
+    "extent": 43,
+    "study": 2,
+    "ref": "MA_ENV_ASH_DEADGRASS_A_S"
+  },
+  {
+    "name": "MA_ENV_ASH_DEADGRASS_C_S",
+    "description": "Low splayed tussock of six dry ribbon blades drooping over both sides of a common crown; short central spear.",
+    "extent": 47,
+    "study": 2,
+    "ref": "MA_ENV_ASH_DEADGRASS_A_S"
+  },
+  {
+    "name": "MA_ENV_ASH_DEBRIS_A_S",
+    "description": "Cluster of two broken charred sticks crossed at a shallow angle on one grey flake; one splintered tip.",
+    "extent": 48,
+    "study": 3,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_DEBRIS_B_S",
+    "description": "Small spill of three chipped basalt masonry shards, one long squared edge, chips huddled tightly.",
+    "extent": 47,
+    "study": 3,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_ENV_ASH_DEBRIS_C_S",
+    "description": "A scorched broken iron hoop fragment lying over a short squared wooden offcut, partial crescent clearly open.",
+    "extent": 49,
+    "study": 2,
+    "ref": "MA_ENV_ASH_ROCK_A_M"
+  },
+  {
+    "name": "MA_PROP_ASH_BROKENWALL_A_L",
+    "description": "Short broken masonry wall of three staggered courses, rising stepped left return, weathered coping, sheared right end. No vegetation.",
+    "extent": 144,
+    "study": 2,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  },
+  {
+    "name": "MA_PROP_ASH_FALLENCOLUMN_A_M",
+    "description": "Fallen fluted ancient column drum across the ground on a diagonal, broken polygonal end toward lower left, two broken ribs.",
+    "extent": 108,
+    "study": 1,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  },
+  {
+    "name": "MA_PROP_ASH_ALTARSTONE_A_M",
+    "description": "Small squat ancient altar with a chipped asymmetric rectangular offering slab, narrow waist and stepped plinth. Empty bare top, no carvings.",
+    "extent": 96,
+    "study": 3,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  },
+  {
+    "name": "MA_PROP_ASH_BRAZIER_A_M",
+    "description": "Timeworn flared iron fire bowl on three splayed feet, open elliptical lip, handful of glowing orange coals with two amber hot spots. No flame or smoke.",
+    "extent": 86,
+    "study": 1,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  },
+  {
+    "name": "MA_PROP_ASH_PALISADE_A_M",
+    "description": "Collapsed charcoal palisade fragment with three uneven split stakes, two standing and one tipped, rough cross brace and old binding.",
+    "extent": 108,
+    "study": 2,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  },
+  {
+    "name": "MA_PROP_ASH_CARTWRECK_A_L",
+    "description": "Ancient charred wooden handcart collapsed on one large broken spoke wheel, low tilted open box, two short broken shafts extend left.",
+    "extent": 151,
+    "study": 1,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  },
+  {
+    "name": "MA_PROP_ASH_WAYMARKER_A_M",
+    "description": "Weathered crooked timber post with one cracked arrow-shaped blank plank on top, bare wood face and a chipped stone at the foot. No writing, letters, glyphs or markings.",
+    "extent": 88,
+    "study": 2,
+    "ref": "MA_PROP_ASH_RUINPILLAR_A_L"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "biome": "Ashen Wilderness",
+  "status": "Locked by the project owner 2026-11-29 (answer: \"Chốt + thêm vàng ember #FFC45C\")",
+  "source": "Codex proposal for the 5 Ashen master samples (subset of the 20-colour core palette) plus one biome accent",
+  "core_subset": {
+    "charcoal_and_ash": ["#17171C", "#24232A", "#33313A", "#46434D", "#5B5761", "#6A6470", "#807985", "#96909A"],
+    "fracture_light": ["#B0A6A0"],
+    "dead_organics": ["#393027", "#514033", "#6C503A", "#826343", "#9C8057"],
+    "reserved_heat_accent": ["#CE5D3E"]
+  },
+  "biome_accents": {
+    "lava_ramp": {
+      "colours": ["#6E2A1E", "#CE5D3E", "#E8823A", "#FFC45C", "#FFE6A0"],
+      "approved": "owner 2026-11-30, answer: Thêm 3 màu (Recommended)"
+    },
+    "ember_yellow": {
+      "hex": "#FFC45C",
+      "use": "live embers and yellow-orange centres and flows in lava"
+    }
+  }
+}

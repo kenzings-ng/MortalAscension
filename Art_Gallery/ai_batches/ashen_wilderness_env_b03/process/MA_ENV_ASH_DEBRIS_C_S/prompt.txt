@@ -1,0 +1,71 @@
+PROJECT ART DIRECTION:
+Dark Fantasy, Isometric, Ruined World, Handcrafted Pixel Art for Mortal Ascension.
+An ancient fallen world with weathered, damaged architecture and objects that carry history.
+Dark, muted, grounded tone with depth; dangerous atmosphere without overusing glow or effects.
+Strong, clear silhouettes readable from gameplay camera.
+Visual keywords: Handcrafted, Cluster-based, Muted, Angular, Asymmetrical, Readable, Atmospheric, Grounded.
+
+CAMERA:
+Isometric / 3-quarter overhead projection.
+Top surface clearly visible; vertical planes show depth, never flat like an icon; front and side planes differentiated by value.
+Consistent top-plane angle and lighting direction readable from gameplay camera.
+Strictly no side-view, no front-facing view, no side-scrolling, no pure 90-degree flat top-down, no strong lens distortion, no arbitrary camera angle, and no cinematic concept perspective.
+
+PIXEL ART:
+Intentional handcrafted pixel art, not a downscaled render.
+Crisp pixels, hard edges, anti-aliasing OFF, blur OFF, smooth gradient OFF, pixel noise OFF.
+Intentional pixel clusters following form to build material, depth, and silhouette; limited dithering; detail focused on key recognizable areas; uniform black outline not required.
+No stray orphan pixels, no random grain pretending to be texture, no highlight dots on every edge, no excessive tiny cracks. Form reads first, texture second.
+
+SHAPE LANGUAGE:
+Visual attention hierarchy: Primary 70% (main mass, instant recognition), Secondary 20% (sub-forms, major fractures), Accent 10% (runes, moss, embers, cracks).
+Prioritize large readable shapes, intentional asymmetry, and clear negative space.
+No evenly repeated details, no random branches, rocks, or cracks.
+Include 1 to 3 strong identifying features instead of many weak details.
+Must read cleanly in black silhouette test, gameplay thumbnail test, and next to 3 to 5 other scene assets without turning into noise.
+
+COLOR PALETTE:
+Use the 20-color core palette plus the approved biome accent colours:
+- Neutral / Shadow: #17171C, #24232A, #33313A, #46434D, #5B5761
+- Stone / Surface: #6A6470, #807985, #96909A, #B0A6A0, #C4B9AB
+- Earth / Organic: #393027, #514033, #6C503A, #826343, #9C8057
+- Accent / Corruption: #4C2429, #762C32, #A23D37, #CE5D3E, #E79455
+- Approved Biome Accent / Locked Biome Palettes:
+  * Ashen Wilderness (LOCKED 2026-11-29 — restricted palette for all Ashen assets, see design/art/approved-samples/ashen/palette-ash.json): 15 core colours (#17171C, #24232A, #33313A, #46434D, #5B5761, #6A6470, #807985, #96909A [charcoal & ash], #B0A6A0 [fracture light], #393027, #514033, #6C503A, #826343, #9C8057 [dead organics], #CE5D3E [heat source]) + #FFC45C (ember yellow for lava hot spots and live embers only).
+  * Verdant Frontier & Forbidden Sanctum: [PROPOSED — insert approved biome accent hexes once locked].
+Follow the Color Count Policy guideline by asset type (small props/debris 4–8, individual props 5–12, large environment assets 8–16); these counts are guidelines rather than hard limits—shared project palette and visual consistency take priority over exact color count.
+Brightest colors must have clear justification (edges, material, or focal point).
+Avoid broad high saturation; no widespread pure white or pure black; reserve emissive colors strictly for magic, lava, runes, light sources, or special objects.
+
+LIGHTING:
+Consistent upper-left key light.
+Top planes brightest, left-facing planes mid-bright, right-facing planes darker, bottom and ground-contact areas darkest.
+Darkest values only at contact points and deep crevices.
+Do not bake cast shadows into the sprite unless specially designed.
+No inconsistent lighting directions, no bright outlines wrapping the object, no white highlights on every edge, no blurry concept glow, no airbrush gradients, no dirty black crevice shading covering the whole asset, and no arbitrary dramatic lighting.
+If near lava, warm orange light affects only faces and edges closest to the lava.
+
+MATERIAL DEFINITION:
+Separate touching materials using at least one of value, hue, cluster pattern, edge shape, or highlight treatment:
+- Stone: angular flat planes, major fractures, short crisp clusters, plane-aligned highlights.
+- Wood: directional grain, long clusters, broken fibers, warm brown undertone.
+- Metal: crisp edge highlights, small speculars, rusted variation, no chrome.
+- Organic: directional growth, irregular clusters, low saturation, no repeating pattern.
+- Bone: warm desaturated cream, rigid shapes, minimal highlights, not pure white.
+- Arcane / Corruption: restrained red accents, purposeful patterns, few emissive pixels, no full-object glow wash.
+- Ash / Earth: flat planes, sparse large cracks, low value contrast.
+- Lava: large bright flowing masses with directional flow, black separating streams, yellow only at hot spots, no random fire specks.
+
+GAME ASSET REQUIREMENTS:
+Single isolated game asset, RGBA 8-bit PNG with true transparent background.
+Full object intact, uncropped, with clean padding (~10–15% for small assets, ~5–10% for large assets).
+No baked checkerboard, no watermark, no text, no baked environment shadow, no baked glow (unless specially designed), no stray pixels outside the silhouette.
+Clear ground contact aligned for ground-anchor pivot.
+Consistent pixel density matching size tier (S 32–64 px, M 64–128 px, L 128–256 px, XL 256–512 px).
+Gameplay readability over surface detail; must not visually compete with player characters.
+
+ASSET DESCRIPTION:
+MA_ENV_ASH_DEBRIS_C_S. A scorched broken iron hoop fragment lying over a short squared wooden offcut, partial crescent clearly open. The first input is the approved rendering style reference ONLY. The second is the chosen silhouette thumbnail for this NEW object. Follow its broad proportions, improve natural anatomy, render visible top and side planes. Native visible extent about 49 pixels, chunky connected facets like the approved example. Single isolated sprite on transparent background; no ground, no cast shadow. Only Ashen subset #17171C #24232A #33313A #46434D #5B5761 #6A6470 #807985 #96909A #B0A6A0 #393027 #514033 #6C503A #826343 #9C8057.
+
+FINAL QUALITY:
+Unified handcrafted dark fantasy pixel art that reads immediately at gameplay scale and 50% zoom without collapsing into noise; zero AI artifacts, zero meaningless detail, zero blur, zero anti-aliasing, zero malformed shapes.

@@ -1,0 +1,3554 @@
+{
+  "assets": {
+    "MA_TILE_ASH_LAVA_A": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        679,
+        634,
+        630,
+        694
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        699,
+        712,
+        688,
+        792
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_C": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        587,
+        527,
+        537,
+        581
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_D": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        476,
+        408,
+        420,
+        491
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_E": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        609,
+        501,
+        580,
+        567
+      ],
+      "molten_pixels": [
+        4079,
+        4079,
+        4079,
+        4079
+      ],
+      "crust_pixels": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_F": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        596,
+        578,
+        558,
+        604
+      ],
+      "molten_pixels": [
+        4083,
+        4083,
+        4083,
+        4082
+      ],
+      "crust_pixels": [
+        13,
+        13,
+        13,
+        14
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_G": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        637,
+        528,
+        549,
+        602
+      ],
+      "molten_pixels": [
+        4088,
+        4088,
+        4088,
+        4088
+      ],
+      "crust_pixels": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_H": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        564,
+        547,
+        527,
+        583
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_I": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        678,
+        687,
+        665,
+        732
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_J": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        686,
+        547,
+        658,
+        630
+      ],
+      "molten_pixels": [
+        4086,
+        4086,
+        4086,
+        4086
+      ],
+      "crust_pixels": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_K": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        524,
+        487,
+        490,
+        592
+      ],
+      "molten_pixels": [
+        4090,
+        4090,
+        4090,
+        4090
+      ],
+      "crust_pixels": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVA_L": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        721,
+        676,
+        702,
+        745
+      ],
+      "molten_pixels": [
+        4069,
+        4068,
+        4069,
+        4064
+      ],
+      "crust_pixels": [
+        27,
+        28,
+        27,
+        32
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVAVENT_A": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        595,
+        562,
+        564,
+        660
+      ],
+      "molten_pixels": [
+        4084,
+        4084,
+        4084,
+        4084
+      ],
+      "crust_pixels": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVACORE_A": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        779,
+        757,
+        809,
+        865
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNA_A": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        751,
+        631,
+        737,
+        725
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNA_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        636,
+        667,
+        670,
+        690
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNA_C": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        775,
+        746,
+        731,
+        719
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNA_D": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        666,
+        657,
+        655,
+        722
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNB_A": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        788,
+        746,
+        706,
+        759
+      ],
+      "molten_pixels": [
+        4081,
+        4079,
+        4081,
+        4081
+      ],
+      "crust_pixels": [
+        15,
+        17,
+        15,
+        15
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNB_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        755,
+        790,
+        772,
+        726
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNB_C": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        684,
+        686,
+        687,
+        721
+      ],
+      "molten_pixels": [
+        4086,
+        4086,
+        4086,
+        4086
+      ],
+      "crust_pixels": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNB_D": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        579,
+        557,
+        530,
+        596
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNB_E": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        733,
+        771,
+        783,
+        750
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNB_F": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        729,
+        613,
+        775,
+        665
+      ],
+      "molten_pixels": [
+        4066,
+        4066,
+        4066,
+        4066
+      ],
+      "crust_pixels": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_A": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        860,
+        728,
+        712,
+        813
+      ],
+      "molten_pixels": [
+        4065,
+        4065,
+        4065,
+        4065
+      ],
+      "crust_pixels": [
+        31,
+        31,
+        31,
+        31
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        655,
+        626,
+        638,
+        636
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_C": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        802,
+        769,
+        744,
+        758
+      ],
+      "molten_pixels": [
+        4061,
+        4061,
+        4061,
+        4061
+      ],
+      "crust_pixels": [
+        35,
+        35,
+        35,
+        35
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_D": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        646,
+        694,
+        661,
+        738
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_E": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        947,
+        898,
+        886,
+        928
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_F": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        913,
+        898,
+        878,
+        868
+      ],
+      "molten_pixels": [
+        4080,
+        4080,
+        4080,
+        4080
+      ],
+      "crust_pixels": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_G": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        821,
+        788,
+        820,
+        778
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_H": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        893,
+        927,
+        980,
+        941
+      ],
+      "molten_pixels": [
+        4080,
+        4080,
+        4080,
+        4080
+      ],
+      "crust_pixels": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_I": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        858,
+        822,
+        818,
+        830
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_J": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        693,
+        802,
+        714,
+        768
+      ],
+      "molten_pixels": [
+        4088,
+        4088,
+        4088,
+        4088
+      ],
+      "crust_pixels": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_K": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        662,
+        733,
+        662,
+        719
+      ],
+      "molten_pixels": [
+        4079,
+        4079,
+        4079,
+        4079
+      ],
+      "crust_pixels": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNC_L": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        694,
+        743,
+        712,
+        791
+      ],
+      "molten_pixels": [
+        4090,
+        4090,
+        4090,
+        4090
+      ],
+      "crust_pixels": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUND_A": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        765,
+        652,
+        686,
+        733
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUND_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        738,
+        715,
+        709,
+        773
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_A": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        731,
+        665,
+        636,
+        693
+      ],
+      "molten_pixels": [
+        4092,
+        4092,
+        4092,
+        4092
+      ],
+      "crust_pixels": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        802,
+        843,
+        803,
+        806
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_C": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        748,
+        704,
+        710,
+        744
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_D": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        805,
+        711,
+        721,
+        751
+      ],
+      "molten_pixels": [
+        4080,
+        4080,
+        4080,
+        4080
+      ],
+      "crust_pixels": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_E": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        858,
+        830,
+        840,
+        808
+      ],
+      "molten_pixels": [
+        4086,
+        4085,
+        4086,
+        4085
+      ],
+      "crust_pixels": [
+        10,
+        11,
+        10,
+        11
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_F": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        666,
+        703,
+        690,
+        704
+      ],
+      "molten_pixels": [
+        4086,
+        4086,
+        4086,
+        4086
+      ],
+      "crust_pixels": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_G": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        812,
+        815,
+        783,
+        856
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_H": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        854,
+        759,
+        782,
+        762
+      ],
+      "molten_pixels": [
+        4067,
+        4067,
+        4067,
+        4067
+      ],
+      "crust_pixels": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_I": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        841,
+        813,
+        826,
+        864
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_J": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        778,
+        738,
+        689,
+        811
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_K": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        855,
+        817,
+        824,
+        852
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNE_L": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        800,
+        749,
+        801,
+        813
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_A": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        786,
+        658,
+        641,
+        708
+      ],
+      "molten_pixels": [
+        4061,
+        4061,
+        4061,
+        4061
+      ],
+      "crust_pixels": [
+        35,
+        35,
+        35,
+        35
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_B": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        747,
+        700,
+        719,
+        709
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_C": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        758,
+        728,
+        727,
+        788
+      ],
+      "molten_pixels": [
+        4092,
+        4092,
+        4092,
+        4092
+      ],
+      "crust_pixels": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_D": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        833,
+        795,
+        787,
+        796
+      ],
+      "molten_pixels": [
+        4087,
+        4087,
+        4087,
+        4087
+      ],
+      "crust_pixels": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_E": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        773,
+        736,
+        753,
+        784
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_F": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        637,
+        584,
+        624,
+        656
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_G": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        803,
+        752,
+        794,
+        807
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_H": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        698,
+        657,
+        665,
+        664
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNF_I": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        825,
+        787,
+        855,
+        827
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNG_A": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        679,
+        633,
+        586,
+        621
+      ],
+      "molten_pixels": [
+        4088,
+        4088,
+        4088,
+        4088
+      ],
+      "crust_pixels": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNG_B": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        637,
+        661,
+        627,
+        738
+      ],
+      "molten_pixels": [
+        4083,
+        4083,
+        4083,
+        4083
+      ],
+      "crust_pixels": [
+        13,
+        13,
+        13,
+        13
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNG_C": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        829,
+        728,
+        781,
+        752
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNG_D": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        780,
+        810,
+        760,
+        779
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNG_E": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        817,
+        782,
+        798,
+        804
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_LAVARUNG_F": {
+      "colours": 5,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        759,
+        724,
+        834,
+        769
+      ],
+      "molten_pixels": [
+        4069,
+        4069,
+        4069,
+        4069
+      ],
+      "crust_pixels": [
+        27,
+        27,
+        27,
+        27
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0000": {
+      "colours": 3,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0001": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        44,
+        49,
+        43,
+        44
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0010": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        70,
+        64,
+        78,
+        74
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0011": {
+      "colours": 8,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        140,
+        155,
+        124,
+        139
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 13
+    },
+    "MA_TILE_ASH_ASHLAVA_M0100": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        46,
+        53,
+        53,
+        66
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0101": {
+      "colours": 8,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        149,
+        156,
+        165,
+        209
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0110": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        134,
+        132,
+        130,
+        128
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M0111": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        383,
+        385,
+        393,
+        438
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1000": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        54,
+        36,
+        43,
+        25
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1001": {
+      "colours": 8,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        58,
+        39,
+        54,
+        41
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1010": {
+      "colours": 8,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        259,
+        193,
+        205,
+        205
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1011": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        442,
+        322,
+        399,
+        342
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1100": {
+      "colours": 8,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        219,
+        137,
+        185,
+        191
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 13
+    },
+    "MA_TILE_ASH_ASHLAVA_M1101": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        380,
+        359,
+        374,
+        398
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1110": {
+      "colours": 9,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        516,
+        395,
+        463,
+        464
+      ],
+      "molten_pixels": [],
+      "crust_pixels": [],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    },
+    "MA_TILE_ASH_ASHLAVA_M1111": {
+      "colours": 4,
+      "tiny": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "step_pixels": [
+        679,
+        634,
+        630,
+        694
+      ],
+      "molten_pixels": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "crust_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "unchecked",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "score": 14
+    }
+  },
+  "criteria": [
+    "Camera",
+    "Tileability",
+    "Shape language",
+    "Pixel density",
+    "Clean clusters",
+    "Locked palette",
+    "Upper-left lighting",
+    "Material read",
+    "Gameplay camera read",
+    "Designed variation",
+    "Ground pivot",
+    "Alpha / opacity",
+    "Hard pixel edges",
+    "Artifact check",
+    "Scene style match"
+  ],
+  "failures": [],
+  "counts": {
+    "v3_joins_F01": 3290,
+    "v3_joins_F02": 3290,
+    "v3_joins_F03": 3290,
+    "v3_joins_F04": 3290,
+    "lip_3px_samples": 431,
+    "lip_2px_samples": 161,
+    "lip_4px_samples": 221
+  },
+  "protected_files": 251,
+  "style_C_archived": 80,
+  "prop_count": 23,
+  "prop_overlap_pixels": 0,
+  "drift": [
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "all_joins_per_axis": {
+    "2": 3403,
+    "1": 3331
+  },
+  "field_distinct": 59,
+  "field_max_uses": 3
+}
