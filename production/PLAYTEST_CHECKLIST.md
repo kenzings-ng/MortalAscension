@@ -28,7 +28,7 @@ Dự án đã tối ưu hóa script khởi chạy `run_game.sh` cho môi trườ
 
 ### Bước 1: Đăng Nhập & Fast Playtest
 - [ ] Chạy `./run_game.sh`.
-- [ ] Màn hình Đăng nhập hiển thị đúng phong cách Dark Fantasy (tông màu Dark/Gold, viền bo góc).
+- [ ] Màn hình Đăng nhập hiển thị đúng phong cách Fantasy của dự án (khung nền tối sắt rèn/viền đồng cổ tương phản cao cho UI, vát góc 45°).
 - [ ] Chuyển sang tab **Fast Play** và bấm nút **`⚡ 1-CLICK VÀO CHỌN NHÂN VẬT ⚡`** (hoặc đăng ký tài khoản mới tại tab Đăng Ký).
 - [ ] Xác nhận giao diện chuyển mượt mà sang màn hình Chọn Nhân Vật.
 

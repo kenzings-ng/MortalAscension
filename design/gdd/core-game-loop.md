@@ -15,7 +15,7 @@
 
 ## 1. Tổng Quan Về Vòng Lặp Trò Chơi (Executive Summary)
 
-**Mortal Ascension** là tựa game 2.5D Isometric Dark Fantasy Action-RPG kết hợp cơ chế MMO thế giới mở. Khác với các game ARPG truyền thống phụ thuộc thuần túy vào chỉ số và trang bị "dát vàng", Mortal Ascension định vị **kỹ năng thao tác của người chơi là nhân tố quyết định sống còn**.
+**Mortal Ascension** là tựa game 2.5D Isometric Fantasy Action-RPG kết hợp cơ chế MMO thế giới mở *(hình ảnh màu sắc theo môi trường từng vùng, cốt truyện u tối có phẩm giá)*. Khác với các game ARPG truyền thống phụ thuộc thuần túy vào chỉ số và trang bị "dát vàng", Mortal Ascension định vị **kỹ năng thao tác của người chơi là nhân tố quyết định sống còn**.
 
 Vòng lặp cốt lõi (**Core Game Loop**) được vận hành qua cấu trúc 3 tầng:
 

@@ -18,7 +18,7 @@
 | Tiêu chí | Chi tiết |
 | :--- | :--- |
 | **Thể loại (Genre)** | 2.5D Isometric Action RPG / Open World MMO / LitRPG Living World |
-| **Góc nhìn & Thẩm mỹ** | 2.5D Isometric (như *Hades*), phong cách 3D Stylized / HD-Pixelated với ánh sáng động |
+| **Góc nhìn & Thẩm mỹ** | 2.5D Isometric (như *Hades*), phong cách 3D Stylized / HD-Pixelated với ánh sáng động, màu sắc hình ảnh theo môi trường từng vùng |
 | **Nền tảng (Platform)** | PC (Steam / Epic Games Store), hỗ trợ Controller & Keyboard/Mouse |
 | **Động cơ (Engine)** | **Unreal Engine 5.7** (GAS, Niagara, Server-Authoritative Netcode, World Partition) |
 | **Số lượng người chơi** | **MMO Thế Giới Mở** (Hàng trăm người chơi đồng thời trên cùng bản đồ thế giới mở phân vùng) |
