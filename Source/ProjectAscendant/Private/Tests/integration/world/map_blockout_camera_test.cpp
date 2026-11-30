@@ -68,7 +68,7 @@ bool FPAMapBlockoutCameraIntegrationTest::RunTest(const FString& Parameters)
 
             if (Boom)
             {
-                TestNearlyEqual(TEXT("AC-2: TargetArmLength phải bằng 1400.0 cm"), Boom->TargetArmLength, 1400.0f, 0.1f);
+                TestNearlyEqual(TEXT("AC-2: TargetArmLength phải bằng 5225.0 cm (FOV 30°)"), Boom->TargetArmLength, 5225.0f, 0.1f);
                 TestFalse(TEXT("AC-2: bDoCollisionTest PHẢI bằng false"), Boom->bDoCollisionTest);
                 TestTrue(TEXT("AC-2: bEnableCameraLag phải bật"), Boom->bEnableCameraLag);
 
@@ -82,9 +82,9 @@ bool FPAMapBlockoutCameraIntegrationTest::RunTest(const FString& Parameters)
             if (Cam)
             {
                 TestEqual(TEXT("AC-2: ProjectionMode của FollowCamera phải là Perspective"), Cam->ProjectionMode, ECameraProjectionMode::Perspective);
-                // X12: no GDD/story/manifest specifies a camera FOV; the old 50° expectation had no source and the
-                // code never sets FieldOfView (engine default 90°). Lock the current runtime value; FOV needs a design decision.
-                TestNearlyEqual(TEXT("AC-2: FieldOfView giữ giá trị runtime hiện tại (90 độ, mặc định engine - GDD chưa quy định)"), Cam->FieldOfView, 90.0f, 0.01f);
+                // 2026-11-30: owner changed the camera to a narrow 30° FOV with a longer arm (DECISIONS §13, isometric-controller.md).
+                // Narrow FOV keeps pixel-art props and Wang tiles close to isometric; the code now sets FieldOfView explicitly.
+                TestNearlyEqual(TEXT("AC-2: FieldOfView phải là 30 độ (DECISIONS §13, 2026-11-30)"), Cam->FieldOfView, 30.0f, 0.01f);
             }
         }
     }
@@ -99,7 +99,7 @@ bool FPAMapBlockoutCameraIntegrationTest::RunTest(const FString& Parameters)
         // Vector hướng nhìn camera Isometric (-45 pitch, +45 yaw)
         const FRotator CameraRot(-45.0f, 45.0f, 0.0f);
         const FVector CameraBackVector = -CameraRot.Vector();
-        const FVector CameraLocation = PlayerLocation + (CameraBackVector * 1400.0f);
+        const FVector CameraLocation = PlayerLocation + (CameraBackVector * UPAIsometricMovementMath::kDefaultTargetArmLength);
 
         // Cột đá đặt tại (-300, -300, 300) nằm chính giữa đường nhìn từ Camera đến Player
         const FVector PillarLocation(-300.0f, -300.0f, 300.0f);

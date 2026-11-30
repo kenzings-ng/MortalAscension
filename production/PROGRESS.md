@@ -1580,3 +1580,12 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - CLAUDE.md nhập `.claude/docs/*.md` nhưng thư mục này không có trong repo (có từ trước PR này).
 - **Trạng thái**: push nhánh `chore/claude-skills-gamedev` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
 - **Cập nhật sau merge (2026-11-30)**: PR #94; nhánh push tại `d9e4b4e7` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass trên `d9e4b4e7`; "Run UE Automation Tests" skipped (chỉ chạy tay; PR không đổi code). Chủ dự án nói "Merge when green"; squash merge với `--match-head-commit d9e4b4e7f4b0a0d05a91d78cd4d5ff6b323bd5a9`, commit trên main `1faafbb8244be4a017c65f082f338f51357fe47a` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `1faafbb8` trùng cây của `d9e4b4e7` (`ebaec6ce`).
+
+---
+
+## 47. Nhật Ký Đầu Việc: Nhánh `feat/camera-fov-30` (camera góc hẹp FOV 30°, cần 5225 cm cho pixel art)
+
+- **Ngày**: 2026-11-30.
+- **Bối cảnh**: chủ dự án thấy map Outpost "thô", muốn gần Albion Online nhưng "Giữ pixel art, nâng cấp (Recommended)". Ảnh trong game cho thấy FOV 90° làm méo: hàng rào cọc 2:1 hở khớp, xa nhỏ gần to, ô đất lộ rõ. Chủ dự án chọn "FOV hẹp ~30°, cần xa hơn (Recommended)" (câu gắn 🛑 vì đổi "FOV camera: 90°" ở DECISIONS) — DECISIONS §13 khối "Camera FOV 30°".
+- **Nội dung thực hiện**: `PAIsometricMovementMath.h` thêm `kDefaultCameraFieldOfView = 30` và đổi `kDefaultTargetArmLength` 1400 → 5225 (= 1400 / tan 15°, giữ bề rộng khung nhìn); `PABaseCharacter.cpp` đặt FOV tường minh cho `FollowCamera`; test `camera_lookahead_occlusion_test.cpp`, `map_blockout_camera_test.cpp` theo giá trị mới (vị trí camera trong bài test che khuất lấy theo hằng số). Tài liệu sửa tại chỗ, không đổi số dòng: `design/gdd/isometric-controller.md` (:5, :34, :36, :143, :144), `production/epics/core-world/story-001-map-blockout-camera.md:34`, `production/epics/foundation-controller/story-003-camera-lookahead-occlusion.md:35,47,82`, `production/PLAYTEST_CHECKLIST.md:96`; `production/DECISIONS.md` (ghi chú tại dòng "FOV camera: 90°", khối mới ở cuối §13, Last Updated).
+- **Còn mở**: sắp đặt lại hàng rào cọc VF-OP1, bóng đổ và cây mọc theo cụm trên map Outpost (nhánh `feat/outpost-b01-environment`) sau khi camera mới vào main; câu hỏi Q1 ở `isometric-controller.md:184` (nới cần camera ở đấu trường Boss) vẫn mở.

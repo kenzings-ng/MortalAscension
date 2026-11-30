@@ -93,7 +93,7 @@ Sau khi chơi thử, Chủ dự án có thể ghi lại các nhận xét về c�
 
 | Yếu tố cảm giác chơi | Cảm nhận thực tế | Trạng thái đề xuất |
 | :--- | :--- | :--- |
-| **Góc nhìn Camera (FOV 90° Isometric)** | Góc nhìn có bao quát và rõ ràng không gian đấu trường không? | `[ ] Duyệt` / `[ ] Chỉnh góc` |
+| **Góc nhìn Camera (FOV 30°, cần 5225 cm — đổi 2026-11-30)** | Góc nhìn có bao quát và rõ ràng không gian đấu trường không? | `[ ] Duyệt` / `[ ] Chỉnh góc` |
 | **Nhịp độ Dash (0.35s)** | Quãng đường lướt và thời gian hồi có đủ nhanh để né đòn dậm đất không? | `[ ] Duyệt` / `[ ] Tăng` / `[ ] Giảm` |
 | **Trọng lượng đòn đánh (Combo Melee)** | Cảm giác ra đòn của Vanguard có độ đầm chắc không? | `[ ] Duyệt` / `[ ] Cần thêm hit-stop` |
 | **Cửa sổ kết liễu Finisher (5.0s)** | Thời gian Boss quỳ khi vỡ thế có vừa vặn để lao vào kết liễu không? | `[ ] Duyệt` / `[ ] Cần tăng/giảm` |

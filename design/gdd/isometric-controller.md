@@ -2,7 +2,7 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Gameplay Programmer  
-> **Last Updated**: 2026-10-10 (Y1: chốt `FieldOfView` = 90° (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-10 (X14: `TargetArmLength` mặc định 1200 → 1400 cm theo quyết định B1-9/X12); 2026-10-09 (X10: đồng bộ thông số Dash theo code runtime)  
+> **Last Updated**: 2026-11-30 (`FieldOfView` 90° → 30° và `TargetArmLength` 1400 → 5225 cm, DECISIONS §13 khối "Camera FOV 30°"); 2026-10-10 (Y1: chốt `FieldOfView` = 90° (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-10 (X14: `TargetArmLength` mặc định 1200 → 1400 cm theo quyết định B1-9/X12); 2026-10-09 (X10: đồng bộ thông số Dash theo code runtime)  
 > **Implements Pillar**: True Skill Expression & Responsive Combat  
 > **Target Engine**: Unreal Engine 5 (Enhanced Input & SpringArm/Camera)
 
@@ -31,9 +31,9 @@ Người chơi cảm nhận sự chính xác tuyệt đối trong từng thao t�
 #### 1. Cấu Hình Camera & Cơ Chế Đón Đầu (Camera Specs & Dynamic Look-Ahead)
 
 Camera được điều khiển qua `USpringArmComponent` và `UCameraComponent` gắn trên Character:
-- **`TargetArmLength`:** **1400 cm** (Bao quát trọn vẹn đấu trường trong bán kính quan sát ~24 mét). *(Cập nhật 2026-10-10 (X14): trước đây 1200 cm; đổi sang 1400 cm theo quyết định của chủ dự án (B1-9, X12), vẫn trong biên độ 1000–1400 cm; khớp code `PAIsometricMovementMath.h:51`.)*
+- **`TargetArmLength`:** **5225 cm** (= 1400 / tan 15°: với FOV 30° giữ bề rộng khung nhìn như FOV 90° + 1400 cm cũ; cập nhật 2026-11-30, DECISIONS §13 khối "Camera FOV 30°"). *(Cập nhật 2026-10-10 (X14): trước đây 1200 cm; đổi sang 1400 cm theo quyết định của chủ dự án (B1-9, X12), vẫn trong biên độ 1000–1400 cm; khớp code `PAIsometricMovementMath.h:51`.)*
 - **`CameraRotation`:** **Pitch = -45.0°**, **Yaw = 45.0°**, **Roll = 0.0°** (Góc nhìn nghiêng xiên chuẩn mực như *Hades*).
-- **`FieldOfView`:** **90°** (phối cảnh Perspective, bằng giá trị runtime hiện tại của `UCameraComponent` — code không ghi đè, dùng mặc định engine 90°; test `map_blockout_camera_test.cpp:87` assert 90°). *(2026-10-10, Y1, chủ dự án duyệt): trước đây GDD không quy định FOV.*
+- **`FieldOfView`:** **30°** (phối cảnh Perspective góc hẹp để pixel art và tile Wang gần isometric, ít méo xa-gần; code đặt tường minh `kDefaultCameraFieldOfView` trong `PAIsometricMovementMath.h`; test `map_blockout_camera_test.cpp:87` assert 30°). *(2026-11-30, chủ dự án chọn "FOV hẹp ~30°, cần xa hơn"; trước đó 90°, Y1 2026-10-10.)*
 - **`CameraLag`:** Kích hoạt với `CameraLagSpeed = 12.0` (Mượt mà, không giật hình khi người chơi lướt né tốc độ cao).
 - **`bDoCollisionTest = false`:** Tắt tính năng co lò xo camera khi va tường để tránh camera bị zoom sát mặt nhân vật gây mất phương hướng. Thay vào đó, toàn bộ tường/cột che khuất đường nhìn (Line of Sight) sẽ tự động kích hoạt **Material Dithered Opacity Mask** (Làm mờ bán trong suốt vật cản).
 - **Cơ chế Đón Đầu Thông Minh (Dynamic Look-Ahead Offset):**
@@ -140,8 +140,8 @@ $$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \ti
 
 | Tên Biến Số | Giá Trị Mặc Định | Biên Độ Khuyến Nghị | Ý Nghĩa Cân Bằng |
 | :--- | :---: | :---: | :--- |
-| `TargetArmLength` | 1400.0 cm | 1000 – 1400 cm | Cự ly bao quát tầm nhìn của camera. *(X14 2026-10-10: mặc định trước đây 1200.0 cm.)* |
-| `FieldOfView` | 90° | — (đã chốt) | Góc nhìn phối cảnh của camera. *(2026-10-10, Y1, chủ dự án duyệt).* |
+| `TargetArmLength` | 5225.0 cm | 3730 – 5225 cm (tương đương 1000 – 1400 cm ở FOV 90°) | Cự ly bao quát tầm nhìn của camera. *(2026-11-30: 1400 → 5225 cm theo FOV 30°; X14 2026-10-10: trước đây 1200.0 cm.)* |
+| `FieldOfView` | 30° | — (đã chốt) | Góc nhìn phối cảnh của camera. *(2026-11-30, chủ dự án duyệt; trước đó 90°, Y1 2026-10-10).* |
 | `MaxLookAheadDistance` | 250.0 cm | 150 – 350 cm | Khoảng cách camera trôi đón đầu theo hướng ngắm. |
 | `LookAheadReturnSpeed` | 8.0 | 5.0 – 12.0 | Tốc độ camera hồi về tâm nhân vật. |
 | `GamepadDeadzone` | 0.2 | 0.1 – 0.3 | Vùng chết của cần analog để chống trôi cần (stick drift). |
