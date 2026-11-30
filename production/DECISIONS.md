@@ -382,3 +382,4 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 
 - **`FieldOfView` = 30°**, phối cảnh Perspective; **`TargetArmLength` = 5225 cm** (= 1400 / tan 15°, giữ bề rộng ngang của khung nhìn tại vị trí nhân vật; phần mặt đất thấy được phía trên màn hình ngắn lại, phía dưới dài ra). Pitch −45°, Yaw 45° không đổi. Áp cho camera gameplay (`FollowCamera` của nhân vật); camera màn đăng nhập/chọn nhân vật không đổi. Thay dòng "FOV camera: 90°" ở mục "Cảm giác chơi".
 - Code: `PAIsometricMovementMath.h` (`kDefaultCameraFieldOfView`, `kDefaultTargetArmLength`), `PABaseCharacter.cpp` đặt FOV tường minh; test camera cập nhật theo. GDD `isometric-controller.md` sửa tại chỗ.
+- **Cự ly camera giữ 5225 cm (cùng ngày)**: Claude báo mặt đất thấy được phía trên màn hình (16:9) giảm từ ~25 m xuống ~13 m, tầm cung 12–16 m có thể vượt mép trên, và đưa phương án kéo xa 6400 cm (thấy ~16 m, mọi thứ nhỏ ~18%). Chủ dự án chọn "Giữ 5225 cm".
