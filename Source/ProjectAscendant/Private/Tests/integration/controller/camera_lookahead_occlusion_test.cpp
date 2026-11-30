@@ -15,8 +15,8 @@
  * và hình trụ quét làm mờ dither vật thể che khuất tầm nhìn (Story 003).
  *
  * Kiểm tra các tiêu chí nghiệm thu:
- *  - AC-1: Cấu hình SpringArm chuẩn 2.5D Isometric (Pitch -45°, Yaw 45°, ArmLength 1400, bDoCollisionTest=false, CameraLag=12).
- *    X12: 1200 -> 1400 to match runtime code (PAIsometricMovementMath.h kDefaultTargetArmLength); 1400 is inside the GDD range 1000-1400 (B1-9).
+ *  - AC-1: Cấu hình SpringArm chuẩn 2.5D Isometric (Pitch -45°, Yaw 45°, ArmLength 5225, bDoCollisionTest=false, CameraLag=12).
+ *    2026-11-30: 1400 -> 5225 with FOV 90 -> 30 (DECISIONS §13 "Camera FOV 30°"); earlier X12: 1200 -> 1400 (B1-9).
  *  - AC-2: Độ trôi đón đầu Look-Ahead tối đa 250cm theo hướng ngắm và hồi tâm mượt mà với tốc độ 8.0.
  *  - AC-3: Quét hình trụ Line-of-Sight bán kính 200cm, kích hoạt làm mờ DitherOpacity = 0.25 cho vật cản che khuất tầm nhìn.
  */

@@ -9,7 +9,7 @@
 
 ## Overview
 
-This epic delivers the primary 3D Graybox testing arena (`L_Ruins_Blockout.umap`) for *Project Ascendant*. It establishes the fixed isometric perspective (Pitch $-45^\circ$, Yaw $+45^\circ$, SpringArm 1400 units), ground plane geometry, occlusion dither test pillars, NavMeshBounds, player start locations, and zone volumes (`APASanctuaryVolume` for safezones and Leash thresholds for monster tethering).
+This epic delivers the primary 3D Graybox testing arena (`L_Ruins_Blockout.umap`) for *Project Ascendant*. It establishes the fixed isometric perspective (Pitch $-45^\circ$, Yaw $+45^\circ$, SpringArm 1400 units — 5225 units, FOV 30° từ 2026-11-30), ground plane geometry, occlusion dither test pillars, NavMeshBounds, player start locations, and zone volumes (`APASanctuaryVolume` for safezones and Leash thresholds for monster tethering).
 
 ## Governing ADRs
 

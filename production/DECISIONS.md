@@ -378,7 +378,7 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 
 **Camera FOV 30° (bổ sung 2026-11-30)**
 
-> **Nguồn**: chủ dự án muốn môi trường đẹp gần Albion Online nhưng chọn "Giữ pixel art, nâng cấp (Recommended)". Claude chỉ ra FOV 90° làm pixel art méo (xa nhỏ gần to, hàng rào hở khớp, ô đất lộ rõ). Hộp chọn (gắn 🛑 vì đổi dòng "FOV camera: 90°" ở khối Gameplay phía trên): "FOV hẹp ~30°, cần xa hơn (Recommended)".
+> **Nguồn**: chủ dự án muốn môi trường đẹp gần Albion Online nhưng chọn "Giữ pixel art, nâng cấp (Recommended)". Claude chỉ ra FOV 90° làm pixel art méo (xa nhỏ gần to, hàng rào hở khớp, ô đất lộ rõ). Hộp chọn (gắn 🛑 vì đổi dòng "FOV camera: 90°" ở mục "Cảm giác chơi" phía trên): "FOV hẹp ~30°, cần xa hơn (Recommended)".
 
-- **`FieldOfView` = 30°**, phối cảnh Perspective; **`TargetArmLength` = 5225 cm** (= 1400 / tan 15°, giữ bề rộng khung nhìn như cũ). Pitch −45°, Yaw 45° không đổi. Thay dòng "FOV camera: 90°" ở khối Gameplay.
+- **`FieldOfView` = 30°**, phối cảnh Perspective; **`TargetArmLength` = 5225 cm** (= 1400 / tan 15°, giữ bề rộng ngang của khung nhìn tại vị trí nhân vật; phần mặt đất thấy được phía trên màn hình ngắn lại, phía dưới dài ra). Pitch −45°, Yaw 45° không đổi. Áp cho camera gameplay (`FollowCamera` của nhân vật); camera màn đăng nhập/chọn nhân vật không đổi. Thay dòng "FOV camera: 90°" ở mục "Cảm giác chơi".
 - Code: `PAIsometricMovementMath.h` (`kDefaultCameraFieldOfView`, `kDefaultTargetArmLength`), `PABaseCharacter.cpp` đặt FOV tường minh; test camera cập nhật theo. GDD `isometric-controller.md` sửa tại chỗ.

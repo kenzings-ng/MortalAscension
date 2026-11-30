@@ -31,7 +31,7 @@ Người chơi cảm nhận sự chính xác tuyệt đối trong từng thao t�
 #### 1. Cấu Hình Camera & Cơ Chế Đón Đầu (Camera Specs & Dynamic Look-Ahead)
 
 Camera được điều khiển qua `USpringArmComponent` và `UCameraComponent` gắn trên Character:
-- **`TargetArmLength`:** **5225 cm** (= 1400 / tan 15°: với FOV 30° giữ bề rộng khung nhìn như FOV 90° + 1400 cm cũ; cập nhật 2026-11-30, DECISIONS §13 khối "Camera FOV 30°"). *(Cập nhật 2026-10-10 (X14): trước đây 1200 cm; đổi sang 1400 cm theo quyết định của chủ dự án (B1-9, X12), vẫn trong biên độ 1000–1400 cm; khớp code `PAIsometricMovementMath.h:51`.)*
+- **`TargetArmLength`:** **5225 cm** (= 1400 / tan 15°: với FOV 30° giữ bề rộng ngang tại vị trí nhân vật như FOV 90° + 1400 cm cũ, nhưng mặt đất thấy được phía trên màn hình ngắn lại (~1311 cm ở 16:9, trước ~2546 cm); cập nhật 2026-11-30, DECISIONS §13 khối "Camera FOV 30°"). *(Cập nhật 2026-10-10 (X14): trước đây 1200 cm; đổi sang 1400 cm theo quyết định của chủ dự án (B1-9, X12), vẫn trong biên độ 1000–1400 cm; khớp code `PAIsometricMovementMath.h:51`.)*
 - **`CameraRotation`:** **Pitch = -45.0°**, **Yaw = 45.0°**, **Roll = 0.0°** (Góc nhìn nghiêng xiên chuẩn mực như *Hades*).
 - **`FieldOfView`:** **30°** (phối cảnh Perspective góc hẹp để pixel art và tile Wang gần isometric, ít méo xa-gần; code đặt tường minh `kDefaultCameraFieldOfView` trong `PAIsometricMovementMath.h`; test `map_blockout_camera_test.cpp:87` assert 30°). *(2026-11-30, chủ dự án chọn "FOV hẹp ~30°, cần xa hơn"; trước đó 90°, Y1 2026-10-10.)*
 - **`CameraLag`:** Kích hoạt với `CameraLagSpeed = 12.0` (Mượt mà, không giật hình khi người chơi lướt né tốc độ cao).
@@ -140,7 +140,7 @@ $$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \ti
 
 | Tên Biến Số | Giá Trị Mặc Định | Biên Độ Khuyến Nghị | Ý Nghĩa Cân Bằng |
 | :--- | :---: | :---: | :--- |
-| `TargetArmLength` | 5225.0 cm | 3730 – 5225 cm (tương đương 1000 – 1400 cm ở FOV 90°) | Cự ly bao quát tầm nhìn của camera. *(2026-11-30: 1400 → 5225 cm theo FOV 30°; X14 2026-10-10: trước đây 1200.0 cm.)* |
+| `TargetArmLength` | 5225.0 cm | 3732 – 5225 cm (cùng bề rộng ngang tại nhân vật với 1000 – 1400 cm ở FOV 90°) | Cự ly bao quát tầm nhìn của camera. *(2026-11-30: 1400 → 5225 cm theo FOV 30°; X14 2026-10-10: trước đây 1200.0 cm.)* |
 | `FieldOfView` | 30° | — (đã chốt) | Góc nhìn phối cảnh của camera. *(2026-11-30, chủ dự án duyệt; trước đó 90°, Y1 2026-10-10).* |
 | `MaxLookAheadDistance` | 250.0 cm | 150 – 350 cm | Khoảng cách camera trôi đón đầu theo hướng ngắm. |
 | `LookAheadReturnSpeed` | 8.0 | 5.0 – 12.0 | Tốc độ camera hồi về tâm nhân vật. |
@@ -181,4 +181,4 @@ $$\vec{Velocity} = \text{Normalize}(\vec{V}_{world}) \times \text{MoveSpeed} \ti
 
 ## Open Questions
 
-- **Q1:** Khi vào các đấu trường Boss lớn (Arena), camera có nên tự động nới lỏng `TargetArmLength` từ 1200 cm lên 1500 cm để người chơi bao quát toàn bộ Boss khổng lồ không? *(Đề xuất: Có, kích hoạt qua Camera Volume đặt trong phòng Boss).*
+- **Q1:** *(Số cũ, trước FOV 30° ngày 2026-11-30 — mặc định nay 5225 cm.)* Khi vào các đấu trường Boss lớn (Arena), camera có nên tự động nới lỏng `TargetArmLength` từ 1200 cm lên 1500 cm để người chơi bao quát toàn bộ Boss khổng lồ không? *(Đề xuất: Có, kích hoạt qua Camera Volume đặt trong phòng Boss).*
