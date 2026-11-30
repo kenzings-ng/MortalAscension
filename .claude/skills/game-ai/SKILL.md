@@ -11,11 +11,17 @@ description: >
 <!-- project-ascendant-note -->
 > **Project Ascendant note (added in this repo, not upstream).** Vendored from
 > awesome-gamedev-agent-skills (Apache-2.0); source and changes are listed in
-> `.claude/skills/README.md`. Where this skill conflicts with `CLAUDE.md`,
-> `production/DECISIONS.md`, `production/ROADMAP.md`, `.claude/docs/` or the GDD in
-> `design/`, those files win. Do not introduce terms, currencies, rarity tiers or
-> systems that are not in the GDD. Related skills named below that are not in
-> `.claude/skills/` are not installed here.
+> `.claude/skills/README.md`.
+>
+> - Where this skill conflicts with `CLAUDE.md`, `production/DECISIONS.md`,
+>   `production/ROADMAP.md`, the ADRs in `docs/architecture/` or the GDD in `design/`,
+>   those files win. Do not introduce terms, currencies, rarity tiers or systems that
+>   are not in the GDD.
+> - Stay inside the current task: no engine upgrade (the engine is pinned in
+>   `docs/engine-reference/unreal/VERSION.md`; ignore advice about UE 5.9 Preview), and
+>   no CI, `Config/*.ini` or build-pipeline changes unless the task asks for them.
+> - Related skills named below that are not in `.claude/skills/` are not installed here.
+<!-- /project-ascendant-note -->
 
 # Game AI architecture
 

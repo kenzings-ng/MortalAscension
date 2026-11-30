@@ -10,11 +10,27 @@ description: >
 <!-- project-ascendant-note -->
 > **Project Ascendant note (added in this repo, not upstream).** Vendored from
 > awesome-gamedev-agent-skills (Apache-2.0); source and changes are listed in
-> `.claude/skills/README.md`. Where this skill conflicts with `CLAUDE.md`,
-> `production/DECISIONS.md`, `production/ROADMAP.md`, `.claude/docs/` or the GDD in
-> `design/`, those files win. Do not introduce terms, currencies, rarity tiers or
-> systems that are not in the GDD. Related skills named below that are not in
-> `.claude/skills/` are not installed here.
+> `.claude/skills/README.md`.
+>
+> - Where this skill conflicts with `CLAUDE.md`, `production/DECISIONS.md`,
+>   `production/ROADMAP.md`, the ADRs in `docs/architecture/` or the GDD in `design/`,
+>   those files win. Do not introduce terms, currencies, rarity tiers or systems that
+>   are not in the GDD.
+> - Stay inside the current task: no engine upgrade (the engine is pinned in
+>   `docs/engine-reference/unreal/VERSION.md`; ignore advice about UE 5.9 Preview), and
+>   no CI, `Config/*.ini` or build-pipeline changes unless the task asks for them.
+> - Related skills named below that are not in `.claude/skills/` are not installed here.
+>
+> **Unreal in this project.**
+>
+> - Networking is server-authoritative on Dedicated Servers with Iris replication.
+>   Health and other stats live in GAS AttributeSets (replication mode Mixed for
+>   players, Minimal for monsters and bosses). See `production/DECISIONS.md` §11 and
+>   `docs/architecture/adr-0001-*.md`, `adr-0002-*.md`. Plain `ReplicatedUsing`
+>   examples in this skill are generic, not the project pattern.
+> - The project also ships a Dedicated Server target (ADR-0001), which this skill does
+>   not cover.
+<!-- /project-ascendant-note -->
 
 # Unreal Packaging & Cooking
 

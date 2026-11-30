@@ -10,17 +10,39 @@ description: >
 <!-- project-ascendant-note -->
 > **Project Ascendant note (added in this repo, not upstream).** Vendored from
 > awesome-gamedev-agent-skills (Apache-2.0); source and changes are listed in
-> `.claude/skills/README.md`. Where this skill conflicts with `CLAUDE.md`,
-> `production/DECISIONS.md`, `production/ROADMAP.md`, `.claude/docs/` or the GDD in
-> `design/`, those files win. Do not introduce terms, currencies, rarity tiers or
-> systems that are not in the GDD. Related skills named below that are not in
-> `.claude/skills/` are not installed here.
+> `.claude/skills/README.md`.
 >
-> **Running tests in this project.** Do not use `-ExecCmds="...;Quit"`: it ends the
-> run before the test queue finishes (see `production/PROGRESS.md` §1). Use
-> `Tools/QA/run_headless_tests.sh --ue` (filter `ProjectAscendant.`), which uses
-> `-TestExit`, and check that Passed equals Discovered. Engine: UE 5.8.2
-> (`ProjectAscendant.uproject`).
+> - Where this skill conflicts with `CLAUDE.md`, `production/DECISIONS.md`,
+>   `production/ROADMAP.md`, the ADRs in `docs/architecture/` or the GDD in `design/`,
+>   those files win. Do not introduce terms, currencies, rarity tiers or systems that
+>   are not in the GDD.
+> - Stay inside the current task: no engine upgrade (the engine is pinned in
+>   `docs/engine-reference/unreal/VERSION.md`; ignore advice about UE 5.9 Preview), and
+>   no CI, `Config/*.ini` or build-pipeline changes unless the task asks for them.
+> - Related skills named below that are not in `.claude/skills/` are not installed here.
+>
+> **Unreal in this project.**
+>
+> - Networking is server-authoritative on Dedicated Servers with Iris replication.
+>   Health and other stats live in GAS AttributeSets (replication mode Mixed for
+>   players, Minimal for monsters and bosses). See `production/DECISIONS.md` §11 and
+>   `docs/architecture/adr-0001-*.md`, `adr-0002-*.md`. Plain `ReplicatedUsing`
+>   examples in this skill are generic, not the project pattern.
+> - Tests live in `Source/ProjectAscendant/Private/Tests/...` and are named
+>   `ProjectAscendant.[System].[Feature]` (`Tests/README.md`). Tests outside that
+>   prefix (for example `Project.Functional Tests...`) are not picked up by the gate.
+> - Run them with `Tools/QA/run_headless_tests.sh --ue` (it also runs the GDD and
+>   Postgres gates; narrow with `--filter=ProjectAscendant.<System>`; on Windows set
+>   `UE_EDITOR_PATH`). The script uses `-TestExit` and checks Passed equals Discovered;
+>   `production/PROGRESS.md` §1 records runs cut short by `-ExecCmds="...;Quit"`.
+> - Gameplay and combat changes also need the headless replication test with 1 server
+>   and at least 2 clients: `run_headless_tests.sh --net-replication` (DECISIONS §11).
+> - The script runs with `-nullrhi`. Tests that need a renderer are not run by it:
+>   report them as "not run", never as PASS.
+> - Textures and sprites used by effects follow
+>   `design/art/pixel-art-asset-standard.md`. Only CC0 assets may be added without the
+>   owner's approval; AI-generated assets go through batch approval (`CLAUDE.md`).
+<!-- /project-ascendant-note -->
 
 # Unreal Niagara VFX
 
