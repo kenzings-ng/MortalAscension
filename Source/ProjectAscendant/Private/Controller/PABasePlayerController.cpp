@@ -27,6 +27,20 @@
 #include "Economy/PACurrencyComponent.h"
 #include "Account/PAAccountSubsystem.h"
 #include "EngineUtils.h"
+#include "Misc/CommandLine.h"
+#include "Misc/Parse.h"
+
+namespace
+{
+#if !UE_BUILD_SHIPPING
+/** Chỉ bỏ màn đăng nhập khi chạy game độc lập (-game) để thử; không áp dụng cho PIE, automation hay -ShowLogin. */
+bool ShouldSkipLoginForDevRun(const UWorld* World)
+{
+	return World && World->WorldType == EWorldType::Game && !GIsAutomationTesting
+		&& World->GetNetMode() != NM_DedicatedServer && !FParse::Param(FCommandLine::Get(), TEXT("ShowLogin"));
+}
+#endif
+}
 
 APABasePlayerController::APABasePlayerController(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)
@@ -64,8 +78,22 @@ void APABasePlayerController::BeginPlay()
 	// Tầng Presentation: Chỉ khởi tạo giao diện trên client cục bộ khi chưa đăng nhập (Dedicated Server không chạm vào Viewport/UI)
 	if (IsLocalController() && LoginWidgetClass)
 	{
-		const UPAAccountSubsystem* AccountSubsystem = GetGameInstance() ? GetGameInstance()->GetSubsystem<UPAAccountSubsystem>() : nullptr;
-		const bool bAlreadyLoggedIn = AccountSubsystem && AccountSubsystem->IsLoggedIn();
+		UPAAccountSubsystem* AccountSubsystem = GetGameInstance() ? GetGameInstance()->GetSubsystem<UPAAccountSubsystem>() : nullptr;
+		bool bAlreadyLoggedIn = AccountSubsystem && AccountSubsystem->IsLoggedIn();
+
+#if !UE_BUILD_SHIPPING
+		// Chạy thử (không phải bản Shipping): vào thẳng game bằng tài khoản Fast Playtest và class mặc định,
+		// bỏ màn đăng nhập + chọn nhân vật (DECISIONS §13, 2026-11-30). Thêm -ShowLogin để test lại màn đăng nhập.
+		if (!bAlreadyLoggedIn && AccountSubsystem && ShouldSkipLoginForDevRun(GetWorld()))
+		{
+			bAlreadyLoggedIn = AccountSubsystem->LoginFastPlaytest(TEXT("DevHero"));
+			if (bAlreadyLoggedIn)
+			{
+				SetInputMode(FInputModeGameOnly());
+				bShowMouseCursor = true;
+			}
+		}
+#endif
 
 		if (!bAlreadyLoggedIn)
 		{

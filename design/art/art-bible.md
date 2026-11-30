@@ -3,17 +3,17 @@
 > **Status**: Approved (Sections 1–4: Visual Identity Foundation)  
 > **Target Aesthetic**: 2.5D Isometric HD-2D (PaperZD Pixel Art Sprites + 3D Volumetric Lighting)  
 > **Engine**: Unreal Engine 5.7 (Lumen, Niagara VFX, Paper2D/PaperZD)  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, ánh sáng an toàn gắn với Tòa Thành); 2026-09-16  
-> **Core References**: *Octopath Traveler*, *Triangle Strategy*, *Hades*, *Dark Souls*  
+> **Last Updated**: 2026-11-30 (DECISIONS §13: hướng màu theo từng vùng, bỏ tông u tối chung); 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, ánh sáng an toàn gắn với Tòa Thành); 2026-09-16  
+> **Core References**: *Octopath Traveler*, *Triangle Strategy*, *Hades*, *Dark Souls* *(chỉ tham khảo trọng lượng đòn đánh và giáp thép, không lấy tông màu)*  
 
 ---
 
 ## 1. Visual Identity Statement
 
 ### 1.1. Quy Tắc Thị Giác Cốt Lõi (One-Line Visual Rule)
-> **"Pixel Precision Meets Volumetric Darkness — Tinh hoa Pixel Art 2D sắc sảo đặt trong không gian chiều sâu ánh sáng động 3D u tối."**
+> **"Pixel Precision Meets Dynamic Environment Lighting — Tinh hoa Pixel Art 2D sắc sảo đặt trong không gian ánh sáng động 3D theo môi trường từng vùng."**
 
-Mọi quyết định về tạo hình, dựng shader và ánh sáng trong game đều phải trả lời câu hỏi: *“Yếu tố này có tôn vinh nét vẽ pixel sắc nét của nhân vật và làm nổi bật sự nguy hiểm u tối của thế giới hay không?”*
+Mọi quyết định về tạo hình, dựng shader và ánh sáng trong game đều phải trả lời câu hỏi: *“Yếu tố này có tôn vinh nét vẽ pixel sắc nét của nhân vật, tôn trọng bảng màu từng vùng và làm nổi bật sự nguy hiểm của thế giới hay không?”*
 
 ### 1.2. Ba Nguyên Tắc Thị Giác Trụ Cột (Supporting Visual Principles)
 
@@ -22,9 +22,9 @@ Mọi quyết định về tạo hình, dựng shader và ánh sáng trong game 
    - *Design Test*: Khi có sự mơ hồ về việc bổ sung chi tiết trang phục, nguyên tắc này yêu cầu **loại bỏ chi tiết vụn vặt để giữ vững độ tương phản và dáng hình viền sắc nét**.
    - *Trụ cột phục vụ*: *True Skill Expression* (Nhận biết nhanh để né đòn).
 
-2. **Nguyên Tắc 2: Ánh Sáng Khắc Họa Sự Hoang Tàn (Lighting Carries the Danger)**
-   - *Nguyên tắc*: Thế giới dã ngoại mang tông màu trầm tối, hoang phế. Mọi điểm sáng rực rỡ xuất hiện đều mang ý nghĩa sống còn: cột hào quang và ánh lửa ấm tại Tòa Thành (Citadel Sanctuary), hào quang kỹ năng thi triển, hoặc vùng đỏ rực báo động đòn quét của Boss (Telegraph Decals).
-   - *Design Test*: Khi băn khoăn về độ sáng của một khu vực, nguyên tắc này yêu cầu **để bóng tối bao trùm cảnh quan và chỉ dùng ánh sáng động để dẫn dắt sự chú ý của người chơi vào tâm điểm chiến đấu**.
+2. **Nguyên Tắc 2: Ánh Sáng Làm Nổi Bật Điểm Nhấn Nguy Hiểm (Lighting Carries the Danger)**
+   - *Nguyên tắc*: Màu sắc cảnh quan đi theo môi trường từng vùng (tươi sáng ở Verdant Frontier, xám tro và dung nham ở Ashen Wilderness, lạnh/tím đang đề xuất ở Forbidden Sanctum). Mọi nguồn sáng chủ động đều dẫn hướng sống còn: cột hào quang và ánh lửa ấm tại Tòa Thành (Citadel Sanctuary), hào quang kỹ năng thi triển, hoặc vùng đỏ rực báo động đòn quét của Boss (Telegraph Decals).
+   - *Design Test*: Khi băn khoăn về ánh sáng của một khu vực, nguyên tắc này yêu cầu **giữ ánh sáng và bảng màu đúng bản sắc từng vùng, đồng thời dùng độ tương phản ánh sáng động để dẫn dắt sự chú ý của người chơi vào tâm điểm chiến đấu**.
    - *Trụ cột phục vụ*: *High Stakes Wilderness & Living World*.
 
 3. **Nguyên Tắc 3: Gắn Kết Chân Thực Vào Không Gian 3D (Authentic Grounding)**
@@ -38,8 +38,8 @@ Mọi quyết định về tạo hình, dựng shader và ánh sáng trong game 
 
 | Trạng Thái Game | Cảm Xúc Mục Tiêu (Mood Target) | Đặc Tính Ánh Sáng (Lighting Character) | Yếu Tố Thị Giác Dẫn Dắt | Mức Độ Năng Lượng |
 |---|---|---|---|:---:|
-| **1. Khám Phá Dã Ngoại (Wilderness Exploration)** | Căng thẳng, cô độc, cảnh giác cao độ (*Suspense, Desolation*) | Ánh sáng trăng mờ lạnh (~6500K), sương mù thể tích (Volumetric Fog), tương phản trung bình. | Rêu lân tinh phát sáng le lói trên phế tích cổ; đom đóm trôi dạt trong đêm tối. | *Measured, Tense* |
-| **2. Giao Tranh Boss Thế Giới (Boss Encounter)** | Kịch tính, ngột ngạt, dồn dập (*High Stakes, Adrenaline*) | Tương phản cực cao (High Contrast). Đấu trường chìm trong bóng tối, chỉ được thắp sáng bởi ánh mắt rực lửa của Boss (~2500K). | Decal cảnh báo quét đòn đỏ rực (Telegraphs) tương phản mạnh với mặt đất đá đen; mảnh vụn đá nổ tung. | *Frenetic, Explosive* |
+| **1. Khám Phá Dã Ngoại (Wilderness Exploration)** | Căng thẳng, cô độc, cảnh giác cao độ (*Suspense, Desolation*) | Ánh sáng thay đổi theo từng vùng (tươi sáng ở Verdant Frontier, sương tro và ánh hắt dung nham ở Ashen Wilderness, ánh sáng lạnh mờ ~6500K ở hầm ngục/Forbidden Sanctum — đề xuất), sương mù thể tích (Volumetric Fog), tương phản trung bình. | Rêu lân tinh phát sáng le lói trên phế tích cổ; đom đóm hoặc bụi tro trôi dạt tùy theo vùng. | *Measured, Tense* |
+| **2. Giao Tranh Boss Thế Giới (Boss Encounter)** | Kịch tính, ngột ngạt, dồn dập (*High Stakes, Adrenaline*) | Tương phản cực cao (High Contrast). Đấu trường lấy màu của vùng nó nằm, chỉ tối hơn một chút để Boss nổi bật (riêng vùng Hư Không / Void Domain giữ tông tím tối); nhấn bằng ánh mắt rực lửa của Boss (~2500K). | Decal cảnh báo quét đòn đỏ rực (Telegraphs) tương phản mạnh với mặt sân đấu của vùng; mảnh vụn đá nổ tung. | *Frenetic, Explosive* |
 | **3. Tòa Thành An Toàn (Citadel Sanctuary)** | Nhẹ nhõm, ấm cúng, an tâm (*Relief, Haven*) | Ánh lửa vàng hổ phách ấm áp (~2200K) từ lò than Thợ rèn xua tan bóng tối trong bán kính 1000cm. | Tàn than hồng bay lơ lửng, khói bếp bốc lên nhẹ nhàng; mặt nước hồ phản chiếu ánh lửa. | *Contemplative, Peaceful* |
 | **4. Chạm Trán Đồ Tể (Wanted PK Confrontation)** | Đe dọa, rình rập, nguy hiểm chết chóc (*Dread, Predatory*) | Tông màu toàn cảnh bị khử bão hòa nhẹ (Desaturate 15%), nổi bật luồng hào quang đỏ thẫm (Crimson Outline) quanh kẻ PK. | Vệt bóng mờ đen kéo dài sau mỗi bước chạy của kẻ Đồ Tể; ánh mắt rực đỏ như thú săn mồi. | *Sudden, Threatening* |
 
@@ -67,7 +67,7 @@ Mỗi Class nhân vật trong *Mortal Ascension* được định hình bởi m�
 - **Stone Golem Boss**: Khối cự thạch khổng lồ không đối xứng. Các phiến đá sắc nhọn chắp vá quanh lõi năng lượng phát sáng rực rỡ; tạo cảm giác bất khả chiến bại nhưng để lộ những vết nứt hình học nơi người chơi có thể nhắm vào để phá Posture.
 
 ### 3.4. Ngôn Ngữ Giao Diện UI (UI Shape Grammar)
-- Giao diện CommonUI sử dụng các đường viền vát góc $45^\circ$ (Chamfered Corners) đồng điệu với góc nghiêng camera Isometric, tạo cảm giác hiện đại sắc cạnh nhưng đậm chất huyền ảo đen tối.
+- Giao diện CommonUI sử dụng các đường viền vát góc $45^\circ$ (Chamfered Corners) đồng điệu với góc nghiêng camera Isometric, tạo cảm giác hiện đại sắc cạnh, đồng nhất chất liệu sắt rèn và đồng cổ.
 
 ---
 
@@ -113,7 +113,7 @@ Mọi màu sắc mang tính cảnh báo sống còn **tuyệt đối không đư
 ## 6. Environment Design Language
 - **Camera 2.5D Isometric & tile môi trường**: Góc camera nghiêng $-45^\circ$ Pitch, $45^\circ$ Yaw. Tile môi trường là ô $64 \times 64$ px, Wang corner (DECISIONS §13 "Môi trường — tile 64×64"; bảng chi tiết ở [`pixel-asset-specifications.md` §0.1](pixel-asset-specifications.md#01-tile--prop-môi-trường)). _(Sửa 2026-11-29 cho khớp DECISIONS §13: mô tả cũ "Isometric Diamond $128 \times 64$" là hình thoi 2:1 của phép chiếu khoảng 30°, chưa từng khớp camera $-45^\circ$.)_ **Chuẩn chính thức cho asset môi trường mới (2026-11-29)**: xem [`pixel-art-asset-standard.md`](pixel-art-asset-standard.md) (thắng tài liệu này cho mọi asset môi trường mới, kể cả pack mua ngoài; tài liệu này vẫn áp dụng cho nhân vật, icon, UI).
 - **Gạch Địa Hình Chuyển Tiếp (Dual-Grid Autotiling 4x4)**: Atlas 16 ô gạch Wang corner chuyển tiếp tự nhiên giữa Cỏ - Đá, Đất - Nước, Tro tàn - Nham thạch.
-- **Ánh Sáng Khối Thể Tích (Volumetric Grounding)**: Sử dụng Lumen và sương mù thể tích (Volumetric Fog) để tạo độ sâu thăm thẳm cho các hầm ngục và phế tích u tối.
+- **Ánh Sáng Khối Thể Tích (Volumetric Grounding)**: Sử dụng Lumen và sương mù thể tích (Volumetric Fog) để tạo độ sâu không gian, đồng thời điều chỉnh sắc độ và độ dày sương phù hợp từng vùng sinh thái (biomes).
 
 ---
 

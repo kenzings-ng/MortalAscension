@@ -4,7 +4,7 @@
 > **Mã hợp đồng**: `SPEC-ART-2026-09-23-V2`  
 > **Cơ quan ban hành**: Lead Game Designer & Technical Art Director  
 > **Tiêu chuẩn áp dụng**: `game-art-studio` (Anti-AI Craft Guide, Asset Contract Presets & Meowa Pipeline)  
-> **Game tham chiếu chuẩn mực (Benchmarks)**: *Octopath Traveler II* (Square Enix — HD-2D dynamic lighting & volumetric fog), *Dark Souls / Elden Ring* (FromSoftware — Dark fantasy grit & weathered iron armor), *Children of Morta* (Dead Mage — Fluid action choreography & weight), *Triangle Strategy* (Artdink/Square Enix — Military armor blocks & deep tonal ramps).  
+> **Game tham chiếu chuẩn mực (Benchmarks)**: *Octopath Traveler II* (Square Enix — HD-2D dynamic lighting & volumetric fog), *Dark Souls / Elden Ring* (FromSoftware — Gritty combat weight & weathered iron armor, không lấy tông màu u tối), *Children of Morta* (Dead Mage — Fluid action choreography & weight), *Triangle Strategy* (Artdink/Square Enix — Military armor blocks & deep tonal ramps).  
 > **Engine mục tiêu**: Unreal Engine 5.7 (Paper2D / PaperZD / CommonUI / Lumen HD-2D)  
 > **Hiệu lực**: **BẮT BUỘC THỰC THI (MANDATORY)** — Mọi tài nguyên đồ họa vi phạm bất kỳ điều răn nào sẽ bị hệ thống QA Gate Check tự động từ chối.
 
@@ -105,8 +105,8 @@ flowchart TD
    - Tài nguyên gốc thể hiện trọn vẹn màu sắc tự nhiên, rực rỡ của nguyên tố: Lửa đỏ cam ấm áp, Băng tinh thể xanh ngọc trong trẻo, Thánh quang hoàng kim rạng ngời, Hư không tím thẫm ma mị.
 2. **Biến Đổi Theo 4 Phân Vùng Môi Trường (Zone Ambient Adaptability)**:
    - **Khu An Toàn / Lò Rèn (Sanctuary / Forge)**: Hưởng ánh sáng vàng hổ phách ấm áp (~2200K), màu sắc tươi sáng, rực rỡ, độ bão hòa cao, mang lại cảm giác bình yên và giàu sức sống.
-   - **Dã Ngoại & Rừng Sâu (Wilderness Exploration)**: Ánh sáng trăng lạnh (~6500K) kết hợp sương mù thể tích, bóng đổ ngả sắc chàm tím, rêu lân tinh le lói.
-   - **Đấu Trường Boss (Boss Arena)**: Nền đất tối đen (Obsidian), tương phản cực độ (High Contrast), tôn vinh ánh sáng phát quang rực lửa của đòn đánh.
+   - **Dã Ngoại Theo Vùng Sinh Thái (Wilderness Exploration)**: Ánh sáng biến đổi theo từng vùng (tươi sáng tại Verdant Frontier, sương tro và ánh hắt dung nham tại Ashen Wilderness, ánh sáng lạnh ~6500K với sương mù thể tích tại hầm ngục và Forbidden Sanctum — đề xuất); bóng đổ ngả sắc chàm tím, rêu lân tinh le lói.
+   - **Đấu Trường Boss (Boss Arena)**: Lấy bảng màu của vùng đấu trường tọa lạc nhưng tối hơn một chút để Boss nổi bật, tương phản cao (High Contrast), tôn vinh ánh sáng phát quang của đòn đánh (riêng vùng Hư Không giữ tông tím tối).
    - **Vùng Đất Tha Hóa (Contested / Void Domain)**: Tông màu u uất, ánh tím hư không (`#6A1B9A`), khử bão hòa nhẹ để thể hiện sự suy tàn chết chóc.
 3. **Tương Tác Với Unreal Engine Lumen**:
    - Sprite nhân vật và vũ khí nhận ánh sáng trực tiếp từ nguồn sáng điểm (Point Lights) và đèn định hướng (Directional Sun) trong Unreal Engine 5.7, tự động đổ bóng xiên thời gian thực xuống địa hình 3D.
@@ -196,7 +196,7 @@ Căn cứ quyết định thẩm mỹ từ 4 game tham chiếu (*Octopath Travel
 1. **Tỷ Lệ Cơ Thể (Head-to-Body Proportion)**:
    - Chuẩn hóa: **$3.2 - 3.5$ đầu**, không chibi (bảng §0).
    - Chiều cao nhân vật: xem bảng §0 (chuẩn 75 px trên canvas $128 \times 128$).
-   - Tỷ lệ này tạo độ đầm chắc, trọng lượng cơ bắp rõ rệt của chiến binh trong thế giới Dark Fantasy, đồng thời giữ được mắt to vừa đủ để người chơi nhận diện cảm xúc và hướng ngắm từ góc nhìn Isometric $-45^\circ$.
+   - Tỷ lệ này tạo độ đầm chắc, trọng lượng cơ bắp rõ rệt của chiến binh trong thế giới Fantasy hành động thực chiến, đồng thời giữ được mắt to vừa đủ để người chơi nhận diện cảm xúc và hướng ngắm từ góc nhìn Isometric $-45^\circ$.
 
 2. **Khóa Tọa Độ Điểm Neo Tiếp Đất (Pivot Foot Anchor)**:
    - Điểm neo tiếp đất cố định tại tọa độ: **`(64, 114)`**.

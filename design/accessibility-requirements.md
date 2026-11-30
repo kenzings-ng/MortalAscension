@@ -2,7 +2,7 @@
 
 > **Status**: Committed  
 > **Author**: UX Team / Technical Director  
-> **Last Updated**: 2026-09-16  
+> **Last Updated**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, hướng màu theo từng vùng); 2026-09-16  
 > **Accessibility Tier Target**: Standard  
 > **Platform(s)**: PC (Steam / Windows) primary; Xbox Series X|S and PlayStation 5 planned  
 > **External Standards Targeted**:
@@ -17,10 +17,10 @@
 
 ## 1. Executive Summary & Tier Commitment
 
-Mortal Ascension is an isometric 2.5D HD-2D Dark Fantasy Action RPG MMO built on Unreal Engine 5.7. Due to high-intensity real-time isometric combat (parrying, dodging, ability timing) combined with deep RPG inventory and stats systems, accessibility barriers fall primarily into:
-1. **Visual processing**: High-contrast telegraphs in dark environments, pixel sprite readability against 3D backgrounds, and color vision deficiency support.
+Mortal Ascension is an isometric 2.5D HD-2D Fantasy Action RPG MMO built on Unreal Engine 5.7. Due to high-intensity real-time isometric combat (parrying, dodging, ability timing) combined with deep RPG inventory and stats systems, accessibility barriers fall primarily into:
+1. **Visual processing**: High-contrast telegraphs across varied biome environments (from bright Verdant Frontier and ash-and-lava Ashen Wilderness to dark dungeons), pixel sprite readability against 3D backgrounds, and color vision deficiency support.
 2. **Motor precision & timing**: Fast-paced combat inputs, dodging, and inventory management.
-3. **Auditory feedback**: Clear distinction between ambient dark fantasy audio, telegraph sound cues, and combat impacts.
+3. **Auditory feedback**: Clear distinction between biome ambient audio, telegraph sound cues, and combat impacts.
 
 ### Tier Definitions & Project Target
 

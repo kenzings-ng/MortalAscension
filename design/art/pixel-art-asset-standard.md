@@ -1,19 +1,19 @@
 # Mortal Ascension — Pixel Art Asset Standard v1.0
 
-> **Trạng thái**: Chuẩn chính thức (chủ dự án chọn 2026-11-29; cập nhật vòng 3 sau duyệt 5 mẫu chuẩn Ashen Wilderness, bảng màu Ashen, cổng tile và quy ước tên tile ngày 2026-11-29)  
+> **Trạng thái**: Chuẩn chính thức (cập nhật 2026-11-30 theo DECISIONS §13: hướng màu theo từng vùng, bỏ tông u tối chung; chủ dự án chọn 2026-11-29; cập nhật vòng 3 sau duyệt 5 mẫu chuẩn Ashen Wilderness, bảng màu Ashen, cổng tile và quy ước tên tile ngày 2026-11-29)  
 > **Phạm vi**: Asset môi trường mới (`ENV`, `PROP`, `MOD`, ground tiles, kể cả pack mua ngoài; `FX` gắn nhãn **PROPOSED** vì chưa có quy định camera/prompt riêng)  
 > **Nguồn**: [`production/plans/art-standard-source-2026-11-29.md`](../../production/plans/art-standard-source-2026-11-29.md) (bản chép từ [ChatGPT Share](https://chatgpt.com/share/6b0b934a-ba60-83ec-afd8-717998598ce0) cùng đầy đủ lựa chọn, điều chỉnh lượt 1–2 và kết quả duyệt mẫu ngày 2026-11-29 của chủ dự án; yêu cầu của chủ dự án thắng nội dung gốc khi có khác biệt).  
-> **Art Direction**: `Dark Fantasy · Isometric · Ruined World · Handcrafted Pixel Art`
+> **Art Direction**: `Fantasy · Isometric · Handcrafted Pixel Art · màu theo từng vùng`
 
 ---
 
 ## 01 — Art Identity
 
 - Thế giới cổ đại đã sụp đổ; kiến trúc và vật thể có lịch sử, từng được sử dụng, nay hư hại.
-- Tông u tối, trầm, có chiều sâu; thể hiện sự nguy hiểm nhưng không lạm dụng glow hay hiệu ứng.
+- Màu sắc theo môi trường từng vùng, có chiều sâu; giữ độ rõ và cảm giác nguy hiểm đúng ngữ cảnh nhưng không lạm dụng glow hay hiệu ứng.
 - Hình khối rõ, mạnh, dễ nhận diện từ góc camera gameplay.
 - Pixel art được thiết kế có chủ đích, **không** phải ảnh render rồi giảm độ phân giải.
-- **Visual keywords**: `Handcrafted · Cluster-based · Muted · Angular · Asymmetrical · Readable · Atmospheric · Grounded`.
+- **Visual keywords**: `Handcrafted · Cluster-based · Biome-Adaptive Color · Angular · Asymmetrical · Readable · Atmospheric · Grounded`.
 
 ---
 
@@ -91,7 +91,7 @@ Không áp dụng giới hạn 5–12 màu cho tất cả asset; phân loại s�
 | Biome | Định hướng / bảng màu | Trạng thái mã hex |
 | :--- | :--- | :--- |
 | **Ashen Wilderness** | **Bảng màu giới hạn cho asset Ashen**: **15 màu lõi** (8 than/tro: `#17171C`, `#24232A`, `#33313A`, `#46434D`, `#5B5761`, `#6A6470`, `#807985`, `#96909A`; 1 sáng mép đá vỡ: `#B0A6A0`; 5 nâu hữu cơ: `#393027`, `#514033`, `#6C503A`, `#826343`, `#9C8057`; 1 nguồn nhiệt: `#CE5D3E`) **+ `#FFC45C`** (vàng ember dành riêng cho điểm nóng dung nham và than hồng) | **ĐÃ CHỐT (2026-11-29)** — nguồn: [`design/art/approved-samples/ashen/palette-ash.json`](approved-samples/ashen/palette-ash.json) |
-| **Verdant Frontier** | Dominant olive, green, earthy brown; accent warm gold | **PROPOSED** — mỗi biome được thêm một ít màu riêng; chốt mã hex khi chủ dự án duyệt mẫu biome |
+| **Verdant Frontier** | Tươi sáng như lô B01 đã duyệt; olive, green, earthy brown; accent warm gold | **PROPOSED** — mỗi biome được thêm một ít màu riêng; chốt mã hex khi chủ dự án duyệt mẫu biome |
 | **Forbidden Sanctum** | Cold gray, dark violet, black; accent crimson / arcane | **PROPOSED** — mỗi biome được thêm một ít màu riêng; chốt mã hex khi chủ dự án duyệt mẫu biome |
 
 > **Chi tiết bảng màu Ashen Wilderness (ĐÃ CHỐT 2026-11-29)**: Là **bảng màu giới hạn cho mọi asset Ashen Wilderness**, gồm 15 màu lõi trích từ Core Palette và 1 màu biome accent (`#FFC45C` lấy từ bảng tham khảo "Ashen Wasteland Palette" trong cuộc trò chuyện gốc, chỉ dùng cho điểm nóng dung nham và than hồng; các mã hex cũ khác trong bảng tham khảo không còn áp dụng). File định nghĩa chính thức: [`design/art/approved-samples/ashen/palette-ash.json`](approved-samples/ashen/palette-ash.json).
@@ -378,11 +378,11 @@ MA_TILE_[BIOME]_[NAME]_M<mask>
 
 ```text
 PROJECT ART DIRECTION:
-Dark Fantasy, Isometric, Ruined World, Handcrafted Pixel Art for Mortal Ascension.
+Fantasy, Isometric, Handcrafted Pixel Art with biome-adaptive color for Mortal Ascension.
 An ancient fallen world with weathered, damaged architecture and objects that carry history.
-Dark, muted, grounded tone with depth; dangerous atmosphere without overusing glow or effects.
+Biome-adaptive environmental color with grounded depth (bright, fresh daylight tones as in the approved Verdant Frontier B01 batch, ash-gray and lava in Ashen Wilderness, cold violet proposed for Forbidden Sanctum); readable atmosphere without overusing glow or effects.
 Strong, clear silhouettes readable from gameplay camera.
-Visual keywords: Handcrafted, Cluster-based, Muted, Angular, Asymmetrical, Readable, Atmospheric, Grounded.
+Visual keywords: Handcrafted, Cluster-based, Biome-Adaptive Color, Angular, Asymmetrical, Readable, Atmospheric, Grounded.
 
 CAMERA:
 Isometric / 3-quarter overhead projection.
@@ -447,17 +447,17 @@ ASSET DESCRIPTION:
 [REPLACE PER ASSET — category (ENV/PROP/MOD), biome, object name, structural silhouette, size tier (S/M/L/XL), and 1–3 key identifying features]
 
 FINAL QUALITY:
-Unified handcrafted dark fantasy pixel art that reads immediately at gameplay scale and 50% zoom without collapsing into noise; zero AI artifacts, zero meaningless detail, zero blur, zero anti-aliasing, zero malformed shapes.
+Unified handcrafted pixel art with biome-adaptive environmental color that reads immediately at gameplay scale and 50% zoom without collapsing into noise; zero AI artifacts, zero meaningless detail, zero blur, zero anti-aliasing, zero malformed shapes.
 ```
 
 ---
 
 ## 16 — Default Rules
 
-- Dark fantasy handcrafted pixel art; one unified visual language.
+- Handcrafted pixel art với màu theo môi trường từng vùng; one unified visual language.
 - Isometric 3/4 overhead camera cho props và asset đứng (`ENV`, `PROP`, `MOD`); tile mặt đất vẽ thẳng từ trên xuống **$64 \times 64$ px**, **Wang corner**, **PPU 1.0**.
 - Upper-left lighting nhất quán.
-- Muted palette theo **bảng màu lõi 20 màu + màu riêng của từng biome đã duyệt**; số lượng màu theo **Color Count Policy** (guideline theo nhóm asset, không phải giới hạn cứng — shared palette và visual consistency ưu tiên hơn số màu tuyệt đối).
+- Bảng màu theo môi trường từng vùng (từ **bảng màu lõi 20 màu + màu riêng của từng biome đã duyệt**); số lượng màu theo **Color Count Policy** (guideline theo nhóm asset, không phải giới hạn cứng — shared palette và visual consistency ưu tiên hơn số màu tuyệt đối).
 - Strong silhouette *(cho props/asset đứng; ground tiles thay 3 test silhouette bằng 7 tiêu chí Tileability trên lưới 3×3)*, clean pixel clusters; không chi tiết ngẫu nhiên kiểu AI; không painterly, không blur, không anti-aliasing.
 - **True transparent RGBA** (alpha nhị phân `0/255` theo [`pixel-asset-specifications.md` §0.1](pixel-asset-specifications.md#01-tile--prop-môi-trường), dòng 50) chỉ cho **isolated sprites**; **không** áp dụng nền trong suốt cho ground tiles phủ kín ô (tile xuất **opaque**); không bake shadow hay glow.
 - Clear ground pivot cho props.
@@ -469,7 +469,7 @@ Unified handcrafted dark fantasy pixel art that reads immediately at gameplay sc
 
 Các tiêu chuẩn đã thống nhất dưới đây **giữ nguyên không thay đổi**:
 
-- **Dark Fantasy Handcrafted Pixel Art**.
+- **Handcrafted Pixel Art · màu theo từng vùng** (đổi 2026-11-30, DECISIONS §13).
 - **2.5D Isometric camera** *(3/4 isometric cho props/asset đứng; tile mặt đất vẽ thẳng từ trên xuống $64 \times 64$ Wang corner theo lựa chọn chủ dự án 2026-11-29)*.
 - **Consistent upper-left lighting**.
 - **Controlled pixel clusters**.

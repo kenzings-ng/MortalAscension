@@ -12,6 +12,7 @@ UPROJECT="${PROJECT_DIR}/ProjectAscendant.uproject"
 ENGINE_BIN="/mnt/Data/Engine/Binaries/Linux/UnrealEditor"
 
 MODE="${1:-game}"
+# Tham số thêm cho mọi lần chạy -game, ví dụ: PA_EXTRA_ARGS=-ShowLogin ./run_game.sh (hiện lại màn đăng nhập; bản không phải Shipping mặc định vào thẳng map).
 
 # Cấu hình GPU Offload tối ưu cho kiến trúc Hybrid Linux (Intel Display + NVIDIA P104-100 Headless 3D)
 export __NV_PRIME_RENDER_OFFLOAD=1
@@ -50,14 +51,14 @@ case "${MODE}" in
         fi
         echo "[INFO] Launching Mortal Ascension in Standalone Mode (${RES_X}x${RES_Y} ${WINDOW_FLAG})..."
         echo "[INFO] Game log is saved to Saved/Logs/ProjectAscendant.log"
-        exec "${ENGINE_BIN}" "${UPROJECT}" -game -ResX="${RES_X}" -ResY="${RES_Y}" "${WINDOW_FLAG}"
+        exec "${ENGINE_BIN}" "${UPROJECT}" -game -ResX="${RES_X}" -ResY="${RES_Y}" "${WINDOW_FLAG}" ${PA_EXTRA_ARGS:-}
         ;;
 
     "game-log")
         RES_X="${2:-1280}"
         RES_Y="${3:-720}"
         echo "[INFO] Launching Mortal Ascension with live terminal log (${RES_X}x${RES_Y})..."
-        exec "${ENGINE_BIN}" "${UPROJECT}" -game -ResX="${RES_X}" -ResY="${RES_Y}" -Windowed -log
+        exec "${ENGINE_BIN}" "${UPROJECT}" -game -ResX="${RES_X}" -ResY="${RES_Y}" -Windowed -log ${PA_EXTRA_ARGS:-}
         ;;
 
     "client")
@@ -65,7 +66,7 @@ case "${MODE}" in
         RES_X="${3:-1280}"
         RES_Y="${4:-720}"
         echo "[INFO] Connecting Client to Dedicated Server at ${SERVER_ADDR} (${RES_X}x${RES_Y})..."
-        exec "${ENGINE_BIN}" "${UPROJECT}" "${SERVER_ADDR}" -game -ResX="${RES_X}" -ResY="${RES_Y}" -Windowed -log
+        exec "${ENGINE_BIN}" "${UPROJECT}" "${SERVER_ADDR}" -game -ResX="${RES_X}" -ResY="${RES_Y}" -Windowed -log ${PA_EXTRA_ARGS:-}
         ;;
 
     "server")
@@ -104,14 +105,14 @@ case "${MODE}" in
 
         # 2. Khởi chạy Client 1 (Nửa màn hình trái: 960x540 tại X=40, Y=60)
         echo "[2/3] Khởi chạy Client 1 (Cửa sổ trái 960x540)..."
-        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=40 -WinY=60 &
+        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=40 -WinY=60 ${PA_EXTRA_ARGS:-} &
         CLIENT1_PID=$!
 
         sleep 2
 
         # 3. Khởi chạy Client 2 (Nửa màn hình phải: 960x540 tại X=1020, Y=60)
         echo "[3/3] Khởi chạy Client 2 (Cửa sổ phải 960x540)..."
-        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=1020 -WinY=60 &
+        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=1020 -WinY=60 ${PA_EXTRA_ARGS:-} &
         CLIENT2_PID=$!
 
         echo "============================================================"
@@ -146,13 +147,13 @@ case "${MODE}" in
         trap cleanup_lag INT TERM EXIT
 
         echo "[2/3] Khởi chạy Client 1 với mô phỏng PktLag=150, PktLoss=2%..."
-        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=40 -WinY=60 -ExecCmds="Net PktLag=150; Net PktLoss=2" &
+        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=40 -WinY=60 -ExecCmds="Net PktLag=150; Net PktLoss=2" ${PA_EXTRA_ARGS:-} &
         CLIENT1_PID=$!
 
         sleep 2
 
         echo "[3/3] Khởi chạy Client 2 với mô phỏng PktLag=150, PktLoss=2%..."
-        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=1020 -WinY=60 -ExecCmds="Net PktLag=150; Net PktLoss=2" &
+        "${ENGINE_BIN}" "${UPROJECT}" "127.0.0.1:${PORT}" -game -ResX=960 -ResY=540 -Windowed -WinX=1020 -WinY=60 -ExecCmds="Net PktLag=150; Net PktLoss=2" ${PA_EXTRA_ARGS:-} &
         CLIENT2_PID=$!
 
         echo "============================================================"

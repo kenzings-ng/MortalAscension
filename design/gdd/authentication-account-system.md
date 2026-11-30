@@ -4,7 +4,7 @@
 > **Status**: Approved (Phase 1 Implemented)  
 > **Layer**: Foundation  
 > **Engine**: Unreal Engine 5.7 C++ / CommonUI  
-> **Last Updated**: 2026-09-16  
+> **Last Updated**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, hướng màu theo từng vùng); 2026-09-16  
 
 ---
 
@@ -22,9 +22,9 @@ Hệ thống được phát triển theo **lộ trình 3 giai đoạn (Phased Ro
 ## 2. Core User Experience & UI Flow
 
 ### 2.1 Màn Hình Khởi Động (`WBP_LoginScreen`)
-Giao diện tuân thủ phong cách đồ họa **HD-2D Dark Fantasy**:
-- Khung viền pixel art gothic cổ điển mạ vàng đen.
-- Hiệu ứng khói sương bóng tối và ngọn lửa tím lập lòe ở hậu cảnh.
+Giao diện tuân thủ phong cách đồ họa **HD-2D Fantasy** của dự án (màu sắc thế giới theo môi trường từng vùng; UI theo Khung A trong DECISIONS §13):
+- Khung sắt rèn (`#1A1715`) với viền đồng cổ (`#C89B3C`) vát góc $45^\circ$ (Chamfered Corners), pixel art sắc nét.
+- Hậu cảnh là cảnh quan một vùng trong game theo đúng bảng màu môi trường của vùng đó (không cố ý tối tím).
 - Âm thanh: Tiếng lật sách ma thuật cổ khi chuyển tab, tiếng chuông đồng trầm khi đăng nhập thành công.
 
 ### 2.2 Các Tab Tính Năng
@@ -42,7 +42,7 @@ Giao diện tuân thủ phong cách đồ họa **HD-2D Dark Fantasy**:
    - Dành riêng cho môi trường Development / Playtest:
    - Các nút tạo sẵn: `[Tester 1]`, `[Tester 2]`, `[Tester 3]`.
    - Ô nhập tự do `Tên Tùy Chọn` + Nút `Vào Game Ngay`.
-   - Bỏ qua mọi bước nhập mật khẩu, tự động gán `AccountID` ngẫu nhiên và đưa người chơi vào game trong $< 0.1\text{s}$.
+   - Bỏ qua mọi bước nhập mật khẩu, tự động gán `AccountID` ngẫu nhiên và đưa người chơi vào game trong $< 0.1\text{s}$. *(2026-11-30, DECISIONS §13 "Chạy thử vào thẳng game…": bản không phải Shipping chạy `-game` tự đăng nhập Fast Playtest với class mặc định, không hiện màn này; thêm `-ShowLogin` để hiện lại; PIE, automation và Shipping giữ màn đăng nhập.)*
 
 ---
 
