@@ -69,11 +69,31 @@ bool FPAAshenWildernessB03Test::RunTest(const FString& Parameters)
 		{
 			TestEqual(Name + TEXT(" texture size"), Texture->GetImportedSize(), Pixels);
 			TestTrue(Name + TEXT(" Nearest"), Texture->Filter == TF_Nearest);
+			TestTrue(Name + TEXT(" no mipmaps"), Texture->MipGenSettings == TMGS_NoMipmaps);
+			TestFalse(Name + TEXT(" no virtual texture streaming"), Texture->VirtualTextureStreaming != 0);
+			TestTrue(Name + TEXT(" Pixels2D LOD group"), Texture->LODGroup == TEXTUREGROUP_Pixels2D);
 		}
 		if (bSpriteLoaded)
 		{
 			TestEqual(Name + TEXT(" sprite size"), Sprite->GetSourceSize(), FVector2D(Pixels.X, Pixels.Y));
 			TestTrue(Name + TEXT(" sprite source"), Sprite->GetSourceTexture() == Texture);
+			TestTrue(Name + TEXT(" PPU 1.0"), FMath::IsNearlyEqual(Sprite->GetPixelsPerUnrealUnit(), 1.f));
+			FVector2D CustomPivot = FVector2D::ZeroVector;
+			const ESpritePivotMode::Type Mode = Sprite->GetPivotMode(CustomPivot);
+			if (bStanding)
+			{
+				const auto& Anchor = Row->GetArrayField(TEXT("anchor_px"));
+				TestTrue(Name + TEXT(" custom ground pivot"), Mode == ESpritePivotMode::Custom);
+				if (TestEqual(Name + TEXT(" anchor fields"), Anchor.Num(), 2))
+				{
+					TestEqual(Name + TEXT(" pivot = anchor_px"), CustomPivot,
+						FVector2D(Anchor[0]->AsNumber(), Anchor[1]->AsNumber()));
+				}
+			}
+			else
+			{
+				TestTrue(Name + TEXT(" centre pivot"), Mode == ESpritePivotMode::Center_Center);
+			}
 		}
 	}
 	TestEqual(TEXT("Distinct B03 assets"), Sprites.Num(), 467);

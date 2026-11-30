@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
-"""Import the staged ASH-B03 batch with UnrealEditor-Cmd -run=pythonscript."""
+"""Import the staged ASH-B03 batch (Content/Art/Environment/Sprites/AshenWilderness) into Paper2D.
+
+Reads Content/Art/Environment/metadata/ashen_wilderness_b03.json (written by
+Scripts/stage_ashen_wilderness_b03.py), creates T_/SP_ assets and FB_ lava flipbooks under
+/Game/Art/Environment/AshenWilderness/, verifies them and writes Saved/AshenWilderness/import_report.json.
+
+Run headless (exit status 0 when every asset verifies, 1 otherwise; verification reloads from disk):
+  UnrealEditor-Cmd ProjectAscendant.uproject -run=pythonscript -script=Scripts/import_ashen_wilderness_b03.py -unattended -nosplash -nullrhi
+In an open editor (verifies the in-memory objects; result in Output Log lines tagged [ASH-B03]):
+  UnrealEditor ProjectAscendant.uproject -ExecCmds="py Scripts/import_ashen_wilderness_b03.py"
+"""
 from hashlib import sha256
 import json
 from math import isclose

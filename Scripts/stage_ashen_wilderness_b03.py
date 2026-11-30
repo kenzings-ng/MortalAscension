@@ -115,9 +115,12 @@ def plan(batch):
     return sources, meta
 
 
-def put(path, data, check):
-    if path.is_file() and path.read_bytes() == data:
-        return
+def put(path, data, check, text=False):
+    if path.is_file():
+        current = path.read_bytes()
+        # Git checks text files out with CRLF on Windows (core.autocrlf); compare text by content.
+        if current == data or (text and current.replace(b"\r\n", b"\n") == data):
+            return
     if check:
         raise ValueError(f"missing or outdated: {path}")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -146,7 +149,7 @@ def main():
         raise ValueError(f"unexpected staged files: {sorted(extra)}")
     for rel, path in sources.items():
         put(OUT / rel, path.read_bytes(), args.check)
-    put(META, (json.dumps(meta, indent=2) + "\n").encode(), args.check)
+    put(META, (json.dumps(meta, indent=2) + "\n").encode(), args.check, text=True)
     print(f"{'Verified' if args.check else 'Staged'} B03: {json.dumps(meta['counts'])}")
 
 
