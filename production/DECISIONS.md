@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED & LOCKED  
 > **Authority**: System Architect & Project Lead  
-> **Last Updated**: 2026-11-30 (§13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại; §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); trước đó 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
+> **Last Updated**: 2026-11-30 (§13 khối "Chạy thử vào thẳng game; nhân vật chờ art mới"; §13 khối "Chọn nghề qua nhiệm vụ sau phần mở đầu", gồm bổ sung về 3 class T1 còn lại; §13 khối "Lô Ashen Wilderness ASH-B03 — duyệt lô và dung nham"); trước đó 2026-11-29 (§13 khối "UI/HUD — hướng thiết kế"; §13 chuẩn pixel art cho asset môi trường v1.0; §13 khối "Địa lý và phe phái — N4"; §13 agent được đổi `[ ]` → `[x]` trong ROADMAP; mục 🛑 cần thêm xác nhận của chủ dự án; sửa số dòng ROADMAP ở §13 "Thứ tự ưu tiên" và "ROADMAP & quy trình"; ghi chú mục `:32` đã đổi lại `[x]`); trước đó 2026-11-28 (§13 bổ sung tile môi trường 64×64 và lô AI Verdant Frontier B01); trước đó 2026-11-11 (§7 dòng God Slayer; §13 bổ sung Narrative, ngôn ngữ tên gọi, thông số sprite nhân vật)  
 > **Scope**: Bắt buộc tuân thủ tuyệt đối trong toàn bộ quá trình phát triển (Giai đoạn 0 → 7 và Giai đoạn N — Nền tảng Narrative, theo ROADMAP; cập nhật 2026-10-10 và 2026-11-11 §13). Mọi sửa đổi phải có sự chấp thuận trực tiếp từ Project Lead.
 
 ---
@@ -375,3 +375,10 @@ Thống nhất dứt điểm mọi phân bổ weapon family cho toàn bộ 16 Cl
 - **Góc vẽ**: tile mặt đất vẫn vẽ thẳng từ trên xuống 64×64 (không đổi luật camera ở khối "Chuẩn pixel art").
 - **Đặt tên khung**: tile dung nham động thêm hậu tố `_F01`…`_F04` sau tên (ví dụ `MA_TILE_ASH_LAVA_A_F01`, `MA_TILE_ASH_ASHLAVA_M0110_F03`).
 - Chưa kiểm: không asset nào của lô (tile và asset đứng) có lượt chỉnh tay hay validate trong Aseprite (MCP mở file cần quyền mà phiên Codex tắt; extension mất kết nối khi làm dung nham v3).
+
+**Chạy thử vào thẳng game; nhân vật chờ art mới (bổ sung 2026-11-30)**
+
+> **Nguồn**: chủ dự án trong phiên Claude Code ngày 2026-11-30: "chưa bỏ cái login nữa hả login vào là nó lag treo không làm gì được", rồi "đã vẽ asset nhân vật đâu mà có nhân vật?". Claude kiểm và báo: game không treo; flipbook nhân vật `FB_Vanguard_Idle` và Boss `FB_Golem_Idle` đều có 0 khung hình nên vào game không thấy gì để điều khiển (lỗi có sẵn trên main). Hộp chọn: nhân vật = "Chờ vẽ nhân vật mới"; đăng nhập = "Bỏ qua khi chạy thử (Recommended)".
+
+- **Bản chạy thử (không phải Shipping), chạy game độc lập `-game`**: tự đăng nhập Fast Playtest và vào thẳng map với class mặc định, không hiện màn đăng nhập và chọn nhân vật; thêm `-ShowLogin` để test lại màn đăng nhập. PIE, automation và bản Shipping giữ luồng đăng nhập như `design/gdd/authentication-account-system.md`.
+- **Nhân vật**: chưa gắn art; flipbook rỗng giữ nguyên cho tới khi làm art nhân vật Giai đoạn 4 (không đổ tạm sprite legacy, không ghép bộ mẫu Vanguard GĐ3 lúc này).

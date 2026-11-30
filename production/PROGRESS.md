@@ -1580,3 +1580,12 @@ Các tham chiếu số dòng ROADMAP trong plan đã chỉnh theo vị trí mớ
   - CLAUDE.md nhập `.claude/docs/*.md` nhưng thư mục này không có trong repo (có từ trước PR này).
 - **Trạng thái**: push nhánh `chore/claude-skills-gamedev` lên `origin` và mở PR; chưa merge. _(Đã lỗi thời, xem "Cập nhật sau merge" bên dưới.)_
 - **Cập nhật sau merge (2026-11-30)**: PR #94; nhánh push tại `d9e4b4e7` (xác nhận bằng `git ls-remote`). CI "Fast Gates (GDD & Backend QA)" pass trên `d9e4b4e7`; "Run UE Automation Tests" skipped (chỉ chạy tay; PR không đổi code). Chủ dự án nói "Merge when green"; squash merge với `--match-head-commit d9e4b4e7f4b0a0d05a91d78cd4d5ff6b323bd5a9`, commit trên main `1faafbb8244be4a017c65f082f338f51357fe47a` (xác nhận bằng `git ls-remote origin refs/heads/main`); cây của `1faafbb8` trùng cây của `d9e4b4e7` (`ebaec6ce`).
+
+---
+
+## 46. Nhật Ký Đầu Việc: Nhánh `feat/dev-skip-login` (chạy thử vào thẳng game, bỏ màn đăng nhập ở bản không phải Shipping)
+
+- **Ngày**: 2026-11-30.
+- **Bối cảnh**: chủ dự án báo "login vào là nó lag treo không làm gì được". Claude kiểm bằng `getall` trong game và một commandlet Python: game không treo; pawn `PABaseCharacter` được tạo ở PlayerStart `(0,-200,100)`, camera bám pawn, nhưng flipbook `FB_Vanguard_Idle` và `FB_Golem_Idle` có **0 khung hình** nên không thấy nhân vật/Boss (có cả trên map Outpost cũ của main, chụp `HighResShot` để so). Chủ dự án chọn "Bỏ qua khi chạy thử (Recommended)" và "Chờ vẽ nhân vật mới" — DECISIONS §13 khối "Chạy thử vào thẳng game; nhân vật chờ art mới".
+- **Nội dung thực hiện**: `Source/ProjectAscendant/Private/Controller/PABasePlayerController.cpp` — trong `BeginPlay`, ở bản không phải Shipping, khi chạy game độc lập (`EWorldType::Game`), không chạy automation, không phải dedicated server và không có `-ShowLogin`: gọi `UPAAccountSubsystem::LoginFastPlaytest("DevHero")`, chuyển input sang game và dựng HUD thay vì mở màn đăng nhập; class giữ mặc định (`Class.Line.Guard.Vanguard`). PIE, test và Shipping không đổi. `production/DECISIONS.md` §13 khối mới + Last Updated.
+- **Còn mở**: flipbook nhân vật/Boss rỗng (chờ art nhân vật Giai đoạn 4); màn chọn nhân vật/class theo luồng chọn nghề mới (đầu việc code riêng ở DECISIONS khối "Chọn nghề qua nhiệm vụ sau phần mở đầu").
