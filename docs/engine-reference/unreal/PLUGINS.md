@@ -146,6 +146,13 @@ These are NOT part of the core engine but are commonly used for specific game ty
 
 ---
 
+### ⚠️ Unreal MCP (`ModelContextProtocol`, UE 5.8)
+- **Purpose:** MCP server so Claude Code can query and drive the running editor through toolsets
+- **Status:** Experimental; enabled in this project (editor-only, optional) with a narrow toolset subset
+- **Project rules:** [plugins/unreal-mcp.md](plugins/unreal-mcp.md) — read before using it
+
+---
+
 ### ⚠️ OpenXR (VR/AR)
 - **Purpose:** Cross-platform VR/AR support
 - **When to use:** VR/AR games
