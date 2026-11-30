@@ -4,40 +4,39 @@ Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\Un
 Log file: C:/Users/<user>\AppData\Local\UnrealBuildTool\Log.txt
 Determining max actions to execute in parallel (12 physical cores, 16 logical cores)
   Executing up to 12 processes, one per physical core
-  Requested 1.5 GB memory per action, 15.63 GB available: limiting max parallel actions to 10
+  Requested 1.5 GB memory per action, 3.59 GB available: limiting max parallel actions to 2
 Using 'git status' to determine working set for adaptive non-unity build (D:\Projects\MA-char).
 UbaServer - Listening on 0.0.0.0:1345
 Invalidating makefile for ProjectAscendantEditor (source file added)
 UHT compiled-in object format Default
-UHT processed ProjectAscendantEditor in 8.530259 seconds (4 generated files written)
+UHT processed ProjectAscendantEditor in 5.518232 seconds (6 generated files written)
 Building ProjectAscendantEditor...
 ===== Toolchain Information =====
 Using ISPC compiler (D:\Game\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
 Using Visual Studio 14.44.35228 toolchain (C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
-[Adaptive Build] Excluded from ProjectAscendant unity file: PABaseCharacter.cpp, PAStoneGolemBoss.cpp, PATestCharacterLocomotionTests.cpp, PABasePlayerController.cpp, PAIsometricMovementMath.cpp
+[Adaptive Build] Excluded from ProjectAscendant unity file: PABaseCharacter.cpp, PACharacterMovementComponent.cpp, PAStoneGolemBoss.cpp, PATestCharacterLocomotionTests.cpp
 ===== End Toolchain Information =====
-Using Unreal Build Accelerator local executor to run 13 action(s)
+Using Unreal Build Accelerator local executor to run 12 action(s)
   CPU 12 physical cores, 16 logical cores
-  Memory 15.63 GB physical, 26.4 GB/33.03 GB committed
+  Memory 15.63 GB physical, 28.18 GB/33.03 GB committed
   UBA Storage capacity 40 GB
-[1/13] Compile [x64] Module.ProjectAscendant.1.cpp
-[2/13] Compile [x64] Module.ProjectAscendant.2.cpp
-[3/13] Compile [x64] Module.ProjectAscendant.3.cpp
-[4/13] Compile [x64] Module.ProjectAscendant.4.cpp
-[5/13] Compile [x64] Module.ProjectAscendant.5.cpp
-[6/13] Compile [x64] PABaseCharacter.cpp
-[7/13] Compile [x64] PABasePlayerController.cpp
-[8/13] Compile [x64] PAIsometricMovementMath.cpp
-[9/13] Compile [x64] PAStoneGolemBoss.cpp
-[10/13] Compile [x64] PATestCharacterLocomotionTests.cpp
-[11/13] Link [x64] UnrealEditor-ProjectAscendant.lib
-[12/13] Link [x64] UnrealEditor-ProjectAscendant.dll
-[13/13] WriteMetadata ProjectAscendantEditor.target [NoUba]
+[1/12] Compile [x64] Module.ProjectAscendant.1.cpp
+[2/12] Compile [x64] Module.ProjectAscendant.2.cpp
+[3/12] Compile [x64] Module.ProjectAscendant.3.cpp
+[4/12] Compile [x64] Module.ProjectAscendant.4.cpp
+[5/12] Compile [x64] Module.ProjectAscendant.5.cpp
+[6/12] Compile [x64] PABaseCharacter.cpp
+[7/12] Compile [x64] PACharacterMovementComponent.cpp
+[8/12] Compile [x64] PAStoneGolemBoss.cpp
+[9/12] Compile [x64] PATestCharacterLocomotionTests.cpp
+[10/12] Link [x64] UnrealEditor-ProjectAscendant.lib
+[11/12] Link [x64] UnrealEditor-ProjectAscendant.dll
+[12/12] WriteMetadata ProjectAscendantEditor.target [NoUba]
 
-Total time in Unreal Build Accelerator local executor: 79.05 seconds
+Total time in Unreal Build Accelerator local executor: 92.10 seconds
 Output binary: D:\Game\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
 
 Result: Succeeded
-Total execution time: 90.18 seconds
-Trace written to file C:/Users/<user>\AppData\Local\UnrealBuildTool\Trace.uba with size 16.2kb
+Total execution time: 99.85 seconds
+Trace written to file C:/Users/<user>\AppData\Local\UnrealBuildTool\Trace.uba with size 16.7kb

@@ -34,11 +34,6 @@ public:
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 	virtual void Tick(float DeltaSeconds) override;
 
-protected:
-	virtual bool UsesVanguardTestFlipbooks() const override { return false; }
-
-public:
-
 	// -------------------------------------------------------------------------
 	// AI Aggro & Combat Logic
 	// -------------------------------------------------------------------------
