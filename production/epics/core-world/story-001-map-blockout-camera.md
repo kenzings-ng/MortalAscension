@@ -8,7 +8,7 @@
 > **Type**: Integration  
 > **Estimate**: 8 hours (L)  
 > **Manifest Version**: 2026-09-17  
-> **Last Updated**: 2026-09-17  
+> **Last Updated**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, màu theo từng vùng); 2026-09-17  
 
 ## Context
 
@@ -19,7 +19,7 @@
 **ADR Decision Summary**: Establishes the 3D blockout level `L_Ruins_Blockout.umap` configured with a 2.5D orthographic-feel isometric camera (Pitch $-45^\circ$, Yaw $+45^\circ$, target arm 1400 units), ground plane geometry, NavMeshBoundsVolume, PlayerStart, ExponentialHeightFog volumetric fog, and occlusion dither test pillars.
 
 **Engine**: Unreal Engine 5.8 | **Risk**: 🟡 MEDIUM  
-**Engine Notes**: Builds level asset in `Content/Maps/L_Ruins_Blockout.umap` using procedural/editor scripts or headless UWorld builder. Configures lighting (Directional Light, SkyLight, ExponentialHeightFog) tailored for dark fantasy HD-2D aesthetics.
+**Engine Notes**: Builds level asset in `Content/Maps/L_Ruins_Blockout.umap` using procedural/editor scripts or headless UWorld builder. Configures lighting (Directional Light, SkyLight, ExponentialHeightFog) tailored for HD-2D aesthetics with biome-appropriate color and atmosphere.
 
 **Control Manifest Rules**:
 - Required: Level must have a valid `PlayerStart` and `NavMeshBoundsVolume` covering at least $5000 \times 5000\text{ cm}$.

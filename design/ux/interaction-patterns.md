@@ -2,12 +2,12 @@
 
 > **Status**: Stable  
 > **Author**: UX Designer / Technical Director  
-> **Last Updated**: 2026-09-16  
+> **Last Updated**: 2026-11-30 (DECISIONS §13: bỏ nhãn dark fantasy palette chung); 2026-09-16  
 > **Version**: 1.0  
 > **Engine**: Unreal Engine 5.7  
 > **UI Framework**: Unreal Motion Graphics (UMG) + CommonUI Plugin  
 > **Related Documents**:
-> - [`design/art/art-bible.md`](file:///mnt/Data/Projects/project-games/design/art/art-bible.md) — Visual standards, dark fantasy palette, typography, ornamentation
+> - [`design/art/art-bible.md`](file:///mnt/Data/Projects/project-games/design/art/art-bible.md) — Visual standards, core & UI palette, typography, ornamentation (biome palettes in `design/art/pixel-art-asset-standard.md` §04)
 > - [`design/accessibility-requirements.md`](file:///mnt/Data/Projects/project-games/design/accessibility-requirements.md) — Standard Tier commitments
 > - [`design/gdd/combat-hud.md`](file:///mnt/Data/Projects/project-games/design/gdd/combat-hud.md) — Combat HUD GDD
 
@@ -29,7 +29,7 @@ This interaction pattern library serves as the single source of truth for all us
 
 | Pattern Name | Category | Description | Primary Engine Class | Used In (Screens) | Status |
 |--------------|----------|-------------|----------------------|-------------------|--------|
-| **Button (Primary)** | Input | Main call-to-action button with dark fantasy bronze/gold trim. High visual emphasis. | `UCommonButtonBase` | Main Menu, Dialogue Confirm, Crafting | Stable |
+| **Button (Primary)** | Input | Main call-to-action button with forged-iron & aged-bronze/gold trim. High visual emphasis. | `UCommonButtonBase` | Main Menu, Dialogue Confirm, Crafting | Stable |
 | **Button (Secondary)** | Input | Auxiliary actions, cancel, or navigation tab. Subtle iron border. | `UCommonButtonBase` | Modal Dialogs, Settings, Inventory Tabs | Stable |
 | **Button (Destructive)** | Input | Critical irreversible actions (Dismantle, Discard, Delete Character). Crimson glowing trim. | `UCommonButtonBase` | Item Salvage, Character Deletion | Stable |
 | **Inventory Slot** | Game-Specific | Grid cell representing item slots, supporting drag-drop, hover comparison, and quick-equip. | `UCommonButtonBase` | Inventory Screen, Equipment Sheet, Stash | Stable |

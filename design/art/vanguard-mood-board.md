@@ -1,7 +1,7 @@
 # Bảng Định Hướng Thẩm Mỹ & Tâm Trạng Nhân Vật (Vanguard Mood Board)
 ## Mortal Ascension — Giai Đoạn 2: Chốt Phong Cách Nhân Vật
 
-> **Dự án**: Mortal Ascension (2.5D Isometric HD-2D Dark Fantasy Action RPG / MMO)  
+> **Dự án**: Mortal Ascension (2.5D Isometric HD-2D Fantasy Action RPG / MMO · màu theo từng vùng)  
 > **Chủ đề nhân vật**: Tiền Tuyến Sắt Đá — Tiên Phong (Vanguard "Iron Bastion")  
 > **Bộ vũ khí & trang bị**: Kiếm Bản Rộng (Broadsword) & Khiên Sắt Vuông (Square Shield, `Item.Shield.Square` — DECISIONS §7)  
 > **Hợp đồng quy chuẩn**: `SPEC-ART-2026-09-23-V2` (Mục 5.3)  
@@ -17,12 +17,12 @@ Chủ dự án đã chính thức lựa chọn 4 tựa game đỉnh cao làm tha
 graph TD
     subgraph Benchmarks ["Tứ Trụ Thẩm Mỹ Được Duyệt"]
         OT2["1. Octopath Traveler II (Square Enix)<br/>Ánh Sáng Dynamic UE5 & Sương Mù HD-2D"]
-        DS["2. Dark Souls / Elden Ring (FromSoftware)<br/>Khí Chất Dark Fantasy U Tối & Giáp Thép Cổ Điển"]
+        DS["2. Dark Souls / Elden Ring (FromSoftware)<br/>Trọng Lượng Chiến Đấu & Giáp Thép Cổ Điển (không lấy tông màu u tối)"]
         COM["3. Children of Morta (Dead Mage)<br/>Hoạt Ảnh Chiến Đấu Mượt Mà & Uyển Chuyển"]
         TS["4. Triangle Strategy (Square Enix)<br/>Mảng Khối Quân Sự Chắc Nịch & Bảng Màu Trầm Ấm"]
     end
 
-    OT2 --> Synthesis["PHONG CÁCH HYBRID HD-2D DARK FANTASY<br/>(Mortal Ascension)"]
+    OT2 --> Synthesis["PHONG CÁCH HYBRID HD-2D FANTASY<br/>(Mortal Ascension · Màu Theo Từng Vùng)"]
     DS --> Synthesis
     COM --> Synthesis
     TS --> Synthesis
@@ -35,8 +35,8 @@ graph TD
   - Sprite nhân vật đón nhận ánh sáng thực từ ngọn đuốc, đốm lửa ma thuật và ánh trăng lạnh, tạo bóng đổ xiên chân thực trên nền đất đá cổ kính.
   - Sương mù thể tích (Volumetric Fog) và bụi than le lói tôn vinh silhouette nhân vật.
 
-### 1.2 Dark Souls / Elden Ring — Linh Hồn Dark Fantasy & Sự Phong Trần
-- **Giá trị cốt lõi tiếp thu**: Không khí u tối, sự khắc nghiệt của thế giới hoang tàn, trang bị toát lên vẻ thực chiến và phong trần.
+### 1.2 Dark Souls / Elden Ring — Trọng Lượng Chiến Đấu & Sự Phong Trần
+- **Giá trị cốt lõi tiếp thu**: Độ đầm chắc của chuyển động, trang bị giáp thép toát lên vẻ thực chiến và phong trần *(chỉ lấy tinh thần thiết kế giáp và khí chất chiến đấu, không áp tông màu u tối của game tham chiếu; màu sắc đi theo môi trường từng vùng)*.
 - **Ứng dụng cụ thể**:
   - Loại bỏ hoàn toàn họa tiết hoa văn sến súa, ren ren hay viền vàng kiểu fantasy rẻ tiền ("No AI Greeble").
   - Giáp trụ là thép rèn đen gỉ nhẹ, vết xước kiếm sau trăm trận chiến, khiên sắt vuông có vết mẻ thực chiến.
