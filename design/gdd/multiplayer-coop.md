@@ -16,7 +16,7 @@ Hệ thống Đồng Bộ Mạng Thế Giới Mở & Cừu Hận Tranh Chấp (O
 Về mặt lối chơi, hệ thống vận hành theo cơ chế **Chiến Đấu Cạnh Tranh Mở (Contested Combat / Open Tagging)**—loại bỏ hoàn toàn khái niệm khóa quái độc quyền (No Kill-Lock). Mọi người chơi và tổ đội đi ngang qua đều có quyền tự do can thiệp vào bất kỳ trận giao tranh nào ngoài tự nhiên. Trọng tâm tương tác nhiều người chơi xoay quanh ba cơ chế cốt lõi:
 1. **Bảng Cừu Hận Động (Dynamic Aggro & Threat Table)**: Quái vật Tinh anh và Thủ lĩnh (Boss) tự động tính toán điểm đe dọa (Threat Score) từ mọi người chơi tham chiến dựa trên tổng sát thương gây ra, lượng sát thương bẻ gãy Posture tích lũy, kỹ năng khiêu khích (Taunt của Vanguard/Templar), và lượng hồi máu hỗ trợ (Healing Threat của Acolyte). AI liên tục tái đánh giá mục tiêu mỗi 1.0 giây hoặc chuyển mục tiêu đột ngột (Target Switching) khi nhận đòn bộc phát lớn.
 2. **Hệ Thống Tổ Đội Động 4 Người (4-Player Dynamic Party System)**: Cho phép tối đa 4 người chơi liên kết tức thì ngoài hoang dã. Tổ đội cung cấp khả năng quan sát trạng thái sinh tồn của đồng đội theo thời gian thực (Party HUD Vitals), chia sẻ điểm kinh nghiệm thưởng trong phạm vi 3000 cm theo công thức `party_exp_share`, kích hoạt đồng bộ hồi phục và buff hào quang mà không lo va chạm vật lý gây cản trở di chuyển giữa các thành viên.
-3. **Posture và chiến lợi phẩm cá nhân** — Máu và ngưỡng Posture của boss thay đổi theo số người tham chiến. Posture chung đạt 100% mở cửa sổ kết liễu 3 giây. Người gây vỡ thế được ưu tiên trong 1,5 giây đầu. Máy chủ cấp túi đồ riêng cho người đạt ít nhất 5% sát thương HP hoặc 10% sát thương Posture.
+3. **Posture và chiến lợi phẩm cá nhân** — Máu và ngưỡng Posture của boss thay đổi theo số người tham chiến. Posture chung đạt 100% mở cửa sổ kết liễu tối đa 3 giây. Người gây vỡ thế được ưu tiên tối đa 1,5 giây đầu. Máy chủ cấp túi đồ riêng cho cá nhân đạt ngưỡng hoặc thành viên hợp lệ của tổ đội đạt ngưỡng.
 
 Về mặt hạ tầng mạng, Iris Replication tối ưu hóa băng thông bằng cách phân cụm đối tượng (Spatial Filtering) và chỉ đồng bộ dữ liệu chi tiết của các thực thể nằm trong bán kính quan sát 3500 cm. Dedicated Server là nguồn chân lý duy nhất xác nhận mọi đòn đánh trúng (Hit Registration) và loại bỏ hoàn toàn khả năng can thiệp dữ liệu từ phía Client. Hệ thống tích hợp cơ chế chống ngắt kết nối trốn phạt (Anti-Combat-Logging) bằng cách lưu giữ cơ thể ảo (Ghost Body) trong 15 giây nếu người chơi mất mạng khi đang trong trạng thái giao tranh (In-Combat), đảm bảo sự công bằng tuyệt đối cho môi trường MMO hardcore.
 
@@ -32,9 +32,9 @@ Hệ thống Mạng & Cừu Hận phục vụ đồng thời Trụ cột 1 ("Chi
 > 
 > *'KENGGGG—CRACK!'*
 > 
-> *Âm thanh bẻ gãy Thể Khí rền vang khắp thung lũng. Cú phản đòn của bạn vừa vặn trừ nốt điểm Posture cuối cùng của con Boss! Toàn thân Golem quỳ sụp xuống. Trên màn hình bạn bừng sáng viền hoàng kim: 'ƯU TIÊN KẾT LIỄU: 1.5s' dành riêng cho bạn—người tung đòn Finisher. Bạn vung thanh trọng kiếm cắm phập vào lõi năng lượng phát sáng giữa ngực nó, kích hoạt đòn Trừng Phạt xé toạc 25% máu.*
+> *Cú phản đòn của bạn vừa làm đầy thanh Posture. Golem khuỵu gối. Bạn đứng trong tầm, thấy vòng hổ phách và có 1,5 giây ưu tiên. Bạn ấn chuột trái, lao vào tử huyệt và rút 25% máu tối đa của Golem.*
 > 
-> *Khi con quái khổng lồ nổ tung thành ngàn mảnh vụn đá, trước mắt bạn và mỗi người tham chiến xuất hiện một quả cầu ánh sáng chiến lợi phẩm riêng biệt (Instanced Loot). Không ai có thể cướp của ai. Không có gian lận desync. Cả hai tổ đội lạ mặt cùng nhìn nhau, giơ vũ khí chào rồi chia nhau thu dọn chiến lợi phẩm trong sự tôn trọng tuyệt đối của những kẻ sinh tồn chân chính."*
+> *Khi Golem sụp xuống, cả hai đội đã đóng góp đủ. Mỗi thành viên hợp lệ thấy một quả cầu chiến lợi phẩm riêng. Bạn nhặt túi đồ của mình rồi giơ kiếm chào những người vừa cùng chiến đấu."*
 
 **Bảng Mục Tiêu Cảm Xúc (Emotional Target Table):**
 
@@ -88,7 +88,7 @@ Không có cơ chế khóa mục tiêu độc quyền (No Kill-Lock). Mọi quá
   - Nếu một người chơi không gây ra bất kỳ tác động nào (không sát thương, không khống chế, không hồi máu) trong vòng $3.0\text{ giây}$, điểm Threat của họ bắt đầu giảm $10\%$ mỗi giây cho đến khi về 0.
 - **Ranh Giới Truy Đuổi Quái Vật (Leash Boundary)**:
   - Quái vật chỉ truy đuổi người chơi tối đa cách điểm spawn ban đầu **2500 cm** (`ai_leash_max_distance = 2500.0`).
-  - Khi vượt quá khoảng cách này, Boss lập tức kích hoạt trạng thái `Leash Reset`—miễn nhiễm mọi sát thương, quay về vị trí ban đầu và hồi phục lại 100% sinh lực và thể khí.
+  - Vượt khoảng cách này, boss kích hoạt `Leash Reset` và miễn sát thương trên đường trở về. Khi về vị trí ban đầu, HP hồi đầy và lượng Posture tích lũy về 0.
 
 #### 3. Hệ Thống Tổ Đội Động 4 Người (4-Player Dynamic Party Engine)
 
@@ -112,7 +112,8 @@ Không có cơ chế khóa mục tiêu độc quyền (No Kill-Lock). Mọi quá
   - Người có quyền trong **250 cm** dùng **Tấn công (chuột trái)** hoặc **Tương tác (G)** để kết liễu, gây 25% Max HP của boss.
   - Nếu chưa kết liễu sau 1,5 giây, quyền mở cho những người tham chiến trong thời gian còn lại. Khi người có quyền ưu tiên chết hoặc bị khống chế cứng, [quy tắc vùng](zone-system.md) mở quyền sớm.
 - **Ngưỡng Đóng Góp Nhận Thưởng Cá Nhân (Instanced Loot Eligibility)**:
-  - Mọi người chơi (dù đi đơn lẻ hay theo tổ đội) gây tối thiểu **$\ge 5\%$ tổng lượng sát thương HP** hoặc **$\ge 10\%$ sát thương Posture** đều đạt chuẩn nhận thưởng.
+  - Theo [ADR-0001](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md) và [quy tắc vùng](zone-system.md), một cá nhân hoặc tổ đội đạt ngưỡng nếu gây ít nhất **5% sát thương HP hoặc 10% sát thương Posture**. Người đạt ngưỡng cá nhân và mọi thành viên hợp lệ của tổ đội đạt ngưỡng đều được xét nhận thưởng. Đủ cả hai đường vẫn chỉ nhận một túi.
+  - [Hàm kiểm tra theo UID](../../Source/ProjectAscendant/Private/Network/PALootDistributionSubsystem.cpp) đối chiếu sát thương cá nhân với HP và Posture tối đa của boss. Kiểm thử ngưỡng cá nhân chưa chứng minh cơ chế cộng gộp theo tổ đội.
   - Khi Boss chết, Dedicated Server tạo riêng cho mỗi người chơi đủ điều kiện một túi đồ ảo (Instanced Loot Droplet) hiển thị độc quyền trên màn hình của họ. Người chơi khác hoàn toàn không nhìn thấy và không thể nhặt túi đồ này, loại bỏ vĩnh viễn hành vi cướp loot (Ninja Looting).
 
 ---
@@ -146,7 +147,7 @@ stateDiagram-v2
     }
 
     ContestedCombat --> BossDefeated: Boss hết máu
-    BossDefeated --> InstancedLootDrop: Đóng góp ít nhất 5% HP hoặc 10% Posture
+    BossDefeated --> InstancedLootDrop: Cá nhân đạt ngưỡng hoặc thành viên hợp lệ của tổ đội đạt ngưỡng
     InstancedLootDrop --> Roaming: Nhặt túi đồ độc quyền, kết thúc giao tranh
 
     ContestedCombat --> CombatDisconnect: Rớt mạng trong giao tranh
@@ -210,13 +211,13 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 |---|---|---|---|
 | E1 | **Rút dây mạng / Thoát game lúc đánh Boss (Combat-Logging)** | Server giữ nguyên Ghost Body trong 15s. Boss/quái tiếp tục đánh và tiêu diệt. Nếu chết, áp dụng phạt tử trận bình thường. | Dedicated Server Authority ngăn chặn hoàn toàn gian lận trốn chết. |
 | E2 | **Hai người chơi cùng tung đòn bẻ gãy Posture trong cùng 1 frame** | Server xử lý theo Timestamp của gói tin RPC đến trước (Microsecond tie-breaker). Người có timestamp sớm hơn nhận Finisher 1.5s. | Server là trọng tài duy nhất, không có hiện tượng tranh chấp lock. |
-| E3 | **Finisher bị quái khác đánh văng / chết trong cửa sổ 1.5s** | Cửa sổ ưu tiên lập tức kết thúc sớm (Cancel Window). Trạng thái Stagger chuyển ngay sang `Open Execution` cho đồng đội khác. | Posture State Machine tự động kiểm tra `IsAlive` và `Stunned` của Finisher. |
+| E3 | **Người gây vỡ thế chết hoặc bị khống chế cứng khi còn ưu tiên** | Kết thúc ưu tiên sớm cho người tham chiến còn sống trong 1000 cm. Gợi ý và thi triển chỉ mở trong 250 cm. | Xem [ngoại lệ của vùng](zone-system.md). |
 | E4 | **Kéo boss ra ngoài 2500 cm** | Boss miễn sát thương khi trở về điểm xuất phát. HP hồi đầy và lượng Posture tích lũy về 0. | `ai_leash_max_distance = 2500.0` giới hạn khoảng cách dụ boss. |
-| E5 | **Người chơi gây 4.9% sát thương (dưới ngưỡng 5% Instanced Loot)** | Server từ chối cấp phát túi đồ thưởng Boss. Chỉ nhận EXP thông thường nếu trong phạm vi. Không có ngoại lệ làm tròn. | `boss_loot_contribution_hp = 0.05` là ngưỡng cứng để chống hành vi "chém 1 đòn ăn ké loot". |
+| E5 | **Người chơi độc lập gây 4,9% sát thương HP và 9,9% sát thương Posture** | Máy chủ từ chối cấp túi đồ boss. Áp dụng điều kiện EXP riêng. | Cả hai tỉ lệ đều dưới ngưỡng. Không làm tròn lên. |
 | E6 | **Thành viên tổ đội AFK đứng ngoài bán kính 3000 cm** | Server loại khỏi danh sách `valid_party_member_count`. Không nhận EXP, không được chia loot, không tính bonus. | Spatial distance check định kỳ mỗi giây. |
 | E7 | **Ping cao đột biến (> 250ms)** | Server lag compensation chỉ tua lại tối đa 200ms (`MaxLagCompensation = 0.20s`). Đòn đánh tung ra ngoài 200ms bị Server từ chối (Miss). | Bảo vệ người chơi ping thấp không bị "chém trúng trong quá khứ" (Dying behind cover). |
 | E8 | **Tank dùng Taunt ngay khi Boss bắt đầu vung đòn báo hiệu (Telegraph)** | Đòn đánh hiện tại của Boss vẫn giữ nguyên quỹ đạo vào mục tiêu cũ; sau khi vung xong chiêu thức mới quay sang đánh Tank. | Animation lock bảo toàn tính công bằng của đòn báo hiệu thị giác. |
-| E9 | **Người chơi tử trận ngay trước khi Boss chết 1 giây** | Nếu đã đạt ngưỡng $\ge 5\%$ HP trước khi chết, túi đồ Instanced Loot vẫn rơi tại vị trí xác chết của họ và tồn tại 30 phút. | Quyền lợi đóng góp được bảo lưu độc quyền theo PlayerID. |
+| E9 | **Người chơi tử trận trước khi boss chết 1 giây** | Nếu đã đủ điều kiện nhận thưởng trước khi chết, túi riêng rơi tại vị trí tử trận và tồn tại 30 phút. | Bảo lưu quyền nhận theo PlayerID. |
 | E10 | **Tổ đội có thành viên mang tội danh Wanted (Red Name)** | Các thành viên khác vẫn nhận EXP bình thường, nhưng lính gác Tiền Trạm Sanctuary sẽ bắn hạ thành viên Red Name nếu tiến vào kết giới. | Luật phân vùng `zone-system.md` được ưu tiên tuyệt đối. |
 
 ---
@@ -262,7 +263,7 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 - **Party Overhead Vitals**: Hiển thị thanh máu nhỏ gọn màu xanh lam/vàng trên đầu đồng đội kèm biểu tượng Class để dễ nhận diện trong giao tranh hỗn loạn.
 - **Threat Retargeting Flash**: Khi Boss đổi cừu hận sang mục tiêu mới, mắt Boss lóe sáng một tia sáng đỏ rực trong 0.2s (Threat Flash), cơ thể xoay chuyển dứt khoát về hướng kẻ đe dọa.
 - **Quyền kết liễu** — Người gây vỡ thế có hào quang vàng trong thời gian ưu tiên. [Tâm ngắm](combat-hud.md) tại tử huyệt của boss dùng màu hổ phách `#E6A122`. Chỉ gợi ý chuột trái hoặc G khi người chơi có quyền và ở trong tầm.
-- **Chiến lợi phẩm cá nhân** — Chỉ người đạt ít nhất 5% sát thương HP **hoặc** 10% sát thương Posture mới thấy túi thưởng của mình dưới dạng quả cầu ánh sáng tím và vàng.
+- **Chiến lợi phẩm cá nhân** — Mỗi người đủ điều kiện nhờ đóng góp riêng hoặc tổ đội chỉ thấy túi của mình dưới dạng quả cầu ánh sáng tím và vàng.
 - **Ghost Body Visual**: Nhân vật bị mất kết nối trong giao tranh được bao bọc trong lớp viền xám tro mờ ảo (Ash Silhouette) kèm icon tín hiệu mạng đứt gãy màu đỏ trên đầu.
 
 ### Audio
@@ -298,7 +299,7 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 | AC3 | Điểm Threat bắt đầu hao mòn 10%/giây sau 3.0 giây không gây tác động | Test tự động: Player ngừng đánh trong 3s, kiểm tra Threat giảm dần đều về 0 |
 | AC4 | Rút dây mạng trong combat $\rightarrow$ Ghost Body tồn tại đúng 15 giây | Ngắt kết nối mạng Client, kiểm tra trên Server xem Actor nhân vật còn tồn tại đúng 15.0s |
 | AC5 | Leash Reset khi boss ra ngoài 2500 cm | Xác minh boss miễn sát thương khi trở về, HP đầy và Posture tích lũy bằng 0. |
-| AC6 | Ngưỡng nhận chiến lợi phẩm cá nhân | Thử ba người có tỉ lệ sát thương (HP, Posture) lần lượt (5%, 0%), (0%, 10%) và (4,9%, 9,9%). Chỉ hai người đầu được nhận túi riêng. |
+| AC6 | Ngưỡng nhận chiến lợi phẩm cá nhân | Ba người chơi độc lập có tỉ lệ sát thương (HP, Posture) lần lượt (5%, 0%), (0%, 10%) và (4,9%, 9,9%). Chỉ hai người đầu nhận túi. Thử riêng một tổ đội có hai thành viên hợp lệ, mỗi người góp 2,5% HP. Mỗi người nhận đúng một túi. Lặp lại với mỗi người góp 5% Posture và 0% HP. |
 | AC7 | Người gây vỡ thế có 1,5 giây ưu tiên | Hai người trong 250 cm, người gây vỡ thế vẫn đủ điều kiện. Thử chuột trái và G trong các lượt độc lập. Máy chủ từ chối người thứ hai lúc 0,8 giây và chấp nhận lúc 1,8 giây nếu chưa ai kết liễu. |
 | AC8 | EXP tổ đội được chia đều trong bán kính 3000 cm kèm Morale Bonus | Giết quái, đo lượng EXP nhận được của 4 thành viên đứng gần so với công thức `party_exp_share` |
 | AC9 | Không có va chạm vật lý (Body Blocking) và Friendly Fire giữa người chơi PvE | 2 người chơi chạy xuyên qua nhau và tung kỹ năng diện rộng vào nhau $\rightarrow$ verify không cản đường, 0 damage |

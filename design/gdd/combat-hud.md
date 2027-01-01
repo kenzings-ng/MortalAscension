@@ -48,9 +48,9 @@ Màn hình duy trì tỷ lệ hiển thị thoáng đạt 85% không gian cho tr
   - Bố cục B rộng khoảng **560–600 px ở 1080p**. Các thanh nằm bên trái. Bốn ô Action Deck và bốn ô Quickbar xếp ngang bên phải các thanh trong cùng cụm.
   - HP `#C42021` giảm ngay khi nhận sát thương. Thanh bóng mờ (Ghost Bar) màu hổ phách `#D49B2A` giữ mức cũ trong 0,40 giây rồi co về lượng máu hiện tại.
   - Thể lực dùng màu cyan `#1ED5C6`.
-    - Phản hồi tức thì khi bấm lướt (tụt ngay 25 điểm).
-    - Khi kích hoạt **Perfect Dodge**: Thanh Stamina phát sáng lóe vàng kim rực rỡ (*Golden Flash 0.2s*) và cộng ngay +15 Stamina hoàn lại.
-    - Khi rơi vào **Kiệt Sức (`State.Exhausted`)**: Thanh Stamina biến thành màu xám tro, hiện icon chiếc khóa đỏ nhấp nháy trong 1.5s – 2.2s.
+    - Khi lướt, thanh hiển thị chi phí do GAS trừ. Mức cơ bản là 25 điểm. [Biến thể Ranger](foundational-classes.md) dự kiến tốn 20 điểm, chờ triển khai.
+    - Theo [thiết kế né hoàn hảo](dash-evasion.md), thanh lóe vàng trong 0,20 giây. Khi tính năng hoàn 15 Thể lực được triển khai, thanh nhận giá trị mới từ GAS. HUD không tự cộng điểm.
+    - Khi có `State.Exhausted`, thanh chuyển xám tro và hiện biểu tượng khóa đến khi trạng thái kết thúc. [Thời gian cơ bản](attributes-system.md) là 1,5 giây. Mốc 2,2 giây thuộc đề xuất Cú lướt tuyệt vọng.
   - Mana dùng màu cobalt `#205FC4`. Thanh chỉ phản ánh Mana do GAS cung cấp. [Hồi Mana khi đánh trúng](combat-system.md) vẫn là thiết kế chờ triển khai.
   - Thanh Posture của người chơi là một vạch mảnh `#B0B4BC`, tự mờ khi về 0.
   - [Action Deck](skill-progression-system.md) hiển thị hồi chiêu các ô Q, E, R của class chính và F của class phụ. [Quickbar](inventory-system.md) dành các phím 1–4 cho vật phẩm tiêu hao.
