@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & UI/UX Specialist  
-> **Last Updated**: 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-09-15<br>
 > **Implements Pillar**: True Skill Expression & Responsive Combat  
 > **Target Engine**: Unreal Engine 5 (UMG, CommonUI, Slate & Niagara Screen Systems)
 
@@ -10,20 +11,20 @@
 
 ## Overview
 
-Hệ thống Giao diện Chiến đấu Tối giản & Phản hồi Trực quan (Minimal Combat HUD & Feedback System) là cầu nối thông tin trực quan giữa người chơi và các cơ chế chiến đấu hardcore của *Mortal Ascension*. Được xây dựng trên nền tảng **Unreal Engine 5 UMG**, **CommonUI** và hệ thống hậu kỳ Post-Process, hệ thống cung cấp giao diện trực quan tinh gọn (Diegetic & Non-intrusive HUD) phục vụ góc nhìn 2.5D Isometric mà không làm che khuất tầm quan sát sàn đấu.
+HUD chiến đấu của *Mortal Ascension* dành phần lớn màn hình cho sàn đấu. [Quyết định UI/HUD §13](../../production/DECISIONS.md) quy định bố cục, màu và phím mặc định. [Thư viện tương tác](../ux/interaction-patterns.md) mô tả hành vi từng thành phần.
 
-Hệ thống giải quyết bài toán giao diện hành động: Loại bỏ sự lộn xộn (UI Clutter) thường thấy trong các game nhập vai, chỉ hiển thị thông tin sinh tử quan trọng nhất:
-1. **Cụm Trạng Thái Người Chơi (Player Cluster - Góc Dưới Trái):** Máu, Thể lực (Stamina bar phản hồi nhấp nháy vàng khi Perfect Dodge), Năng lượng (Mana bar).
-2. **Cụm Trùm Đấu Trường (Boss Cluster - Đỉnh Giữa Màn Hình):** Tên Boss, thanh Máu chia 3 phân đoạn pha chiến đấu, và thanh Thế đứng (Posture Bar) hiển thị trực quan mức độ nứt vỡ dưới thanh máu.
-3. **Phản Hồi Chiến Đấu Trực Diện (In-World Combat Feedback):** Tâm ngắm tử huyệt kết liễu (`Execution Reticle`), số sát thương nảy động (*Floating Damage Numbers*), chữ nổi nghệ thuật "PERFECT!" khi né chuẩn, và hiệu ứng viền màn hình (Vignette) khi Kiệt Sức hoặc Máu thấp.
+Người chơi cần đọc được ba nhóm thông tin trong giao tranh.
+1. **Góc dưới trái** hiển thị HP, Thể lực, Mana, Posture của người chơi, Action Deck và Quickbar.
+2. **Đỉnh giữa** hiển thị tên, máu, Posture và bộ phận của boss theo dữ liệu từng trận.
+3. **Tại mục tiêu** hiển thị tâm ngắm kết liễu và số sát thương. Phản hồi né hoàn hảo, máu thấp và kiệt sức xuất hiện khi trạng thái tương ứng kích hoạt.
 
 ---
 
 ## Player Fantasy
 
-*"Màn hình mở ra trong trẻo và khoáng đạt — không có những bảng menu dày đặc che lấp trận chiến. Mọi sự chú ý của bạn hướng trọn vào nhân vật và đường đao của Boss. Từng cú lướt né sát nút làm thanh Stamina lóe lên một vệt sáng vàng kiêu hãnh cùng chữ 'PERFECT!' bay bổng; từng nhát kiếm chém trúng nảy lên những con số sát thương màu cam rực lửa. Khi con quái vật khổng lồ khụy gối, thanh Posture của nó nổ tung thành một vầng sáng chói lọi, và một tâm ngắm đỏ rực xuất hiện ngay giữa ngực Boss thôi thúc bạn lao vào tung đòn kết liễu. Bạn không chỉ 'chơi game', bạn cảm nhận từng nhịp đập sinh tử của trận đấu qua từng khung hình sống động."*
+*Bạn vừa né được cú đập. Thanh Thể lực lóe vàng và chữ “PERFECT!” hiện lên trên nhân vật. Thanh Posture của boss đã đầy. Dấu gạch trên biểu tượng cho biết bộ phận nào đã gãy. Khi đến lượt kết liễu, bạn nhìn thấy tâm ngắm hổ phách cùng phím có thể bấm ngay tại tử huyệt.*
 
-Người chơi đắm chìm trong trạng thái tập trung cao độ (Flow State); giao diện biến mất khỏi tâm trí, chỉ còn lại sự gắn kết thuần túy giữa phản xạ tay cầm và thế giới game.
+Trong trận nhiều người, người gây vỡ thế được ưu tiên kết liễu trong 1,5 giây đầu. Nếu người này tử trận hoặc bị khống chế cứng, quyền mở sớm. Khi hết ưu tiên mà chưa ai kết liễu, những người tham chiến còn lại có thể ra đòn đến hết giây thứ ba. Xem [quy tắc ưu tiên](multiplayer-coop.md) và [AC-07, AC-08](zone-system.md).
 
 ---
 
@@ -31,34 +32,35 @@ Người chơi đắm chìm trong trạng thái tập trung cao độ (Flow Stat
 
 ### Core Rules
 
-Hệ thống Giao diện Chiến đấu được xây dựng bằng Unreal Engine 5 UMG (User Widget) kết hợp CommonUI Framework để tự động đồng bộ biểu tượng phím điều khiển (Gamepad / Bàn phím & Chuột).
+HUD dùng UMG trong Unreal Engine 5.8. CommonUI hiển thị biểu tượng theo thiết bị và phím đang gán. Khung sắt rèn `#1A1715` vát góc 45° có viền đồng cổ `#C89B3C`, dựng bằng SDF hoặc 9-slice. Dùng Cormorant Garamond cho tiêu đề, Be Vietnam Pro cho nội dung và Barlow Condensed cho số. Việc đóng gói font và ghi giấy phép OFL thuộc bước tích hợp.
 
 #### 1. Sơ Đồ Bố Cục Màn Hình (HUD Layout Hierarchy)
 Màn hình duy trì tỷ lệ hiển thị thoáng đạt 85% không gian cho trận đấu 2.5D Isometric:
 
 - **Cụm Đấu Trùm (`WBP_BossHealthBar` - Đỉnh Giữa Màn Hình):**
   - Kích thước: 900px $\times$ 45px.
-  - Tên & Cấp Độ Boss: Phông chữ La Mã cổ điển sắc nét, kèm huy hiệu phân vùng.
+  - Tên boss dùng Cormorant Garamond, cấp độ dùng Barlow Condensed. Huy hiệu cho biết khu vực.
   - Thanh Máu Boss: Chia 3 phân đoạn bằng 2 vạch khấc ở mốc **75%** và **25% Max HP** (đánh dấu mốc chuyển Pha chiến đấu).
-  - Thanh Thế Đứng (Posture Bar): Nằm sát dưới thanh máu (màu vàng kim - Gold). Tích tụ từ 0% đến 100%. Khi đạt 100%, thanh nổ tung thành một vầng sáng chói lọi và nhấp nháy đỏ liên tục trong 3.0s của `State.Staggered`.
-  - Biểu Tượng Bộ Phận (Part Status Icons): Hiển thị icon nhỏ của Sừng và Đuôi bên cạnh tên Boss; khi bộ phận bị đánh gãy sẽ lập tức bị gạch chéo đỏ đanh thép.
+  - Thanh Posture `#E6A122` nằm dưới thanh máu, tích dần từ 0% đến 100%. Khi đầy, thanh nứt và nhấp nháy trong `State.Staggered` tối đa 3 giây. Dừng hiệu ứng khi kết liễu hoặc hết cửa sổ.
+  - Hiển thị tối đa 4 biểu tượng cạnh tên boss theo danh sách bộ phận của từng boss. Ẩn ô thừa. Gạch chéo bộ phận đã gãy bằng màu hổ phách `#E6A122`. Danh sách của Stone Golem chờ duyệt ở [N6](../../production/ROADMAP.md).
 
 - **Cụm Trạng Thái Người Chơi (`WBP_PlayerVitals` - Góc Dưới Trái):**
-  - Kích thước: 400px $\times$ 160px.
-  - Thanh Máu (Health Bar): Màu đỏ thẫm viền kim loại bạc. Tích hợp thanh trượt bóng mờ đỏ sẫm (*Catch-up Ghost Bar*): khi bị đánh trúng, thanh máu tụt tức thì nhưng bóng mờ giữ nguyên 0.4s rồi mới co dần về, giúp người chơi thấy rõ lượng máu vừa mất.
-  - Thanh Thể Lực (Stamina Bar): Màu ngọc bích (*Cyan-Green*):
+  - Bố cục B rộng khoảng **560–600 px ở 1080p**. Các thanh nằm bên trái. Bốn ô Action Deck và bốn ô Quickbar xếp ngang bên phải các thanh trong cùng cụm.
+  - HP `#C42021` giảm ngay khi nhận sát thương. Thanh bóng mờ (Ghost Bar) màu hổ phách `#D49B2A` giữ mức cũ trong 0,40 giây rồi co về lượng máu hiện tại.
+  - Thể lực dùng màu cyan `#1ED5C6`.
     - Phản hồi tức thì khi bấm lướt (tụt ngay 25 điểm).
     - Khi kích hoạt **Perfect Dodge**: Thanh Stamina phát sáng lóe vàng kim rực rỡ (*Golden Flash 0.2s*) và cộng ngay +15 Stamina hoàn lại.
     - Khi rơi vào **Kiệt Sức (`State.Exhausted`)**: Thanh Stamina biến thành màu xám tro, hiện icon chiếc khóa đỏ nhấp nháy trong 1.5s – 2.2s.
-  - Thanh Năng Lượng (Mana Bar): Màu lam ngọc (*Deep Blue*), tích lũy dần qua các đòn đánh thường trúng đích (+10/+15 Mana).
-  - Khay Kỹ Năng 4 Ô (Action Deck): Hiển thị 4 kỹ năng chủ động trang bị từ `skill-progression-system.md` với kim quét bán nguyệt hiển thị thời gian hồi chiêu.
+  - Mana dùng màu cobalt `#205FC4`. Thanh chỉ phản ánh Mana do GAS cung cấp. [Hồi Mana khi đánh trúng](combat-system.md) vẫn là thiết kế chờ triển khai.
+  - Thanh Posture của người chơi là một vạch mảnh `#B0B4BC`, tự mờ khi về 0.
+  - [Action Deck](skill-progression-system.md) hiển thị hồi chiêu các ô Q, E, R của class chính và F của class phụ. [Quickbar](inventory-system.md) dành các phím 1–4 cho vật phẩm tiêu hao.
 
 - **Phản Hồi Trực Diện Trong Thế Giới 3D (Diegetic World Feedback):**
-  - **Tâm Ngắm Tử Huyệt (`WBP_ExecutionReticle`):** Chiếu từ `Socket_Execution` của Boss lên màn hình 2D; vòng tròn ma thuật đỏ xoay tròn quanh ngực Boss kèm icon phím: `Attack` / `Interact` (tự động đổi icon giữa Keyboard/Mouse và Gamepad).
-  - **Số Sát Thương Nảy Động (Floating Combat Text):**
-    - Đòn thường: Số màu trắng viền đen bay vọt lên 60px và rơi nhẹ theo trọng lực.
-    - Đòn Bạo kích (Crit): Số màu vàng cam rực lửa, phóng to $1.5\times$ kèm hiệu ứng nảy mạnh (Bounce).
-    - Đòn phá thế (Posture Damage): Số màu vàng kim nhỏ hơn, bay thẳng vào thanh Posture của mục tiêu.
+  - **Tâm ngắm kết liễu** (`WBP_ExecutionReticle`) chiếu từ `Socket_Execution` lên màn hình. Khi có quyền kết liễu và đứng trong **250 cm** của mục tiêu vỡ thế, hiện vòng hổ phách `#E6A122` kèm **Tấn công (chuột trái)** hoặc **Tương tác (G)**. Tương tác NPC dùng **G trong 300 cm**. Trong gameplay, **Space luôn lướt né**.
+  - **Số sát thương** tồn tại 0,60 giây và dùng chung bộ nhớ cấp sẵn cho tối đa 50 phần tử (`MaxPoolSize`).
+    - Đòn thường dùng `#E8ECEB` viền đen, bay lên 60 px rồi rơi nhẹ.
+    - Bạo kích dùng `#FFD700`, phóng 1,5× và nảy mạnh.
+    - Sát thương Posture dùng `#E6A122`, nhỏ hơn số thường và bay vào thanh Posture của mục tiêu.
   - **Chữ Nổi Nghệ Thuật ("PERFECT!"):** Xuất hiện trên đầu nhân vật bằng chữ thư pháp mạ vàng ánh bạc trong 0.5s mỗi khi né hoàn hảo.
 
 - **Hiệu Ứng Hậu Kỳ Màn Hình (Post-Process Feedback):**
@@ -73,7 +75,8 @@ flowchart LR
     Controller -->|Push Model Update| HUD[WBP_Ascendant_CombatHUD]
     
     subgraph UMG_Widgets [Giao Diện Hiển Thị]
-        HUD --> Vitals[WBP_PlayerVitals: HP / Stamina / Mana]
+        HUD --> Vitals[WBP_PlayerVitals: HP / Stamina / Mana / Posture]
+        HUD --> Slots[Action Deck 4 + Quickbar 4]
         HUD --> BossUI[WBP_BossHealthBar: HP / Posture / Parts]
         HUD --> Reticle[WBP_ExecutionReticle: World-to-Screen]
         HUD --> PostProcess[PostProcess: LowHealth / Exhausted]
@@ -85,7 +88,7 @@ flowchart LR
 - **Attributes System (`attributes-system.md`):** Đồng bộ trực tiếp các chỉ số `Health`, `Stamina`, `Mana`, `Posture` qua các delegate của GAS; kích hoạt hiệu ứng xám màn hình khi có thẻ `State.Exhausted`.
 - **Dash & Evasion (`dash-evasion.md`):** Lắng nghe sự kiện Perfect Dodge để phát Golden Flash trên thanh Stamina và hiện chữ nổi "PERFECT!".
 - **Core Combat System (`combat-system.md`):** Nhận sự kiện sát thương gây ra để sinh ra số sát thương nảy động (Floating Damage Text).
-- **Stagger & Part Breaking (`stagger-system.md`):** Hiển thị thanh Posture nứt vỡ, gạch chéo icon bộ phận và mở tâm ngắm Execution Reticle 3.0s.
+- [Stagger & Part Breaking](stagger-system.md) cung cấp trạng thái vỡ thế, vị trí tử huyệt và trạng thái từng bộ phận. Đóng tâm ngắm khi kết liễu hoặc hết cửa sổ.
 - **Prototype Boss AI (`boss-ai.md`):** Hiển thị thanh máu Boss ở đỉnh màn hình kèm vạch chia 3 pha chiến đấu (75% và 25%).
 
 ---
@@ -136,7 +139,7 @@ $$\vec{P}(t) = \vec{P}_0 + \vec{V}_0 \cdot t + \frac{1}{2} \vec{g} \cdot t^2$$
 | `GoldenFlashDuration` | 0.20s | 0.15s – 0.30s | Độ dài tia chớp vàng trên Stamina khi né chuẩn. |
 | `DamageNumberDuration` | 0.60s | 0.45s – 0.80s | Thời gian tồn tại của số sát thương trên màn hình. |
 | `LowHealthThreshold` | 0.20 | 0.15 – 0.25 | Ngưỡng máu (< 20%) kích hoạt nhịp tim nguy cấp. |
-| `StaggerBlinkRate` | 4.0 Hz | 3.0 – 5.0 Hz | Tần số nhấp nháy đỏ của thanh Posture khi vỡ thế. |
+| `StaggerBlinkRate` | 4.0 Hz | 3.0 – 5.0 Hz | Tần số nhấp nháy của thanh Posture khi vỡ thế. |
 
 ---
 
@@ -153,7 +156,8 @@ $$\vec{P}(t) = \vec{P}_0 + \vec{V}_0 \cdot t + \frac{1}{2} \vec{g} \cdot t^2$$
 
 ## UI Requirements
 
-- **Khả năng tiếp cận & Cài đặt (Settings / Accessibility):**
+- **Menu Hệ Thống** mở bằng Esc khi ngoài giao tranh và không có hộp thoại đang mở. Bốn mục lần lượt là Tiếp tục, Cài đặt & Trợ năng, Đổi nhân vật và Đăng xuất. Thế giới online vẫn chạy. Viền vàng tại Safe Zone báo miễn sát thương.
+- **Khả năng tiếp cận & Cài đặt (Settings / Accessibility)**
   - Tùy chọn Bật/Tắt số sát thương nảy động (Toggle Floating Damage Numbers).
   - Tùy chọn Bật/Tắt hiệu ứng rung màn hình (Toggle Camera Shake).
   - Thanh trượt chỉnh độ trong suốt của HUD (HUD Opacity Slider: 50% – 100%).
@@ -162,13 +166,16 @@ $$\vec{P}(t) = \vec{P}_0 + \vec{V}_0 \cdot t + \frac{1}{2} \vec{g} \cdot t^2$$
 
 ## Acceptance Criteria
 
-- [ ] **AC-1 (Đồng Bộ Chỉ Số GAS Thời Gian Thực):** Thanh Máu, Stamina và Mana cập nhật mượt mà, chính xác 100% theo các thuộc tính GAS của người chơi.
-- [ ] **AC-2 (Bóng Mờ Catch-up & Golden Flash):** Mất máu kích hoạt bóng mờ đỏ trễ 0.4s; Perfect Dodge kích hoạt tia chớp vàng trên thanh Stamina và chữ "PERFECT!".
-- [ ] **AC-3 (Thanh Posture Nứt Vỡ & Tử Huyệt):** Posture Boss tích tụ chuẩn xác; đạt 100% nhấp nháy đỏ 3.0s và chiếu tâm ngắm tử huyệt lên ngực Boss.
-- [ ] **AC-4 (Hiệu Ứng Kiệt Sức & Máu Thấp):** Khi Stamina về 0, màn hình chuyển viền xám tro; khi Máu < 20%, viền màn hình nhấp nháy đỏ theo nhịp tim.
+- [ ] **AC-1** — Ở 1080p, cụm dưới trái rộng khoảng 560–600 px, có đủ 4 ô kỹ năng và 4 ô vật phẩm. HP, Thể lực, Mana và Posture theo GAS. Thanh Posture người chơi tự mờ khi về 0.
+- [ ] **AC-2** — Khi nhận sát thương, HP giảm ngay. Ghost Bar hổ phách bắt đầu co sau 0,40 giây. Perfect Dodge làm thanh Thể lực lóe vàng và hiện “PERFECT!”.
+- [ ] **AC-3** — Posture boss đầy mở cửa sổ tối đa 3 giây. Kiểm tra cả chuột trái và G ở 250 cm, ngoài 250 cm và khi đã hết quyền. Tâm ngắm và gạch chéo bộ phận gãy cùng dùng `#E6A122`. HUD không hiện quá 4 bộ phận.
+- [ ] **AC-4** — Viền màn hình chuyển xám khi Kiệt Sức và báo nguy khi HP dưới 20%.
+- [ ] **AC-5** — Trong cùng trận, kiểm tra riêng số thường, bạo kích và Posture. Tất cả mờ hết sau 0,60 giây, bạo kích lớn gấp 1,5 lần số thường và số phần tử đồng thời không vượt quá 50.
+- [ ] **AC-6** — Esc đóng hộp thoại trên cùng nếu có. Ngoài giao tranh, khi không còn hộp thoại, Esc mở đúng 4 mục. Vào Safe Zone hoặc mở menu đều không dừng thế giới.
 
 ---
 
 ## Open Questions
 
-- *Không còn câu hỏi mở tồn đọng. Toàn bộ 7 hệ thống MVP đã hoàn thiện và đồng bộ chặt chẽ 100%.*
+- Phím tay cầm cho tương tác và kết liễu còn chờ duyệt. Thứ tự ưu tiên của G khi đồng thời có NPC và mục tiêu vỡ thế trong tầm cũng chưa chốt.
+- **Chênh lệch với bản chơi thử** — [PABasePlayerController.cpp](../../Source/ProjectAscendant/Private/Controller/PABasePlayerController.cpp) hiện gán F cho tương tác và E hoặc chuột phải cho kết liễu. Bảng phím ở trên là thiết kế đã duyệt. Việc đổi binding và kiểm tra trong game thuộc đầu việc code riêng.

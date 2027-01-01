@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15<br>
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS GameplayAbility & Item Data Assets)
 
@@ -241,7 +242,7 @@ flowchart TD
 ## Visual/Audio & UI Requirements
 
 ### Visual (VFX)
-- **Học Sách Thành Công:** Cổ thư tan rã thành luồng hạt ánh sáng bay xoay quanh nhân vật rồi hội tụ vào ngực, kèm chữ nổi *"Kỹ Năng Mới Đã Mở Khóa"* rực rỡ theo màu của Tier sách (Trắng, Xanh, Tím, Vàng kim).
+- **Học sách thành công** — Sách tan thành hạt sáng và hiện “Kỹ năng mới đã mở khóa”. Dùng thang riêng của sách và quyển trục. Normal màu trắng, Rare xanh dương, Epic tím và Mythic đỏ ánh kim. Theo [DECISIONS §5 và §13](../../production/DECISIONS.md), Mythic dùng đỏ pha vàng riêng, tránh `#9E1A1A` và `#EF4444`. Mã màu chờ duyệt lô UI. Không dùng cột sáng đỏ trên sàn đấu.
 - **Cường Hóa Đột Phá (Mastery Lv 5):** Cột sáng bùng nổ, biểu tượng kỹ năng có thêm viền hào quang phát sáng trên HUD.
 
 ### Audio (SFX)

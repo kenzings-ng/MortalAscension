@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Economy Designer  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, Thương Nhân Lang Thang xuất hiện ngẫu nhiên, Chợ Đen ngoài hoang dã vùng 3); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, Thương Nhân Lang Thang xuất hiện ngẫu nhiên, Chợ Đen ngoài hoang dã vùng 3); 2026-09-15<br>
 > **Implements Pillar**: Meaningful Progression & Zone-tiered Wilderness Economy  
 > **Target Engine**: Unreal Engine 5.7 (Economy DataTables, Merchant Inventory DataAssets)
 
@@ -177,7 +178,7 @@ stateDiagram-v2
     [*] --> Idle: Người chơi trong thế giới
 
     Idle --> ApproachingMerchant: Đến gần NPC ≤ 300 cm
-    ApproachingMerchant --> KarmaCheck: Nhấn tương tác E
+    ApproachingMerchant --> KarmaCheck: Nhấn G trong phạm vi 300 cm
     KarmaCheck --> ShopOpen: Karma hợp lệ hoặc NPC Tier 2 và 3
     KarmaCheck --> Rejected: Karma dưới -50 tại NPC Tier 1
     Rejected --> Idle: Đóng thoại từ chối

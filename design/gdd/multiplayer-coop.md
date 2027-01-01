@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Network Programmer & Lead Gameplay Systems Designer  
-> **Last Updated**: 2026-09-16  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-09-16<br>
 > **Implements Pillar**: Responsive Combat & Seamless Open World MMO Contested Cooperation  
 > **Target Engine**: Unreal Engine 5.7 (Iris Replication System, Gameplay Ability System Replication, Dedicated Server)
 
@@ -15,7 +16,7 @@ Hệ thống Đồng Bộ Mạng Thế Giới Mở & Cừu Hận Tranh Chấp (O
 Về mặt lối chơi, hệ thống vận hành theo cơ chế **Chiến Đấu Cạnh Tranh Mở (Contested Combat / Open Tagging)**—loại bỏ hoàn toàn khái niệm khóa quái độc quyền (No Kill-Lock). Mọi người chơi và tổ đội đi ngang qua đều có quyền tự do can thiệp vào bất kỳ trận giao tranh nào ngoài tự nhiên. Trọng tâm tương tác nhiều người chơi xoay quanh ba cơ chế cốt lõi:
 1. **Bảng Cừu Hận Động (Dynamic Aggro & Threat Table)**: Quái vật Tinh anh và Thủ lĩnh (Boss) tự động tính toán điểm đe dọa (Threat Score) từ mọi người chơi tham chiến dựa trên tổng sát thương gây ra, lượng sát thương bẻ gãy Posture tích lũy, kỹ năng khiêu khích (Taunt của Vanguard/Templar), và lượng hồi máu hỗ trợ (Healing Threat của Acolyte). AI liên tục tái đánh giá mục tiêu mỗi 1.0 giây hoặc chuyển mục tiêu đột ngột (Target Switching) khi nhận đòn bộc phát lớn.
 2. **Hệ Thống Tổ Đội Động 4 Người (4-Player Dynamic Party System)**: Cho phép tối đa 4 người chơi liên kết tức thì ngoài hoang dã. Tổ đội cung cấp khả năng quan sát trạng thái sinh tồn của đồng đội theo thời gian thực (Party HUD Vitals), chia sẻ điểm kinh nghiệm thưởng trong phạm vi 3000 cm theo công thức `party_exp_share`, kích hoạt đồng bộ hồi phục và buff hào quang mà không lo va chạm vật lý gây cản trở di chuyển giữa các thành viên.
-3. **Phân Phối Chiến Lợi Phẩm & Cửa Sổ Bẻ Gãy Posture Chung (Shared Posture & Priority Execution)**: Thủ lĩnh dã ngoại sử dụng cơ chế Dynamic Difficulty Scaling (DDS) để tự động co giãn máu và thể khí theo số lượng người tham chiến. Khi thanh Posture bị bẻ gãy về 0, người chơi tung đòn kết liễu thể khí (Finisher) nhận độc quyền **1.5 giây ưu tiên** thực thi đòn Trừng Phạt (Stagger Execution gây 25% Max HP). Mọi người chơi đạt ngưỡng đóng góp tối thiểu ($\ge 5\%$ HP hoặc $\ge 10\%$ Posture) đều được Dedicated Server cấp phát riêng túi đồ thưởng rơi độc lập (Instanced Loot Drop), triệt tiêu hoàn toàn nạn cướp loot bất công.
+3. **Posture và chiến lợi phẩm cá nhân** — Máu và ngưỡng Posture của boss thay đổi theo số người tham chiến. Posture chung đạt 100% mở cửa sổ kết liễu 3 giây. Người gây vỡ thế được ưu tiên trong 1,5 giây đầu. Máy chủ cấp túi đồ riêng cho người đạt ít nhất 5% sát thương HP hoặc 10% sát thương Posture.
 
 Về mặt hạ tầng mạng, Iris Replication tối ưu hóa băng thông bằng cách phân cụm đối tượng (Spatial Filtering) và chỉ đồng bộ dữ liệu chi tiết của các thực thể nằm trong bán kính quan sát 3500 cm. Dedicated Server là nguồn chân lý duy nhất xác nhận mọi đòn đánh trúng (Hit Registration) và loại bỏ hoàn toàn khả năng can thiệp dữ liệu từ phía Client. Hệ thống tích hợp cơ chế chống ngắt kết nối trốn phạt (Anti-Combat-Logging) bằng cách lưu giữ cơ thể ảo (Ghost Body) trong 15 giây nếu người chơi mất mạng khi đang trong trạng thái giao tranh (In-Combat), đảm bảo sự công bằng tuyệt đối cho môi trường MMO hardcore.
 
@@ -107,9 +108,9 @@ Không có cơ chế khóa mục tiêu độc quyền (No Kill-Lock). Mọi quá
     * $HP_{max} = Base \times [1 + 0.45 \times (N-1)]$
     * $Posture_{max} = Base \times [1 + 0.35 \times (N-1)]$
 - **Cửa Sổ Ưu Tiên Bẻ Gãy Thể Khí (1.5s Finisher Window)**:
-  - Khi thanh Posture chung bị bẻ gãy về 0, người chơi tung đòn đánh cuối cùng (Finisher) nhận độc quyền **1.5 giây ưu tiên** (`boss_finisher_exclusive_window = 1.5s`).
-  - Trong 1.5s này, chỉ Finisher mới có thể bấm nút Tương Tác kích hoạt đòn Trừng Phạt (Stagger Execution gây 25% Max HP).
-  - Sau 1.5s nếu Finisher không kích hoạt, cơ hội mở tự do cho mọi người chơi tham chiến.
+  - Thanh Posture chung tích từ 0% đến **100%**. Khi đầy, boss vỡ thế tối đa 3 giây. Người gây vỡ thế (Finisher) có quyền kết liễu riêng trong 1,5 giây đầu (`boss_finisher_exclusive_window = 1.5s`).
+  - Người có quyền trong **250 cm** dùng **Tấn công (chuột trái)** hoặc **Tương tác (G)** để kết liễu, gây 25% Max HP của boss.
+  - Nếu chưa kết liễu sau 1,5 giây, quyền mở cho những người tham chiến trong thời gian còn lại. Khi người có quyền ưu tiên chết hoặc bị khống chế cứng, [quy tắc vùng](zone-system.md) mở quyền sớm.
 - **Ngưỡng Đóng Góp Nhận Thưởng Cá Nhân (Instanced Loot Eligibility)**:
   - Mọi người chơi (dù đi đơn lẻ hay theo tổ đội) gây tối thiểu **$\ge 5\%$ tổng lượng sát thương HP** hoặc **$\ge 10\%$ sát thương Posture** đều đạt chuẩn nhận thưởng.
   - Khi Boss chết, Dedicated Server tạo riêng cho mỗi người chơi đủ điều kiện một túi đồ ảo (Instanced Loot Droplet) hiển thị độc quyền trên màn hình của họ. Người chơi khác hoàn toàn không nhìn thấy và không thể nhặt túi đồ này, loại bỏ vĩnh viễn hành vi cướp loot (Ninja Looting).
@@ -134,17 +135,18 @@ stateDiagram-v2
         ThreatSpike --> BossRetargeting: Boss đổi mục tiêu tấn công
         BossRetargeting --> AccumulatingThreat
         
-        AccumulatingThreat --> PostureDepleted: Posture chung = 0
-        PostureDepleted --> FinisherWindow: Người dứt điểm nhận 1.5s ưu tiên
-        FinisherWindow --> StaggerExecution: Finisher bấm E kích hoạt Execution (25% HP)
-        FinisherWindow --> OpenExecution: Quá 1.5s không bấm, mở tự do
-        OpenExecution --> PostureRecovery: Thực thi xong, Boss hồi phục Posture
-        StaggerExecution --> PostureRecovery
+        AccumulatingThreat --> PostureBroken: Posture chung đạt 100%
+        PostureBroken --> FinisherWindow: Người gây vỡ thế được ưu tiên 1.5s
+        FinisherWindow --> StaggerExecution: Finisher trong 250 cm nhấn chuột trái hoặc G
+        FinisherWindow --> OpenExecution: Hết ưu tiên hoặc mất quyền sớm
+        OpenExecution --> StaggerExecution: Người trong 250 cm nhấn chuột trái hoặc G
+        OpenExecution --> PostureRecovery: Hết 3.0s từ lúc vỡ thế
+        StaggerExecution --> PostureRecovery: Trừ 25% Max HP, đặt Posture về 0
         PostureRecovery --> AccumulatingThreat
     }
 
     ContestedCombat --> BossDefeated: Boss hết máu
-    BossDefeated --> InstancedLootDrop: Server kiểm tra đóng góp ≥ 5% HP
+    BossDefeated --> InstancedLootDrop: Đóng góp ít nhất 5% HP hoặc 10% Posture
     InstancedLootDrop --> Roaming: Nhặt túi đồ độc quyền, kết thúc giao tranh
 
     ContestedCombat --> CombatDisconnect: Rớt mạng trong giao tranh
@@ -209,7 +211,7 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 | E1 | **Rút dây mạng / Thoát game lúc đánh Boss (Combat-Logging)** | Server giữ nguyên Ghost Body trong 15s. Boss/quái tiếp tục đánh và tiêu diệt. Nếu chết, áp dụng phạt tử trận bình thường. | Dedicated Server Authority ngăn chặn hoàn toàn gian lận trốn chết. |
 | E2 | **Hai người chơi cùng tung đòn bẻ gãy Posture trong cùng 1 frame** | Server xử lý theo Timestamp của gói tin RPC đến trước (Microsecond tie-breaker). Người có timestamp sớm hơn nhận Finisher 1.5s. | Server là trọng tài duy nhất, không có hiện tượng tranh chấp lock. |
 | E3 | **Finisher bị quái khác đánh văng / chết trong cửa sổ 1.5s** | Cửa sổ ưu tiên lập tức kết thúc sớm (Cancel Window). Trạng thái Stagger chuyển ngay sang `Open Execution` cho đồng đội khác. | Posture State Machine tự động kiểm tra `IsAlive` và `Stunned` của Finisher. |
-| E4 | **Dụ Boss vượt ra ngoài bán kính 2500 cm (Leashing Exploit)** | Boss kích hoạt `Leash Reset`—về trạng thái bất tử, không thể nhận sát thương, chạy về điểm spawn và hồi 100% HP/Posture. | `ai_leash_max_distance = 2500.0` ngăn chặn việc kéo boss về vùng an toàn Sanctuary. |
+| E4 | **Kéo boss ra ngoài 2500 cm** | Boss miễn sát thương khi trở về điểm xuất phát. HP hồi đầy và lượng Posture tích lũy về 0. | `ai_leash_max_distance = 2500.0` giới hạn khoảng cách dụ boss. |
 | E5 | **Người chơi gây 4.9% sát thương (dưới ngưỡng 5% Instanced Loot)** | Server từ chối cấp phát túi đồ thưởng Boss. Chỉ nhận EXP thông thường nếu trong phạm vi. Không có ngoại lệ làm tròn. | `boss_loot_contribution_hp = 0.05` là ngưỡng cứng để chống hành vi "chém 1 đòn ăn ké loot". |
 | E6 | **Thành viên tổ đội AFK đứng ngoài bán kính 3000 cm** | Server loại khỏi danh sách `valid_party_member_count`. Không nhận EXP, không được chia loot, không tính bonus. | Spatial distance check định kỳ mỗi giây. |
 | E7 | **Ping cao đột biến (> 250ms)** | Server lag compensation chỉ tua lại tối đa 200ms (`MaxLagCompensation = 0.20s`). Đòn đánh tung ra ngoài 200ms bị Server từ chối (Miss). | Bảo vệ người chơi ping thấp không bị "chém trúng trong quá khứ" (Dying behind cover). |
@@ -259,8 +261,8 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 ### Visual
 - **Party Overhead Vitals**: Hiển thị thanh máu nhỏ gọn màu xanh lam/vàng trên đầu đồng đội kèm biểu tượng Class để dễ nhận diện trong giao tranh hỗn loạn.
 - **Threat Retargeting Flash**: Khi Boss đổi cừu hận sang mục tiêu mới, mắt Boss lóe sáng một tia sáng đỏ rực trong 0.2s (Threat Flash), cơ thể xoay chuyển dứt khoát về hướng kẻ đe dọa.
-- **Finisher Priority Aura**: Người chơi tung đòn bẻ gãy Posture cuối cùng được bao bọc trong một luồng hào quang hoàng kim rực rỡ trong 1.5 giây, trên ngực Boss hiện icon phím [E] nhấp nháy vàng.
-- **Instanced Loot Orb**: Túi đồ thưởng độc quyền hiển thị dưới dạng quả cầu linh hồn ánh sáng lơ lửng màu tím/vàng với các hạt tro tàn lấp lánh (chỉ người đạt chuẩn $\ge 5\%$ mới nhìn thấy).
+- **Quyền kết liễu** — Người gây vỡ thế có hào quang vàng trong thời gian ưu tiên. [Tâm ngắm](combat-hud.md) tại tử huyệt của boss dùng màu hổ phách `#E6A122`. Chỉ gợi ý chuột trái hoặc G khi người chơi có quyền và ở trong tầm.
+- **Chiến lợi phẩm cá nhân** — Chỉ người đạt ít nhất 5% sát thương HP **hoặc** 10% sát thương Posture mới thấy túi thưởng của mình dưới dạng quả cầu ánh sáng tím và vàng.
 - **Ghost Body Visual**: Nhân vật bị mất kết nối trong giao tranh được bao bọc trong lớp viền xám tro mờ ảo (Ash Silhouette) kèm icon tín hiệu mạng đứt gãy màu đỏ trên đầu.
 
 ### Audio
@@ -282,7 +284,7 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 ### Giao Diện Thanh Máu Thủ Lĩnh (Contested Boss Bar)
 - **Vị trí**: Chính giữa phía trên màn hình.
 - **Thanh Máu Chính**: Hiển thị Max HP đã co giãn theo DDS, kèm tỷ lệ phần trăm sát thương đóng góp của bản thân (`% Contribution`) ngay góc phải thanh máu.
-- **Thanh Posture Chung**: Đặt ngay dưới thanh máu với vạch màu cam, hiển thị trực quan mức độ thể khí tích lũy của toàn bộ người chơi tham chiến.
+- **Thanh Posture chung** nằm dưới thanh máu boss, dùng `#E6A122` và hiển thị mức tích lũy của cả nhóm từ 0% đến 100%.
 - **Nhãn Mục Tiêu Cừu Hận (Current Aggro Target)**: Hiển thị tên và icon class của người chơi đang giữ Top 1 Threat Table bên cạnh thanh máu Boss.
 
 ---
@@ -295,9 +297,9 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 | AC2 | Boss đổi mục tiêu tức thì khi Threat vượt $\ge 130\%$ mục tiêu hiện tại | Test tự động: Player A gây 1000 Threat, Player B bộc phát 1310 Threat $\rightarrow$ verify Boss đổi target |
 | AC3 | Điểm Threat bắt đầu hao mòn 10%/giây sau 3.0 giây không gây tác động | Test tự động: Player ngừng đánh trong 3s, kiểm tra Threat giảm dần đều về 0 |
 | AC4 | Rút dây mạng trong combat $\rightarrow$ Ghost Body tồn tại đúng 15 giây | Ngắt kết nối mạng Client, kiểm tra trên Server xem Actor nhân vật còn tồn tại đúng 15.0s |
-| AC5 | Boss kích hoạt Leash Reset khi bị kéo xa $> 2500\text{ cm}$ | Kéo Boss vượt 2500 cm $\rightarrow$ verify Boss bất tử chạy về bãi spawn và hồi 100% HP/Posture |
-| AC6 | Instanced Loot chỉ xuất hiện cho người chơi đóng góp $\ge 5\%$ HP hoặc $\ge 10\%$ Posture | Test 3 client (gây 6%, 4.9%, 0% damage) $\rightarrow$ verify chỉ Client 6% nhận được túi loot |
-| AC7 | Người tung đòn bẻ gãy Posture cuối cùng nhận độc quyền 1.5s Finisher | Cho 2 Client cùng đứng cạnh Boss bị Stagger $\rightarrow$ verify Client thứ 2 không bấm được nút E trong 1.5s đầu |
+| AC5 | Leash Reset khi boss ra ngoài 2500 cm | Xác minh boss miễn sát thương khi trở về, HP đầy và Posture tích lũy bằng 0. |
+| AC6 | Ngưỡng nhận chiến lợi phẩm cá nhân | Thử ba người có tỉ lệ sát thương (HP, Posture) lần lượt (5%, 0%), (0%, 10%) và (4,9%, 9,9%). Chỉ hai người đầu được nhận túi riêng. |
+| AC7 | Người gây vỡ thế có 1,5 giây ưu tiên | Hai người trong 250 cm, người gây vỡ thế vẫn đủ điều kiện. Thử chuột trái và G trong các lượt độc lập. Máy chủ từ chối người thứ hai lúc 0,8 giây và chấp nhận lúc 1,8 giây nếu chưa ai kết liễu. |
 | AC8 | EXP tổ đội được chia đều trong bán kính 3000 cm kèm Morale Bonus | Giết quái, đo lượng EXP nhận được của 4 thành viên đứng gần so với công thức `party_exp_share` |
 | AC9 | Không có va chạm vật lý (Body Blocking) và Friendly Fire giữa người chơi PvE | 2 người chơi chạy xuyên qua nhau và tung kỹ năng diện rộng vào nhau $\rightarrow$ verify không cản đường, 0 damage |
 | AC10 | Iris Replication điều tiết đúng 3 tầng tần số (60Hz, 30Hz, Culling) | Đặt nhân vật ở các cự ly 1000 cm, 2500 cm, 4000 cm $\rightarrow$ đo đạc tần số gói tin cập nhật |

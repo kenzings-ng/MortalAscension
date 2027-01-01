@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Gameplay Programmer  
-> **Last Updated**: 2026-10-10 (Y1: cửa sổ Dash Cancel co theo tỉ lệ 0.35/0.45 (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ thông số combo theo code runtime)  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-10-10 (Y1: cửa sổ Dash Cancel co theo tỉ lệ 0.35/0.45 (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ thông số combo theo code runtime)<br>
 > **Implements Pillar**: True Skill Expression & Responsive Combat  
 > **Target Engine**: Unreal Engine 5 (GAS GameplayAbility & Anim Montages)
 
@@ -187,7 +188,7 @@ $$\text{FinalPostureDmg} = \text{BasePostureDmg} \times (1 + \text{StaggerModifi
 ## UI Requirements
 
 - **HUD Phản Hồi:**
-  - Số sát thương nảy động (Floating Combat Text): Sát thương máu màu trắng/vàng cam khi bạo kích.
+  - [Số sát thương](combat-hud.md) hiển thị 0,60 giây. Đòn thường dùng `#E8ECEB`, bạo kích dùng `#FFD700` và phóng 1,5×, sát thương Posture dùng `#E6A122`.
   - Thanh Posture nổi trên đầu mục tiêu: Rung giật lóe sáng vàng khi dính sát thương Posture.
   - Vòng hiển thị tụ lực (Charge Ring Indicator): Siết tròn quanh chân nhân vật và chuyển sang vàng rực khi đạt Full Charge (0.80s).
 

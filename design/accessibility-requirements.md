@@ -2,7 +2,8 @@
 
 > **Status**: Committed  
 > **Author**: UX Team / Technical Director  
-> **Last Updated**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, hướng màu theo từng vùng); 2026-09-16  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Previous**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, hướng màu theo từng vùng); 2026-09-16<br>
 > **Accessibility Tier Target**: Standard  
 > **Platform(s)**: PC (Steam / Windows) primary; Xbox Series X|S and PlayStation 5 planned  
 > **External Standards Targeted**:
@@ -54,7 +55,7 @@ All UI elements are rendered using Unreal Engine 5.7 CommonUI and UMG with Slate
 ### 2.2 Colorblind Modes & Dual Encoding
 No gameplay mechanic or status indicator relies solely on color:
 - **Redundant Iconography**: Every status effect (Bleed, Poison, Frostbite, Stagger, Holy Ward) combines a distinct geometric frame and unique pixel silhouette with its color.
-- **Item Rarity Frames**: Common (Grey/Circle), Rare (Blue/Diamond), Epic (Purple/Hexagon), Legendary (Gold/Sunburst crown).
+- Pair each [equipment border](gdd/itemization.md) with its symbol — Common ● (grey), Uncommon ◆ (green), Rare ▲ (blue), Epic ⬟ (purple) and Legendary ★ (gold).
 - **Engine Shaders**: Post-process color correction materials implemented in Unreal Engine 5.7 post-process volumes for:
   - **Protanopia Mode**: Red-to-amber color shift; enemy telegraph highlights boosted to high-luminance gold.
   - **Deuteranopia Mode**: Green-to-teal shift; poison indicators switch from lime green to high-saturation violet.
@@ -120,7 +121,7 @@ Built entirely on **Unreal Engine 5.7 Enhanced Input System (`UEnhancedInputComp
 ### 5.2 Navigation & Guidance
 - **Isometric Wayfinding**: Subtle luminous breadcrumbs in the world indicating active quest paths.
 - **Map Clarity**: High-contrast icons with distinct border silhouettes, toggleable filter layers (Quests, Merchants, Fast Travel, World Bosses).
-- **Safe Zone Pause**: While MMO combat zones do not pause the server world, entering designated Safe Zones (towns, sanctuaries) activates full game pause in solo play or displays an unmistakable golden border notifying the player of complete damage immunity.
+- A gold border signals damage immunity in Safe Zones. The world keeps running even when the player is alone or has the [system menu](ux/interaction-patterns.md) open.
 
 ---
 

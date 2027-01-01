@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N5 lô 1, C4-A: sửa từ vựng kỹ năng Vanguard — Trảm Vòng Cung, Ý Chí Thép); 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N5 lô 1, C4-A: sửa từ vựng kỹ năng Vanguard — Trảm Vòng Cung, Ý Chí Thép); 2026-11-29 (N4, DECISIONS §13: Acolyte "Bất Diệt Ý Chí" hồi theo thời gian cố định; đổi Action Deck/respec ở bất kỳ đâu, đổi Class chỉ tại Tòa Thành); 2026-10-10 (Y1: Ranger dash 0.30s (2026-10-10, Y1, chủ dự án duyệt)); 2026-10-09 (X10: đồng bộ nền Dash theo code runtime)<br>
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS & Enhanced Input)
 
@@ -60,6 +61,8 @@ Tất cả 4 Class cơ bản đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Found
 
 #### 2. Đặc Tả Chi Tiết 4 Chức Nghiệp Nền Tảng
 
+> Danh sách dưới đây mô tả **4 kỹ năng chủ động và 3 nội tại có thể học** của mỗi nghề. Theo [Action Deck](skill-progression-system.md), chọn 3 chủ động và 2 nội tại từ nghề chính. Ô F và nội tại thứ ba thuộc nghề phụ. Nếu hai nghề dùng vũ khí khác dòng, F chỉ nhận kỹ năng không phụ thuộc vũ khí.
+
 ##### A. TIÊN PHONG (VANGUARD) — `Class.Line.Guard.Vanguard`
 - **Phong cách:** Bậc thầy cận chiến, áp sát càn lướt và phản đòn chớp nhoáng.
 - **Cơ Chế Độc Quyền: Thế Thủ & Phản Đòn Hoàn Hảo (Defensive Stance & Perfect Parry)**:
@@ -69,12 +72,12 @@ Tất cả 4 Class cơ bản đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Found
     - Phản ngược **40 điểm Posture Damage** lên Boss hoặc kẻ tấn công.
     - Gây choáng nhẹ (Stun) **0.6 giây** lên quái thường, tạo hiệu ứng âm thanh *"KENG!"* vang dội và lóe sáng Niagara VFX.
 - **Bộ Kỹ Năng Khởi Đầu (Starter Kit):**
-  - *Active 1 (Slot Q) — Khiên Kích (Shield Bash):* Lao nhanh 300cm húc khiên, gây 30 sát thương vật lý và tích lũy 25% Posture lên mục tiêu (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
-  - *Active 2 (Slot E) — Trảm Vòng Cung (Blade Arc):* Vung kiếm quét hình nón 120° phía trước, chém lùi đàn quái 250cm (Tiêu hao: 15 Stamina + 10 Mana, Hồi chiêu: 5.0s).
+  - *Active 1 — Khiên Kích (Shield Bash):* Lao nhanh 300cm húc khiên, gây 30 sát thương vật lý và tích lũy 25% Posture lên mục tiêu (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
+  - *Active 2 — Trảm Vòng Cung (Blade Arc):* Vung kiếm quét hình nón 120° phía trước, chém lùi đàn quái 250cm (Tiêu hao: 15 Stamina + 10 Mana, Hồi chiêu: 5.0s).
   - *Passive 1 — Thế Đứng Kiên Định (Unyielding Stance):* Giảm 20% sát thương Posture nhận phải khi đang trong trạng thái Block.
 - **Cây Kỹ Năng Mở Rộng (Skill Tree qua Sách Kỹ Năng):**
-  - *Active 3 (Slot R) — Khiên Phản Chấn (Shield Reflect):* Tạo vòm hào quang quanh khiên trong 0.8s, phản ngược 100% đòn đánh ma pháp/đạn đạo tầm xa về phía kẻ bắn (Tiêu hao: 25 Mana, CD: 10.0s).
-  - *Active 4 (Slot F) — Đại Địa Trảm (Earth Splitter):* Nhảy lên không trung giáng mạnh lưỡi kiếm xuống đất, tạo rãnh nứt địa chấn gây 50 Posture Damage trên diện rộng (Tiêu hao: 35 Mana, CD: 14.0s).
+  - *Active 3 — Khiên Phản Chấn (Shield Reflect):* Tạo vòm hào quang quanh khiên trong 0.8s, phản ngược 100% đòn đánh ma pháp/đạn đạo tầm xa về phía kẻ bắn (Tiêu hao: 25 Mana, CD: 10.0s).
+  - *Active 4 — Đại Địa Trảm (Earth Splitter):* Nhảy lên không trung giáng mạnh lưỡi kiếm xuống đất, tạo rãnh nứt địa chấn gây 50 Posture Damage trên diện rộng (Tiêu hao: 35 Mana, CD: 14.0s).
   - *Passive 2 — Phản Đòn Sấm Sét (Thunderous Riposte):* Khi kích hoạt Perfect Parry thành công, phát ra luồng điện giật làm tê liệt toàn bộ quái xung quanh trong 1.0s.
   - *Passive 3 — Ý Chí Thép (Iron Resolve):* Khi Máu tụt xuống dưới 30%, tự động nhận +30% Giáp vật lý và miễn nhiễm hoàn toàn hiệu ứng hất ngã/choáng nhẹ.
 
@@ -87,12 +90,12 @@ Tất cả 4 Class cơ bản đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Found
   - Tổng thời gian lướt ngắn hơn 0.05s (chỉ còn **0.30 giây** trên nền code 0.35s), cho phép ngắt hoạt ảnh lướt (Dash Cancel) sớm hơn các class khác. *(2026-10-10, Y1, chủ dự án duyệt): thời lượng Ranger chốt 0.30s (trước: 0.40s / đỉnh tốc 1350 cm/s, tính trên nền cũ 0.45s / 1200 cm/s). Mốc 1350 cm/s bỏ vì không còn căn cứ: nền code tính đỉnh tốc $= 2 \times \text{quãng đường} / \text{thời lượng}$, mà quãng đường lướt riêng của Ranger chưa được định nghĩa — đỉnh tốc Ranger: **còn mở / chưa định nghĩa (không phải lựa chọn của chủ dự án)**; chủ dự án chỉ duyệt thời lượng 0.30s. Biến thể lướt riêng của Ranger vẫn chưa triển khai trong code (theo quyết định 2026-10-09: giá trị code là chuẩn).*
   - Có khả năng bắn một phát tên phụ nhanh (*Snap Shot*) ngay khi vừa kết thúc thao tác lướt né mà không làm giảm tốc độ di chuyển.
 - **Bộ Kỹ Năng Khởi Đầu (Starter Kit):**
-  - *Active 1 (Slot Q) — Xuyên Tâm Tiễn (Piercing Shot):* Kéo căng cung trong 0.4s bắn mũi tên xuyên thẳng qua mọi quái vật trên đường bay cự ly 1200cm (Tiêu hao: 20 Mana, Hồi chiêu: 5.0s).
-  - *Active 2 (Slot E) — Lưới Bẫy Chông (Caltrop Trap):* Ném bẫy chông ra vị trí con trỏ; quái dẫm phải bị trói chân 1.5s và giảm 40% tốc chạy trong 3.0s (Tiêu hao: 15 Stamina + 10 Mana, Hồi chiêu: 7.0s).
+  - *Active 1 — Xuyên Tâm Tiễn (Piercing Shot):* Kéo căng cung trong 0.4s bắn mũi tên xuyên thẳng qua mọi quái vật trên đường bay cự ly 1200cm (Tiêu hao: 20 Mana, Hồi chiêu: 5.0s).
+  - *Active 2 — Lưới Bẫy Chông (Caltrop Trap):* Ném bẫy chông ra vị trí con trỏ; quái dẫm phải bị trói chân 1.5s và giảm 40% tốc chạy trong 3.0s (Tiêu hao: 15 Stamina + 10 Mana, Hồi chiêu: 7.0s).
   - *Passive 1 — Bộ Pháp Nhanh Nhẹn (Fleetfoot):* Sau khi thực hiện Né Hoàn Hảo (Perfect Dodge), nhận buff tăng +25% tốc độ di chuyển và +15% tốc độ bắn trong 2.5s.
 - **Cây Kỹ Năng Mở Rộng (Skill Tree qua Sách Kỹ Năng):**
-  - *Active 3 (Slot R) — Mưa Tên Tử Thần (Arrow Rain):* Bắn chùm tên lên không trung rơi xuống vùng đường kính 400cm, gây sát thương dồn dập trong 3.0s (Tiêu hao: 35 Mana, CD: 12.0s).
-  - *Active 4 (Slot F) — Tiễn Nổ Phá Giáp (Explosive Dart):* Bắn một mũi tên thuốc nổ cắm vào mục tiêu, phát nổ sau 2.0s gây 35 Posture Damage lên các bộ phận yếu của Boss (Tiêu hao: 30 Mana, CD: 10.0s).
+  - *Active 3 — Mưa Tên Tử Thần (Arrow Rain):* Bắn chùm tên lên không trung rơi xuống vùng đường kính 400cm, gây sát thương dồn dập trong 3.0s (Tiêu hao: 35 Mana, CD: 12.0s).
+  - *Active 4 — Tiễn Nổ Phá Giáp (Explosive Dart):* Bắn một mũi tên thuốc nổ cắm vào mục tiêu, phát nổ sau 2.0s gây 35 Posture Damage lên các bộ phận yếu của Boss (Tiêu hao: 30 Mana, CD: 10.0s).
   - *Passive 2 — Thiện Xạ Điểm Yếu (Deadly Precision):* Đòn bắn trúng các bộ phận đang nứt vỡ của Boss (Sừng, Đuôi, Giáp) tăng +30% sát thương bạo kích.
   - *Passive 3 — Vũ Điệu Bóng Ma (Phantom Decoy):* Mỗi khi lướt né, để lại 1 tàn ảnh mờ ảo tại vị trí cũ thu hút đòn đánh của quái thường trong 1.0s.
 
@@ -104,12 +107,12 @@ Tất cả 4 Class cơ bản đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Found
   - Mỗi khi một kỹ năng ma pháp đánh trúng kẻ địch, tích lũy 1 tầng `State.Buff.ArcaneCharge` (Tối đa 3 tầng, duy trì 8 giây).
   - Khi đủ 3 tầng: Đòn đánh thường tiếp theo bằng trượng sẽ phóng ra một quả cầu năng lượng bùng nổ diện rộng (AoE 300cm), hồi phục tức thì **20 điểm Mana** cho bản thân và gây **30 điểm Posture Damage** lên mọi kẻ địch trúng đòn.
 - **Bộ Kỹ Năng Khởi Đầu (Starter Kit):**
-  - *Active 1 (Slot Q) — Xoáy Hút Ma Pháp (Gravity Pull):* Tạo ra một lỗ đen mini tại vị trí chỉ định hút toàn bộ quái vật trong bán kính 350cm vào tâm trong 1.5s (Tiêu hao: 25 Mana, Hồi chiêu: 8.0s).
-  - *Active 2 (Slot E) — Sóng Đẩy Lùi (Force Wave):* Giải phóng làn sóng xung kích xung quanh thân thể đẩy văng toàn bộ kẻ địch ra xa 400cm khi bị áp sát (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
+  - *Active 1 — Xoáy Hút Ma Pháp (Gravity Pull):* Tạo ra một lỗ đen mini tại vị trí chỉ định hút toàn bộ quái vật trong bán kính 350cm vào tâm trong 1.5s (Tiêu hao: 25 Mana, Hồi chiêu: 8.0s).
+  - *Active 2 — Sóng Đẩy Lùi (Force Wave):* Giải phóng làn sóng xung kích xung quanh thân thể đẩy văng toàn bộ kẻ địch ra xa 400cm khi bị áp sát (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
   - *Passive 1 — Dòng Chảy Huyền Bí (Leyline Conduit):* Khi đứng yên không di chuyển trong 1.0s, tốc độ hồi phục Mana tự nhiên tăng vọt +50%.
 - **Cây Kỹ Năng Mở Rộng (Skill Tree qua Sách Kỹ Năng):**
-  - *Active 3 (Slot R) — Thiểm Điện Hồ Quang (Chain Lightning):* Phóng luồng sét ma thuật nảy qua 5 mục tiêu liên tiếp, gây tê liệt ngắt chiêu quái trong 0.5s (Tiêu hao: 30 Mana, CD: 9.0s).
-  - *Active 4 (Slot F) — Tử Quang Hủy Diệt (Disintegration Beam):* Tập trung ma lực phóng luồng laser năng lượng hủy diệt kéo dài 2.0s theo hướng chuột, thiêu đốt kẻ địch liên tục (Tiêu hao: 50 Mana, CD: 20.0s).
+  - *Active 3 — Thiểm Điện Hồ Quang (Chain Lightning):* Phóng luồng sét ma thuật nảy qua 5 mục tiêu liên tiếp, gây tê liệt ngắt chiêu quái trong 0.5s (Tiêu hao: 30 Mana, CD: 9.0s).
+  - *Active 4 — Tử Quang Hủy Diệt (Disintegration Beam):* Tập trung ma lực phóng luồng laser năng lượng hủy diệt kéo dài 2.0s theo hướng chuột, thiêu đốt kẻ địch liên tục (Tiêu hao: 50 Mana, CD: 20.0s).
   - *Passive 2 — Cộng Hưởng Nguyên Tố (Resonance):* Kẻ địch đang chịu hiệu ứng khống chế (hút, đẩy lùi, choáng) phải nhận thêm +20% sát thương từ mọi nguồn ma pháp.
   - *Passive 3 — Hộ Thể Ma Đạo (Arcane Ward):* Khi kích hoạt kỹ năng tiêu hao từ 35 Mana trở lên, tự động nhận một lớp khiên chắn bằng 25% Max Mana tồn tại trong 4.0s.
 
@@ -121,12 +124,12 @@ Tất cả 4 Class cơ bản đóng vai trò là **Bậc 1 (T1 Sơ Cấp - Found
   - Khi thanh Stamina của nhân vật tụt xuống dưới 30%: Bản thân lập tức kích hoạt luồng sóng chân khí đẩy lùi quái nhỏ xung quanh và **hoàn trả ngay 30 điểm Thể Lực** (Thời gian hồi nội tại của cơ chế: 20 giây).
   - Đòn đánh bằng chùy chiến tích tụ năng lượng Thánh Khí; ở đòn đánh thứ 3 của chuỗi combo, giải phóng luồng sáng hồi 5% HP cho đồng đội thấp máu nhất ở gần.
 - **Bộ Kỹ Năng Khởi Đầu (Starter Kit):**
-  - *Active 1 (Slot Q) — Kim Cương Thuẫn (Aegis Barrier):* Tạo lớp màng bảo hộ bằng ánh sáng thánh cho bản thân và 1 đồng minh gần nhất, hấp thụ lượng sát thương tương đương 15% Max HP trong 4.0s (Tiêu hao: 30 Mana, Hồi chiêu: 10.0s).
-  - *Active 2 (Slot E) — Thánh Chùy Giáng Thế (Smite):* Giộng mạnh chùy xuống đất gây 40 sát thương và phát tán sóng xung kích thanh tẩy triệt tiêu mọi hiệu ứng bất lợi (Độc, Chảy Máu) cho cả đội (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
+  - *Active 1 — Kim Cương Thuẫn (Aegis Barrier):* Tạo lớp màng bảo hộ bằng ánh sáng thánh cho bản thân và 1 đồng minh gần nhất, hấp thụ lượng sát thương tương đương 15% Max HP trong 4.0s (Tiêu hao: 30 Mana, Hồi chiêu: 10.0s).
+  - *Active 2 — Thánh Chùy Giáng Thế (Smite):* Giộng mạnh chùy xuống đất gây 40 sát thương và phát tán sóng xung kích thanh tẩy triệt tiêu mọi hiệu ứng bất lợi (Độc, Chảy Máu) cho cả đội (Tiêu hao: 20 Mana, Hồi chiêu: 6.0s).
   - *Passive 1 — Tịnh Tâm (Tranquility Aura):* Phát tỏa hào quang tăng +20% tốc độ hồi phục Stamina tự nhiên cho bản thân và mọi đồng minh trong phạm vi 600cm.
 - **Cây Kỹ Năng Mở Rộng (Skill Tree qua Sách Kỹ Năng):**
-  - *Active 3 (Slot R) — Chân Ngôn Ánh Sáng (Holy Benediction):* Tụng chân ngôn hồi sinh tức thì 25% Máu và sạc đầy 40 Thể Lực cho toàn bộ đồng đội trong phạm vi 800cm (Tiêu hao: 45 Mana, CD: 25.0s).
-  - *Active 4 (Slot F) — Trấn Ma Khí Công (Ki Palm Strike):* Lao tới chưởng mạnh một luồng chân khí nén áp sát, gây **60 điểm Posture Damage** lên Boss và ngắt quãng đòn vận chiêu nguy hiểm (Tiêu hao: 35 Mana, CD: 12.0s).
+  - *Active 3 — Chân Ngôn Ánh Sáng (Holy Benediction):* Tụng chân ngôn hồi sinh tức thì 25% Máu và sạc đầy 40 Thể Lực cho toàn bộ đồng đội trong phạm vi 800cm (Tiêu hao: 45 Mana, CD: 25.0s).
+  - *Active 4 — Trấn Ma Khí Công (Ki Palm Strike):* Lao tới chưởng mạnh một luồng chân khí nén áp sát, gây **60 điểm Posture Damage** lên Boss và ngắt quãng đòn vận chiêu nguy hiểm (Tiêu hao: 35 Mana, CD: 12.0s).
   - *Passive 2 — Phản Chiếu Thánh Quang (Radiant Backlash):* Khi lớp khiên *Kim Cương Thuẫn* bị đối phương đánh vỡ, nó phát nổ gây sát thương bằng 100% lượng khiên ban đầu lên kẻ tấn công.
   - *Passive 3 — Bất Diệt Ý Chí (Unyielding Faith):* Khi nhận phải đòn đánh chí tử dẫn đến cái chết, nhân vật không gục ngã mà miễn nhiễm sát thương trong 1.5s và hồi phục 25% Max HP (Thời gian hồi cố định: TBD — chốt khi cân bằng game).
 
@@ -399,7 +402,7 @@ Tích hợp trực tiếp vào thanh trạng thái CommonUI của người chơi
   - *Arcanist:* 3 viên ngọc ma thuật mini đính ngay phía trên thanh Mana, sáng rực rỡ khi tích đủ 3 tầng Arcane Charge.
   - *Acolyte:* Biểu tượng Vòng Hoa Sen nhỏ hiển thị thời gian hồi nội tại (ICD 20s) của cơ chế hồi phục Thể Lực.
 - **Khay Kỹ Năng Hành Động (Action Deck 4+3):**
-  - 4 ô kỹ năng chủ động tương ứng các phím nóng `[Q]`, `[E]`, `[R]`, `[F]` đặt góc dưới bên phải, hiển thị icon kỹ năng, vòng tròn đếm ngược Cooldown và chỉ số Mana/Stamina tiêu hao góc dưới icon.
+  - Bốn ô chủ động `[Q]`, `[E]`, `[R]`, `[F]` nằm ngang bên phải các thanh chỉ số trong [cụm dưới trái](combat-hud.md), cạnh Quickbar 1–4. Mỗi ô hiển thị icon, thời gian hồi và chi phí Mana hoặc Thể lực.
   - 3 ô ngọc nội tại hiển thị dạng biểu tượng tròn thu nhỏ dưới chân cột máu.
 
 ### 2. Giao Diện Tạo Nhân Vật & Bảng Thông Tin Class (Luồng Nhiệm Vụ Thử Thách)

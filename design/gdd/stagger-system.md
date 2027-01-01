@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Gameplay Programmer  
-> **Last Updated**: 2026-10-09 (X10: đồng bộ thông số đòn kết liễu theo code runtime)  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-10-09 (X10: đồng bộ thông số đòn kết liễu theo code runtime)<br>
 > **Implements Pillar**: True Skill Expression & Break Posture  
 > **Target Engine**: Unreal Engine 5 (GAS, Motion Warping, Chaos Skeletal Mesh)
 
@@ -40,9 +41,9 @@ Cơ chế Phá Thế Đứng và Phá Hủy Bộ Phận được điều khiển
   - Boss khu vực: `MaxPosture` từ 500 – 1200 (yêu cầu phối hợp né hoàn hảo, đòn chém lướt và từ 5 – 8 đòn Heavy Charged).
 - **Cửa Sổ Choáng Vỡ Thế (`State.Staggered` - 3.0 Giây):**
   - Khi thanh `Posture` đạt 100%: Boss lập tức phát ra âm thanh chuông vỡ vang dội, ngắt toàn bộ hành vi tấn công và khụy gối bất động trong **3.0 giây**.
-  - Tử huyệt của Boss phát sáng đỏ rực (`Socket_Execution`).
+  - [Tâm ngắm kết liễu](combat-hud.md) màu hổ phách `#E6A122` bám vào `Socket_Execution`.
 - **Kích Hoạt Đòn Kết Liễu (Execution Mechanic):**
-  - Người chơi áp sát trong phạm vi **250 cm** và nhấn phím **Tấn Công** hoặc **Tương Tác**.
+  - Người có quyền kết liễu trong phạm vi **250 cm** nhấn **Tấn công (chuột trái)** hoặc **Tương tác (G)**. Space luôn lướt né trong gameplay. Xem [quyền ưu tiên khi nhiều người cùng đánh boss](multiplayer-coop.md).
   - Hệ thống sử dụng Unreal *Motion Warping* để hút mượt nhân vật vào đúng vị trí tử huyệt và phát hoạt ảnh kết liễu song hành (`AM_Execute_Boss`).
   - **Sát thương tuyệt đối:** Rút thẳng **25% Máu tối đa (Max HP)** của Boss, hoàn toàn bỏ qua chỉ số Giáp phòng thủ (Defense). Bất kỳ người chơi cấp thấp nào chỉ cần phá vỡ 4 lần Posture là hạ gục Boss.
   - **Bảo hộ I-frame:** Người chơi được cấp thẻ `State.Invulnerable` trong suốt 1.5s của chuỗi kết liễu (`FinisherDuration`, `PAGameplayAbility_Finisher.h:91`).
@@ -73,13 +74,13 @@ stateDiagram-v2
 
     state State_Staggered {
         [*] --> Execution_Window: Mở tử huyệt 3.0s
-        Execution_Window --> Execution_Executed: Người chơi áp sát bấm Attack
+        Execution_Window --> Execution_Executed: Có quyền trong 250 cm, nhấn chuột trái hoặc G
         Execution_Window --> Stagger_Expired: Hết 3.0s không ai bấm
     }
 
     Execution_Executed --> Posture_Immune: Rút 25% Max HP + I-frame 1.5s (mục tiêu choáng 1.5s)
-    Stagger_Expired --> Posture_Immune: Boss tự gượng dậy (Posture về 50%)
-    Posture_Immune --> Intact_Posture: Hết 2.0s gầm thét (Posture về 0) [PostureImmune chưa triển khai trong code]
+    Stagger_Expired --> Accumulating_Posture: Thiết kế giữ 50% khi hết cửa sổ, bản chơi thử hiện đặt về 0
+    Posture_Immune --> Intact_Posture: Hết 2.0s sau kết liễu, Posture bằng 0 [PostureImmune chưa triển khai trong code]
 
     state Part_Breaking {
         [*] --> Part_Intact: PartHealth 100%
@@ -132,11 +133,11 @@ $$\text{PartHealth}_{\text{Max}} = \text{MaxHealth}_{\text{Boss}} \times \text{P
 - **Bị Quái Phụ Tấn Công Khi Đang Làm Hoạt Ảnh Kết Liễu:**
   - Chuỗi kết liễu 1.5s cấp thẻ `State.Invulnerable` tuyệt đối, mọi đòn tấn công của quái đệ (Minions) đi xuyên qua người chơi không gây sát thương hay ngắt chiêu.
 - **Tranh Chấp Đòn Kết Liễu Giữa Nhiều Người Chơi ([ADR-0001](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md)):**
-  - Trong 1.5s đầu tiên của cửa sổ Stagger, quyền thực hiện đòn chém chính rút 25% HP thuộc độc quyền về người chơi gây đòn bẻ gãy thế đứng cuối cùng (Posture Break Finisher).
-  - Từ giây 1.5 đến 3.0s, quyền này mở tự do cho mọi người chơi tham chiến (Server Authority xác thực theo thứ tự RPC đến máy chủ).
+  - Trong 1,5 giây đầu, người gây vỡ thế có quyền kết liễu riêng. Nếu người này chết hoặc bị khống chế cứng, [quy tắc vùng](zone-system.md) mở quyền sớm. Khi thi triển vẫn phải ở trong 250 cm.
+  - Sau 1,5 giây, nếu chưa ai kết liễu, quyền mở cho mọi người tham chiến đến hết giây thứ ba. Máy chủ xác thực theo thứ tự nhận yêu cầu.
   - Bất kỳ người chơi nào khác kích hoạt tương tác kết liễu trong lúc người đầu tiên đang thi triển hoạt ảnh sẽ tự động chuyển sang hoạt ảnh bồi đòn phối hợp (Contested Assist Strike) gây thêm 5% sát thương phụ mà không làm glitch hoạt ảnh.
 - **Hết 3.0s Mà Không Ai Tung Đòn Kết Liễu:**
-  - Boss tự phục hồi thế đứng, gầm thét tạo sóng đẩy lùi 300cm, thanh Posture hồi phục lại mốc **50%** (thay vì về 0) để người chơi có thể nhanh chóng tích lũy lại cơ hội tiếp theo.
+  - Nếu hết 3 giây mà chưa ai kết liễu, thiết kế cho boss gượng dậy, đẩy lùi 300 cm và giữ lại **50%** Posture. [Test AC-4](../../Source/ProjectAscendant/Private/Combat/PAStaggerTests.cpp) kiểm tra mô hình này. Trong bản chơi thử, bộ hẹn giờ của [PABaseCharacter.cpp](../../Source/ProjectAscendant/Private/Character/PABaseCharacter.cpp) đang đặt Posture về 0 sau 3 giây. Cần kiểm chứng riêng với boss trong game.
 
 ---
 
@@ -179,8 +180,8 @@ $$\text{PartHealth}_{\text{Max}} = \text{MaxHealth}_{\text{Boss}} \times \text{P
 ## UI Requirements
 
 - **HUD Phản Hồi:**
-  - Thanh Posture nằm dưới thanh Máu của Boss (màu vàng kim), nhấp nháy đỏ khi sắp chạm 100%.
-  - Ký hiệu Tử Huyệt (Execution Reticle): Vòng tròn tâm ngắm phát sáng nổi trên đỉnh đầu Boss kèm nút bấm gợi ý (Icon phím Attack / Interact).
+  - Thanh Posture màu hổ phách `#E6A122` dưới HP của boss nứt và nhấp nháy khi đạt 100%.
+  - Hiện gợi ý chuột trái hoặc G tại tử huyệt theo quyền kết liễu và khoảng cách. Ẩn khi đã kết liễu hoặc hết cửa sổ.
   - Biểu ngữ thông báo: *"BỘ PHẬN ĐÃ BỊ PHÁ HỦY: SỪNG CỰ THÚ"* xuất hiện trong 1.5s trên màn hình.
 
 ---
@@ -188,7 +189,7 @@ $$\text{PartHealth}_{\text{Max}} = \text{MaxHealth}_{\text{Boss}} \times \text{P
 ## Acceptance Criteria
 
 - [ ] **AC-1 (Kích Hoạt Choáng Vỡ Thế):** Đạt 100% Posture, Boss lập tức ngắt chiêu, khụy gối trong 3.0s và phát âm thanh chuông ngân `SFX_PostureBreak_Gong`.
-- [ ] **AC-2 (Đòn Kết Liễu 25% Max HP):** Tiếp cận trong 250cm nhấn nút Tấn công kích hoạt Motion Warping, hút nhân vật vào tử huyệt, cấp I-frame 1.5s cho người chơi, khóa choáng mục tiêu 1.5s và trừ chuẩn xác 25% Max HP của Boss.
+- [ ] **AC-2 (Kết liễu)** — Thử riêng chuột trái và G khi có quyền trong 250 cm. Mỗi lần thành công, Motion Warping đưa người chơi tới tử huyệt. Người chơi được I-frame và mục tiêu bị choáng trong 1,5 giây. Boss mất đúng 25% Max HP.
 - [ ] **AC-3 (Hạ Nhiệt Posture Sau 4.0s):** Ngừng đánh trong 4.0s, thanh Posture của Boss tự động tụt 20 điểm/s cho đến khi bị đánh trở lại.
 - [ ] **AC-4 (Phá Hủy Bộ Phận & Khóa Chiêu):** Khi thanh máu bộ phận về 0, mảnh vỡ Niagara bắn ra, vật phẩm rèn rơi xuống đất, và Boss bị khóa hoàn toàn chiêu thức gắn với bộ phận đó trong Behavior Tree.
 

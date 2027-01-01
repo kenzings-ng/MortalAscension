@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Rương Tạm / Overflow Stash); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (N4, DECISIONS §13: bỏ Rương Tạm / Overflow Stash); 2026-09-15<br>
 > **Implements Pillar**: Meaningful Progression & Deep Customization  
 > **Target Engine**: Unreal Engine 5 (PrimaryDataAsset & UInventoryComponent)
 
@@ -150,7 +151,7 @@ Khi người chơi phá vỡ bộ phận Boss trong trận chiến, các vật p
 flowchart TD
     subgraph DropWorld["1. RƠI RA THẾ GIỚI (WORLD LOOT)"]
         DropGround["Vật Phẩm Rơi Trên Đất<br/>(Hiển thị Cột Sáng theo Màu Độ Hiếm)"]
-        PickupAction{"Người chơi nhặt [E]<br/>Túi đồ còn ô trống?"}
+        PickupAction{"Người chơi nhặt vật phẩm<br/>Túi đồ còn ô trống?"}
         BagFull["Không thể nhặt (Không có Rương Tạm)<br/>Về Tòa Thành bán cho NPC hoặc nâng cấp ba lô"]
     end
 

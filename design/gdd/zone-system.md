@@ -2,7 +2,8 @@
 
 > **Status**: In Design  
 > **Author**: Systems Designer & World Builder  
-> **Last Updated**: 2026-11-29 (đồng bộ quyết định N4, DECISIONS §13: bỏ Lửa Trại, relog đúng tọa độ, Torchward, vị trí lò rèn T2/T3 và Chợ Đen); 2026-10-10 (Y1: "điểm kỹ năng" → cấp kỹ năng trong Grimoire (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (đồng bộ quyết định N4, DECISIONS §13: bỏ Lửa Trại, relog đúng tọa độ, Torchward, vị trí lò rèn T2/T3 và Chợ Đen); 2026-10-10 (Y1: "điểm kỹ năng" → cấp kỹ năng trong Grimoire (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15<br>
 > **Implements Pillar**: True Skill Expression & High-Risk High-Reward Exploration  
 > **Target Engine**: Unreal Engine 5.7 (World Partition, Data Layers, Navigation Invokers)
 
@@ -109,7 +110,7 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * Mỗi quái vật dã ngoại có tọa độ điểm sinh ban đầu (Spawn Origin). Nếu bị người chơi kéo xa quá 2500 cm tính từ điểm sinh, hoặc khi người chơi bước vào `SafeZoneRadius` của Tòa Thành:
      * Quái vật lập tức nhận thẻ trạng thái Bất Khả Xâm Phạm (`State.Invulnerable`), xóa toàn bộ bảng Aggro.
      * Quái vật lập tức quay đầu chạy về Spawn Origin với tốc độ $+50\%$ Movement Speed.
-     * Trong suốt quá trình rút lui, quái vật không nhận bất kỳ sát thương nào và hồi phục đầy 100% Max HP / Posture khi về tới tổ.
+     * Khi rút lui, quái vật miễn sát thương. Khi về tới tổ, HP hồi đầy và lượng Posture tích lũy về 0.
    * Cơ chế này triệt tiêu hoàn toàn thủ thuật kéo quái cấp cao hoặc Boss thế giới về tàn sát người chơi mới tại Thị Trấn Tân Thủ.
 
 ---
@@ -326,9 +327,9 @@ Bảng tổng hợp các biến số thiết kế được cấu hình qua `Data
   * Kẻ Bị Truy Nã (Red Name) hiển thị biểu tượng Đầu Lâu Đỏ bốc cháy bên cạnh thanh máu; vị trí tọa độ vùng của họ được phát sóng (ping) định kỳ 30s một lần lên Minimap toàn server.
   * Thông Báo Toàn Server (Global Banner): Khi một Kẻ Bị Truy Nã khét tiếng bị Thợ Săn Tiền Thưởng hạ sát, một thông báo vinh danh xuất hiện trên đầu màn hình kèm số Vàng thưởng được chi trả.
 * **Cửa Sổ Kết Liễu Stagger (Stagger Execution UI):**
-  * Khi Boss bị bẻ gãy Posture: Hiển thị icon phím bấm tương tác kết liễu khổng lồ trên đỉnh đầu Boss.
-  * Trong $1.5\text{s}$ đầu: Icon viền vàng rực rỡ kèm dòng chữ *"Quyền Kết Liễu Của [Tên Finisher]"* chỉ hiển thị với Finisher.
-  * Từ giây thứ $1.5$ đến $3.0\text{s}$: Icon viền bạc nhấp nháy công khai cho toàn bộ người chơi tham chiến.
+  * Khi Posture đạt 100%, [tâm ngắm hổ phách](combat-hud.md) bám vào `Socket_Execution`. Gợi ý chuột trái hoặc G chỉ hiện trong 250 cm khi người chơi có quyền.
+  * Trong 1,5 giây đầu, chỉ người gây vỡ thế nhìn thấy gợi ý có viền vàng, trừ trường hợp mất quyền sớm ở phần ngoại lệ.
+  * Khi quyền mở cho cả nhóm, gợi ý có viền bạc. Cửa sổ đóng ngay khi đã kết liễu hoặc sau 3 giây tính từ lúc vỡ thế.
 
 ---
 
