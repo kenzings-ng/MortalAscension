@@ -16,10 +16,13 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw
 
-MASTER_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
+
 SPINE_DIR = "Content/art/characters/boss/spine"
 PARTS_DIR = os.path.join(SPINE_DIR, "master_parts")
-os.makedirs(PARTS_DIR, exist_ok=True)
 
 # Color Palette
 OUTLINE_COL = (20, 18, 30, 255)
@@ -27,8 +30,7 @@ STONE_DARK  = (75, 78, 85, 255)
 STONE_MID   = (128, 122, 105, 255)
 STONE_LIGHT = (184, 180, 145, 255)
 
-def clean_master():
-    img = Image.open(MASTER_PATH).convert("RGBA")
+def clean_master(img):
     arr = np.array(img)
     # Magenta chroma key residue
     chroma = (arr[:, :, 3] > 0) & (arr[:, :, 0] > 110) & (arr[:, :, 2] > 110) & (arr[:, :, 1] < 45)
@@ -109,8 +111,9 @@ JOINTS_1024 = {
     "calf_l":      (630, 745)
 }
 
-def extract_all_parts():
-    master = clean_master()
+def extract_all_parts(master):
+    master = clean_master(master)
+    os.makedirs(PARTS_DIR, exist_ok=True)
     parts = {}
 
     for name, poly in MASKS.items():
@@ -748,7 +751,7 @@ def render_spine_animation(skel, parts, anim_name, duration_sec, fps=16):
 
 def main():
     print("=== EXECUTING MASTER STONE GOLEM SPINE PIPELINE ===")
-    parts = extract_all_parts()
+    parts = extract_all_parts(read_master())
     build_texture_atlas(parts)
     skel = generate_spine_json(parts)
 

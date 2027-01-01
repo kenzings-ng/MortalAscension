@@ -15,10 +15,12 @@ from PIL import Image, ImageDraw, ImageFilter
 OUTPUT_DIR = "Content/art/characters/boss/spine"
 PARTS_DIR = os.path.join(OUTPUT_DIR, "parts")
 ASEPRITE_DIR = "Art_Gallery/aseprite/boss"
-MASTER_IMAGE_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
 
-os.makedirs(PARTS_DIR, exist_ok=True)
-os.makedirs(ASEPRITE_DIR, exist_ok=True)
+
 
 # ------------------------------------------------------------------------------
 # 1. Modular Parts Definition & Extraction from Master Art
@@ -151,9 +153,9 @@ PARTS_CONFIG = {
     }
 }
 
-def generate_modular_parts():
-    print(f"Loading master art from {MASTER_IMAGE_PATH}...")
-    master = Image.open(MASTER_IMAGE_PATH).convert("RGBA")
+def generate_modular_parts(master):
+    os.makedirs(PARTS_DIR, exist_ok=True)
+    os.makedirs(ASEPRITE_DIR, exist_ok=True)
     
     extracted_parts = {}
 
@@ -624,7 +626,7 @@ def build_aseprite_file(extracted_parts):
 
 def main():
     print("=== Generating Stone Golem Spine 4.3 & Aseprite Assets ===")
-    parts = generate_modular_parts()
+    parts = generate_modular_parts(read_master())
     regions = pack_texture_atlas(parts)
     build_spine_skeleton_json(regions)
     build_aseprite_file(parts)

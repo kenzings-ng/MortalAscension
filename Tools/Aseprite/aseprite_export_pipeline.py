@@ -568,7 +568,7 @@ def process_paperdoll(input_path, output_dir):
 
 def main():
     parser = argparse.ArgumentParser(description="Aseprite Batch Exporter for Project Ascendant")
-    parser.add_argument("--input", "-i", help="Đường dẫn file .aseprite hoặc thư mục")
+    parser.add_argument("--input", "-i", help="Tệp .aseprite, PNG hoặc thư mục nguồn. Bắt buộc với --armor và --weapons.")
     parser.add_argument("--output-dir", "-o", default="Content/Art/Characters/MasterRigs/Exported", help="Thư mục xuất xưởng")
     parser.add_argument("--sheet-name", "-n", help="Tên file spritesheet")
     parser.add_argument("--batch", "-b", action="store_true", help="Xử lý hàng loạt toàn bộ file trong thư mục")
@@ -577,6 +577,14 @@ def main():
     parser.add_argument("--paperdoll", "-p", action="store_true", help="Chuẩn hóa các layer Paperdoll legacy theo master rig (128x128, pivot 64,114, waist Y=80) qua Art Gate")
     parser.add_argument("--rework", "-r", action="store_true", help="Áp dụng quy trình tái thiết pixel-art 32x32 cho tài sản cần sửa đổi")
     args = parser.parse_args()
+
+    if args.armor or args.weapons:
+        if not args.input:
+            parser.error("--armor and --weapons require an explicit --input PNG or directory")
+        if not os.path.isdir(args.input) and not (
+            os.path.isfile(args.input) and args.input.lower().endswith(".png")
+        ):
+            parser.error(f"--input must be an existing PNG or directory: {args.input}")
 
     if args.paperdoll:
         target = args.input or "Content/art/characters/paperdoll"
@@ -605,10 +613,15 @@ def main():
         return
 
     if args.armor:
-        target = args.input or "Art_Gallery/legacy/armor"
+        target = args.input
         out_dir = args.output_dir if args.output_dir != "Content/Art/Characters/MasterRigs/Exported" else "Content/Art/Armor"
         if os.path.isdir(target):
-            files = sorted([os.path.join(target, f) for f in os.listdir(target) if f.endswith(".png")])
+            files = sorted(
+                entry.path for entry in os.scandir(target)
+                if entry.is_file() and entry.name.endswith(".png")
+            )
+            if not files:
+                parser.error(f"No *.png files in {target}")
             print(f"Bắt đầu xử lý {len(files)} tài sản áo giáp (rework={args.rework})...")
             pass_cnt = 0
             fail_cnt = 0
@@ -630,10 +643,15 @@ def main():
         return
 
     if args.weapons:
-        target = args.input or "Art_Gallery/legacy/weapons"
+        target = args.input
         out_dir = args.output_dir if args.output_dir != "Content/Art/Characters/MasterRigs/Exported" else "Content/Art/Weapons"
         if os.path.isdir(target):
-            files = sorted([os.path.join(target, f) for f in os.listdir(target) if f.endswith("_32x32_native.png")])
+            files = sorted(
+                entry.path for entry in os.scandir(target)
+                if entry.is_file() and entry.name.endswith("_32x32_native.png")
+            )
+            if not files:
+                parser.error(f"No *_32x32_native.png files in {target}")
             print(f"Bắt đầu xử lý {len(files)} vũ khí tĩnh 32x32...")
             pass_cnt = 0
             fail_cnt = 0
