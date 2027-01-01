@@ -23,6 +23,16 @@
 
 ---
 
+## 2027-01-01 · Đồng bộ GDD, HUD và quy tắc hiển thị
+
+- Đã xác minh bằng `git ls-remote` nhánh `docs/gdd-hud-alignment` tại `0b1208d6b90f893a595cb81b2ebacfdd5be16234`. Đối chiếu 20 tài liệu với DECISIONS §13, ADR-0001 và mã hiện hành. Cập nhật phím, màu HUD, chỉ báo bộ phận boss, trợ năng và Action Deck. Sửa 93 liên kết phụ thuộc máy và cập nhật phiên bản engine mục tiêu thành 5.8. Giữ thông tin phê duyệt lịch sử, các quyết định và mã game.
+- Reviewer vòng 1 yêu cầu làm rõ điều kiện thưởng theo tổ đội, Posture của boss, phạm vi chuyển quyền kết liễu và chi phí lướt của Ranger. Sửa ở `f03ac17d` và `0b1208d6`. Vòng 2 đồng ý, xác minh 165 liên kết cục bộ đều có đích và 95 tên test UE riêng biệt.
+- Build `ProjectAscendantEditor Win64 Development` thành công. Lệnh `--ue-only` tìm thấy và chạy hết 95/95 test `ProjectAscendant.*`, 0 lỗi. Tự kiểm GDD đạt 37/37. Validator đọc 128 tệp, bỏ qua 2 tệp lịch sử, 0 lỗi, 0 cảnh báo và 1 ngoại lệ có sẵn. Kiểm tra dọn ảnh 8/8, pixel-review 5 hướng, Art Gate 215/215, Wang 4 bộ × 16 và cổng LFS đều đạt. Mã thoát từng lệnh là 0. Log cục bộ `Saved/Logs/gdd-round2-*`.
+- Đã đối chiếu [PR #104](https://github.com/kenzings-ng/MortalAscension/pull/104) với `refs/heads/main` tại `8e857fb071f16d91a585f99289784a257b240b01`. [Fast Gates](https://github.com/kenzings-ng/MortalAscension/actions/runs/53110022310) đạt, gồm PostgreSQL thật. UE chạy cục bộ.
+- Còn mở các khác biệt giữa thiết kế và bản chơi thử được nêu tại [HUD](../design/gdd/combat-hud.md), [Posture](../design/gdd/stagger-system.md) và [chiến lợi phẩm](../design/gdd/multiplayer-coop.md). Quy tắc EXP khi hoán đổi ở DECISIONS §3 và phân bổ ở §4 cần chủ dự án làm rõ. Không điều chỉnh quy tắc EXP trong lần rà soát này.
+
+---
+
 ## 1. Trạng Thái Các Cổng Tự Động & Kiểm Thử (Gate & Test Status)
 
 *Phân định minh bạch giữa kết quả ĐÃ CHẠY THẬT và trạng thái CẤU HÌNH / CHỜ RUNNER:*
