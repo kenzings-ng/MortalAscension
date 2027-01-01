@@ -2,7 +2,8 @@
 
 > **Status**: Committed  
 > **Author**: UX Team / Technical Director  
-> **Last Updated**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, hướng màu theo từng vùng); 2026-09-16  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Previous**: 2026-11-30 (DECISIONS §13: bỏ tông dark fantasy chung, hướng màu theo từng vùng); 2026-09-16<br>
 > **Accessibility Tier Target**: Standard  
 > **Platform(s)**: PC (Steam / Windows) primary; Xbox Series X|S and PlayStation 5 planned  
 > **External Standards Targeted**:
@@ -11,13 +12,13 @@
 > - Xbox Accessibility Guidelines (XAG) 2.0 (Targeted for certification parity)
 > - PlayStation Accessibility Guidelines
 > **Accessibility Consultant**: Internal Design & QA Review Team  
-> **Linked Documents**: [`design/gdd/systems-index.md`](file:///mnt/Data/Projects/project-games/design/gdd/systems-index.md), [`design/ux/interaction-patterns.md`](file:///mnt/Data/Projects/project-games/design/ux/interaction-patterns.md), [`design/art/art-bible.md`](file:///mnt/Data/Projects/project-games/design/art/art-bible.md)
+> **Linked Documents**: [`design/gdd/systems-index.md`](gdd/systems-index.md), [`design/ux/interaction-patterns.md`](ux/interaction-patterns.md), [`design/art/art-bible.md`](art/art-bible.md)
 
 ---
 
 ## 1. Executive Summary & Tier Commitment
 
-Mortal Ascension is an isometric 2.5D HD-2D Fantasy Action RPG MMO built on Unreal Engine 5.7. Due to high-intensity real-time isometric combat (parrying, dodging, ability timing) combined with deep RPG inventory and stats systems, accessibility barriers fall primarily into:
+Mortal Ascension is an isometric 2.5D HD-2D Fantasy Action RPG MMO built on Unreal Engine 5.8. Due to high-intensity real-time isometric combat (parrying, dodging, ability timing) combined with deep RPG inventory and stats systems, accessibility barriers fall primarily into:
 1. **Visual processing**: High-contrast telegraphs across varied biome environments (from bright Verdant Frontier and ash-and-lava Ashen Wilderness to dark dungeons), pixel sprite readability against 3D backgrounds, and color vision deficiency support.
 2. **Motor precision & timing**: Fast-paced combat inputs, dodging, and inventory management.
 3. **Auditory feedback**: Clear distinction between biome ambient audio, telegraph sound cues, and combat impacts.
@@ -41,7 +42,7 @@ Standard Tier delivers complete accessibility coverage for the primary demograph
 ## 2. Visual Accessibility
 
 ### 2.1 Typography & Contrast Standards
-All UI elements are rendered using Unreal Engine 5.7 CommonUI and UMG with Slate font material scaling.
+All UI elements are rendered using Unreal Engine 5.8 CommonUI and UMG with Slate font material scaling.
 
 | Parameter | Specification | Standard / Reference |
 |-----------|--------------|----------------------|
@@ -54,8 +55,8 @@ All UI elements are rendered using Unreal Engine 5.7 CommonUI and UMG with Slate
 ### 2.2 Colorblind Modes & Dual Encoding
 No gameplay mechanic or status indicator relies solely on color:
 - **Redundant Iconography**: Every status effect (Bleed, Poison, Frostbite, Stagger, Holy Ward) combines a distinct geometric frame and unique pixel silhouette with its color.
-- **Item Rarity Frames**: Common (Grey/Circle), Rare (Blue/Diamond), Epic (Purple/Hexagon), Legendary (Gold/Sunburst crown).
-- **Engine Shaders**: Post-process color correction materials implemented in Unreal Engine 5.7 post-process volumes for:
+- Pair each [equipment border](gdd/itemization.md) with its symbol — Common ● (grey), Uncommon ◆ (green), Rare ▲ (blue), Epic ⬟ (purple) and Legendary ★ (gold).
+- **Engine Shaders**: Post-process color correction materials implemented in Unreal Engine 5.8 post-process volumes for:
   - **Protanopia Mode**: Red-to-amber color shift; enemy telegraph highlights boosted to high-luminance gold.
   - **Deuteranopia Mode**: Green-to-teal shift; poison indicators switch from lime green to high-saturation violet.
   - **Tritanopia Mode**: Blue-to-purple shift; friendly mana/buff indicators adjusted to distinct cyan/magenta pairs.
@@ -70,7 +71,7 @@ No gameplay mechanic or status indicator relies solely on color:
 ## 3. Auditory Accessibility
 
 ### 3.1 Audio Channel Separation
-Unreal Engine 5.7 MetaSound / Audio Modulation buses provide 6 independent volume sliders:
+Unreal Engine 5.8 MetaSound / Audio Modulation buses provide 6 independent volume sliders:
 1. **Master Volume** (0–100%)
 2. **Music / Ambience** (0–100%)
 3. **Combat SFX** (Weapon swings, impacts, spell casting) (0–100%)
@@ -91,7 +92,7 @@ For players who are deaf or hard-of-hearing, an optional **Combat Visual Audio R
 ## 4. Motor & Input Accessibility
 
 ### 4.1 Input Remapping & Device Support
-Built entirely on **Unreal Engine 5.7 Enhanced Input System (`UEnhancedInputComponent`)**:
+Built entirely on **Unreal Engine 5.8 Enhanced Input System (`UEnhancedInputComponent`)**:
 - **Full Action Mapping**: Every gameplay action (Primary Attack, Heavy Attack, Dash/Evade, Parry, 4 Skill Slots, Potion, Interact, Map, Inventory) is remappable for:
   - Keyboard & Mouse
   - Gamepad (Xbox XInput, PlayStation DualSense / DualShock 4, Nintendo Switch Pro Controller)
@@ -120,7 +121,7 @@ Built entirely on **Unreal Engine 5.7 Enhanced Input System (`UEnhancedInputComp
 ### 5.2 Navigation & Guidance
 - **Isometric Wayfinding**: Subtle luminous breadcrumbs in the world indicating active quest paths.
 - **Map Clarity**: High-contrast icons with distinct border silhouettes, toggleable filter layers (Quests, Merchants, Fast Travel, World Bosses).
-- **Safe Zone Pause**: While MMO combat zones do not pause the server world, entering designated Safe Zones (towns, sanctuaries) activates full game pause in solo play or displays an unmistakable golden border notifying the player of complete damage immunity.
+- A gold border signals damage immunity in Safe Zones. The world keeps running even when the player is alone or has the [system menu](ux/interaction-patterns.md) open.
 
 ---
 

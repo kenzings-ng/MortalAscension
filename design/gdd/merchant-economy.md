@@ -2,15 +2,16 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Economy Designer  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, Thương Nhân Lang Thang xuất hiện ngẫu nhiên, Chợ Đen ngoài hoang dã vùng 3); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, Thương Nhân Lang Thang xuất hiện ngẫu nhiên, Chợ Đen ngoài hoang dã vùng 3); 2026-09-15<br>
 > **Implements Pillar**: Meaningful Progression & Zone-tiered Wilderness Economy  
-> **Target Engine**: Unreal Engine 5.7 (Economy DataTables, Merchant Inventory DataAssets)
+> **Target Engine**: Unreal Engine 5.8 (Economy DataTables, Merchant Inventory DataAssets)
 
 ---
 
 ## Overview
 
-Hệ thống Vòng Lặp Kinh Tế Tiền Tệ & Mạng Lưới Thương Nhân Dã Ngoại (Merchant & Currency Economy Loop) đóng vai trò là xương sống điều tiết tài nguyên, kiểm soát lạm phát và kiến tạo huyết mạch sinh tồn trong thế giới mở Mortal Ascension. Hệ thống hiện thực hóa trực tiếp Trụ cột 3 ("Kinh tế dã ngoại & Thám hiểm rủi ro cao - phần thưởng lớn") và liên kết chặt chẽ với Hệ thống Túi Đồ ([`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md)), Hệ thống Bản Đồ Mở & Tòa Thành An Toàn ([`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md)), cùng Hệ thống Thợ Rèn Phân Vùng ([`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md)). Kinh tế trong trò chơi vận hành xoay quanh hai loại tiền tệ chính với cơ chế cung-cầu tách biệt rõ ràng: **Vàng (Gold - `currency_gold`)**—tiền tệ giao thương vĩ mô dùng để mua nhu yếu phẩm dã ngoại, chi trả phí sửa chữa trang bị hao mòn (`repair_cost_formula`), tháo khảm ngọc (`gem_unsocket_fee = 100 gold`), và chuộc lại tội danh Karma; cùng **Tàn Trang Kỹ Năng / Skill Shards (`item_skill_shard`)**—tiền tệ linh hồn quý hiếm thu thập từ quái Tinh anh và Thủ lĩnh hoặc phân rã Sách Kỹ Năng (`item_skill_book`), dùng cho các nâng cấp thợ rèn tối thượng và đột phá kỹ năng.
+Hệ thống Vòng Lặp Kinh Tế Tiền Tệ & Mạng Lưới Thương Nhân Dã Ngoại (Merchant & Currency Economy Loop) đóng vai trò là xương sống điều tiết tài nguyên, kiểm soát lạm phát và kiến tạo huyết mạch sinh tồn trong thế giới mở Mortal Ascension. Hệ thống hiện thực hóa trực tiếp Trụ cột 3 ("Kinh tế dã ngoại & Thám hiểm rủi ro cao - phần thưởng lớn") và liên kết chặt chẽ với Hệ thống Túi Đồ ([`inventory-system.md`](inventory-system.md)), Hệ thống Bản Đồ Mở & Tòa Thành An Toàn ([`zone-system.md`](zone-system.md)), cùng Hệ thống Thợ Rèn Phân Vùng ([`blacksmithing-system.md`](blacksmithing-system.md)). Kinh tế trong trò chơi vận hành xoay quanh hai loại tiền tệ chính với cơ chế cung-cầu tách biệt rõ ràng: **Vàng (Gold - `currency_gold`)**—tiền tệ giao thương vĩ mô dùng để mua nhu yếu phẩm dã ngoại, chi trả phí sửa chữa trang bị hao mòn (`repair_cost_formula`), tháo khảm ngọc (`gem_unsocket_fee = 100 gold`), và chuộc lại tội danh Karma; cùng **Tàn Trang Kỹ Năng / Skill Shards (`item_skill_shard`)**—tiền tệ linh hồn quý hiếm thu thập từ quái Tinh anh và Thủ lĩnh hoặc phân rã Sách Kỹ Năng (`item_skill_book`), dùng cho các nâng cấp thợ rèn tối thượng và đột phá kỹ năng.
 
 Người chơi tương tác với hệ thống qua hai kênh:
 1. **Tương tác chủ động**: Tiếp cận các NPC Thương nhân phân bố theo 3 bậc nguy hiểm của thế giới để mua sắm vật tư, thanh lý chiến lợi phẩm thu gom từ dã ngoại với giá chiết khấu chuẩn (`vendor_sell_penalty = 0.30`), sử dụng danh mục mua lại đồ đã bán (Buyback Window), hoặc thực hiện các dịch vụ đặc thù phân vùng.
@@ -21,7 +22,7 @@ Hệ thống mạng lưới Thương nhân được phân bổ tương ứng v�
 - **Thương nhân Lang Thang (Wandering Smuggler - Tier 2)**: Xuất hiện **ngẫu nhiên ở bất kỳ đâu** trong thế giới (không neo cố định tại một vùng hay điểm dừng cụ thể), mang đến các bản đồ mật cảnh, nguyên liệu chế tác độc quyền như Đá Bảo Hộ Ép Đồ (`item_blacksmith_ward`), với số lượng hàng tồn có hạn (Limited Stock) được làm mới theo chu kỳ thời gian thực (Restock Timer).
 - **Chợ Đen Cấm Địa (Sanctum Black Market Broker - Tier 3)**: Ẩn sâu trong vùng vô luật pháp (Forbidden Sanctum), nơi duy nhất không màng đến công lý—sẵn sàng giao thương với mọi sát thủ Red Name, cung cấp cổ vật cấm địa, độc dược biến dị và độc quyền cung cấp dịch vụ Nộp Phạt Chuộc Tội (Karma Bailout) với mức giá cắt cổ để gột rửa danh phận tội đồ.
 
-Theo quyết định kiến trúc mạng [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md), toàn bộ các giao dịch kinh tế được quản lý độc quyền theo mô hình **Server-Authoritative 100%**. Mọi thao tác mua sắm, bán vật phẩm, mua lại (Buyback), sửa chữa trang bị hay nộp phạt Karma đều được thực thi dưới dạng giao dịch nguyên tử (Atomic Server Transactions) thông qua Server RPC. Dedicated Server chịu trách nhiệm kiểm tra nghiêm ngặt khoảng cách tương tác (Interaction Distance ≤ 300 cm), trạng thái thoát giao tranh (In-Combat Check = False), kiểm tra số dư và thể tích ô túi đồ trước khi đồng thời khấu trừ tiền tệ và chuyển giao vật phẩm. Kiến trúc này triệt tiêu hoàn toàn nguy cơ gian lận duping, hack số dư tiền tệ từ phía Client, hay khai thác lỗ hổng trễ mạng trong môi trường MMO thế giới mở.
+Theo quyết định kiến trúc mạng [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md), toàn bộ các giao dịch kinh tế được quản lý độc quyền theo mô hình **Server-Authoritative 100%**. Mọi thao tác mua sắm, bán vật phẩm, mua lại (Buyback), sửa chữa trang bị hay nộp phạt Karma đều được thực thi dưới dạng giao dịch nguyên tử (Atomic Server Transactions) thông qua Server RPC. Dedicated Server chịu trách nhiệm kiểm tra nghiêm ngặt khoảng cách tương tác (Interaction Distance ≤ 300 cm), trạng thái thoát giao tranh (In-Combat Check = False), kiểm tra số dư và thể tích ô túi đồ trước khi đồng thời khấu trừ tiền tệ và chuyển giao vật phẩm. Kiến trúc này triệt tiêu hoàn toàn nguy cơ gian lận duping, hack số dư tiền tệ từ phía Client, hay khai thác lỗ hổng trễ mạng trong môi trường MMO thế giới mở.
 
 ## Player Fantasy
 
@@ -177,7 +178,7 @@ stateDiagram-v2
     [*] --> Idle: Người chơi trong thế giới
 
     Idle --> ApproachingMerchant: Đến gần NPC ≤ 300 cm
-    ApproachingMerchant --> KarmaCheck: Nhấn tương tác E
+    ApproachingMerchant --> KarmaCheck: Nhấn G trong phạm vi 300 cm
     KarmaCheck --> ShopOpen: Karma hợp lệ hoặc NPC Tier 2 và 3
     KarmaCheck --> Rejected: Karma dưới -50 tại NPC Tier 1
     Rejected --> Idle: Đóng thoại từ chối
@@ -213,13 +214,13 @@ stateDiagram-v2
 
 | Hệ Thống Liên Quan | Chiều Tương Tác | Mô Tả Tương Tác |
 |---|---|---|
-| [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | ↔ Song phương | Kiểm tra ô trống khi mua, khấu trừ vật phẩm khi bán, `vendor_sell_penalty = 0.30` |
-| [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | → Downstream | Thương nhân bán `item_blacksmith_ward`, nguyên liệu chế tác. Chi phí sửa chữa theo `repair_cost_formula` |
-| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ← Upstream | Quyết định vị trí NPC theo vùng: Thương nhân Tier 1 trong Tòa Thành, Thương nhân Lang Thang (Tier 2) xuất hiện ngẫu nhiên ở bất kỳ đâu, Chợ Đen (Tier 3) ngoài hoang dã Forbidden Sanctum |
-| [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | ← Upstream | Tiêu thụ phẩm mua tại shop hồi HP/MP/Stamina. Consumable buff ảnh hưởng stats |
-| [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md) | → Downstream | Chợ Đen Tier 3 bán `item_skill_book` ngẫu nhiên. Skill Shards (Tàn Trang) cho nâng cấp kỹ năng |
-| [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | ← Upstream (gián tiếp) | Gold/Skill Shards faucet từ Boss kill, Boss posture break → loot → tiền tệ |
-| [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ← Governance | Mọi giao dịch phải Server-Authoritative, Atomic Transaction, anti-duping |
+| [`inventory-system.md`](inventory-system.md) | ↔ Song phương | Kiểm tra ô trống khi mua, khấu trừ vật phẩm khi bán, `vendor_sell_penalty = 0.30` |
+| [`blacksmithing-system.md`](blacksmithing-system.md) | → Downstream | Thương nhân bán `item_blacksmith_ward`, nguyên liệu chế tác. Chi phí sửa chữa theo `repair_cost_formula` |
+| [`zone-system.md`](zone-system.md) | ← Upstream | Quyết định vị trí NPC theo vùng: Thương nhân Tier 1 trong Tòa Thành, Thương nhân Lang Thang (Tier 2) xuất hiện ngẫu nhiên ở bất kỳ đâu, Chợ Đen (Tier 3) ngoài hoang dã Forbidden Sanctum |
+| [`attributes-system.md`](attributes-system.md) | ← Upstream | Tiêu thụ phẩm mua tại shop hồi HP/MP/Stamina. Consumable buff ảnh hưởng stats |
+| [`skill-progression-system.md`](skill-progression-system.md) | → Downstream | Chợ Đen Tier 3 bán `item_skill_book` ngẫu nhiên. Skill Shards (Tàn Trang) cho nâng cấp kỹ năng |
+| [`stagger-system.md`](stagger-system.md) | ← Upstream (gián tiếp) | Gold/Skill Shards faucet từ Boss kill, Boss posture break → loot → tiền tệ |
+| [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ← Governance | Mọi giao dịch phải Server-Authoritative, Atomic Transaction, anti-duping |
 
 ## Formulas
 
@@ -298,14 +299,14 @@ Bằng đúng số Gold người chơi đã nhận khi bán. Không áp dụng c
 
 | Hệ Thống | Trạng Thái | Chiều Phụ Thuộc | Điểm Tích Hợp Cụ Thể |
 |---|---|---|---|
-| [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | ✅ Approved | ↔ Song phương | `vendor_sell_penalty`, `base_inventory_slots`, `max_inventory_slots`, kiểm tra ô trống, vật phẩm 5 độ hiếm *(Cập nhật 2026-10-10 (X13): "5-Tier" → "5 độ hiếm", DECISIONS.md §1.)* |
-| [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | ✅ Approved | → Downstream | `repair_cost_formula`, `item_blacksmith_ward`, `gem_unsocket_fee`, nguyên liệu chế tác |
-| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ✅ Approved | ← Upstream | Phân bố NPC theo 3 Bậc Vùng Đất (Tòa Thành, xuất hiện ngẫu nhiên ngoài thế giới, hoang dã Forbidden Sanctum), Safe Zone radius, Karma/Wanted rules |
-| [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | ✅ Approved | ← Upstream | Consumable hồi HP/MP/Stamina, buff stats tạm thời |
-| [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md) | ✅ Approved | → Downstream | `item_skill_book` bán tại Chợ Đen, Skill Shards (Tàn Trang) cho nâng cấp skill |
-| [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | ✅ Approved | ← Upstream (gián tiếp) | Boss loot → Gold/Skill Shards faucet |
-| [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ✅ Accepted | ← Governance | Server-Authoritative, Atomic Transaction, anti-duping, rate-limiting |
-| [`foundational-classes.md`](file:///mnt/Data/Projects/project-games/design/gdd/foundational-classes.md) | ✅ Approved | ← Upstream (gián tiếp) | `foundational_upgrade_cost` sử dụng Skill Shards (Tàn Trang) |
+| [`inventory-system.md`](inventory-system.md) | ✅ Approved | ↔ Song phương | `vendor_sell_penalty`, `base_inventory_slots`, `max_inventory_slots`, kiểm tra ô trống, vật phẩm 5 độ hiếm *(Cập nhật 2026-10-10 (X13): "5-Tier" → "5 độ hiếm", DECISIONS.md §1.)* |
+| [`blacksmithing-system.md`](blacksmithing-system.md) | ✅ Approved | → Downstream | `repair_cost_formula`, `item_blacksmith_ward`, `gem_unsocket_fee`, nguyên liệu chế tác |
+| [`zone-system.md`](zone-system.md) | ✅ Approved | ← Upstream | Phân bố NPC theo 3 Bậc Vùng Đất (Tòa Thành, xuất hiện ngẫu nhiên ngoài thế giới, hoang dã Forbidden Sanctum), Safe Zone radius, Karma/Wanted rules |
+| [`attributes-system.md`](attributes-system.md) | ✅ Approved | ← Upstream | Consumable hồi HP/MP/Stamina, buff stats tạm thời |
+| [`skill-progression-system.md`](skill-progression-system.md) | ✅ Approved | → Downstream | `item_skill_book` bán tại Chợ Đen, Skill Shards (Tàn Trang) cho nâng cấp skill |
+| [`stagger-system.md`](stagger-system.md) | ✅ Approved | ← Upstream (gián tiếp) | Boss loot → Gold/Skill Shards faucet |
+| [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ✅ Accepted | ← Governance | Server-Authoritative, Atomic Transaction, anti-duping, rate-limiting |
+| [`foundational-classes.md`](foundational-classes.md) | ✅ Approved | ← Upstream (gián tiếp) | `foundational_upgrade_cost` sử dụng Skill Shards (Tàn Trang) |
 
 ## Tuning Knobs
 

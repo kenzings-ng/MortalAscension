@@ -2,17 +2,18 @@
 
 > **Status**: In Design  
 > **Author**: Systems Designer & World Builder  
-> **Last Updated**: 2026-11-29 (đồng bộ quyết định N4, DECISIONS §13: bỏ Lửa Trại, relog đúng tọa độ, Torchward, vị trí lò rèn T2/T3 và Chợ Đen); 2026-10-10 (Y1: "điểm kỹ năng" → cấp kỹ năng trong Grimoire (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (đồng bộ quyết định N4, DECISIONS §13: bỏ Lửa Trại, relog đúng tọa độ, Torchward, vị trí lò rèn T2/T3 và Chợ Đen); 2026-10-10 (Y1: "điểm kỹ năng" → cấp kỹ năng trong Grimoire (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-15<br>
 > **Implements Pillar**: True Skill Expression & High-Risk High-Reward Exploration  
-> **Target Engine**: Unreal Engine 5.7 (World Partition, Data Layers, Navigation Invokers)
+> **Target Engine**: Unreal Engine 5.8 (World Partition, Data Layers, Navigation Invokers)
 
 ---
 
 ## Overview
 
-Hệ thống Bản Đồ Mở & Tòa Thành An Toàn (Non-gated Open Zones & Citadel Sanctuaries) định hình cấu trúc không gian thế giới, phân tầng địa lý và nhịp độ thám hiểm cốt lõi trong Mortal Ascension, kết nối trực tiếp cơ chế điều khiển góc nhìn 2.5D Isometric ([`isometric-controller.md`](file:///mnt/Data/Projects/project-games/design/gdd/isometric-controller.md)) với vòng lặp kinh tế dã ngoại và thợ rèn phân vùng ([`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md)). Khác biệt hoàn toàn với các tựa game nhập vai tuyến tính khóa đường bằng rào cản cấp độ nhân vật (Level-gating) hay tường vô hình, thế giới trò chơi được kiến trúc hoàn toàn mở và kết nối liền mạch qua 3 bậc nguy hiểm—từ *Tiền Trạm Sơ Khai* (Tier 1: Verdant Frontier), *Hoang Dã Tàn Tích* (Tier 2: Ashen Wilderness) cho đến *Cấm Địa Thần Tích* (Tier 3: Forbidden Sanctum). Thiết kế này trao trọn quyền tự quyết cho người chơi: những ai sở hữu phản xạ và kỹ năng né tránh i-frame ([`dash-evasion.md`](file:///mnt/Data/Projects/project-games/design/gdd/dash-evasion.md)) điêu luyện có thể vượt cấp thâm nhập sào huyệt nguy hiểm ngay từ những phút đầu tiên.
+Hệ thống Bản Đồ Mở & Tòa Thành An Toàn (Non-gated Open Zones & Citadel Sanctuaries) định hình cấu trúc không gian thế giới, phân tầng địa lý và nhịp độ thám hiểm cốt lõi trong Mortal Ascension, kết nối trực tiếp cơ chế điều khiển góc nhìn 2.5D Isometric ([`isometric-controller.md`](isometric-controller.md)) với vòng lặp kinh tế dã ngoại và thợ rèn phân vùng ([`blacksmithing-system.md`](blacksmithing-system.md)). Khác biệt hoàn toàn với các tựa game nhập vai tuyến tính khóa đường bằng rào cản cấp độ nhân vật (Level-gating) hay tường vô hình, thế giới trò chơi được kiến trúc hoàn toàn mở và kết nối liền mạch qua 3 bậc nguy hiểm—từ *Tiền Trạm Sơ Khai* (Tier 1: Verdant Frontier), *Hoang Dã Tàn Tích* (Tier 2: Ashen Wilderness) cho đến *Cấm Địa Thần Tích* (Tier 3: Forbidden Sanctum). Thiết kế này trao trọn quyền tự quyết cho người chơi: những ai sở hữu phản xạ và kỹ năng né tránh i-frame ([`dash-evasion.md`](dash-evasion.md)) điêu luyện có thể vượt cấp thâm nhập sào huyệt nguy hiểm ngay từ những phút đầu tiên.
 
-Trọng tâm an toàn và bảo toàn tiến trình của thế giới là hệ thống **Tòa Thành Kiên Cố (Citadels / Strongholds / Safe Cities)**—những đại bản doanh an toàn tuyệt đối của từng phân vùng. Trò chơi **không sử dụng hệ thống Lửa Trại dã ngoại** mà toàn bộ các mốc bảo vệ và hồi sinh gắn liền với Tòa Thành. Người chơi khi bước vào cổng Tòa Thành (vùng an toàn) sẽ lập tức kích hoạt cơ chế **Tự Động Lưu (Auto-Save)** toàn bộ tiến trình, được hồi phục trọn vẹn Sinh Lực, Nội Lực và Thể Lực ([`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md)), đầy bình dược phẩm, và ghim Tòa Thành này làm mốc hồi sinh khi tử trận (**Tòa Thành ghé sau cùng — Last Visited Citadel**). **Khi người chơi đăng xuất (quit/disconnect) ngoài thế giới, hệ thống đánh dấu tọa độ tại vị trí đăng xuất để khi đăng nhập lại nhân vật xuất hiện đúng tại tọa độ đó** (không đưa về Tòa Thành).
+Trọng tâm an toàn và bảo toàn tiến trình của thế giới là hệ thống **Tòa Thành Kiên Cố (Citadels / Strongholds / Safe Cities)**—những đại bản doanh an toàn tuyệt đối của từng phân vùng. Trò chơi **không sử dụng hệ thống Lửa Trại dã ngoại** mà toàn bộ các mốc bảo vệ và hồi sinh gắn liền với Tòa Thành. Người chơi khi bước vào cổng Tòa Thành (vùng an toàn) sẽ lập tức kích hoạt cơ chế **Tự Động Lưu (Auto-Save)** toàn bộ tiến trình, được hồi phục trọn vẹn Sinh Lực, Nội Lực và Thể Lực ([`attributes-system.md`](attributes-system.md)), đầy bình dược phẩm, và ghim Tòa Thành này làm mốc hồi sinh khi tử trận (**Tòa Thành ghé sau cùng — Last Visited Citadel**). **Khi người chơi đăng xuất (quit/disconnect) ngoài thế giới, hệ thống đánh dấu tọa độ tại vị trí đăng xuất để khi đăng nhập lại nhân vật xuất hiện đúng tại tọa độ đó** (không đưa về Tòa Thành).
 
 ## Player Fantasy
 
@@ -60,7 +61,7 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * Người chơi có thể dịch chuyển tức thời giữa các Tòa Thành đã từng khám phá (Discovered).
    * Thời gian niệm chú 2.0 giây; hoàn toàn miễn phí; bị ngắt quãng nếu nhận sát thương hoặc di chuyển.
 5. **Thay Đổi Class Tại Tòa Thành (và Quy Tắc Action Deck)**:
-   * **Đổi Class**: Chỉ thực hiện tại Tòa Thành, cho phép chuyển đổi linh hoạt giữa 16 Chức nghiệp đã mở khóa ([`foundational-classes.md`](file:///mnt/Data/Projects/project-games/design/gdd/foundational-classes.md)). **Đổi Action Deck & Respec kỹ năng**: Người chơi có thể tự do hoán đổi 4 Active Skills + 3 Passive Skills (Action Deck từ [`skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md)) và respec kỹ năng **ở bất kỳ đâu** (không bắt buộc phải về Tòa Thành).
+   * **Đổi Class**: Chỉ thực hiện tại Tòa Thành, cho phép chuyển đổi linh hoạt giữa 16 Chức nghiệp đã mở khóa ([`foundational-classes.md`](foundational-classes.md)). **Đổi Action Deck & Respec kỹ năng**: Người chơi có thể tự do hoán đổi 4 Active Skills + 3 Passive Skills (Action Deck từ [`skill-progression-system.md`](skill-progression-system.md)) và respec kỹ năng **ở bất kỳ đâu** (không bắt buộc phải về Tòa Thành).
 
 ---
 
@@ -73,8 +74,8 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * Người chơi đạt ngưỡng nhận hòm đồ riêng độc lập trên máy chủ; không có tình trạng tranh cướp nhặt đồ vật lý (No Ninja Looting).
 3. **Thanh Posture Chung & Quyền Kết Liễu (Execution)**:
    * Thanh Posture của Boss là thanh chung duy nhất, tự động scale theo số lượng người tham chiến: $Posture_{max} = BasePosture \times [1 + 0.35 \times (N_{combatants} - 1)]$.
-   * **Cửa Sổ Ưu Tiên 1.5s Cho Finisher**: Khi thanh Posture bị bẻ gãy (mở cửa sổ Stagger 3.0s), trong 1.5s đầu tiên, chỉ duy nhất người chơi tung đòn bẻ gãy cuối cùng (Posture Break Finisher) mới nhìn thấy nút bấm Execution (gây 25% Max HP của Boss).
-   * **Mở Tự Do Sau 1.5s**: Nếu sau 1.5s Finisher chưa bấm, nút bấm Execution kích hoạt công khai cho toàn bộ người chơi tham chiến. Bất kỳ ai bấm sau người đầu tiên tự động chuyển thành đòn bồi trợ (*Contested Assist Strike*) gây thêm 5% sát thương phụ.
+   * **Ưu tiên kết liễu** — Khi Posture đạt 100%, trong 1,5 giây đầu của cửa sổ 3 giây, chỉ người gây vỡ thế có quyền kết liễu. Xem ngoại lệ mất quyền sớm bên dưới. Gợi ý và thi triển yêu cầu ở trong 250 cm. Đòn chính rút 25% Max HP của boss.
+   * **Mở quyền sau 1,5 giây** — Nếu chưa ai kết liễu, mọi người tham chiến đều có quyền đến hết cửa sổ. Vẫn áp dụng điều kiện khoảng cách 250 cm. Lệnh bồi trong hoạt ảnh kết liễu chuyển thành *Contested Assist Strike*, gây thêm 5% sát thương phụ.
 4. **Cân Bằng Độ Khó Động (Dynamic Difficulty Scaling - DDS)**:
    * Máu Boss tự động scale: $HP_{max} = BaseHP \times [1 + 0.50 \times (N_{combatants} - 1)]$.
    * Cơ chế Kháng Đám Đông (Anti-Zerg): Khi có $\ge 4$ người tham chiến, Boss giảm 30% thời gian bị khống chế/đẩy lùi; khi $\ge 8$ người, giảm 50% và tăng tốc độ xoay chuyển hướng đòn đánh.
@@ -109,7 +110,7 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * Mỗi quái vật dã ngoại có tọa độ điểm sinh ban đầu (Spawn Origin). Nếu bị người chơi kéo xa quá 2500 cm tính từ điểm sinh, hoặc khi người chơi bước vào `SafeZoneRadius` của Tòa Thành:
      * Quái vật lập tức nhận thẻ trạng thái Bất Khả Xâm Phạm (`State.Invulnerable`), xóa toàn bộ bảng Aggro.
      * Quái vật lập tức quay đầu chạy về Spawn Origin với tốc độ $+50\%$ Movement Speed.
-     * Trong suốt quá trình rút lui, quái vật không nhận bất kỳ sát thương nào và hồi phục đầy 100% Max HP / Posture khi về tới tổ.
+     * Khi rút lui, quái vật miễn sát thương. Khi về tới tổ, HP hồi đầy và lượng Posture tích lũy về 0.
    * Cơ chế này triệt tiêu hoàn toàn thủ thuật kéo quái cấp cao hoặc Boss thế giới về tàn sát người chơi mới tại Thị Trấn Tân Thủ.
 
 ---
@@ -250,8 +251,8 @@ The `pvp_victim_gold_loss` formula is defined as:
 - **Nếu người chơi bị quái vật tấn công khi đang ngoài hoang dã**: Người chơi có thể lướt né chạy về phía Tòa Thành. Ngay khi vượt qua ranh giới SafeZoneRadius, toàn bộ quái vật sẽ lập tức ngừng truy sát và quay đầu (drop aggro), đồng thời kích hoạt Auto-Save.
 - **Nếu người chơi đang niệm Dịch Chuyển Nhanh (Fast Travel 2.0s) mà bị tấn công**: Thanh niệm chú lập tức bị hủy bỏ, đưa nhân vật vào trạng thái Giao Tranh (`State.InCombat`), đồng thời khóa hoàn toàn chức năng Dịch Chuyển Nhanh trong **10.0 giây** tính từ đòn đánh cuối cùng.
 - **Nếu Kẻ Bị Truy Nã (Wanted Outlaw / Red Name) liều lĩnh xông vào phạm vi Tòa Thành**: Tháp Canh và Vệ Binh Tòa Thành tự động phóng ra các tia sét Thần Phạt tầm xa $1500\text{ cm}$ gây $20\%$ Max HP sát thương chuẩn mỗi giây, bỏ qua giáp và cấm hồi phục, tiêu diệt kẻ thủ ác tại chỗ và áp giải vào Ngục Tối Khổ Sai 5 phút.
-- **Nếu Boss thế giới bị bẻ gãy Posture (Stagger) nhưng người tung đòn Finisher bị tử trận hoặc bị khống chế cứng trong 1.5s đầu**: Cửa sổ ưu tiên 1.5s lập tức kết thúc sớm; nút bấm Execution rút 25% Max HP được kích hoạt mở tự do ngay lập tức cho bất kỳ người chơi tham chiến nào còn sống trong bán kính 1000 cm.
-- **Nếu nhiều tổ đội cùng tham gia hạ sát Boss và tất cả đều đạt ngưỡng đóng góp $\ge 5\%$**: Máy chủ ghi nhận thành tích cho từng tổ đội độc lập; toàn bộ thành viên hợp lệ của mọi tổ đội đều nhận hòm đồ cá nhân riêng biệt (Instanced Loot) tại màn hình tổng kết mà không có bất kỳ xung đột tài nguyên nào.
+- **Mất quyền ưu tiên sớm** — Khi người gây vỡ thế tử trận hoặc bị khống chế cứng trong 1,5 giây đầu, quyền kết liễu lập tức mở cho người tham chiến còn sống trong bán kính 1000 cm. Đây là phạm vi chuyển quyền. Người có quyền vẫn phải vào trong 250 cm để thấy gợi ý và thi triển bằng chuột trái hoặc G.
+- **Nhiều tổ đội cùng hạ boss** — Máy chủ xét từng tổ đội độc lập. Nếu tổ đội đạt ít nhất 5% sát thương HP hoặc 10% sát thương Posture, mỗi thành viên hợp lệ nhận một túi đồ riêng.
 
 ## Dependencies
 
@@ -259,10 +260,10 @@ The `pvp_victim_gold_loss` formula is defined as:
 
 | Hệ Thống Thượng Nguồn | Bản Tả Thiết Kế (GDD) | Bản Chất Phụ Thuộc | Dữ Liệu & Giao Diện Tiếp Nhận |
 | :--- | :--- | :---: | :--- |
-| **Input & Isometric Controller** | [`isometric-controller.md`](file:///mnt/Data/Projects/project-games/design/gdd/isometric-controller.md) | **Bắt Buộc (Hard)** | Nhận tọa độ vị trí nhân vật, góc quay camera SpringArm 1200 cm, độ mở rộng tầm nhìn Lookahead 250 cm; cung cấp tín hiệu kích hoạt Dither Opacity Mask lên các tường thành/vách đá che khuất camera. |
-| **Attributes & Stats (GAS)** | [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | **Bắt Buộc (Hard)** | Nhận các thuộc tính sinh tồn (HP, Mana, Stamina) để thực thi hồi phục trọn vẹn qua `GE_CitadelRestoration` khi bước vào Tòa Thành; xử lý sự kiện tử trận để hồi sinh tại Tòa Thành ghé sau cùng (`LastVisitedCitadel`), còn khi thoát game/relog thì xuất hiện lại đúng tọa độ đăng xuất. |
-| **Kiến Trúc Mạng & Combat MMO** | [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | **Bắt Buộc (Hard)** | Ràng buộc 100% logic máy chủ (Server Authority); cung cấp công thức Dynamic Difficulty Scaling, quy tắc Instanced Loot ngưỡng 5%, cửa sổ ưu tiên Stagger Execution 1.5s, và cờ trạng thái Karma/Wanted. |
-| **Core Combat & Combo** | [`combat-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/combat-system.md) | **Tương Thích (Soft)** | Xác định trạng thái Vào Giao Tranh (`State.InCombat`) để khóa các tính năng Dịch Chuyển Nhanh (Fast Travel) và chuyển đổi Chức nghiệp. |
+| **Input & Isometric Controller** | [`isometric-controller.md`](isometric-controller.md) | **Bắt Buộc (Hard)** | Nhận tọa độ vị trí nhân vật, góc quay camera SpringArm 1200 cm, độ mở rộng tầm nhìn Lookahead 250 cm; cung cấp tín hiệu kích hoạt Dither Opacity Mask lên các tường thành/vách đá che khuất camera. |
+| **Attributes & Stats (GAS)** | [`attributes-system.md`](attributes-system.md) | **Bắt Buộc (Hard)** | Nhận các thuộc tính sinh tồn (HP, Mana, Stamina) để thực thi hồi phục trọn vẹn qua `GE_CitadelRestoration` khi bước vào Tòa Thành; xử lý sự kiện tử trận để hồi sinh tại Tòa Thành ghé sau cùng (`LastVisitedCitadel`), còn khi thoát game/relog thì xuất hiện lại đúng tọa độ đăng xuất. |
+| **Kiến Trúc Mạng & Combat MMO** | [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | **Bắt Buộc (Hard)** | Ràng buộc 100% logic máy chủ (Server Authority); cung cấp công thức Dynamic Difficulty Scaling, quy tắc Instanced Loot ngưỡng 5%, cửa sổ ưu tiên Stagger Execution 1.5s, và cờ trạng thái Karma/Wanted. |
+| **Core Combat & Combo** | [`combat-system.md`](combat-system.md) | **Tương Thích (Soft)** | Xác định trạng thái Vào Giao Tranh (`State.InCombat`) để khóa các tính năng Dịch Chuyển Nhanh (Fast Travel) và chuyển đổi Chức nghiệp. |
 
 ---
 
@@ -270,7 +271,7 @@ The `pvp_victim_gold_loss` formula is defined as:
 
 | Hệ Thống Hạ Nguồn | Bản Tả Thiết Kế (GDD) | Bản Chất Phụ Thuộc | Kỳ Vọng Zone System Cung Cấp |
 | :--- | :--- | :---: | :--- |
-| **Zone-tiered Blacksmithing** | [`blacksmithing-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/blacksmithing-system.md) | **Bắt Buộc (Hard)** | Cung cấp vị trí địa lý cho 3 cấp lò rèn: Thợ Rèn Tiền Trạm trong **Verdant Bastion** (Tier 1), Thợ Rèn Pháo Đài trong **Torchward** (Tier 2), và Lò Rèn Cấm Địa ngoài hoang dã **Forbidden Sanctum** (Tier 3, không đặt trong thành). |
+| **Zone-tiered Blacksmithing** | [`blacksmithing-system.md`](blacksmithing-system.md) | **Bắt Buộc (Hard)** | Cung cấp vị trí địa lý cho 3 cấp lò rèn: Thợ Rèn Tiền Trạm trong **Verdant Bastion** (Tier 1), Thợ Rèn Pháo Đài trong **Torchward** (Tier 2), và Lò Rèn Cấm Địa ngoài hoang dã **Forbidden Sanctum** (Tier 3, không đặt trong thành). |
 | **Merchant & Currency Economy** | `design/gdd/merchant-economy.md` | **Bắt Buộc (Hard)** | Cung cấp vị trí cho Thương Nhân trong Tòa Thành (Tier 1), cơ chế xuất hiện ngẫu nhiên ở bất kỳ đâu ngoài thế giới cho Thương Nhân Lang Thang (Tier 2), và vị trí ngoài hoang dã **Forbidden Sanctum** cho Chợ Đen bí mật (Tier 3, không đặt trong thành); áp dụng thuế suất hoặc danh mục hàng hóa theo từng bậc vùng đất. |
 | **Open World MMO Netcode** | `design/gdd/multiplayer-coop.md` | **Bắt Buộc (Hard)** | Cung cấp lưới tọa độ World Partition, ranh giới Leash Range của quái vật dã ngoại, và dữ liệu tự động lưu (Auto-Save) kèm Tòa Thành ghé sau cùng (`LastVisitedCitadel`) và tọa độ lúc đăng xuất của từng người chơi trên máy chủ. |
 | **World Boss Raids** | `design/gdd/world-bosses.md` | **Bắt Buộc (Hard)** | Cung cấp đấu trường mở không rào chắn tại Vùng 3 (Cấm Địa Thần Tích) và tích hợp công thức Dynamic HP / Posture Scaling khi hàng chục người cùng tham chiến. |
@@ -326,9 +327,9 @@ Bảng tổng hợp các biến số thiết kế được cấu hình qua `Data
   * Kẻ Bị Truy Nã (Red Name) hiển thị biểu tượng Đầu Lâu Đỏ bốc cháy bên cạnh thanh máu; vị trí tọa độ vùng của họ được phát sóng (ping) định kỳ 30s một lần lên Minimap toàn server.
   * Thông Báo Toàn Server (Global Banner): Khi một Kẻ Bị Truy Nã khét tiếng bị Thợ Săn Tiền Thưởng hạ sát, một thông báo vinh danh xuất hiện trên đầu màn hình kèm số Vàng thưởng được chi trả.
 * **Cửa Sổ Kết Liễu Stagger (Stagger Execution UI):**
-  * Khi Boss bị bẻ gãy Posture: Hiển thị icon phím bấm tương tác kết liễu khổng lồ trên đỉnh đầu Boss.
-  * Trong $1.5\text{s}$ đầu: Icon viền vàng rực rỡ kèm dòng chữ *"Quyền Kết Liễu Của [Tên Finisher]"* chỉ hiển thị với Finisher.
-  * Từ giây thứ $1.5$ đến $3.0\text{s}$: Icon viền bạc nhấp nháy công khai cho toàn bộ người chơi tham chiến.
+  * Khi Posture đạt 100%, [tâm ngắm hổ phách](combat-hud.md) bám vào `Socket_Execution`. Gợi ý chuột trái hoặc G chỉ hiện trong 250 cm khi người chơi có quyền.
+  * Trong 1,5 giây đầu, chỉ người gây vỡ thế nhìn thấy gợi ý có viền vàng, trừ trường hợp mất quyền sớm ở phần ngoại lệ.
+  * Khi quyền mở cho cả nhóm, gợi ý có viền bạc. Cửa sổ đóng ngay khi đã kết liễu hoặc sau 3 giây tính từ lúc vỡ thế.
 
 ---
 
@@ -372,14 +373,15 @@ Mọi tiêu chí kiểm thử đều được cấu trúc theo định dạng **
   - **THEN** thanh Posture tối đa của Boss tự động tăng lên chính xác $1,640.0$ điểm theo công thức `boss_dynamic_posture_scaling`.
 
 - **AC-07 (Cửa Sổ Ưu Tiên Kết Liễu Cho Finisher - Priority Execution):**
-  - **GIVEN** Boss thế giới bị đánh bẻ gãy $100\%$ thanh Posture bởi Người Chơi A (Finisher),
+  - **GIVEN** người chơi A làm đầy thanh Posture của boss và vẫn đủ điều kiện ưu tiên,
   - **WHEN** cửa sổ Stagger $3.0\text{s}$ bắt đầu và Người Chơi B đứng cạnh bấm tương tác kết liễu tại giây thứ $0.8$,
   - **THEN** lệnh của Người Chơi B bị máy chủ từ chối; chỉ duy nhất Người Chơi A có thể kích hoạt đòn chém Execution rút $25\%$ Max HP của Boss trong $1.5\text{s}$ đầu tiên.
 
 - **AC-08 (Mở Tự Do Quyền Kết Liễu Sau 1.5s - Fallback Execution):**
   - **GIVEN** Boss thế giới bị Stagger nhưng Người Chơi A (Finisher) không bấm kết liễu trong $1.5\text{s}$ đầu,
-  - **WHEN** Người Chơi B bấm nút tương tác kết liễu tại giây thứ $1.8$,
-  - **THEN** máy chủ chấp thuận lệnh của Người Chơi B, cho phép Người Chơi B thực hiện hoạt ảnh kết liễu rút $25\%$ Max HP của Boss.
+  - **WHEN** người chơi B trong 250 cm bấm chuột trái hoặc G ở giây thứ 1,8,
+  - **THEN** máy chủ chấp thuận lệnh hợp lệ đầu tiên. Đòn chính rút 25% Max HP của boss.
+  - **Trường hợp mất quyền sớm** — A bị khống chế cứng ở giây 0,5. B cách 600 cm đã thuộc nhóm được chuyển quyền, chưa có gợi ý và chưa thể thi triển. B vào 250 cm ở giây 1,2 thì có thể kết liễu nếu chưa ai ra đòn.
 
 - **AC-09 (Tử Trận PvE & Khóa Vệt Tro Tàn - Ash Remnant Owner Lock):**
   - **GIVEN** người chơi mang $1,000$ Vàng và $50$ Tàn Trang (`item_skill_shard`) bị quái vật cắn chết,

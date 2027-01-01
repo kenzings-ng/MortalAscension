@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Gameplay Programmer  
-> **Last Updated**: 2026-10-09 (X10: đồng bộ thông số I-frame / combo theo code runtime)  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-10-09 (X10: đồng bộ thông số I-frame / combo theo code runtime)<br>
 > **Implements Pillar**: True Skill Expression & Responsive Combat  
 > **Target Engine**: Unreal Engine 5 (Behavior Tree, EQS, Decals & Niagara)
 
@@ -189,7 +190,7 @@ $$\text{Damage}_{\text{ChestWeakpoint}} = \text{IncomingDamage} \times 1.50$$
 - **HUD Phản Hồi:**
   - Thanh Máu & Tên Boss: Hiển thị ở đỉnh màn hình: *"LÃNH CHÚA THIẾT GIÁP - CẤP ĐỘ 40"*.
   - Vạch chỉ báo phân chia 3 Pha trên thanh máu (ở mốc 75% và 25%).
-  - Biểu tượng bộ phận bên cạnh tên Boss (Icon Sừng, Đuôi) sẽ gạch chéo đỏ khi bộ phận bị phá hủy.
+  - [HUD boss](combat-hud.md) đọc tối đa 4 biểu tượng bộ phận từ dữ liệu từng boss. Bộ phận bị phá có gạch chéo hổ phách `#E6A122`. Các ví dụ của nguyên mẫu không chốt bộ phận của Stone Golem trước N6.
 
 ---
 

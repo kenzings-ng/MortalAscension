@@ -6,8 +6,8 @@
 > **Tác giả**: Lead Game Systems Designer & Technical Art Director  
 > **Ngày ban hành**: 2026-09-25  
 > **Trụ cột thực thi**: Visual Clarity & Combat Readability at -45° Isometric, High-Stakes Combat Expression  
-> **Engine mục tiêu**: Unreal Engine 5.7 / 5.8 (Paper2D, PaperZD Animation State Machine, Lumen HD-2D, Niagara 2D)  
-> **Tài liệu liên quan**: [`itemization.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/itemization.md), [`foundational-classes.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/foundational-classes.md), [`zone-system.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/zone-system.md), [`pixel-asset-specifications.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/art/pixel-asset-specifications.md)
+> **Engine mục tiêu**: Unreal Engine 5.8 (Paper2D, PaperZD Animation State Machine, Lumen HD-2D, Niagara 2D)<br>
+> **Tài liệu liên quan**: [`itemization.md`](itemization.md), [`foundational-classes.md`](foundational-classes.md), [`zone-system.md`](zone-system.md), [`pixel-asset-specifications.md`](../art/pixel-asset-specifications.md)
 
 ---
 
@@ -149,7 +149,7 @@ Chúng ta chuẩn hóa toàn bộ chuyển động của 16 Class vào **4 Khung
 
 ### 4.3 Kiến Trúc Phân Tách Thân Trên / Thân Dưới (Decoupled PaperZD Setup)
 
-Trong Unreal Engine 5.7 / 5.8, nhân vật được cấu hình với 2 State Machine chạy song song:
+Trong Unreal Engine 5.8, nhân vật được cấu hình với 2 State Machine chạy song song:
 1. **Lower Body State Machine (Chân & Thắt Lưng)**:
    - Chỉ chịu trách nhiệm cho: `Idle`, `Walk`, `Run`, `Dash` (I-frame dodge), `HitStun`.
    - Chia sẻ hoàn toàn giữa các Class thuộc cùng 1 Master Rig!
@@ -293,7 +293,7 @@ Khu vực an toàn tại 3 Tòa Thành (*Verdant Bastion*, *Torchward*, *Sanctum
 
 | Vai Trò NPC | Master Rig Tái Sử Dụng | Hành Vi Trực Quan & Animation Set | Đạo Cụ Cầm Tay (1-Frame Prop Overlay) | Hệ Thống Game Liên Kết |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Thợ Rèn (Blacksmith)** | **Rig 1: Heavy Tank**<br>(Dáng vạm vỡ, chân tấn đầm chắc) | - `Idle`: Gõ búa nhịp nhàng xuống đe (4f).<br>- `Walk`: Vác búa rảo bước trong xưởng (4f). | `Prop_Blacksmith_Hammer` (Tay phải), `Prop_Tongs` (Tay trái gắp phôi). | Tương tác trực tiếp với [`UPABlacksmithSubsystem`](file:///mnt/Data/Projects/project-games/ProjectAscendant/Source/ProjectAscendant/Crafting/PABlacksmithSubsystem.h) (Đục lỗ socket, khảm gem, reforge, sửa đồ). |
+| **1. Thợ Rèn (Blacksmith)** | **Rig 1: Heavy Tank**<br>(Dáng vạm vỡ, chân tấn đầm chắc) | - `Idle`: Gõ búa nhịp nhàng xuống đe (4f).<br>- `Walk`: Vác búa rảo bước trong xưởng (4f). | `Prop_Blacksmith_Hammer` (Tay phải), `Prop_Tongs` (Tay trái gắp phôi). | Tương tác trực tiếp với [`UPABlacksmithSubsystem`](../../Source/ProjectAscendant/Public/Crafting/PABlacksmithSubsystem.h) (Đục lỗ socket, khảm gem, reforge, sửa đồ). |
 | **2. Thương Nhân (Merchant)** | **Rig 2: Agility**<br>(Dáng hơi khom, lanh lợi, chào mời) | - `Idle`: Xoa hai bàn tay, đếm tiền vàng (4f).<br>- `Walk`: Ôm hòm hàng rảo bước (4f). | `Prop_Merchant_GoldPouch` (Túi tiền căng phồng), `Prop_Merchant_Scale` (Cân tiểu ly). | Hệ thống giao dịch kinh tế (`merchant-economy.md`), mua bán dược phẩm và quặng nguyên liệu. |
 | **3. Dân Làng Nền (Ambient Filler)** | **Rig 2 / Rig 3**<br>(Dáng người bình dân, thư thái) | - `Idle`: Chắp tay sau lưng, ngó nghiêng (4f).<br>- `Walk`: Đi dạo, quét dọn lối đi (4f). | `Prop_Villager_Basket` (Giỏ lương thực), `Prop_Villager_Broom` (Chổi quét rơm). | Quần thể làm nền thị trấn, di chuyển theo lịch trình tuần tra (AI Ambient Route). |
 | **4. Lính Gác Thị Trấn (Town Guard)** | **Rig 1: Heavy Tank**<br>(Dáng đứng nghiêm trang, bước chân đầm chắc) | - `Trạng thái Thường (Passive)`: Tựa ngọn giáo đứng gác cổng thành (Idle 4f), bồng giáo đi tuần tra (Walk 4f).<br>- `Trạng thái Trừng Phạt (Lethal Strike)`: Khi kẻ Outlaw (Karma < 0 / Red-Name) xâm phạm bán kính $1000\text{ cm}$ quanh cổng thành, lính gác kích hoạt đòn đâm chí mạng Knockback đẩy lùi kẻ thù bằng cách **TÁI DÙNG 100% `FB_Upper_2H_Polearm_Combo` (Weapon Family 3)**! | `Prop_Guard_CitySpear` (Ngọn giáo dài nẹp cờ thành), `Prop_Guard_CityShield` (Khiên huy hiệu). | Cảnh giới ranh giới an toàn (`SafeZoneRadius = 5000 cm`), kích hoạt đòn đánh trừng phạt với dependency chéo vào `FB_Upper_2H_Polearm_Combo` (Tốn **0 frame** vẽ mới). |

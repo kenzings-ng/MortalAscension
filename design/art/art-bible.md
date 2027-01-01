@@ -2,8 +2,9 @@
 
 > **Status**: Approved (Sections 1–4: Visual Identity Foundation)  
 > **Target Aesthetic**: 2.5D Isometric HD-2D (PaperZD Pixel Art Sprites + 3D Volumetric Lighting)  
-> **Engine**: Unreal Engine 5.7 (Lumen, Niagara VFX, Paper2D/PaperZD)  
-> **Last Updated**: 2026-11-30 (DECISIONS §13: hướng màu theo từng vùng, bỏ tông u tối chung); 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, ánh sáng an toàn gắn với Tòa Thành); 2026-09-16  
+> **Engine**: Unreal Engine 5.8 (Lumen, Niagara VFX, Paper2D/PaperZD)<br>
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-30 (DECISIONS §13: hướng màu theo từng vùng, bỏ tông u tối chung); 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, ánh sáng an toàn gắn với Tòa Thành); 2026-09-16<br>
 > **Core References**: *Octopath Traveler*, *Triangle Strategy*, *Hades*, *Dark Souls* *(chỉ tham khảo trọng lượng đòn đánh và giáp thép, không lấy tông màu)*  
 
 ---
@@ -67,7 +68,8 @@ Mỗi Class nhân vật trong *Mortal Ascension* được định hình bởi m�
 - **Stone Golem Boss**: Khối cự thạch khổng lồ không đối xứng. Các phiến đá sắc nhọn chắp vá quanh lõi năng lượng phát sáng rực rỡ; tạo cảm giác bất khả chiến bại nhưng để lộ những vết nứt hình học nơi người chơi có thể nhắm vào để phá Posture.
 
 ### 3.4. Ngôn Ngữ Giao Diện UI (UI Shape Grammar)
-- Giao diện CommonUI sử dụng các đường viền vát góc $45^\circ$ (Chamfered Corners) đồng điệu với góc nghiêng camera Isometric, tạo cảm giác hiện đại sắc cạnh, đồng nhất chất liệu sắt rèn và đồng cổ.
+- Dùng khung sắt rèn `#1A1715` vát góc 45° và viền đồng cổ `#C89B3C`. Dựng khung CommonUI bằng SDF hoặc 9-slice. Phóng icon pixel theo hệ số nguyên. [HUD chiến đấu](../gdd/combat-hud.md) đặt boss ở đỉnh giữa và cụm người chơi ở góc dưới trái.
+- Dùng Cormorant Garamond cho tiêu đề, Be Vietnam Pro cho nội dung và Barlow Condensed cho số. Theo [DECISIONS §13](../../production/DECISIONS.md), khi đóng gói font OFL phải ghi giấy phép vào `THIRD_PARTY_ASSETS.md`.
 
 ---
 
@@ -78,9 +80,9 @@ Mỗi Class nhân vật trong *Mortal Ascension* được định hình bởi m�
 ```
 [#121316] Obsidian Black    ── Nền tảng thế giới, đá phế tích, bóng tối sâu thẳm
 [#2C3038] Charcoal Slate    ── Giáp sắt hoen rỉ, thân gỗ cháy, đất đá trung tính
-[#9E1A1A] Crimson Blood     ── Vùng báo động đỏ, sát khí Đồ Tể, vệt máu tử trận
-[#E6A122] Amber Gold        ── Hào quang Tòa Thành (Citadel Sanctuary), tiền tệ Vàng, trang bị Thần Thoại
-[#1ED5C6] Spectral Cyan     ── Hào quang Lướt né I-frame, ma pháp Arcanist, mana
+[#9E1A1A] Crimson Blood     ── Báo đòn boss, sát khí Wanted và vạch máu quái
+[#E6A122] Amber Gold        ── Viền Tòa Thành, Posture boss, cơ hội kết liễu và Vàng
+[#1ED5C6] Spectral Cyan     ── Lướt né, ma pháp Arcanist và thanh Thể lực
 [#E8ECEB] Sacred Bone White ── Ánh sáng Thánh tẩy Acolyte, chữ viết UI sắc nét
 ```
 
@@ -89,15 +91,19 @@ Mỗi Class nhân vật trong *Mortal Ascension* được định hình bởi m�
 | Màu Sắc | Mã Màu | Ý Nghĩa Trong Trò Chơi | Ứng Dụng Thực Tế |
 |---|:---:|---|---|
 | 🔴 **Đỏ Máu (Crimson)** | `#9E1A1A` | **Cực Kỳ Nguy Hiểm & Tử Trận** | Decal cảnh báo đòn Boss (Telegraph), Thanh Máu kẻ thù, Hào quang kẻ PK Red-Name. |
-| 🟡 **Vàng Hổ Phách (Amber)** | `#E6A122` | **An Toàn, Cơ Hội & Giá Trị Cao** | Hào quang Tòa Thành (Citadel Sanctuary), Thanh Thể khí Boss bị vỡ (Stagger), Đồ rơi Legendary. |
-| 🔵 **Xanh Lam/Ngọc (Cyan)** | `#1ED5C6` | **Ma Thuật & Bất Khả Xâm Phạm** | Thanh Thể lực & Mana, Vệt bóng mờ Pixel Dash (I-Frame), Kỹ năng dịch chuyển. |
+| 🟡 **Vàng hổ phách** | `#E6A122` | An toàn và cơ hội | Viền Tòa Thành, thanh và số Posture boss, tâm ngắm kết liễu và gạch chéo bộ phận đã gãy. |
+| 🔵 **Xanh ngọc** | `#1ED5C6` | Thể lực và né | Thanh Thể lực, vệt lướt né và kỹ năng dịch chuyển. |
+| **Xanh cobalt** | `#205FC4` | Năng lượng | Thanh Mana. |
+| **Bạc** | `#B0B4BC` | Posture người chơi | Thanh mảnh tự mờ khi về 0. |
+| **Đỏ HP** | `#C42021` | Máu người chơi | Thanh HP phía trước bóng mờ `#D49B2A`. |
+| **Vàng sáng** | `#FFD700` | Bạo kích | Số sát thương phóng 1,5×. |
 | ⚪ **Trắng Xương (Bone White)** | `#E8ECEB` | **Thông Tin Trung Tính & Thánh Thiện** | Chữ số sát thương cơ bản, Font chữ HUD, Hào quang hồi phục của Acolyte. |
 | 🟣 **Tím Hư Không (Void Purple)** | `#6A1B9A` | **Tha Hóa & Nguyền Rủa** | Vùng đất Contested độc hại, Hiệu ứng trừ giáp. |
 
 ### 4.3. Thiết Kế An Toàn Cho Người Mù Màu (Colorblind Accessibility)
 Mọi màu sắc mang tính cảnh báo sống còn **tuyệt đối không được đứng đơn độc**, bắt buộc phải có hỗ trợ hình học đi kèm:
 1. **Decal Báo Động Đỏ (Boss Telegraph)**: Luôn đi kèm vân sọc chéo $45^\circ$ chuyển động nhấp nháy bên trong vòng tròn + âm thanh rít gió (Audio Cue).
-2. **Trạng Thái Gục Ngã (Posture Broken)**: Đi kèm biểu tượng **Chiếc Khiên Vỡ** nhấp nháy trên đầu Boss và nút bấm `[F]` màu vàng nổi bật.
+2. **Vỡ thế** đi kèm hình khiên vỡ. Tâm ngắm màu hổ phách cho biết lúc có thể kết liễu bằng Tấn công (chuột trái) hoặc Tương tác (G) trong 250 cm.
 3. **Kẻ PK Đồ Tể (Wanted Outlaw)**: Ngoài tên màu đỏ, luôn có **Biểu Tượng Đầu Lâu Màu Trắng** hiển thị cố định bên cạnh thanh máu.
 
 ---
@@ -125,7 +131,8 @@ Mọi màu sắc mang tính cảnh báo sống còn **tuyệt đối không đư
   - Vũ khí cận chiến & Cung trượng: Đặt chéo góc cố định $45^\circ$ từ góc dưới-trái lên góc trên-phải (chuẩn *Stardew Valley*).
   - Potion & Trang bị mặc: Đặt thẳng đứng $90^\circ$ chính diện.
 - **Khung Viền Phân Hạng 5 Cấp Độ Hiếm (5-Rarity Scale)**:
-  - Common (Trắng / Xám `#D1D5DB`), Uncommon (Xanh Lục `#10B981`), Rare (Xanh Lam `#3B82F6`), Epic (Tím `#8B5CF6`), Legendary (Cam Hoàng Kim `#F59E0B`).
+  - [Trang bị](../gdd/itemization.md) có năm dấu đi kèm màu khung. Common ● `#D1D5DB`, Uncommon ◆ `#10B981`, Rare ▲ `#3B82F6`, Epic ⬟ `#8B5CF6`, Legendary ★ `#F59E0B`.
+  - [Sách kỹ năng](../gdd/skill-progression-system.md) dùng thang Normal / Rare / Epic / Mythic. Đỏ ánh kim của Mythic chờ duyệt mã riêng. Giữ `#9E1A1A` và `#EF4444` cho cảnh báo boss, máu quái và Wanted. Không dùng cột sáng đỏ cho đồ rơi.
 - *Chi tiết quy chuẩn*: Xem tài liệu chi tiết tại [`design/art/pixel-asset-specifications.md` §6](pixel-asset-specifications.md#6-quy-chuẩn-kỹ-thuật-icon-trang-bị--ma-trận-5-độ-hiếm).
 
 ---

@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (N4, DECISIONS §13: bỏ Rương Tạm / Overflow Stash); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (N4, DECISIONS §13: bỏ Rương Tạm / Overflow Stash); 2026-09-15<br>
 > **Implements Pillar**: Meaningful Progression & Deep Customization  
 > **Target Engine**: Unreal Engine 5 (PrimaryDataAsset & UInventoryComponent)
 
@@ -106,7 +107,7 @@ Gồm 6 vị trí trang bị cố định, liên kết trực tiếp với `UAsc
 
 ## 4. Danh Mục Đặc Thù: Sách Kỹ Năng & Quyển Trục Chuyển Chức (Skill Books & Scrolls)
 
-*Đồng bộ tuyệt đối từ [`design/gdd/skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md) và [`advanced-classes.md`](file:///mnt/Data/Projects/project-games/design/gdd/advanced-classes.md).*
+*Đồng bộ tuyệt đối từ [`design/gdd/skill-progression-system.md`](skill-progression-system.md) và [`advanced-classes.md`](advanced-classes.md).*
 
 ### Thuộc Tính DataAsset Của Sách & Quyển Trục:
 - `ItemID`: Mã định danh vật phẩm duy nhất.
@@ -132,7 +133,7 @@ Gồm 6 vị trí trang bị cố định, liên kết trực tiếp với `UAsc
 
 ## 5. Danh Mục Đặc Thù: Bộ Phận Rơi Từ Boss (Part Breaking Loot)
 
-*Đồng bộ trực tiếp từ [`design/gdd/stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md).*
+*Đồng bộ trực tiếp từ [`design/gdd/stagger-system.md`](stagger-system.md).*
 
 Khi người chơi phá vỡ bộ phận Boss trong trận chiến, các vật phẩm nguyên liệu đặc biệt sẽ rớt trực tiếp ra đất:
 - **Sừng Lãnh Chúa (Warlord's Horn):** Rơi khi bẻ gãy Sừng. Nguyên liệu rèn vũ khí Bậc 3 có dòng xuyên giáp Posture.
@@ -150,7 +151,7 @@ Khi người chơi phá vỡ bộ phận Boss trong trận chiến, các vật p
 flowchart TD
     subgraph DropWorld["1. RƠI RA THẾ GIỚI (WORLD LOOT)"]
         DropGround["Vật Phẩm Rơi Trên Đất<br/>(Hiển thị Cột Sáng theo Màu Độ Hiếm)"]
-        PickupAction{"Người chơi nhặt [E]<br/>Túi đồ còn ô trống?"}
+        PickupAction{"Người chơi nhặt vật phẩm<br/>Túi đồ còn ô trống?"}
         BagFull["Không thể nhặt (Không có Rương Tạm)<br/>Về Tòa Thành bán cho NPC hoặc nâng cấp ba lô"]
     end
 
@@ -220,11 +221,11 @@ $$\text{SellValue} = \text{BasePrice} \times \text{VendorSellPenalty} \times \te
 ## 9. Dependencies & Registry Sync
 
 - **Upstream Systems:**
-  - [`design/gdd/attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) (Áp dụng các chỉ số trang bị qua GAS AttributeSet).
-  - [`design/gdd/stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) (Cung cấp bảng loot bộ phận rớt từ Boss).
-  - [`design/gdd/skill-progression-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/skill-progression-system.md) (Đồng bộ định nghĩa và cơ chế Class-Lock của Sách Kỹ Năng).
+  - [`design/gdd/attributes-system.md`](attributes-system.md) (Áp dụng các chỉ số trang bị qua GAS AttributeSet).
+  - [`design/gdd/stagger-system.md`](stagger-system.md) (Cung cấp bảng loot bộ phận rớt từ Boss).
+  - [`design/gdd/skill-progression-system.md`](skill-progression-system.md) (Đồng bộ định nghĩa và cơ chế Class-Lock của Sách Kỹ Năng).
 - **Downstream Systems:**
-  - [`design/gdd/foundational-classes.md`](file:///mnt/Data/Projects/project-games/design/gdd/foundational-classes.md) (Quy định loại vũ khí và trang bị khởi đầu của 4 Class cơ bản).
+  - [`design/gdd/foundational-classes.md`](foundational-classes.md) (Quy định loại vũ khí và trang bị khởi đầu của 4 Class cơ bản).
   - `design/gdd/blacksmithing-system.md` (Sử dụng danh mục nguyên liệu để rèn và cường hóa trang bị).
   - `design/gdd/merchant-economy.md` (Sử dụng công thức định giá mua bán và tính năng Bán Rác).
 

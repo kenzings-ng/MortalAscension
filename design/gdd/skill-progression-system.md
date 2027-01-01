@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-11-29 (đồng bộ quyết định "Chọn nghề qua nhiệm vụ sau phần mở đầu", `DECISIONS.md` §13); 2026-11-29 (N4, DECISIONS §13: đổi Action Deck và respec ở bất kỳ đâu); 2026-09-15<br>
 > **Implements Pillar**: True Skill Expression & Meaningful Progression  
 > **Target Engine**: Unreal Engine 5 (GAS GameplayAbility & Item Data Assets)
 
@@ -58,7 +59,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 
 > [!IMPORTANT]
 > **Quy Chuẩn Hai Thang Độ Hiếm Phân Biệt**:
-> - **Thang Độ Hiếm Trang Bị (5 Bậc)**: `Common` $\rightarrow$ `Uncommon` $\rightarrow$ `Rare` $\rightarrow$ `Epic` $\rightarrow$ `Legendary` (theo chuẩn [`itemization.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/itemization.md)).
+> - **Thang Độ Hiếm Trang Bị (5 Bậc)**: `Common` $\rightarrow$ `Uncommon` $\rightarrow$ `Rare` $\rightarrow$ `Epic` $\rightarrow$ `Legendary` (theo chuẩn [`itemization.md`](itemization.md)).
 > - **Thang Độ Hiếm Sách Kỹ Năng & Quyển Trục (4 Bậc)**: `Normal` $\rightarrow$ `Rare` $\rightarrow$ `Epic` $\rightarrow$ `Mythic` (theo chuẩn hệ thống kỹ năng dưới đây). Hai thang này hoạt động độc lập và không dùng chung phân cấp.
 
 #### A. Sách Kỹ Năng Chiến Đấu (`USkillBookItemDefinition`):
@@ -70,7 +71,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 * `EItemRarity SkillRarity`: 4 bậc (`Normal`, `Rare`, `Epic`, `Mythic`).
 
 #### B. Quyển Trục Chuyển Chức (`UClassPromotionScrollDefinition`):
-Định nghĩa vật phẩm thăng tiến Bậc chức nghiệp (theo [`advanced-classes.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/advanced-classes.md)):
+Định nghĩa vật phẩm thăng tiến Bậc chức nghiệp (theo [`advanced-classes.md`](advanced-classes.md)):
 * `FName ScrollID`: Tên định danh của Quyển Trục.
 * `FGameplayTag TargetClassTag`: Thẻ chức nghiệp đích sau khi thăng chức (VD: `Class.Line.Guard.DragonKnight`).
 * `TArray<FGameplayTag> AllowedSourceClassTags`: Danh sách các class nguồn hợp lệ được phép thăng lên class này (VD: `[Class.Line.Guard.Templar, Class.Line.Guard.Berserker]`).
@@ -114,7 +115,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 
 ## Formulas & Resource Costs
 
-Tham chiếu trực tiếp từ [`design/gdd/attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) (Base Mana = 100, Base Stamina = 100, Posture = 100):
+Tham chiếu trực tiếp từ [`design/gdd/attributes-system.md`](attributes-system.md) (Base Mana = 100, Base Stamina = 100, Posture = 100):
 
 ### 1. Chi Phí Tài Nguyên Kỹ Năng
 
@@ -241,7 +242,7 @@ flowchart TD
 ## Visual/Audio & UI Requirements
 
 ### Visual (VFX)
-- **Học Sách Thành Công:** Cổ thư tan rã thành luồng hạt ánh sáng bay xoay quanh nhân vật rồi hội tụ vào ngực, kèm chữ nổi *"Kỹ Năng Mới Đã Mở Khóa"* rực rỡ theo màu của Tier sách (Trắng, Xanh, Tím, Vàng kim).
+- **Học sách thành công** — Sách tan thành hạt sáng và hiện “Kỹ năng mới đã mở khóa”. Dùng thang riêng của sách và quyển trục. Normal màu trắng, Rare xanh dương, Epic tím và Mythic đỏ ánh kim. Theo [DECISIONS §5 và §13](../../production/DECISIONS.md), Mythic dùng đỏ pha vàng riêng, tránh `#9E1A1A` và `#EF4444`. Mã màu chờ duyệt lô UI. Không dùng cột sáng đỏ trên sàn đấu.
 - **Cường Hóa Đột Phá (Mastery Lv 5):** Cột sáng bùng nổ, biểu tượng kỹ năng có thêm viền hào quang phát sáng trên HUD.
 
 ### Audio (SFX)

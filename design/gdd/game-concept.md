@@ -3,7 +3,7 @@
 *Created: 2026-09-14*  
 *Status: In Review — Scope Adjusted to Open World Action MMO (v2)*  
 *Lead Designer: Creative Director / Systems Designer*  
-*Tech Stack: Unreal Engine 5.7 (GAS, Niagara, Server-Authoritative Dedicated Servers, World Partition)*
+*Tech Stack: Unreal Engine 5.8 (GAS, Niagara, Server-Authoritative Dedicated Servers, World Partition)*
 
 ---
 
@@ -20,7 +20,7 @@
 | **Thể loại (Genre)** | 2.5D Isometric Action RPG / Open World MMO / LitRPG Living World |
 | **Góc nhìn & Thẩm mỹ** | 2.5D Isometric (như *Hades*), phong cách 3D Stylized / HD-Pixelated với ánh sáng động, màu sắc hình ảnh theo môi trường từng vùng |
 | **Nền tảng (Platform)** | PC (Steam / Epic Games Store), hỗ trợ Controller & Keyboard/Mouse |
-| **Động cơ (Engine)** | **Unreal Engine 5.7** (GAS, Niagara, Server-Authoritative Netcode, World Partition) |
+| **Động cơ (Engine)** | **Unreal Engine 5.8** (GAS, Niagara, Server-Authoritative Netcode, World Partition) |
 | **Số lượng người chơi** | **MMO Thế Giới Mở** (Hàng trăm người chơi đồng thời trên cùng bản đồ thế giới mở phân vùng) |
 | **Quy mô Tổ đội (Party)** | Tối đa **4 người chơi / nhóm** (Tối ưu hóa bố cục giao diện và 4 vai trò cốt lõi) |
 | **Luật chiến đấu (Combat Rule)** | **Cạnh tranh thực tế (Contested / Open Tagging)**: Không có cơ chế khóa quyền sở hữu quái hay Boss. Mọi người chơi xa lạ đều có thể cùng lúc tấn công 1 mục tiêu. |
@@ -73,7 +73,7 @@ Một thế giới nơi cấp độ không thể che giấu sự non nớt, và 
 ## 4. Hệ Thống Chức Nghiệp trong Thế Giới MMO (Class Architecture)
 
 > [!NOTE]
-> **Đã thay thế bởi `advanced-classes.md` và `DECISIONS.md`**: Cấu trúc chức nghiệp chính thức gồm 16 Class phân bố qua 4 Nhánh (Guard, Scout, Caster, Faith) và 1 Apex Class (God Slayer) cùng cơ chế Dual-Class (Chính/Phụ). Chi tiết đầy đủ và ràng buộc tiến trình xem tại [`advanced-classes.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/advanced-classes.md) và [`DECISIONS.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/production/DECISIONS.md).
+> **Đã thay thế bởi `advanced-classes.md` và `DECISIONS.md`**: Cấu trúc chức nghiệp chính thức gồm 16 Class phân bố qua 4 Nhánh (Guard, Scout, Caster, Faith) và 1 Apex Class (God Slayer) cùng cơ chế Dual-Class (Chính/Phụ). Chi tiết đầy đủ và ràng buộc tiến trình xem tại [`advanced-classes.md`](advanced-classes.md) và [`DECISIONS.md`](../../production/DECISIONS.md).
 
 ```
                      ┌───────────────────────────┐

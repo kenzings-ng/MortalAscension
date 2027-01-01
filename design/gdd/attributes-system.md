@@ -2,7 +2,8 @@
 
 > **Status**: Approved  
 > **Author**: Systems Designer & Lead Programmer  
-> **Last Updated**: 2026-10-09 (X10: đồng bộ thông số Dash / Đòn Kết Liễu theo code runtime)  
+> **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
+> **Trước đó**: 2026-10-09 (X10: đồng bộ thông số Dash / Đòn Kết Liễu theo code runtime)<br>
 > **Implements Pillar**: True Skill Expression & Break Posture  
 > **Target Engine**: Unreal Engine 5 (C++ Gameplay Ability System)
 
@@ -57,16 +58,17 @@ stateDiagram-v2
     Normal --> Exhausted: Stamina chạm mốc 0
     Exhausted --> Normal: Stamina hồi phục vượt mốc 30%
     Normal --> Staggered: Posture đạt 100% MaxPosture
-    Staggered --> Normal: Hết thời gian choáng 3.0s (Posture reset về 0)
+    Staggered --> Normal: Hết cửa sổ 3.0s, xem quy tắc hồi Posture của boss bên dưới
     Normal --> Dead: Health chạm mốc 0
-    Staggered --> Dead: Bị Đòn Kết Liễu (Execution)
+    Staggered --> Dead: Đòn kết liễu làm HP về 0
+    Staggered --> Normal: Boss còn HP sau khi hết choáng kết liễu
 ```
 
 - **`State.Invulnerable` (Bất Tử Tạm Thời):** Được gán vào nhân vật trong 0.20s của `IFrameDuration` (từ t = 0.05s đến t = 0.25s của cú lướt). Mọi sát thương và hiệu ứng truyền vào bị triệt tiêu 100%.
 - **`State.Exhausted` (Kiệt Sức):** Xuất hiện khi lạm dụng Stamina về 0. Nhân vật bị giảm 25% tốc độ chạy và khóa hoàn toàn nút Lướt né trong 1.5 giây cho đến khi Stamina hồi phục trên 30%.
 - **`State.Staggered` (Vỡ Thế Đứng - Cơ chế Đánh Vượt Cấp):** 
   - Khi Posture của Boss hoặc Player đầy 100%: Mục tiêu bị đóng băng cử động trong 3.0 giây, mở ra cửa sổ **Đòn Kết Liễu (Execution Window)**.
-  - Người chơi áp sát bấm nút Tấn công sẽ kích hoạt hoạt ảnh kết liễu gây sát thương **25% Max HP của Boss**, giúp việc hạ Boss vượt cấp diễn ra nhanh chóng nếu người chơi giữ được phong độ né và dồn Posture chuẩn xác.
+  - Khi có quyền kết liễu, người chơi trong phạm vi 250 cm dùng Tấn công (chuột trái) hoặc Tương tác (G). Đòn kết liễu gây **25% Max HP của boss**. [Quy tắc hồi Posture](stagger-system.md) phân biệt kết liễu thành công và cửa sổ hết hạn.
 
 ### Interactions with Other Systems
 
@@ -114,7 +116,7 @@ $$\text{Stamina} = \min(\text{MaxStamina}, \text{Stamina} + \text{StaminaRegenRa
 
 - **Cú lướt tuyệt vọng (Desperation Roll)** — **chưa triển khai trong code (theo quyết định 2026-10-09: giá trị code là chuẩn)**: `UPAGameplayAbility_Dash` chặn hoàn toàn cú lướt khi Stamina < 25 (`PAGameplayAbility_Dash.cpp:30`); nhánh Desperation Roll trong `FPAStaminaPipeline::ConsumeStamina` (`PAStaminaComponent.cpp:32-35`) không được gọi ở runtime. Ý đồ thiết kế: Nếu Stamina chỉ còn dưới 25 điểm (ví dụ: còn 5 điểm) mà người chơi bấm phím né, hệ thống vẫn cho phép lướt đủ khung I-frame để cứu người chơi trong khoảnh khắc sinh tử. Tuy nhiên, Stamina sẽ bị âm tạm thời và nhân vật lập tức rơi vào trạng thái Kiệt Sức (`State.Exhausted`) trong **2.2 giây** (thay vì 1.5 giây thông thường).
 - **Ngắt chiêu Boss khi Vỡ Thế Đứng:** Nếu Boss đang bay trên không hoặc đang gồng chiêu cuối diện rộng mà bị đòn đánh dồn đầy 100% Posture, toàn bộ hoạt ảnh của Boss bị ngắt lập tức (Animation Interrupt). Boss rơi xuống đất nằm gục trong 3.0 giây. Cơ chế Posture luôn được ưu tiên cao hơn Super-Armor của quái.
-- **Tranh chấp đòn kết liễu trong MMO Contested Combat ([ADR-0001](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md)):** Người chơi tung đòn bẻ gãy điểm Posture cuối cùng (Posture Break Finisher) nhận cửa sổ ưu tiên 1.5 giây đầu tiên để tương tác kết liễu độc quyền gây 25% Max HP của Boss. Sau 1.5 giây nếu Finisher chưa kích hoạt, nút kết liễu sẽ mở tự do cho bất kỳ người chơi tham chiến nào trong bán kính. Khi đòn kết liễu hoàn tất, toàn bộ người chơi tham chiến đứng trong bán kính 10m (1000cm) đều nhận được bùa lợi **Hưng Phấn Chiến Đấu** (+20% tốc độ đánh và hồi đầy thanh Stamina ngay lập tức).
+- **Tranh chấp đòn kết liễu trong MMO Contested Combat ([ADR-0001](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md)):** Người chơi tung đòn bẻ gãy điểm Posture cuối cùng (Posture Break Finisher) nhận cửa sổ ưu tiên 1.5 giây đầu tiên để tương tác kết liễu độc quyền gây 25% Max HP của Boss. Sau 1.5 giây nếu Finisher chưa kích hoạt, nút kết liễu sẽ mở tự do cho bất kỳ người chơi tham chiến nào trong bán kính. Khi đòn kết liễu hoàn tất, toàn bộ người chơi tham chiến đứng trong bán kính 10m (1000cm) đều nhận được bùa lợi **Hưng Phấn Chiến Đấu** (+20% tốc độ đánh và hồi đầy thanh Stamina ngay lập tức).
 
 ---
 
@@ -165,12 +167,12 @@ Các biến số có thể tinh chỉnh trực tiếp trong GameplayEffect hoặ
 
 ## UI Requirements
 
-- **Thanh Chỉ Số Người Chơi:** Thanh Máu (Đỏ) và Thanh Thể Lực (Xanh lục) cong nhẹ góc dưới bên trái màn hình hoặc hiển thị dưới chân nhân vật (có nút gạt trong Settings).
-- **Thanh Thế Đứng Của Boss (Posture Bar):** Nằm ngay dưới thanh máu Boss (màu vàng cam). Khi đầy 100%, thanh này nhấp nháy đỏ rực và hiện biểu tượng phím Tương tác `[E]` (Bàn phím) hoặc `[X]` (Tay cầm).
-- **Số Sát Thương Nhảy (Combat Text):**
-  - Đánh thường: Chữ trắng nhỏ.
-  - Đánh điểm yếu (Posture bonus): Chữ vàng cam.
-  - Đòn kết liễu phá thế: Chữ đỏ thẫm cỡ lớn kèm hiệu ứng rung màn hình nhẹ.
+- **Cụm dưới trái** hiển thị HP `#C42021`, Thể lực `#1ED5C6`, Mana `#205FC4` và Posture `#B0B4BC`. Thanh Posture mảnh tự mờ khi về 0. Xem [bố cục HUD](combat-hud.md).
+- **Posture của boss** tích từ 0% đến 100% trên thanh `#E6A122` ngay dưới HP. Khi boss vỡ thế, hiện tâm ngắm hổ phách và gợi ý chuột trái hoặc G cho người có quyền kết liễu trong tầm.
+- **Số sát thương** theo [quy ước HUD](combat-hud.md).
+  - Đòn thường dùng `#E8ECEB`, bạo kích dùng `#FFD700` và phóng 1,5×.
+  - Sát thương Posture dùng `#E6A122`.
+  - Đòn kết liễu có thể rung màn hình nhẹ theo cài đặt trợ năng.
 
 ---
 
@@ -178,7 +180,7 @@ Các biến số có thể tinh chỉnh trực tiếp trong GameplayEffect hoặ
 
 - [ ] **AC-1 (Né & I-frame):** Bấm phím né tiêu hao chính xác 25 Stamina, kích hoạt I-frame từ t = 0.05s đến t = 0.25s; mọi hitbox đi xuyên qua người chơi trong khung 0.20s này không gây sát thương và không gây hiệu ứng.
 - [ ] **AC-2 (Kiệt Sức):** Tiêu hao Stamina về 0 kích hoạt ngay lập tức thẻ `State.Exhausted`, giảm 25% tốc chạy và khóa phím né đòn trong 1.5s.
-- [ ] **AC-3 (Phá Thế Đứng):** Khi Posture của Boss đạt 100%, Boss bị khựng lại 3.0s; bấm phím tấn công trong cự ly 250cm sẽ kích hoạt hoạt ảnh kết liễu rút đúng 25% Max HP của Boss (`PAGameplayAbility_Finisher.h:87`).
+- [ ] **AC-3 (Phá thế)** — Khi Posture đạt 100%, boss vỡ thế tối đa 3 giây. Người có quyền trong 250 cm dùng chuột trái hoặc G. Mỗi lần kết liễu thành công trừ 25% Max HP của boss.
 - [ ] **AC-4 (Đồng Bộ Mạng GAS):** Mọi thuộc tính (Máu, Stamina, Posture) đồng bộ mượt mà giữa Server và Client qua Unreal Replication; Client né đòn có cảm giác tức thì nhờ Client-side Prediction.
 
 ---
