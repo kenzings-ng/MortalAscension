@@ -10,7 +10,7 @@
 
 ## Overview
 
-Hệ thống Thợ Rèn Phân Vùng (Zone-tiered Blacksmithing System) là trụ cột kinh tế chế tác và cường hóa trang bị cốt lõi trong Mortal Ascension, kết nối trực tiếp tài nguyên thu thập từ quái vật, mảnh vỡ bộ phận Boss ([`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md)) và trang bị trong kho đồ ([`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md)) với động lực khám phá thế giới mở. Khác với các tựa game nhập vai truyền thống vốn tập trung mọi dịch vụ thợ rèn tại một thành trung tâm duy nhất, hệ thống phân bổ các lò rèn thành **3 bậc phân vùng**—từ *Thợ Rèn Tiền Trạm* tại thành **Verdant Bastion** (chuyên sửa chữa và rèn đồ Common/Uncommon/Rare, giới hạn +3), *Thợ Rèn Dã Ngoại* (Tier 2) đặt trong thành **Torchward** (mở khóa trang bị Epic, giới hạn +6 và đục 2 lỗ khảm ngọc), cho đến *Lò Rèn Cấm Địa* (Tier 3) đặt ngoài hoang dã **Forbidden Sanctum** (nơi duy nhất đúc được Thần Binh Legendary từ Linh Hồn Boss, giới hạn +10 và mở khóa ô khảm Prismatic thứ 3).
+Hệ thống Thợ Rèn Phân Vùng (Zone-tiered Blacksmithing System) là trụ cột kinh tế chế tác và cường hóa trang bị cốt lõi trong Mortal Ascension, kết nối trực tiếp tài nguyên thu thập từ quái vật, mảnh vỡ bộ phận Boss ([`stagger-system.md`](stagger-system.md)) và trang bị trong kho đồ ([`inventory-system.md`](inventory-system.md)) với động lực khám phá thế giới mở. Khác với các tựa game nhập vai truyền thống vốn tập trung mọi dịch vụ thợ rèn tại một thành trung tâm duy nhất, hệ thống phân bổ các lò rèn thành **3 bậc phân vùng**—từ *Thợ Rèn Tiền Trạm* tại thành **Verdant Bastion** (chuyên sửa chữa và rèn đồ Common/Uncommon/Rare, giới hạn +3), *Thợ Rèn Dã Ngoại* (Tier 2) đặt trong thành **Torchward** (mở khóa trang bị Epic, giới hạn +6 và đục 2 lỗ khảm ngọc), cho đến *Lò Rèn Cấm Địa* (Tier 3) đặt ngoài hoang dã **Forbidden Sanctum** (nơi duy nhất đúc được Thần Binh Legendary từ Linh Hồn Boss, giới hạn +10 và mở khóa ô khảm Prismatic thứ 3).
 
 Được xây dựng trên triết lý **"Rủi ro cao - Phần thưởng xứng đáng" (High-Risk High-Reward)** và thế giới mở không rào chắn cấp độ nhân vật (Non-gated Open World), hệ thống trao quyền cho những người chơi có kỹ năng phản xạ và né tránh thượng thừa khả năng mạo hiểm tiến sâu vào các vùng cấm địa nguy hiểm từ sớm để rèn đúc những món trang bị tối thượng vượt bậc. Hệ thống cung cấp các tính năng: Đúc Trang Bị Mới (Crafting), Cường Hóa Chỉ Số (Enhancement +1 đến +10), Khảm Ngọc (Gem Sockets), Đúc Thần Binh từ Linh Hồn Boss (Boss Soul Forging), Phân Rã Sách Kỹ Năng thừa thành Tàn Trang (`item_skill_shard`), và Nâng cấp mở rộng sức chứa túi đồ (30 đến 60 ô).
 
@@ -74,7 +74,7 @@ Cường hóa gia tăng trực tiếp sát thương gốc của vũ khí (+5% m�
 Chỉ có thể thực hiện tại **Lò Rèn Cấm Địa**. Công thức rèn đòi hỏi sự kết hợp toàn diện giữa các hệ thống:
 - **Nguyên liệu cốt lõi:**
   - 1 $\times$ Linh Hồn Lãnh Chúa (`item_boss_soul_*`) thu được khi diệt Boss.
-  - 4 $\times$ Bộ phận rách/chặt từ Boss qua cơ chế Part Breaking ([`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md)): Sừng, Vảy Đuôi, Giáp Ngực, Cánh.
+  - 4 $\times$ Bộ phận rách/chặt từ Boss qua cơ chế Part Breaking ([`stagger-system.md`](stagger-system.md)): Sừng, Vảy Đuôi, Giáp Ngực, Cánh.
   - 5 $\times$ Quặng Hư Không Cổ Đại.
   - Chi phí rèn: **5.000 Vàng**.
 - **Đặc tính Thần Binh (Legendary - Boss Soul Forging):**
@@ -95,7 +95,7 @@ Chỉ có thể thực hiện tại **Lò Rèn Cấm Địa**. Công thức rèn
 ---
 
 ##### D. Mở Rộng Túi Đồ Dã Ngoại (Backpack Expansion)
-Đồng bộ trực tiếp với [`design/registry/entities.yaml`](file:///mnt/Data/Projects/project-games/design/registry/entities.yaml) và [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md):
+Đồng bộ trực tiếp với [`design/registry/entities.yaml`](../registry/entities.yaml) và [`inventory-system.md`](inventory-system.md):
 1. **Bậc 1 (Lên 40 Ô):** Thực hiện tại Tier 1 Blacksmith — 10 Da Thú + 5 Quặng Đồng, 500 Vàng.
 2. **Bậc 2 (Lên 50 Ô):** Thực hiện tại Tier 2 Blacksmith — 15 Da Cường Lực + 5 Quặng Sắt Đen, 2,000 Vàng.
 3. **Bậc 3 (Lên 60 Ô Tối Đa):** Thực hiện tại Tier 3 Blacksmith — 5 Vảy Đuôi Thiết Giáp Boss + 2 Quặng Hư Không, 8,000 Vàng.
@@ -302,9 +302,9 @@ The `salvage_yield_formula` is defined as:
 
 | Hệ Thống Thượng Nguồn | Bản Tả Thiết Kế (GDD) | Bản Chất Phụ Thuộc | Giao Diện Dữ Liệu Trao Đổi (Interface Contract) |
 | :--- | :--- | :---: | :--- |
-| **Inventory & Item Database** | [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | **Bắt Buộc (Hard)** | Đọc danh mục trang bị, quặng rèn, đá quý; trừ tài nguyên khi rèn; cập nhật cấp độ $+N$, số lỗ ngọc (`GemSockets`) và trạng thái độ bền; quản lý 3 mốc mở rộng ô đồ (30 $\rightarrow$ 60 ô). |
-| **Stagger & Part Breaking** | [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | **Bắt Buộc (Hard)** | Tiếp nhận 4 mảnh vỡ bộ phận rơi từ Boss (Sừng, Vảy Đuôi, Giáp Ngực, Cánh) cùng Linh Hồn Lãnh Chúa (`item_boss_soul_*`) làm nguyên liệu chế tác đồ Epic và Thần Binh Legendary (Boss Soul). |
-| **Attributes Engine (GAS)** | [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | **Bắt Buộc (Hard)** | Cập nhật các giá trị bổ trợ (Attributes Modifiers) khi nhân vật trang bị vũ khí/giáp đã cường hóa hoặc khảm ngọc vào `UAscendantAttributeSet`. |
+| **Inventory & Item Database** | [`inventory-system.md`](inventory-system.md) | **Bắt Buộc (Hard)** | Đọc danh mục trang bị, quặng rèn, đá quý; trừ tài nguyên khi rèn; cập nhật cấp độ $+N$, số lỗ ngọc (`GemSockets`) và trạng thái độ bền; quản lý 3 mốc mở rộng ô đồ (30 $\rightarrow$ 60 ô). |
+| **Stagger & Part Breaking** | [`stagger-system.md`](stagger-system.md) | **Bắt Buộc (Hard)** | Tiếp nhận 4 mảnh vỡ bộ phận rơi từ Boss (Sừng, Vảy Đuôi, Giáp Ngực, Cánh) cùng Linh Hồn Lãnh Chúa (`item_boss_soul_*`) làm nguyên liệu chế tác đồ Epic và Thần Binh Legendary (Boss Soul). |
+| **Attributes Engine (GAS)** | [`attributes-system.md`](attributes-system.md) | **Bắt Buộc (Hard)** | Cập nhật các giá trị bổ trợ (Attributes Modifiers) khi nhân vật trang bị vũ khí/giáp đã cường hóa hoặc khảm ngọc vào `UAscendantAttributeSet`. |
 
 ---
 

@@ -5,13 +5,13 @@
 > **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
 > **Trước đó**: 2026-09-16<br>
 > **Implements Pillar**: Responsive Combat & Seamless Open World MMO Contested Cooperation  
-> **Target Engine**: Unreal Engine 5.7 (Iris Replication System, Gameplay Ability System Replication, Dedicated Server)
+> **Target Engine**: Unreal Engine 5.8 (Iris Replication System, Gameplay Ability System Replication, Dedicated Server)
 
 ---
 
 ## Overview
 
-Hệ thống Đồng Bộ Mạng Thế Giới Mở & Cừu Hận Tranh Chấp (Open World MMO Netcode & Contested Aggro Sync) là trụ cột hạ tầng kỹ thuật và trải nghiệm nhiều người chơi then chốt của Mortal Ascension. Được xây dựng trên nền tảng **Unreal Engine 5.7 Iris Replication System** kết hợp cùng **Gameplay Ability System (GAS) Replication**, hệ thống giải quyết bài toán đồng bộ thời gian thực cho các cuộc đụng độ quy mô lớn dã ngoại mà không sử dụng rào cản phụ bản (No Instanced Dungeons / No Matchmaking Queues). Mọi hành động chiến đấu, di chuyển, tung chiêu thức kỹ năng, tính toán va chạm và bẻ gãy thanh Thể Khí (Posture) đều được điều phối trực tiếp trên bản đồ mở rộng lớn thông qua mô hình **Dedicated Server Authority 100%** theo quyết định kiến trúc [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md).
+Hệ thống Đồng Bộ Mạng Thế Giới Mở & Cừu Hận Tranh Chấp (Open World MMO Netcode & Contested Aggro Sync) là trụ cột hạ tầng kỹ thuật và trải nghiệm nhiều người chơi then chốt của Mortal Ascension. Được xây dựng trên nền tảng **Unreal Engine 5.8 Iris Replication System** kết hợp cùng **Gameplay Ability System (GAS) Replication**, hệ thống giải quyết bài toán đồng bộ thời gian thực cho các cuộc đụng độ quy mô lớn dã ngoại mà không sử dụng rào cản phụ bản (No Instanced Dungeons / No Matchmaking Queues). Mọi hành động chiến đấu, di chuyển, tung chiêu thức kỹ năng, tính toán va chạm và bẻ gãy thanh Thể Khí (Posture) đều được điều phối trực tiếp trên bản đồ mở rộng lớn thông qua mô hình **Dedicated Server Authority 100%** theo quyết định kiến trúc [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md).
 
 Về mặt lối chơi, hệ thống vận hành theo cơ chế **Chiến Đấu Cạnh Tranh Mở (Contested Combat / Open Tagging)**—loại bỏ hoàn toàn khái niệm khóa quái độc quyền (No Kill-Lock). Mọi người chơi và tổ đội đi ngang qua đều có quyền tự do can thiệp vào bất kỳ trận giao tranh nào ngoài tự nhiên. Trọng tâm tương tác nhiều người chơi xoay quanh ba cơ chế cốt lõi:
 1. **Bảng Cừu Hận Động (Dynamic Aggro & Threat Table)**: Quái vật Tinh anh và Thủ lĩnh (Boss) tự động tính toán điểm đe dọa (Threat Score) từ mọi người chơi tham chiến dựa trên tổng sát thương gây ra, lượng sát thương bẻ gãy Posture tích lũy, kỹ năng khiêu khích (Taunt của Vanguard/Templar), và lượng hồi máu hỗ trợ (Healing Threat của Acolyte). AI liên tục tái đánh giá mục tiêu mỗi 1.0 giây hoặc chuyển mục tiêu đột ngột (Target Switching) khi nhận đòn bộc phát lớn.
@@ -55,11 +55,11 @@ Hệ thống Mạng & Cừu Hận phục vụ đồng thời Trụ cột 1 ("Chi
 
 #### 1. Mô Hình Mạng Dedicated Server Authority 100% & Iris Replication Framework
 
-Mọi tương tác trong thế giới mở Mortal Ascension tuân thủ nghiêm ngặt nguyên tắc Server-Authoritative từ [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md):
+Mọi tương tác trong thế giới mở Mortal Ascension tuân thủ nghiêm ngặt nguyên tắc Server-Authoritative từ [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md):
 
 - **Single Source of Truth**: Máy chủ chuyên dụng (Dedicated Server) nắm độc quyền quyền sinh sát—tính toán toàn bộ tọa độ di chuyển, va chạm hitbox/hurtbox, kích hoạt kỹ năng GAS, xác nhận trúng đòn (Hit Registration), khấu trừ máu, bẻ gãy Posture và phát sinh chiến lợi phẩm.
 - **Client Prediction & Server Reconciliation**:
-  - Khi người chơi di chuyển hoặc kích hoạt Lướt né I-frame ([`dash-evasion.md`](file:///mnt/Data/Projects/project-games/design/gdd/dash-evasion.md)), Client giả lập di chuyển tức thì (Zero-latency responsiveness).
+  - Khi người chơi di chuyển hoặc kích hoạt Lướt né I-frame ([`dash-evasion.md`](dash-evasion.md)), Client giả lập di chuyển tức thì (Zero-latency responsiveness).
   - Server kiểm tra tính hợp lệ của vận tốc và va chạm môi trường. Nếu có sai lệch tọa độ vượt quá ngưỡng dung sai $15\text{ cm}$, Server sẽ gửi gói tin điều chỉnh nhẹ nhàng (Soft Reconciliation) kéo nhân vật về đúng vị trí thực tế mà không gây giật màn hình.
 - **Xác Nhận Đòn Đánh (Server-Side Lag Compensation)**:
   - Khi Client tung chiêu, gói tin RPC `ServerRequestCastAbility` mang theo góc ngắm và Timestamp của Client.
@@ -162,13 +162,13 @@ stateDiagram-v2
 
 | Hệ Thống Liên Quan | Chiều Tương Tác | Mô Tả Tương Tác Cụ Thể |
 |---|---|---|
-| [`isometric-controller.md`](file:///mnt/Data/Projects/project-games/design/gdd/isometric-controller.md) | ↔ Song phương | Tọa độ Client Prediction, đồng bộ hướng xoay góc nhìn nghiêng -45°, loại bỏ va chạm thân thể đồng minh |
-| [`combat-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/combat-system.md) | ↔ Song phương | Gửi và xác nhận RPC tung chiêu `ServerRequestCastAbility`, Server lag compensation rewind 200ms |
-| [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | → Downstream | Đồng bộ thanh Posture chung, quản lý cửa sổ độc quyền 1.5s Finisher Execution |
-| [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | ← Upstream | Thuộc tính HP/MP/Stamina được replicate tới đồng đội trong Party HUD qua kênh Reliable |
-| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ← Upstream | Tuân thủ ranh giới đuổi quái `ai_leash_max_distance = 2500 cm`, áp dụng luật Sanctuary và hình phạt Wanted |
-| [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | → Downstream | Dedicated Server sinh túi đồ Instanced Loot Droplet độc quyền vào kho đồ cá nhân người chơi |
-| [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ← Governance | Tuân thủ tuyệt đối kiến trúc Dedicated Server Authority 100%, Iris Replication và chống Combat-Logging |
+| [`isometric-controller.md`](isometric-controller.md) | ↔ Song phương | Tọa độ Client Prediction, đồng bộ hướng xoay góc nhìn nghiêng -45°, loại bỏ va chạm thân thể đồng minh |
+| [`combat-system.md`](combat-system.md) | ↔ Song phương | Gửi và xác nhận RPC tung chiêu `ServerRequestCastAbility`, Server lag compensation rewind 200ms |
+| [`stagger-system.md`](stagger-system.md) | → Downstream | Đồng bộ thanh Posture chung, quản lý cửa sổ độc quyền 1.5s Finisher Execution |
+| [`attributes-system.md`](attributes-system.md) | ← Upstream | Thuộc tính HP/MP/Stamina được replicate tới đồng đội trong Party HUD qua kênh Reliable |
+| [`zone-system.md`](zone-system.md) | ← Upstream | Tuân thủ ranh giới đuổi quái `ai_leash_max_distance = 2500 cm`, áp dụng luật Sanctuary và hình phạt Wanted |
+| [`inventory-system.md`](inventory-system.md) | → Downstream | Dedicated Server sinh túi đồ Instanced Loot Droplet độc quyền vào kho đồ cá nhân người chơi |
+| [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ← Governance | Tuân thủ tuyệt đối kiến trúc Dedicated Server Authority 100%, Iris Replication và chống Combat-Logging |
 
 ## Formulas
 
@@ -225,14 +225,14 @@ party_member_exp = round((base_monster_exp * (1.0 + morale_bonus)) / valid_party
 
 | Hệ Thống | Trạng Thái | Chiều Phụ Thuộc | Điểm Tích Hợp Cụ Thể |
 |---|---|---|---|
-| [`isometric-controller.md`](file:///mnt/Data/Projects/project-games/design/gdd/isometric-controller.md) | ✅ Approved | ↔ Song phương | Client Prediction tọa độ di chuyển, hướng xoay -45°, xuyên thấu thân thể đồng minh |
-| [`combat-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/combat-system.md) | ✅ Approved | ↔ Song phương | RPC `ServerRequestCastAbility`, lag compensation buffer 200ms, hủy bỏ Friendly Fire trong PvE |
-| [`stagger-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/stagger-system.md) | ✅ Approved | → Downstream | Đồng bộ thanh Posture co giãn động, cửa sổ ưu tiên 1.5s Finisher Execution |
-| [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) | ✅ Approved | ← Upstream | Replicate thanh HP/MP/Stamina của đồng đội vào Party HUD |
-| [`zone-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/zone-system.md) | ✅ Approved | ← Upstream | `ai_leash_max_distance = 2500 cm`, kết giới Sanctuary 1000 cm, cơ chế Corpse Run |
-| [`inventory-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/inventory-system.md) | ✅ Approved | → Downstream | Cấp phát túi đồ Instanced Loot Droplet độc quyền vào túi đồ cá nhân |
-| [`merchant-economy.md`](file:///mnt/Data/Projects/project-games/design/gdd/merchant-economy.md) | ✅ Approved | ↔ Song phương | Tương tác giao dịch Server-Authoritative không bị gián đoạn bởi netcode chiến đấu |
-| [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ✅ Accepted | ← Governance | Chuẩn mực Dedicated Server Authority 100%, Iris Replication, chống Combat-Logging |
+| [`isometric-controller.md`](isometric-controller.md) | ✅ Approved | ↔ Song phương | Client Prediction tọa độ di chuyển, hướng xoay -45°, xuyên thấu thân thể đồng minh |
+| [`combat-system.md`](combat-system.md) | ✅ Approved | ↔ Song phương | RPC `ServerRequestCastAbility`, lag compensation buffer 200ms, hủy bỏ Friendly Fire trong PvE |
+| [`stagger-system.md`](stagger-system.md) | ✅ Approved | → Downstream | Đồng bộ thanh Posture co giãn động, cửa sổ ưu tiên 1.5s Finisher Execution |
+| [`attributes-system.md`](attributes-system.md) | ✅ Approved | ← Upstream | Replicate thanh HP/MP/Stamina của đồng đội vào Party HUD |
+| [`zone-system.md`](zone-system.md) | ✅ Approved | ← Upstream | `ai_leash_max_distance = 2500 cm`, kết giới Sanctuary 1000 cm, cơ chế Corpse Run |
+| [`inventory-system.md`](inventory-system.md) | ✅ Approved | → Downstream | Cấp phát túi đồ Instanced Loot Droplet độc quyền vào túi đồ cá nhân |
+| [`merchant-economy.md`](merchant-economy.md) | ✅ Approved | ↔ Song phương | Tương tác giao dịch Server-Authoritative không bị gián đoạn bởi netcode chiến đấu |
+| [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md) | ✅ Accepted | ← Governance | Chuẩn mực Dedicated Server Authority 100%, Iris Replication, chống Combat-Logging |
 
 ---
 

@@ -4,7 +4,7 @@
 > **Author**: Lead Systems Designer & Lead Technical Architect  
 > **Last Updated**: 2026-11-29 (N5 lô 1: C7-A xóa `C11 --> F2` khỏi sơ đồ, chuẩn chữ Berserker chỉ Đại Đao; C10-A xếp Swordmaster & Void Blade vào Hạng Vừa `Medium Leather`); 2026-11-29 (N4, DECISIONS §13: vị trí lò rèn T2/T3); 2026-10-10 (Y1: Dragon Knight bỏ khỏi `Weapon.2H.Heavy` (2026-10-10, Y1, chủ dự án duyệt)); 2026-09-24  
 > **Implements Pillar**: Meaningful Progression, True Skill Expression, High-Risk High-Reward Exploration  
-> **Target Engine**: Unreal Engine 5.7 (Gameplay Ability System, `FFastArraySerializer`, DataTables)
+> **Target Engine**: Unreal Engine 5.8 (Gameplay Ability System, `FFastArraySerializer`, DataTables)
 
 ---
 
@@ -122,14 +122,14 @@ Chỉ xuất hiện trên trang bị Legendary. Thay vì chỉ tăng số liệu
    - Khi Boss vỡ thế, Server chỉ áp dụng giá trị kéo dài thời gian lớn nhất từ người tung đòn bẻ khớp (`Posture Finisher`). Thời gian choáng của Boss bị **khóa cứng trần tối đa ở 3.5 giây** (Base 3.0s + Max 0.5s).
 2. **RULE 2: INSTIGATOR ONLY (Độc Quyền Người Kích Hoạt)**:
    - Áp dụng cho: `prefix_execution_dmg_pct` và `suffix_leech_on_stagger`.
-   - Căn cứ theo [`attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md), chỉ duy nhất **1 người chơi tương tác với tử huyệt (`Socket_Execution`)** thực hiện hoạt ảnh kết liễu `AM_Execute_Boss`. Sát thương kết liễu ($25\% \times (1.0 + \text{Bonus})$) và bùa hồi phục chỉ tính toán trên thuộc tính của Executor. Nhịp độ 3.0s quỳ gối và 1.5s hoạt ảnh bất tử (theo code `PAGameplayAbility_Finisher.h:91`, cập nhật 2026-10-09) được bảo toàn nguyên vẹn 100%.
+   - Căn cứ theo [`attributes-system.md`](attributes-system.md), chỉ duy nhất **1 người chơi tương tác với tử huyệt (`Socket_Execution`)** thực hiện hoạt ảnh kết liễu `AM_Execute_Boss`. Sát thương kết liễu ($25\% \times (1.0 + \text{Bonus})$) và bùa hồi phục chỉ tính toán trên thuộc tính của Executor. Nhịp độ 3.0s quỳ gối và 1.5s hoạt ảnh bất tử (theo code `PAGameplayAbility_Finisher.h:91`, cập nhật 2026-10-09) được bảo toàn nguyên vẹn 100%.
 3. **RULE 3: PERSONAL OUTGOING (Cá Nhân Hóa Đòn Đánh & Trần DoT Toàn Raid)**:
    - Áp dụng cho: `prefix_staggered_target_dmg`, `prefix_armor_pen_pct`, `prefix_all_ele_pct`, và `prefix_dot_bleed`.
    - **Quy chuẩn Chảy Máu (`prefix_dot_bleed` / `GE_Debuff_Bleed`) trong Contested PvE**:
      - *Giới hạn cá nhân*: Tối đa **3 stacks/người chơi** (`AggregateBySource`). Các đòn chém liên hoàn tiếp theo chỉ **làm mới thời lượng về 3.0s (Refresh Duration)**, không cộng dồn thêm stack.
      - *Trần toàn cục (Global Raid Ceiling)*: World Boss chỉ cho phép tối đa **10 nguồn Bleed độc lập** từ 10 người chơi có DPS cao nhất tick đồng thời. Tổng sát thương Bleed toàn raid bị khóa ở **$600\text{ DPS}$ (Base $20\text{ DMG/s}$) $\rightarrow 750\text{ DPS}$ (God-roll $25\text{ DMG/s}$)**, chiếm $<3\%$ tổng DPS của raid 50 người.
      - *Thời gian bảo hộ (Grace Period = 2.0s)*: Mọi instance Bleed khi lọt vào Top-10 trên Boss đều được cấp quyền miễn trừ bị thay thế trong ít nhất 2.0 giây đầu tiên, đảm bảo người chơi **chắc chắn hưởng ít nhất 2 nhịp tick sát thương** ($40\text{--}50\text{ DMG}$), loại bỏ hoàn toàn hiện tượng DoT Ghosting và rung lắc giao diện (UI Fluttering).
-     - *Bảo lưu công trạng nhặt đồ (Atomic Damage Ledger)*: Toàn bộ sát thương Bleed đã tick trong quá khứ được **Server lưu trữ vĩnh viễn $100\%$** vào bảng công trạng cá nhân, bảo đảm quyền lợi xét thưởng nhặt đồ ($\ge 5\%$ Boss Max HP theo [`ADR-0001`](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md)) kể cả khi hiệu ứng sau đó bị thay thế.
+     - *Bảo lưu công trạng nhặt đồ (Atomic Damage Ledger)*: Toàn bộ sát thương Bleed đã tick trong quá khứ được **Server lưu trữ vĩnh viễn $100\%$** vào bảng công trạng cá nhân, bảo đảm quyền lợi xét thưởng nhặt đồ ($\ge 5\%$ Boss Max HP theo [`ADR-0001`](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md)) kể cả khi hiệu ứng sau đó bị thay thế.
 4. **RULE 4: EVENT DR (Suy Giảm Theo Sự Kiện Đồng Thời)**:
    - Áp dụng cho: `suffix_parry_posture_reflect`.
    - Kích hoạt theo từng cú Perfect Parry riêng lẻ. Nếu nhiều người chơi cùng phản đòn 1 đòn quét diện rộng (AoE) của Boss trong cùng cửa sổ 1.0s, sát thương phản Posture suy giảm theo tỷ lệ: $100\% \rightarrow 50\% \rightarrow 25\%$ cho các đòn tiếp theo, chống việc Boss bị vỡ thế tức thì.
@@ -481,7 +481,7 @@ Khi người chơi mặc một món trang bị vào khung Paperdoll:
 
 ## 9. Phụ Lục Kỹ Thuật & Cập Nhật Thực Thể (Registry Entities)
 
-Các thực thể mới được đăng ký chính thức vào [`design/registry/entities.yaml`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/registry/entities.yaml):
+Các thực thể mới được đăng ký chính thức vào [`design/registry/entities.yaml`](../registry/entities.yaml):
 
 ```yaml
   # ─── ITEMIZATION & WEAPON ARCHETYPES ─────────────────────────────
@@ -583,7 +583,7 @@ Các thực thể mới được đăng ký chính thức vào [`design/registry
 ## 10. Quy Chuẩn Nhận Diện Thị Giác (Visual Identification Rules)
 
 > **Phụ trách**: Lead Technical Art Director  
-> **Tham chiếu**: [`design/art/art-bible.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/art/art-bible.md) (Mục 1, 2, 4) & [`references/anti-ai-craft-guide.md`](file:///home/kenzings/.gemini/config/skills/game-art-studio/references/anti-ai-craft-guide.md)  
+> **Tham chiếu**: [`design/art/art-bible.md`](../art/art-bible.md) (Mục 1, 2, 4) & [chuẩn vẽ icon và khung độ hiếm](../art/pixel-asset-specifications.md)<br>
 > **Mục tiêu**: Thiết lập hệ thống mã màu, hiệu ứng hạt Niagara, và cơ chế chuyển đổi Palette LUT cho 5 Độ Hiếm (Common $\rightarrow$ Legendary) đảm bảo tính thẩm mỹ HD-2D, chống nhầm lẫn với cơ chế chiến đấu, tối ưu hóa hiệu năng MMO, và hỗ trợ người chơi mù màu (Colorblind Accessibility).
 
 ---

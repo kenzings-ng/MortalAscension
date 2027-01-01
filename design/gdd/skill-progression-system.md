@@ -59,7 +59,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 
 > [!IMPORTANT]
 > **Quy Chuẩn Hai Thang Độ Hiếm Phân Biệt**:
-> - **Thang Độ Hiếm Trang Bị (5 Bậc)**: `Common` $\rightarrow$ `Uncommon` $\rightarrow$ `Rare` $\rightarrow$ `Epic` $\rightarrow$ `Legendary` (theo chuẩn [`itemization.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/itemization.md)).
+> - **Thang Độ Hiếm Trang Bị (5 Bậc)**: `Common` $\rightarrow$ `Uncommon` $\rightarrow$ `Rare` $\rightarrow$ `Epic` $\rightarrow$ `Legendary` (theo chuẩn [`itemization.md`](itemization.md)).
 > - **Thang Độ Hiếm Sách Kỹ Năng & Quyển Trục (4 Bậc)**: `Normal` $\rightarrow$ `Rare` $\rightarrow$ `Epic` $\rightarrow$ `Mythic` (theo chuẩn hệ thống kỹ năng dưới đây). Hai thang này hoạt động độc lập và không dùng chung phân cấp.
 
 #### A. Sách Kỹ Năng Chiến Đấu (`USkillBookItemDefinition`):
@@ -71,7 +71,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 * `EItemRarity SkillRarity`: 4 bậc (`Normal`, `Rare`, `Epic`, `Mythic`).
 
 #### B. Quyển Trục Chuyển Chức (`UClassPromotionScrollDefinition`):
-Định nghĩa vật phẩm thăng tiến Bậc chức nghiệp (theo [`advanced-classes.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/design/gdd/advanced-classes.md)):
+Định nghĩa vật phẩm thăng tiến Bậc chức nghiệp (theo [`advanced-classes.md`](advanced-classes.md)):
 * `FName ScrollID`: Tên định danh của Quyển Trục.
 * `FGameplayTag TargetClassTag`: Thẻ chức nghiệp đích sau khi thăng chức (VD: `Class.Line.Guard.DragonKnight`).
 * `TArray<FGameplayTag> AllowedSourceClassTags`: Danh sách các class nguồn hợp lệ được phép thăng lên class này (VD: `[Class.Line.Guard.Templar, Class.Line.Guard.Berserker]`).
@@ -115,7 +115,7 @@ Mỗi chức nghiệp khi được khởi tạo hoặc mở khóa trong thế gi
 
 ## Formulas & Resource Costs
 
-Tham chiếu trực tiếp từ [`design/gdd/attributes-system.md`](file:///mnt/Data/Projects/project-games/design/gdd/attributes-system.md) (Base Mana = 100, Base Stamina = 100, Posture = 100):
+Tham chiếu trực tiếp từ [`design/gdd/attributes-system.md`](attributes-system.md) (Base Mana = 100, Base Stamina = 100, Posture = 100):
 
 ### 1. Chi Phí Tài Nguyên Kỹ Năng
 

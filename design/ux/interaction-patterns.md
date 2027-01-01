@@ -5,18 +5,18 @@
 > **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
 > **Previous**: 2026-11-30 (DECISIONS §13: bỏ nhãn dark fantasy palette chung); 2026-09-16<br>
 > **Version**: 1.0  
-> **Engine**: Unreal Engine 5.7  
+> **Engine**: Unreal Engine 5.8<br>
 > **UI Framework**: Unreal Motion Graphics (UMG) + CommonUI Plugin  
 > **Related Documents**:
-> - [`design/art/art-bible.md`](file:///mnt/Data/Projects/project-games/design/art/art-bible.md) — Visual standards, core & UI palette, typography, ornamentation (biome palettes in `design/art/pixel-art-asset-standard.md` §04)
-> - [`design/accessibility-requirements.md`](file:///mnt/Data/Projects/project-games/design/accessibility-requirements.md) — Standard Tier commitments
-> - [`design/gdd/combat-hud.md`](file:///mnt/Data/Projects/project-games/design/gdd/combat-hud.md) — Combat HUD GDD
+> - [`design/art/art-bible.md`](../art/art-bible.md) — Visual standards, core & UI palette, typography, ornamentation (biome palettes in `design/art/pixel-art-asset-standard.md` §04)
+> - [`design/accessibility-requirements.md`](../accessibility-requirements.md) — Standard Tier commitments
+> - [`design/gdd/combat-hud.md`](../gdd/combat-hud.md) — Combat HUD GDD
 
 ---
 
 ## 1. Introduction & CommonUI Architecture
 
-This interaction pattern library serves as the single source of truth for all user interaction behaviors in *Mortal Ascension*. All UI widgets are built on Unreal Engine 5.7 **CommonUI** to guarantee seamless input switching between Keyboard/Mouse and Gamepads, deterministic focus management, and automatic back-stack navigation.
+This interaction pattern library serves as the single source of truth for all user interaction behaviors in *Mortal Ascension*. All UI widgets are built on Unreal Engine 5.8 **CommonUI** to guarantee seamless input switching between Keyboard/Mouse and Gamepads, deterministic focus management, and automatic back-stack navigation.
 
 ### Core CommonUI Base Classes Used:
 - `UCommonUserWidget`: Base for all non-interactive visual containers.

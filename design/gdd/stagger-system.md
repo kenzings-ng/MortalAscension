@@ -132,7 +132,7 @@ $$\text{PartHealth}_{\text{Max}} = \text{MaxHealth}_{\text{Boss}} \times \text{P
   - Boss lập tức bị hủy Montage bay lượn, rơi tự do xuống sàn đấu với hiệu ứng va chạm chấn động (Crash Landing Montage), mở ra cửa sổ Execution 3.0s dưới mặt đất.
 - **Bị Quái Phụ Tấn Công Khi Đang Làm Hoạt Ảnh Kết Liễu:**
   - Chuỗi kết liễu 1.5s cấp thẻ `State.Invulnerable` tuyệt đối, mọi đòn tấn công của quái đệ (Minions) đi xuyên qua người chơi không gây sát thương hay ngắt chiêu.
-- **Tranh Chấp Đòn Kết Liễu Giữa Nhiều Người Chơi ([ADR-0001](file:///mnt/Data/Projects/project-games/docs/architecture/adr-0001-open-world-mmo-combat-networking.md)):**
+- **Tranh Chấp Đòn Kết Liễu Giữa Nhiều Người Chơi ([ADR-0001](../../docs/architecture/adr-0001-open-world-mmo-combat-networking.md)):**
   - Trong 1,5 giây đầu, người gây vỡ thế có quyền kết liễu riêng. Nếu người này chết hoặc bị khống chế cứng, [quy tắc vùng](zone-system.md) mở quyền sớm. Khi thi triển vẫn phải ở trong 250 cm.
   - Sau 1,5 giây, nếu chưa ai kết liễu, quyền mở cho mọi người tham chiến đến hết giây thứ ba. Máy chủ xác thực theo thứ tự nhận yêu cầu.
   - Bất kỳ người chơi nào khác kích hoạt tương tác kết liễu trong lúc người đầu tiên đang thi triển hoạt ảnh sẽ tự động chuyển sang hoạt ảnh bồi đòn phối hợp (Contested Assist Strike) gây thêm 5% sát thương phụ mà không làm glitch hoạt ảnh.

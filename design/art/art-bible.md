@@ -2,7 +2,7 @@
 
 > **Status**: Approved (Sections 1–4: Visual Identity Foundation)  
 > **Target Aesthetic**: 2.5D Isometric HD-2D (PaperZD Pixel Art Sprites + 3D Volumetric Lighting)  
-> **Engine**: Unreal Engine 5.7 (Lumen, Niagara VFX, Paper2D/PaperZD)  
+> **Engine**: Unreal Engine 5.8 (Lumen, Niagara VFX, Paper2D/PaperZD)<br>
 > **Last Updated**: 2027-01-01 (UI/HUD, DECISIONS §13)<br>
 > **Trước đó**: 2026-11-30 (DECISIONS §13: hướng màu theo từng vùng, bỏ tông u tối chung); 2026-11-29 (N4, DECISIONS §13: bỏ Lửa Trại, ánh sáng an toàn gắn với Tòa Thành); 2026-09-16<br>
 > **Core References**: *Octopath Traveler*, *Triangle Strategy*, *Hades*, *Dark Souls* *(chỉ tham khảo trọng lượng đòn đánh và giáp thép, không lấy tông màu)*  
