@@ -1,5 +1,6 @@
 """Regression checks for the retired gallery. All tool output stays in a sandbox."""
 
+import json
 import os
 from pathlib import Path
 import re
@@ -77,11 +78,34 @@ class LegacyArtCleanupTests(unittest.TestCase):
             ("--armor", "Armor/ARM_Arcanist_01_Scholar_Tunic.png"),
         ):
             with self.subTest(mode=mode):
-                # Relative input also works when the temp directory is on another drive.
-                name = Path(source).name
-                shutil.copyfile(ROOT / "Content/Art" / source, self.sandbox / name)
-                self.cli(EXPORT, mode, "-i", name, "-o", "out")
-                self.assertTrue((self.sandbox / "out" / name).is_file())
+                path = ROOT / "Content/Art" / source
+                self.cli(EXPORT, mode, "-i", path, "-o", "out")
+                out = self.sandbox / "out"
+                self.assertTrue((out / path.name).is_file())
+                meta = json.loads((out / (path.stem + "_meta.json")).read_text(encoding="utf-8"))
+                self.assertEqual((self.sandbox / meta["source_legacy_path"]).resolve(), path)
+
+    def test_aseprite_rework_reports_failure_for_single_and_mixed_batch(self):
+        invalid = ROOT / "Art_Gallery/vanguard_design_sheet_16x16.png"
+        for mode, source in (
+            ("--weapons", "Weapons/WPN_Acolyte_01_Holy_War_Mace.png"),
+            ("--armor", "Armor/ARM_Arcanist_01_Scholar_Tunic.png"),
+        ):
+            with self.subTest(mode=mode):
+                src = self.sandbox / mode[2:]
+                src.mkdir()
+                out = self.sandbox / (mode[2:] + "-out")
+                bad = src / "Bad_32x32_native.png"
+                shutil.copyfile(invalid, bad)
+                result = self.cli(EXPORT, mode, "-i", bad, "-o", out, status=1)
+                self.assertIn("REWORK_REQUIRED", result.stdout)
+                self.assertFalse(out.exists())
+                shutil.copyfile(ROOT / "Content/Art" / source, src / "Good_32x32_native.png")
+                result = self.cli(EXPORT, mode, "-i", src.name, "-o", out, status=1)
+                self.assertIn("1 PASS, 1 REWORK_REQUIRED", result.stdout)
+                self.assertEqual(len(list(out.glob("*Good*.png"))), 1)
+                self.assertEqual(len(list(out.glob("*Good*_meta.json"))), 1)
+                self.assertEqual(list(out.glob("*Bad*")), [])
 
     def test_golem_scripts_fail_before_writing_without_master(self):
         for script in SPINE_SCRIPTS:

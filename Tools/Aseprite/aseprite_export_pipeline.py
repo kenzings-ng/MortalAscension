@@ -209,6 +209,15 @@ def export_file(input_path, output_dir, sheet_name=None):
     print(f"✅ Đã xuất Metadata:   {out_meta_json}")
     return True
 
+def source_path_for_metadata(input_path):
+    """Keep relative paths where possible, including when invoked outside the repo."""
+    try:
+        return os.path.relpath(input_path)
+    except ValueError:
+        # Windows cannot express a path relative to a different drive or share.
+        return os.path.abspath(input_path)
+
+
 def validate_and_process_weapon(input_path, output_dir):
     """
     Validates a native 32x32 static weapon PNG against Art Gate criteria
@@ -219,6 +228,7 @@ def validate_and_process_weapon(input_path, output_dir):
     out_name = f"WPN_{clean_name}.png" if not clean_name.startswith("WPN_") else f"{clean_name}.png"
     out_path = os.path.join(output_dir, out_name)
     meta_path = os.path.join(output_dir, f"{os.path.splitext(out_name)[0]}_meta.json")
+    source_path = source_path_for_metadata(input_path)
 
     with Image.open(input_path) as img:
         w, h = img.size
@@ -263,7 +273,7 @@ def validate_and_process_weapon(input_path, output_dir):
             "colors": num_colors,
             "bounding_box": list(bbox) if bbox else [],
             "art_gate_status": "APPROVED",
-            "source_legacy_path": os.path.relpath(input_path),
+            "source_legacy_path": source_path,
             "target_engine_path": f"/Game/Art/Weapons/{os.path.splitext(out_name)[0]}"
         }
         with open(meta_path, "w", encoding="utf-8") as f:
@@ -334,6 +344,7 @@ def validate_and_process_armor(input_path, output_dir, rework=False):
     out_name = ARMOR_NAME_MAPPING.get(fname, f"ARM_{fname}" if not fname.startswith("ARM_") else fname)
     out_path = os.path.join(output_dir, out_name)
     meta_path = os.path.join(output_dir, f"{os.path.splitext(out_name)[0]}_meta.json")
+    source_path = source_path_for_metadata(input_path)
 
     if rework:
         img = rework_armor_to_32x32(input_path)
@@ -385,7 +396,7 @@ def validate_and_process_armor(input_path, output_dir, rework=False):
         "colors": num_colors,
         "bounding_box": list(bbox) if bbox else [],
         "art_gate_status": "APPROVED",
-        "source_legacy_path": os.path.relpath(input_path),
+        "source_legacy_path": source_path,
         "target_engine_path": f"/Game/Art/Armor/{os.path.splitext(out_name)[0]}"
     }
     with open(meta_path, "w", encoding="utf-8") as f:
@@ -634,13 +645,14 @@ def main():
                     print(f"  [{status}] {os.path.basename(f)}: {', '.join(issues)}")
                     fail_cnt += 1
             print(f"Hoàn thành kiểm tra áo giáp: {pass_cnt} PASS, {fail_cnt} REWORK_REQUIRED.")
+            return int(fail_cnt > 0)
         else:
             success, status, issues, out_p, meta_p = validate_and_process_armor(target, out_dir, rework=args.rework)
             if success:
                 print(f"  [PASS] {target} -> {out_p}")
             else:
                 print(f"  [{status}] {target}: {', '.join(issues)}")
-        return
+        return int(not success)
 
     if args.weapons:
         target = args.input
@@ -664,13 +676,14 @@ def main():
                     print(f"  [REWORK_REQUIRED] {os.path.basename(f)}: {', '.join(issues)}")
                     fail_cnt += 1
             print(f"Hoàn thành: {pass_cnt} PASS, {fail_cnt} REWORK_REQUIRED.")
+            return int(fail_cnt > 0)
         else:
             success, status, issues, out_p, meta_p = validate_and_process_weapon(target, out_dir)
             if success:
                 print(f"  [PASS] {target} -> {out_p}")
             else:
                 print(f"  [{status}] {target}: {', '.join(issues)}")
-        return
+        return int(not success)
 
     target = args.input or "Tools/Aseprite/templates"
     if args.batch or os.path.isdir(target):
@@ -682,5 +695,5 @@ def main():
         export_file(target, args.output_dir, args.sheet_name)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
 

@@ -18,5 +18,5 @@ Tên từng ảnh nằm trong [commit xoá ảnh](https://github.com/kenzings-ng
 
 - Chọn mẫu đã được duyệt theo [quyết định mỹ thuật](../../production/DECISIONS.md) và [đặc tả pixel](../../design/art/pixel-asset-specifications.md). Với môi trường, xem [chuẩn môi trường](../../design/art/pixel-art-asset-standard.md) và [mẫu Ashen](../../design/art/approved-samples/ashen/README.md).
 - Chạy `python Scripts/setup_art_gallery.py` để lập chỉ mục các trang duyệt hiện hành. Không dùng kho này làm moodboard, ảnh đầu vào hay nguồn nhập vào Unreal.
-- Với `Tools/Aseprite/aseprite_export_pipeline.py`, chỉ rõ `--input` khi dùng `--weapons` hoặc `--armor`. Chế độ thư mục cho vũ khí đọc `*_32x32_native.png`.
+- Với `Tools/Aseprite/aseprite_export_pipeline.py`, chỉ rõ `--input` khi dùng `--weapons` hoặc `--armor`. Chế độ thư mục cho vũ khí đọc `*_32x32_native.png`. Nếu có ảnh `REWORK_REQUIRED`, lệnh trả mã 1. Ảnh đạt vẫn được xuất kèm metadata. Khi ảnh ở ổ đĩa khác trên Windows, metadata lưu đường dẫn tuyệt đối. Kiểm tra đường dẫn này trước khi chia sẻ.
 - Các script tách Stone Golem trong `Tools/Spine/` yêu cầu `--master` trỏ đến PNG 1024×1024 đã duyệt có tư thế khớp mặt nạ. Kiểm tra lại các vùng cắt nếu đổi hình. Kích thước đúng chưa bảo đảm tư thế đúng.
