@@ -209,6 +209,15 @@ def export_file(input_path, output_dir, sheet_name=None):
     print(f"✅ Đã xuất Metadata:   {out_meta_json}")
     return True
 
+def source_path_for_metadata(input_path):
+    """Keep relative paths where possible, including when invoked outside the repo."""
+    try:
+        return os.path.relpath(input_path)
+    except ValueError:
+        # Windows cannot express a path relative to a different drive or share.
+        return os.path.abspath(input_path)
+
+
 def validate_and_process_weapon(input_path, output_dir):
     """
     Validates a native 32x32 static weapon PNG against Art Gate criteria
@@ -219,6 +228,7 @@ def validate_and_process_weapon(input_path, output_dir):
     out_name = f"WPN_{clean_name}.png" if not clean_name.startswith("WPN_") else f"{clean_name}.png"
     out_path = os.path.join(output_dir, out_name)
     meta_path = os.path.join(output_dir, f"{os.path.splitext(out_name)[0]}_meta.json")
+    source_path = source_path_for_metadata(input_path)
 
     with Image.open(input_path) as img:
         w, h = img.size
@@ -263,7 +273,7 @@ def validate_and_process_weapon(input_path, output_dir):
             "colors": num_colors,
             "bounding_box": list(bbox) if bbox else [],
             "art_gate_status": "APPROVED",
-            "source_legacy_path": os.path.relpath(input_path),
+            "source_legacy_path": source_path,
             "target_engine_path": f"/Game/Art/Weapons/{os.path.splitext(out_name)[0]}"
         }
         with open(meta_path, "w", encoding="utf-8") as f:
@@ -334,6 +344,7 @@ def validate_and_process_armor(input_path, output_dir, rework=False):
     out_name = ARMOR_NAME_MAPPING.get(fname, f"ARM_{fname}" if not fname.startswith("ARM_") else fname)
     out_path = os.path.join(output_dir, out_name)
     meta_path = os.path.join(output_dir, f"{os.path.splitext(out_name)[0]}_meta.json")
+    source_path = source_path_for_metadata(input_path)
 
     if rework:
         img = rework_armor_to_32x32(input_path)
@@ -385,7 +396,7 @@ def validate_and_process_armor(input_path, output_dir, rework=False):
         "colors": num_colors,
         "bounding_box": list(bbox) if bbox else [],
         "art_gate_status": "APPROVED",
-        "source_legacy_path": os.path.relpath(input_path),
+        "source_legacy_path": source_path,
         "target_engine_path": f"/Game/Art/Armor/{os.path.splitext(out_name)[0]}"
     }
     with open(meta_path, "w", encoding="utf-8") as f:
@@ -568,7 +579,7 @@ def process_paperdoll(input_path, output_dir):
 
 def main():
     parser = argparse.ArgumentParser(description="Aseprite Batch Exporter for Project Ascendant")
-    parser.add_argument("--input", "-i", help="Đường dẫn file .aseprite hoặc thư mục")
+    parser.add_argument("--input", "-i", help="Tệp .aseprite, PNG hoặc thư mục nguồn. Bắt buộc với --armor và --weapons.")
     parser.add_argument("--output-dir", "-o", default="Content/Art/Characters/MasterRigs/Exported", help="Thư mục xuất xưởng")
     parser.add_argument("--sheet-name", "-n", help="Tên file spritesheet")
     parser.add_argument("--batch", "-b", action="store_true", help="Xử lý hàng loạt toàn bộ file trong thư mục")
@@ -577,6 +588,14 @@ def main():
     parser.add_argument("--paperdoll", "-p", action="store_true", help="Chuẩn hóa các layer Paperdoll legacy theo master rig (128x128, pivot 64,114, waist Y=80) qua Art Gate")
     parser.add_argument("--rework", "-r", action="store_true", help="Áp dụng quy trình tái thiết pixel-art 32x32 cho tài sản cần sửa đổi")
     args = parser.parse_args()
+
+    if args.armor or args.weapons:
+        if not args.input:
+            parser.error("--armor and --weapons require an explicit --input PNG or directory")
+        if not os.path.isdir(args.input) and not (
+            os.path.isfile(args.input) and args.input.lower().endswith(".png")
+        ):
+            parser.error(f"--input must be an existing PNG or directory: {args.input}")
 
     if args.paperdoll:
         target = args.input or "Content/art/characters/paperdoll"
@@ -605,10 +624,15 @@ def main():
         return
 
     if args.armor:
-        target = args.input or "Art_Gallery/legacy/armor"
+        target = args.input
         out_dir = args.output_dir if args.output_dir != "Content/Art/Characters/MasterRigs/Exported" else "Content/Art/Armor"
         if os.path.isdir(target):
-            files = sorted([os.path.join(target, f) for f in os.listdir(target) if f.endswith(".png")])
+            files = sorted(
+                entry.path for entry in os.scandir(target)
+                if entry.is_file() and entry.name.endswith(".png")
+            )
+            if not files:
+                parser.error(f"No *.png files in {target}")
             print(f"Bắt đầu xử lý {len(files)} tài sản áo giáp (rework={args.rework})...")
             pass_cnt = 0
             fail_cnt = 0
@@ -621,19 +645,25 @@ def main():
                     print(f"  [{status}] {os.path.basename(f)}: {', '.join(issues)}")
                     fail_cnt += 1
             print(f"Hoàn thành kiểm tra áo giáp: {pass_cnt} PASS, {fail_cnt} REWORK_REQUIRED.")
+            return int(fail_cnt > 0)
         else:
             success, status, issues, out_p, meta_p = validate_and_process_armor(target, out_dir, rework=args.rework)
             if success:
                 print(f"  [PASS] {target} -> {out_p}")
             else:
                 print(f"  [{status}] {target}: {', '.join(issues)}")
-        return
+        return int(not success)
 
     if args.weapons:
-        target = args.input or "Art_Gallery/legacy/weapons"
+        target = args.input
         out_dir = args.output_dir if args.output_dir != "Content/Art/Characters/MasterRigs/Exported" else "Content/Art/Weapons"
         if os.path.isdir(target):
-            files = sorted([os.path.join(target, f) for f in os.listdir(target) if f.endswith("_32x32_native.png")])
+            files = sorted(
+                entry.path for entry in os.scandir(target)
+                if entry.is_file() and entry.name.endswith("_32x32_native.png")
+            )
+            if not files:
+                parser.error(f"No *_32x32_native.png files in {target}")
             print(f"Bắt đầu xử lý {len(files)} vũ khí tĩnh 32x32...")
             pass_cnt = 0
             fail_cnt = 0
@@ -646,13 +676,14 @@ def main():
                     print(f"  [REWORK_REQUIRED] {os.path.basename(f)}: {', '.join(issues)}")
                     fail_cnt += 1
             print(f"Hoàn thành: {pass_cnt} PASS, {fail_cnt} REWORK_REQUIRED.")
+            return int(fail_cnt > 0)
         else:
             success, status, issues, out_p, meta_p = validate_and_process_weapon(target, out_dir)
             if success:
                 print(f"  [PASS] {target} -> {out_p}")
             else:
                 print(f"  [{status}] {target}: {', '.join(issues)}")
-        return
+        return int(not success)
 
     target = args.input or "Tools/Aseprite/templates"
     if args.batch or os.path.isdir(target):
@@ -664,5 +695,5 @@ def main():
         export_file(target, args.output_dir, args.sheet_name)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
 

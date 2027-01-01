@@ -3,14 +3,10 @@ import os
 import numpy as np
 from PIL import Image, ImageDraw
 
-MASTER_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
-master = Image.open(MASTER_PATH).convert("RGBA")
-
-# Chroma key residue removal
-arr = np.array(master)
-chroma = (arr[:, :, 3] > 0) & (arr[:, :, 0] > 110) & (arr[:, :, 2] > 110) & (arr[:, :, 1] < 45)
-arr[chroma] = [0, 0, 0, 0]
-clean_master = Image.fromarray(arr)
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
 
 PARTS_POLYS = {
     "head": [
@@ -66,33 +62,43 @@ DRAW_ORDER = [
     "arm_upper_r", "shoulder_r", "arm_lower_r"
 ]
 
-os.makedirs("Content/art/characters/boss/spine/clean_parts", exist_ok=True)
-extracted = {}
 
-for name in DRAW_ORDER:
-    poly = PARTS_POLYS[name]
-    mask = Image.new("L", clean_master.size, 0)
-    ImageDraw.Draw(mask).polygon(poly, fill=255)
-    
-    part = Image.new("RGBA", clean_master.size, (0, 0, 0, 0))
-    part.paste(clean_master, (0, 0), mask)
-    
-    bbox = part.getbbox()
-    if bbox:
-        cropped = part.crop(bbox)
-        w_scaled = max(1, cropped.width // 2)
-        h_scaled = max(1, cropped.height // 2)
-        scaled = cropped.resize((w_scaled, h_scaled), Image.Resampling.LANCZOS)
-        scaled.save(f"Content/art/characters/boss/spine/clean_parts/{name}.png")
-        extracted[name] = {"bbox": bbox, "scaled": scaled, "w": w_scaled, "h": h_scaled}
+if __name__ == "__main__":
+    master = read_master()
 
-comp = Image.new("RGBA", (600, 600), (0, 0, 0, 0))
-for name in DRAW_ORDER:
-    p = extracted[name]
-    orig_x0, orig_y0 = p["bbox"][0], p["bbox"][1]
-    pos_x = 300 + (orig_x0 - 512) // 2
-    pos_y = 520 + (orig_y0 - 950) // 2
-    comp.paste(p["scaled"], (pos_x, pos_y), p["scaled"])
+    # Chroma key residue removal
+    arr = np.array(master)
+    chroma = (arr[:, :, 3] > 0) & (arr[:, :, 0] > 110) & (arr[:, :, 2] > 110) & (arr[:, :, 1] < 45)
+    arr[chroma] = [0, 0, 0, 0]
+    clean_master = Image.fromarray(arr)
 
-comp.save("Content/art/characters/boss/spine/clean_parts_recomposite.png")
-print("Saved ultra-clean recomposite!")
+    os.makedirs("Content/art/characters/boss/spine/clean_parts", exist_ok=True)
+    extracted = {}
+
+    for name in DRAW_ORDER:
+        poly = PARTS_POLYS[name]
+        mask = Image.new("L", clean_master.size, 0)
+        ImageDraw.Draw(mask).polygon(poly, fill=255)
+
+        part = Image.new("RGBA", clean_master.size, (0, 0, 0, 0))
+        part.paste(clean_master, (0, 0), mask)
+
+        bbox = part.getbbox()
+        if bbox:
+            cropped = part.crop(bbox)
+            w_scaled = max(1, cropped.width // 2)
+            h_scaled = max(1, cropped.height // 2)
+            scaled = cropped.resize((w_scaled, h_scaled), Image.Resampling.LANCZOS)
+            scaled.save(f"Content/art/characters/boss/spine/clean_parts/{name}.png")
+            extracted[name] = {"bbox": bbox, "scaled": scaled, "w": w_scaled, "h": h_scaled}
+
+    comp = Image.new("RGBA", (600, 600), (0, 0, 0, 0))
+    for name in DRAW_ORDER:
+        p = extracted[name]
+        orig_x0, orig_y0 = p["bbox"][0], p["bbox"][1]
+        pos_x = 300 + (orig_x0 - 512) // 2
+        pos_y = 520 + (orig_y0 - 950) // 2
+        comp.paste(p["scaled"], (pos_x, pos_y), p["scaled"])
+
+    comp.save("Content/art/characters/boss/spine/clean_parts_recomposite.png")
+    print("Saved ultra-clean recomposite!")

@@ -1,5 +1,7 @@
 # Chính Sách Di Chuyển & Chuẩn Hóa Tài Nguyên Mỹ Thuật (Art Migration Policy)
 
+> **Cập nhật 2027-01-01** — Chủ dự án đã duyệt xoá [327 ảnh legacy](../../Art_Gallery/legacy/README.md), kể cả ngoại lệ một lần cho `REWORK`. Các tên tệp và hướng dẫn di chuyển lô này bên dưới chỉ còn giá trị lịch sử. Không dùng chúng làm mẫu vẽ hoặc đầu vào công cụ.
+
 > **Tài liệu**: `production/art/art-migration-policy.md`  
 > **Phiên bản**: 1.0.0 (Package 0 — Production Baseline `481106e`)  
 > **Áp dụng cho**: Toàn bộ tài sản đồ họa tiền kỳ, mẫu thử Vertical Slice và tài nguyên mới nhập vào Project Ascendant.

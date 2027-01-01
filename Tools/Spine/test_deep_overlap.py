@@ -3,14 +3,10 @@ import os
 import numpy as np
 from PIL import Image, ImageDraw
 
-MASTER_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
-master = Image.open(MASTER_PATH).convert("RGBA")
-
-# Chroma key residue removal
-arr = np.array(master)
-chroma = (arr[:, :, 3] > 0) & (arr[:, :, 0] > 110) & (arr[:, :, 2] > 110) & (arr[:, :, 1] < 45)
-arr[chroma] = [0, 0, 0, 0]
-clean_master = Image.fromarray(arr)
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
 
 # DEEP OVERLAP POLYGONS
 # Every child piece extends 40-80 pixels DEEPER into its parent socket!
@@ -72,4 +68,14 @@ DEEP_POLYS = {
     ]
 }
 
-print("Deep overlap polygons defined.")
+
+if __name__ == "__main__":
+    master = read_master()
+
+    # Chroma key residue removal
+    arr = np.array(master)
+    chroma = (arr[:, :, 3] > 0) & (arr[:, :, 0] > 110) & (arr[:, :, 2] > 110) & (arr[:, :, 1] < 45)
+    arr[chroma] = [0, 0, 0, 0]
+    clean_master = Image.fromarray(arr)
+
+    print("Deep overlap polygons defined.")
