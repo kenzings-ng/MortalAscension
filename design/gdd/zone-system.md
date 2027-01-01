@@ -74,8 +74,8 @@ Mỗi Tòa Thành (Citadel) là một trung tâm kiên cố đại diện cho t�
    * Người chơi đạt ngưỡng nhận hòm đồ riêng độc lập trên máy chủ; không có tình trạng tranh cướp nhặt đồ vật lý (No Ninja Looting).
 3. **Thanh Posture Chung & Quyền Kết Liễu (Execution)**:
    * Thanh Posture của Boss là thanh chung duy nhất, tự động scale theo số lượng người tham chiến: $Posture_{max} = BasePosture \times [1 + 0.35 \times (N_{combatants} - 1)]$.
-   * **Cửa Sổ Ưu Tiên 1.5s Cho Finisher**: Khi thanh Posture bị bẻ gãy (mở cửa sổ Stagger 3.0s), trong 1.5s đầu tiên, chỉ duy nhất người chơi tung đòn bẻ gãy cuối cùng (Posture Break Finisher) mới nhìn thấy nút bấm Execution (gây 25% Max HP của Boss).
-   * **Mở Tự Do Sau 1.5s**: Nếu sau 1.5s Finisher chưa bấm, nút bấm Execution kích hoạt công khai cho toàn bộ người chơi tham chiến. Bất kỳ ai bấm sau người đầu tiên tự động chuyển thành đòn bồi trợ (*Contested Assist Strike*) gây thêm 5% sát thương phụ.
+   * **Ưu tiên kết liễu** — Khi Posture đạt 100%, trong 1,5 giây đầu của cửa sổ 3 giây, chỉ người gây vỡ thế có quyền kết liễu. Xem ngoại lệ mất quyền sớm bên dưới. Gợi ý và thi triển yêu cầu ở trong 250 cm. Đòn chính rút 25% Max HP của boss.
+   * **Mở quyền sau 1,5 giây** — Nếu chưa ai kết liễu, mọi người tham chiến đều có quyền đến hết cửa sổ. Vẫn áp dụng điều kiện khoảng cách 250 cm. Lệnh bồi trong hoạt ảnh kết liễu chuyển thành *Contested Assist Strike*, gây thêm 5% sát thương phụ.
 4. **Cân Bằng Độ Khó Động (Dynamic Difficulty Scaling - DDS)**:
    * Máu Boss tự động scale: $HP_{max} = BaseHP \times [1 + 0.50 \times (N_{combatants} - 1)]$.
    * Cơ chế Kháng Đám Đông (Anti-Zerg): Khi có $\ge 4$ người tham chiến, Boss giảm 30% thời gian bị khống chế/đẩy lùi; khi $\ge 8$ người, giảm 50% và tăng tốc độ xoay chuyển hướng đòn đánh.
@@ -251,8 +251,8 @@ The `pvp_victim_gold_loss` formula is defined as:
 - **Nếu người chơi bị quái vật tấn công khi đang ngoài hoang dã**: Người chơi có thể lướt né chạy về phía Tòa Thành. Ngay khi vượt qua ranh giới SafeZoneRadius, toàn bộ quái vật sẽ lập tức ngừng truy sát và quay đầu (drop aggro), đồng thời kích hoạt Auto-Save.
 - **Nếu người chơi đang niệm Dịch Chuyển Nhanh (Fast Travel 2.0s) mà bị tấn công**: Thanh niệm chú lập tức bị hủy bỏ, đưa nhân vật vào trạng thái Giao Tranh (`State.InCombat`), đồng thời khóa hoàn toàn chức năng Dịch Chuyển Nhanh trong **10.0 giây** tính từ đòn đánh cuối cùng.
 - **Nếu Kẻ Bị Truy Nã (Wanted Outlaw / Red Name) liều lĩnh xông vào phạm vi Tòa Thành**: Tháp Canh và Vệ Binh Tòa Thành tự động phóng ra các tia sét Thần Phạt tầm xa $1500\text{ cm}$ gây $20\%$ Max HP sát thương chuẩn mỗi giây, bỏ qua giáp và cấm hồi phục, tiêu diệt kẻ thủ ác tại chỗ và áp giải vào Ngục Tối Khổ Sai 5 phút.
-- **Nếu Boss thế giới bị bẻ gãy Posture (Stagger) nhưng người tung đòn Finisher bị tử trận hoặc bị khống chế cứng trong 1.5s đầu**: Cửa sổ ưu tiên 1.5s lập tức kết thúc sớm; nút bấm Execution rút 25% Max HP được kích hoạt mở tự do ngay lập tức cho bất kỳ người chơi tham chiến nào còn sống trong bán kính 1000 cm.
-- **Nếu nhiều tổ đội cùng tham gia hạ sát Boss và tất cả đều đạt ngưỡng đóng góp $\ge 5\%$**: Máy chủ ghi nhận thành tích cho từng tổ đội độc lập; toàn bộ thành viên hợp lệ của mọi tổ đội đều nhận hòm đồ cá nhân riêng biệt (Instanced Loot) tại màn hình tổng kết mà không có bất kỳ xung đột tài nguyên nào.
+- **Mất quyền ưu tiên sớm** — Khi người gây vỡ thế tử trận hoặc bị khống chế cứng trong 1,5 giây đầu, quyền kết liễu lập tức mở cho người tham chiến còn sống trong bán kính 1000 cm. Đây là phạm vi chuyển quyền. Người có quyền vẫn phải vào trong 250 cm để thấy gợi ý và thi triển bằng chuột trái hoặc G.
+- **Nhiều tổ đội cùng hạ boss** — Máy chủ xét từng tổ đội độc lập. Nếu tổ đội đạt ít nhất 5% sát thương HP hoặc 10% sát thương Posture, mỗi thành viên hợp lệ nhận một túi đồ riêng.
 
 ## Dependencies
 
@@ -373,14 +373,15 @@ Mọi tiêu chí kiểm thử đều được cấu trúc theo định dạng **
   - **THEN** thanh Posture tối đa của Boss tự động tăng lên chính xác $1,640.0$ điểm theo công thức `boss_dynamic_posture_scaling`.
 
 - **AC-07 (Cửa Sổ Ưu Tiên Kết Liễu Cho Finisher - Priority Execution):**
-  - **GIVEN** Boss thế giới bị đánh bẻ gãy $100\%$ thanh Posture bởi Người Chơi A (Finisher),
+  - **GIVEN** người chơi A làm đầy thanh Posture của boss và vẫn đủ điều kiện ưu tiên,
   - **WHEN** cửa sổ Stagger $3.0\text{s}$ bắt đầu và Người Chơi B đứng cạnh bấm tương tác kết liễu tại giây thứ $0.8$,
   - **THEN** lệnh của Người Chơi B bị máy chủ từ chối; chỉ duy nhất Người Chơi A có thể kích hoạt đòn chém Execution rút $25\%$ Max HP của Boss trong $1.5\text{s}$ đầu tiên.
 
 - **AC-08 (Mở Tự Do Quyền Kết Liễu Sau 1.5s - Fallback Execution):**
   - **GIVEN** Boss thế giới bị Stagger nhưng Người Chơi A (Finisher) không bấm kết liễu trong $1.5\text{s}$ đầu,
-  - **WHEN** Người Chơi B bấm nút tương tác kết liễu tại giây thứ $1.8$,
-  - **THEN** máy chủ chấp thuận lệnh của Người Chơi B, cho phép Người Chơi B thực hiện hoạt ảnh kết liễu rút $25\%$ Max HP của Boss.
+  - **WHEN** người chơi B trong 250 cm bấm chuột trái hoặc G ở giây thứ 1,8,
+  - **THEN** máy chủ chấp thuận lệnh hợp lệ đầu tiên. Đòn chính rút 25% Max HP của boss.
+  - **Trường hợp mất quyền sớm** — A bị khống chế cứng ở giây 0,5. B cách 600 cm đã thuộc nhóm được chuyển quyền, chưa có gợi ý và chưa thể thi triển. B vào 250 cm ở giây 1,2 thì có thể kết liễu nếu chưa ai ra đòn.
 
 - **AC-09 (Tử Trận PvE & Khóa Vệt Tro Tàn - Ash Remnant Owner Lock):**
   - **GIVEN** người chơi mang $1,000$ Vàng và $50$ Tàn Trang (`item_skill_shard`) bị quái vật cắn chết,
