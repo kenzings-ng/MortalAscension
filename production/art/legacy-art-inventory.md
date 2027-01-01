@@ -1,5 +1,7 @@
 # Báo Cáo Tổng Điều Tra & Phân Loại Tài Nguyên Mỹ Thuật Tiền Kỳ (Legacy Art Census)
 
+> **Cập nhật 2027-01-01** — Chủ dự án đã duyệt xoá [327 ảnh legacy](../../Art_Gallery/legacy/README.md), kể cả ngoại lệ một lần cho `REWORK`. Các tên tệp và hướng dẫn di chuyển lô này bên dưới chỉ còn giá trị lịch sử. Không dùng chúng làm mẫu vẽ hoặc đầu vào công cụ.
+
 > **Dự án**: Project Ascendant  
 > **Gói công việc**: Package 0 — Legacy Art Census & Migration  
 > **Baseline**: `481106e`  

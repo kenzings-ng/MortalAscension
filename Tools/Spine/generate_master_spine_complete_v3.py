@@ -17,13 +17,15 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw
 
-MASTER_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
+
 SPINE_DIR = "Content/art/characters/boss/spine"
 PARTS_DIR = os.path.join(SPINE_DIR, "master_parts")
-os.makedirs(PARTS_DIR, exist_ok=True)
 
-def clean_master():
-    img = Image.open(MASTER_PATH).convert("RGBA")
+def clean_master(img):
     arr = np.array(img)
     # Magenta background chroma residue removal
     chroma = (arr[:, :, 3] > 0) & (arr[:, :, 0] > 110) & (arr[:, :, 2] > 110) & (arr[:, :, 1] < 45)
@@ -118,8 +120,9 @@ DRAW_ORDER = [
     "arm_upper_r", "shoulder_r", "arm_lower_r"
 ]
 
-def extract_all_parts():
-    master = clean_master()
+def extract_all_parts(master):
+    master = clean_master(master)
+    os.makedirs(PARTS_DIR, exist_ok=True)
     parts = {}
 
     for name, poly in PARTS_POLYS.items():
@@ -789,7 +792,7 @@ def render_spine_animation(skel, parts, anim_name, duration_sec, fps=16):
 
 def main():
     print("=== EXECUTING MASTER STONE GOLEM SPINE PIPELINE V3 ===")
-    parts = extract_all_parts()
+    parts = extract_all_parts(read_master())
     build_texture_atlas(parts)
     skel = generate_spine_json(parts)
 

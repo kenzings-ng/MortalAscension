@@ -2,8 +2,8 @@
 
 > **Dự án**: Project Ascendant (2.5D Isometric HD-2D Dark Fantasy Action RPG / MMO)  
 > **Chế độ**: CHẾ ĐỘ TỰ VẬN HÀNH (Autonomous Mode)  
-> **Cập nhật lần cuối**: 2026-11-29  
-> **Nhánh hiện tại**: xem mục nhật ký mới nhất ở cuối file (mỗi đầu việc một nhánh riêng)
+> **Cập nhật lần cuối**: 2027-01-01<br>
+> Mỗi đầu việc dùng một nhánh riêng. Các mục ngày 2027-01-01 nằm trước bảng trạng thái và nhật ký cũ.
 
 ---
 
@@ -11,6 +11,15 @@
 > **CẢNH BÁO VI PHẠM NGUYÊN TẮC TỰ VẬN HÀNH (ĐÃ PHÁT HIỆN & KHẮC PHỤC)**:  
 > Việc tự ý thêm 2 class không được duyệt (`Void Weaver` và `Oracle`) để ép đủ số lượng class trong commit trước đó là **vi phạm nghiêm trọng** quy tắc: *"Thay đổi quyết định đã chốt phải dừng lại và hỏi người dùng"*.  
 > Toàn bộ các tài liệu GDD (`advanced-classes.md`), `DECISIONS.md`, và validator script đã được phục hồi chính xác theo danh sách 16 class đã được duyệt chính thức. PR #1 đã được chủ dự án kiểm tra và merge vào `main` (commit `eaec833`).
+
+---
+
+## 2027-01-01 · Ngừng sử dụng ảnh trong kho legacy
+
+- Trên nhánh `chore/retire-gallery-images`, chủ dự án cho phép xoá 327 ảnh ở `Art_Gallery/legacy/`, kể cả `REWORK` trong lần này, và sửa công cụ liên quan. Dữ liệu LFS khớp 307 PNG, 15 GIF, 5 JPG về tên, kích thước và SHA-256. Xem [danh sách theo thư mục](../Art_Gallery/legacy/README.md). Giữ `Content/` và các mẫu A1. Quy tắc cho các lô sau vẫn theo Giai đoạn 4.
+- Đã xác minh bằng `git ls-remote` tại `fcded09b2745e0409678323aa52b2e64ca178c14`. Các thay đổi gồm xoá ảnh ở `3505cb1f`, cập nhật gallery, nguồn nhập Aseprite và ảnh mẫu Spine ở `b1d1a5ff`, sửa lỗi phát hiện khi review ở `fcded09b`.
+- Build `ProjectAscendantEditor Win64 Development` đạt. Lần chạy `--ue-only` tìm thấy 95 test `ProjectAscendant.*`, đạt 95/95, 0 lỗi và hàng đợi kết thúc. Kiểm thử dọn ảnh đạt 8/8, pixel-review Vanguard đạt 5 hướng, Art Gate đạt 215/215, Wang 4 bộ × 16, tự kiểm GDD đạt 37/37, validator đọc 128 tệp, bỏ qua 2 tệp lịch sử, 0 lỗi, 0 cảnh báo, 1 ngoại lệ có sẵn. Cổng LFS không tìm thấy tệp cần kiểm trong 16 tệp còn lại. Mỗi lệnh trả mã 0. Log cục bộ `Saved/Logs/cleanup-reviewed-*`.
+- Reviewer vòng 1 tìm thấy lỗi metadata khi nguồn khác ổ đĩa và mã thoát 0 khi ảnh không đạt. Sau khi sửa và chạy lại các cổng, reviewer vòng 2 đồng ý. Không sửa backend, không nhập art mới.
 
 ---
 

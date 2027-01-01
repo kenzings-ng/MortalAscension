@@ -5,10 +5,13 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-MASTER_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
+
 OUTPUT_DIR = "Content/art/characters/boss/spine"
 PARTS_DIR = os.path.join(OUTPUT_DIR, "master_parts")
-os.makedirs(PARTS_DIR, exist_ok=True)
 
 # Primary color palette from master art
 OUTLINE_COL = (20, 18, 30, 255)
@@ -103,9 +106,8 @@ JOINTS = {
     "calf_l":      (630, 745)
 }
 
-def extract_and_overdraw_parts():
-    print(f"Loading master art: {MASTER_PATH}...")
-    master = Image.open(MASTER_PATH).convert("RGBA")
+def extract_and_overdraw_parts(master):
+    os.makedirs(PARTS_DIR, exist_ok=True)
     master = clean_master(master)
 
     parts = {}
@@ -253,4 +255,5 @@ def extract_and_overdraw_parts():
 
     return parts
 
-print("Extraction logic v2 ready.")
+if __name__ == "__main__":
+    extract_and_overdraw_parts(read_master())

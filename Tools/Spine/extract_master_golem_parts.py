@@ -2,7 +2,7 @@
 # ==============================================================================
 # extract_master_golem_parts.py
 # High-fidelity segmentation of Stone Golem master art into modular Spine parts:
-# - Uses the true hand-crafted master artwork (01_Boss_Stone_Golem_Transparent.png)
+# - Requires an explicit 1024x1024 PNG aligned with the masks
 # - Removes purple background residue
 # - Inpaints stone texture on occluded flanks
 # - Generates exact anatomical joint pivots
@@ -13,10 +13,13 @@ import json
 import math
 from PIL import Image, ImageDraw, ImageFilter
 
-MASTER_PATH = "Art_Gallery/legacy/characters/01_Boss_Stone_Golem_Transparent.png"
+if __package__:
+    from .golem_master import read_master
+else:
+    from golem_master import read_master
+
 OUTPUT_DIR = "Content/art/characters/boss/spine"
 PARTS_DIR = os.path.join(OUTPUT_DIR, "master_parts")
-os.makedirs(PARTS_DIR, exist_ok=True)
 
 # Exact Joint Coordinates on 1024x1024 Master Art
 JOINTS = {
@@ -91,9 +94,8 @@ def clean_purple(img):
                 pix[x, y] = (0, 0, 0, 0)
     return img
 
-def extract_all():
-    print(f"Loading master art: {MASTER_PATH}...")
-    master = Image.open(MASTER_PATH).convert("RGBA")
+def extract_all(master):
+    os.makedirs(PARTS_DIR, exist_ok=True)
     master = clean_purple(master)
 
     extracted = {}
@@ -503,7 +505,7 @@ def build_spine_json(extracted, regions):
 
 def main():
     print("=== EXTRACTING REAL MASTER STONE GOLEM PARTS ===")
-    extracted = extract_all()
+    extracted = extract_all(read_master())
     regions = pack_atlas(extracted)
     build_spine_json(extracted, regions)
     print("\n🎉 MASTER STONE GOLEM RIG COMPLETED!")

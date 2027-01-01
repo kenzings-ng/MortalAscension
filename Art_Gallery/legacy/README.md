@@ -1,91 +1,22 @@
-# Legacy Art Repository (Quarantine & Historical Reference)
+# Kho ảnh cũ đã ngừng sử dụng
 
-> **Location**: `Art_Gallery/legacy/`  
-> **Status**: **QUARANTINED / HISTORICAL REFERENCE ONLY**  
-> **Authority Level**: **NON-AUTHORITATIVE**  
-> **Art Gate Status**: **NOT_SUBMITTED** (None of these assets are production-approved)  
-> **Date Established**: 2026-09-25 (Package 0 — Legacy Art Census & Migration)
+Ngày 2027-01-01, chủ dự án duyệt danh sách `DELETE` gồm toàn bộ 327 ảnh dưới `Art_Gallery/legacy/` tại commit `2d17e599`. Quyết định này cho phép ngoại lệ một lần với các ảnh `REWORK` ở [ROADMAP, Giai đoạn 4](../../production/ROADMAP.md). Các lô khác vẫn cần được duyệt riêng.
 
----
+| Thư mục | Số ảnh đã xoá |
+|---|---:|
+| `armor/` | 8 |
+| `characters/` | 182 |
+| `environment/` | 3 |
+| `misc/` | 63 |
+| `ui/` | 1 |
+| `weapons/` | 70 |
+| **Tổng** | **307 PNG, 15 GIF, 5 JPG** |
 
-## 1. Mục Đích & Bối Cảnh (Purpose & Context)
+Tên từng ảnh nằm trong [commit xoá ảnh](https://github.com/kenzings-ng/MortalAscension/commit/3505cb1f). Các đường dẫn nguồn cũ trong báo cáo và metadata chỉ ghi nhận xuất xứ. 16 gói Unreal, tệp atlas và JSON của Spine còn ở đây là dữ liệu lịch sử. Atlas thiếu trang ảnh nên không dùng để dựng lại rig hoặc nhập vào game.
 
-Thư mục `Art_Gallery/legacy/` được thiết lập nhằm phân tách triệt để ranh giới kỹ thuật giữa **Tài nguyên Đồ họa Sản xuất Thực thụ (Production-Authoritative Art)** và **Tài nguyên Mỹ thuật Tiền Kỳ / Nguyên Mẫu Vertical Slice (Legacy / Prototype Art)**.
+## Khi vẽ hoặc xuất art
 
-Trước khi thiết lập 5 Gói Quy chuẩn Sản xuất của Project Ascendant:
-- **Gói 1**: Quản lý Bản quyền & Nguồn gốc Tài sản bên thứ ba (`THIRD_PARTY_ASSETS.md`).
-- **Gói 2**: Quy chuẩn Xuất bản & Khung xương Aseprite CLI (`Tools/Aseprite/`).
-- **Gói 5**: Cổng Kiểm định Chất lượng Mỹ thuật (`production/qa/art-gate-criteria.md`).
-- **Gói 3**: Quy hoạch Sinh cảnh Môi trường PCG (`Content/Maps/PCG/`).
-- **Gói 4**: Gia cố Hệ thống Chiến đấu & Khung kiểm thử tự động GAS (`PACombatRegressionHardeningTests.cpp`).
-
-Dự án đã tích lũy một lượng lớn tác phẩm tự vẽ, ảnh minh họa ý tưởng, ảnh render showcase độ phân giải cao và các tệp kiểm tra chất lượng từ giai đoạn Vertical Slice (Sprint 1 & Sprint 2). Các tệp này **không tuân thủ đồng nhất** chuẩn lưới pixel 32x32 px HD-2D, hệ màu CPS2 30 màu, ghim chân Paper2D (64, 114) hoặc chưa từng trải qua quy trình kiểm duyệt khắt khe của Art Gate.
-
-Thư mục này đóng vai trò là **khu vực cách ly (quarantine)** và **kho lưu trữ lịch sử**, bảo đảm không một tài sản tiền kỳ nào bị xóa bỏ hoặc thất thoát, đồng thời ngăn chặn việc sử dụng nhầm lẫn các tài nguyên chưa qua thẩm định vào pipeline sản xuất chính thức.
-
----
-
-## 2. Cấu Trúc Phân Loại Legacy (Directory Layout)
-
-```text
-Art_Gallery/legacy/
-├── README.md             # Tài liệu định hướng và quy chuẩn cách ly
-├── characters/           # Minh họa nhân vật 4 hệ phái và trùm (Vanguard, Ranger, Arcanist, Acolyte, Golem, Lich)
-├── weapons/              # 23 mẫu vũ khí tiền kỳ & đá rèn đúc (Broadswords, Bows, Staves, Daggers, Maces, etc.)
-├── armor/                # 8 bộ giáp, mũ trụ, giày và xà cạp tiền kỳ (Knight Cuirass, Ranger Hood, Scout Vest, etc.)
-├── environment/          # Ảnh render blockout 3D di tích, concept art và bản đồ tổng thể Vertical Slice
-├── ui/                   # Icon phù hiệu, biểu tượng giao diện tiền kỳ (Blacksmith Ward Icon)
-├── misc/                 # Đá quý, dược phẩm, nguyên liệu khoáng sản và 48 ảnh kiểm thử bóng đen (Silhouette QA)
-└── index.html            # Trình hiển thị đồ họa tiền kỳ (Legacy Showcase Viewer)
-```
-
----
-
-## 3. Quy Tắc Bản Quyền & Thẩm Quyền (Authority & Governance)
-
-1. **Không Tự Động Phê Duyệt (Not Production-Approved)**:
-   - Sự hiện diện của bất kỳ tệp đồ họa nào trong `Art_Gallery/legacy/` **không** đồng nghĩa với việc tài sản đó đạt chuẩn đưa vào game.
-   - Toàn bộ tài sản tại đây mang trạng thái mặc định:
-     ```yaml
-     ownership: ProjectAscendant
-     production_status: REWORK (hoặc REFERENCE / ARCHIVE)
-     art_gate_status: NOT_SUBMITTED
-     ```
-2. **Không Chỉnh Sửa Trực Tiếp (Read-Only Heritage)**:
-   - Tuyệt đối không vẽ đè, scale lại, chỉnh màu, crop hoặc tối ưu hóa trực tiếp trên các tệp legacy này.
-   - Mọi cải tiến phải được thực hiện bằng cách tạo tệp nguồn mới trong quy trình Aseprite (`Tools/Aseprite/templates/`).
-3. **Nguồn Chân Lý Duy Nhất (Single Source of Truth)**:
-   - `Content/Art/`: Thư mục duy nhất chứa tài sản đồ họa sản xuất chính thức.
-   - `Tools/Aseprite/`: Thư mục chứa công cụ và mẫu dựng (Master Rigs).
-   - `production/qa/`: Nơi Art Gate (Agent 5) ban hành biên bản thẩm định đạt chuẩn.
-   - `Art_Gallery/legacy/`: Kho tư liệu tham khảo và lưu trữ lịch sử.
-
----
-
-## 4. Quy Trình Di Chuyển Lại Vào Sản Xuất (Migration Workflow)
-
-Khi một tài sản trong kho Legacy được phê duyệt để tái sản xuất cho phiên bản chính thức, đội ngũ kỹ thuật và họa sĩ phải tuân thủ quy trình 6 bước:
-
-```text
-       [TÀI SẢN LEGACY] (Art_Gallery/legacy/)
-               │
-               ▼
-       1. CENSUS & INVENTORY (Đánh giá phân loại: KEEP / REWORK / REFERENCE)
-               │
-               ▼
-       2. ART SPECIFICATION (Lập hồ sơ kỹ thuật theo chuẩn 32x32 px HD-2D)
-               │
-               ▼
-       3. ASEPRITE MASTER RIG (Dựng lại trên master_rig_*.aseprite hoặc Lua export)
-               │
-               ▼
-       4. ART GATE AUDIT (Agent 5 kiểm định: Palette, Silhouette, Mixels, Anti-AI)
-               │
-               ▼
-       5. PHÊ DUYỆT (Trạng thái: APPROVED)
-               │
-               ▼
-       6. NHẬP ENGINE (Đưa vào Content/Art/ hoặc Content/Sprites/ kèm .uasset)
-```
-
-Chi tiết quy chuẩn di chuyển được quy định tại [`production/art/art-migration-policy.md`](file:///mnt/Data/Projects/project-games/ProjectAscendant/production/art/art-migration-policy.md).
+- Chọn mẫu đã được duyệt theo [quyết định mỹ thuật](../../production/DECISIONS.md) và [đặc tả pixel](../../design/art/pixel-asset-specifications.md). Với môi trường, xem [chuẩn môi trường](../../design/art/pixel-art-asset-standard.md) và [mẫu Ashen](../../design/art/approved-samples/ashen/README.md).
+- Chạy `python Scripts/setup_art_gallery.py` để lập chỉ mục các trang duyệt hiện hành. Không dùng kho này làm moodboard, ảnh đầu vào hay nguồn nhập vào Unreal.
+- Với `Tools/Aseprite/aseprite_export_pipeline.py`, chỉ rõ `--input` khi dùng `--weapons` hoặc `--armor`. Chế độ thư mục cho vũ khí đọc `*_32x32_native.png`. Nếu có ảnh `REWORK_REQUIRED`, lệnh trả mã 1. Ảnh đạt vẫn được xuất kèm metadata. Khi ảnh ở ổ đĩa khác trên Windows, metadata lưu đường dẫn tuyệt đối. Kiểm tra đường dẫn này trước khi chia sẻ.
+- Các script tách Stone Golem trong `Tools/Spine/` yêu cầu `--master` trỏ đến PNG 1024×1024 đã duyệt có tư thế khớp mặt nạ. Kiểm tra lại các vùng cắt nếu đổi hình. Kích thước đúng chưa bảo đảm tư thế đúng.
